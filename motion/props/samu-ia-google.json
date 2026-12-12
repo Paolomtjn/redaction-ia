@@ -536,234 +536,234 @@
   {
    "id": "s4",
    "fichier": "voix/samu-ia-google/s4.wav",
-   "duree": 17.63,
+   "duree": 16.03,
    "mots": [
     {
      "mot": "Le",
      "debut": 0,
-     "fin": 0.16
+     "fin": 0.14
     },
     {
      "mot": "mécanisme",
-     "debut": 0.16,
-     "fin": 0.94
+     "debut": 0.14,
+     "fin": 0.72
     },
     {
      "mot": "soupçonné",
-     "debut": 0.94,
-     "fin": 1.6
+     "debut": 0.72,
+     "fin": 1.3
     },
     {
      "mot": "est",
-     "debut": 1.6,
-     "fin": 1.94
+     "debut": 1.3,
+     "fin": 1.52
     },
     {
      "mot": "simple.",
-     "debut": 1.94,
-     "fin": 2.24
+     "debut": 1.52,
+     "fin": 1.88
     },
     {
      "mot": "Tu",
-     "debut": 2.56,
-     "fin": 2.56
+     "debut": 2.24,
+     "fin": 2.24
     },
     {
      "mot": "cherches",
-     "debut": 2.56,
-     "fin": 2.94
+     "debut": 2.24,
+     "fin": 2.68
     },
     {
      "mot": "un",
-     "debut": 2.94,
-     "fin": 3.06
+     "debut": 2.68,
+     "fin": 2.88
     },
     {
      "mot": "symptôme",
-     "debut": 3.06,
-     "fin": 3.5
+     "debut": 2.88,
+     "fin": 3.36
     },
     {
      "mot": "banal.",
-     "debut": 3.5,
-     "fin": 3.94
+     "debut": 3.36,
+     "fin": 3.8
     },
     {
      "mot": "L'IA",
-     "debut": 3.94,
-     "fin": 4.3
+     "debut": 4.02,
+     "fin": 4.42
     },
     {
      "mot": "ne",
-     "debut": 4.3,
-     "fin": 4.54
+     "debut": 4.42,
+     "fin": 4.76
     },
     {
      "mot": "connaît",
-     "debut": 4.54,
-     "fin": 4.92
+     "debut": 4.76,
+     "fin": 5.12
     },
     {
      "mot": "ni",
-     "debut": 4.92,
-     "fin": 5.06
+     "debut": 5.12,
+     "fin": 5.26
     },
     {
      "mot": "ton",
-     "debut": 5.06,
-     "fin": 5.24
+     "debut": 5.26,
+     "fin": 5.46
     },
     {
      "mot": "âge,",
-     "debut": 5.24,
-     "fin": 5.74
+     "debut": 5.46,
+     "fin": 5.92
     },
     {
      "mot": "ni",
-     "debut": 6.06,
-     "fin": 6.14
+     "debut": 6.28,
+     "fin": 6.38
     },
     {
      "mot": "ton",
-     "debut": 6.14,
-     "fin": 6.3
+     "debut": 6.38,
+     "fin": 6.56
     },
     {
      "mot": "dossier.",
-     "debut": 6.3,
-     "fin": 6.72
+     "debut": 6.56,
+     "fin": 6.96
     },
     {
      "mot": "Alors,",
-     "debut": 6.92,
-     "fin": 7.14
+     "debut": 7.18,
+     "fin": 7.36
     },
     {
      "mot": "par",
-     "debut": 7.56,
-     "fin": 7.82
+     "debut": 7.66,
+     "fin": 7.8
     },
     {
      "mot": "prudence,",
-     "debut": 7.82,
-     "fin": 8.42
+     "debut": 7.8,
+     "fin": 8.36
     },
     {
      "mot": "elle",
-     "debut": 8.66,
-     "fin": 8.76
+     "debut": 8.6,
+     "fin": 8.72
     },
     {
      "mot": "conclut :",
-     "debut": 8.76,
-     "fin": 9.4
+     "debut": 8.72,
+     "fin": 9.32
     },
     {
      "mot": "appelle",
-     "debut": 9.5,
-     "fin": 9.78
+     "debut": 9.44,
+     "fin": 9.66
     },
     {
      "mot": "le",
-     "debut": 9.78,
-     "fin": 10.04
+     "debut": 9.66,
+     "fin": 9.9
     },
     {
      "mot": "quinze.",
-     "debut": 10.04,
-     "fin": 10.28
+     "debut": 9.9,
+     "fin": 10.12
     },
     {
      "mot": "Au",
-     "debut": 10.68,
-     "fin": 10.76
+     "debut": 10.66,
+     "fin": 10.74
     },
     {
      "mot": "bout",
-     "debut": 10.76,
-     "fin": 10.9
+     "debut": 10.74,
+     "fin": 10.84
     },
     {
      "mot": "du",
-     "debut": 10.9,
-     "fin": 11.04
+     "debut": 10.84,
+     "fin": 11
     },
     {
      "mot": "fil,",
-     "debut": 11.04,
-     "fin": 11.36
+     "debut": 11,
+     "fin": 11.24
     },
     {
      "mot": "un",
-     "debut": 11.96,
-     "fin": 12.12
+     "debut": 11.64,
+     "fin": 11.8
     },
     {
      "mot": "assistant",
-     "debut": 12.12,
-     "fin": 12.46
+     "debut": 11.8,
+     "fin": 12.18
     },
     {
      "mot": "décroche,",
-     "debut": 12.46,
-     "fin": 13.12
+     "debut": 12.18,
+     "fin": 12.7
     },
     {
      "mot": "puis",
-     "debut": 13.42,
-     "fin": 13.58
+     "debut": 12.7,
+     "fin": 12.92
     },
     {
      "mot": "un",
-     "debut": 13.58,
-     "fin": 13.74
+     "debut": 12.92,
+     "fin": 13.04
     },
     {
      "mot": "médecin",
-     "debut": 13.74,
-     "fin": 14.02
+     "debut": 13.04,
+     "fin": 13.32
     },
     {
      "mot": "rappelle.",
-     "debut": 14.02,
-     "fin": 14.72
+     "debut": 13.32,
+     "fin": 13.56
     },
     {
      "mot": "Chaque",
-     "debut": 14.72,
-     "fin": 15.04
+     "debut": 13.94,
+     "fin": 14.26
     },
     {
      "mot": "appel",
-     "debut": 15.04,
-     "fin": 15.38
+     "debut": 14.26,
+     "fin": 14.54
     },
     {
      "mot": "coûte",
-     "debut": 15.38,
-     "fin": 15.98
+     "debut": 14.54,
+     "fin": 15.36
     },
     {
      "mot": "du",
-     "debut": 15.98,
-     "fin": 16.12
+     "debut": 15.36,
+     "fin": 15.46
     },
     {
      "mot": "temps",
-     "debut": 16.12,
-     "fin": 16.3
+     "debut": 15.46,
+     "fin": 15.62
     },
     {
      "mot": "humain.",
-     "debut": 16.3,
-     "fin": 16.62
+     "debut": 15.62,
+     "fin": 16
     }
    ],
-   "fidelite": 0.911,
-   "mots_par_seconde": 2.55,
+   "fidelite": 1,
+   "mots_par_seconde": 2.81,
    "texte": "Le mécanisme soupçonné est simple. Tu cherches un symptôme banal. L'IA ne connaît ni ton âge, ni ton dossier. Alors, par prudence, elle conclut : appelle le quinze. Au bout du fil, un assistant décroche, puis un médecin rappelle. Chaque appel coûte du temps humain.",
    "texte_prononce": "Le mécanisme soupçonné est simple. Tu cherches un symptôme banal. L'i-a ne connaît ni ton âge, ni ton dossier. Alors, par prudence, elle conclut : appelle le quinze. Au bout du fil, un assistant décroche, puis un médecin rappelle. Chaque appel coûte du temps humain.",
-   "transcription": "Le mécanisme soupçonné est simple. Tu cherches un symptôme banal. Yann connaît ni ton âge, ni ton dossier. Alors, par prudence, elle conclut, appelle le quinze. Au bout du fil, un assistant décroche, puis un médecin rappel. Chaque appel coûte du temps humain."
+   "transcription": "le mécanisme soupçonné est simple. Tu cherches un symptôme banal. L 'IA ne connaît ni ton âge, ni ton dossier. Alors, par prudence, elle conclut, appelle le quinze. Au bout du fil, un assistant décroche puis un médecin rappelle. Chaque appel coûte du temps humain."
   },
   {
    "id": "s5",
@@ -1324,29 +1324,29 @@
   {
    "id": "s4",
    "debut": 1301,
-   "duree": 543,
+   "duree": 501,
    "transition": "balayage"
   },
   {
    "id": "s5",
-   "debut": 1844,
-   "duree": 354,
+   "debut": 1802,
+   "duree": 360,
    "transition": "zoom"
   },
   {
    "id": "s6",
-   "debut": 2198,
-   "duree": 511,
+   "debut": 2162,
+   "duree": 510,
    "transition": "poussee"
   },
   {
    "id": "s7",
-   "debut": 2709,
+   "debut": 2672,
    "duree": 372,
    "transition": "page"
   }
  ],
- "total": 3165,
+ "total": 3128,
  "finDuree": 84,
  "musique": {
   "fichier": "musique/cap-tenu.mp3",
@@ -1368,7 +1368,7 @@
   "Aperçus"
  ],
  "silences": [
-  2198
+  2162
  ],
  "sources": "France Inter, franceinfo, ICI, AFP, JIM, Google",
  "mentionVoix": true,
