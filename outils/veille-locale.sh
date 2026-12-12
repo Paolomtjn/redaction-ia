@@ -13,7 +13,7 @@ while [ "$(date +%H%M)" -lt "$FIN" ]; do
   git pull --rebase --autostash -q || true
   "$PY" veille/run.py 2>&1 | grep -v "Tip:"
   "$PY" outils/recuperer_issues.py
-  git add docs/data/veille.json state/ sujets/ docs/data/sujets.json
+  git add -A docs/data state sujets
   git diff --cached --quiet || git commit -qm "veille : mise à jour (Mac)"
   git pull --rebase --autostash -q && git push -q || echo "push raté, on réessaiera"
   sleep 1800
