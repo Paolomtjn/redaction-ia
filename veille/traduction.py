@@ -111,6 +111,8 @@ CORRECTIONS_FR = [
     (re.compile(r"\bAnthropique\b"), "Anthropic"),
     (re.compile(r"\bVisage étreignant\b", re.I), "Hugging Face"),
     (re.compile(r"\bPerplexité IA\b"), "Perplexity AI"),
+    (re.compile(r"\bSeuls les fans\b"), "OnlyFans"),
+    (re.compile(r"\bVisage câlin\b", re.I), "Hugging Face"),
     (re.compile(r"\s+([,.])"), r"\1"),
     (re.compile(r"\s{2,}"), " "),
 ]
