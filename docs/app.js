@@ -29,11 +29,11 @@ const STATUTS = [
   { id: "verifier", nom: "À vérifier", couleur: "#B7791F" },
   { id: "script", nom: "Script", couleur: "#1F3B5C" },
   { id: "montage", nom: "Montage", couleur: "#6B4E8A" },
-  { id: "pret", nom: "Prêt", couleur: "#D7381B" },
+  { id: "pret", nom: "Prêt", couleur: "#FF5B3A" },
   { id: "publie", nom: "Publié", couleur: "#2E6A4B" },
 ];
 const COULEURS_DOMAINES = {
-  travail: "#B7791F", ecole: "#2F7A8C", sante: "#B04A5A", culture: "#8A5A9E", info: "#D7381B",
+  travail: "#B7791F", ecole: "#2F7A8C", sante: "#B04A5A", culture: "#8A5A9E", info: "#FF5B3A",
   politique: "#1F3B5C", justice: "#5B6770", planete: "#2E6A4B", guerre: "#6B3A2E", economie: "#C29A2E",
   quotidien: "#C2665A", sport: "#3C7D5A", tech: "#3B352D", autre: "#A89F90",
 };
@@ -584,7 +584,7 @@ async function pageIdentite() {
 }
 function carteNom(n, fav, ancien) {
   const p = (k, v) => `<span class="pastille ${v === "libre" ? "vert" : v === "pris" ? "rouge" : ""}">${k} : ${v || "?"}</span>`;
-  return `<div class="nom-carte ${fav ? "favori" : ""}"><div><div class="nom">${esc(n.nom)}</div>${fav ? '<p class="petit" style="color:var(--rouge);font-weight:700;margin:6px 0 0">Choisi par Paolo</p>' : ""}${ancien ? '<p class="petit muet" style="margin:6px 0 0">Ancien favori</p>' : ""}<p class="petit muet" style="margin:4px 0 0">@${esc(n.pseudo)}</p></div>
+  return `<div class="nom-carte ${fav ? "favori" : ""}"><div><div class="nom">${esc(n.nom)}</div>${fav ? '<p class="petit" style="color:var(--rouge-texte);font-weight:700;margin:6px 0 0">Choisi par Paolo</p>' : ""}${ancien ? '<p class="petit muet" style="margin:6px 0 0">Ancien favori</p>' : ""}<p class="petit muet" style="margin:4px 0 0">@${esc(n.pseudo)}</p></div>
   <div><p style="margin:0 0 6px"><b>Le sens.</b> ${esc(n.sens)}</p><p style="margin:0 0 6px"><b>Pourquoi il marche.</b> ${esc(n.pourquoi)}</p>
   <div class="dispo">${p("TikTok", n.tiktok)}${p("Instagram", n.instagram)}${p(".fr", n.fr)}${p(".com", n.com)}</div>${n.note ? `<p class="petit muet" style="margin:8px 0 0">${esc(n.note)}</p>` : ""}</div></div>`;
 }

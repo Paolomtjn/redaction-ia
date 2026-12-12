@@ -8,7 +8,7 @@ Ce que l'IA fait à la société. Vérifié, sourcé, expliqué. Par Paolo, étu
 → version courte (79 car.) : Ce que l'IA fait à la société. Vérifié, sourcé, expliqué. Par un étudiant journaliste.
 
 ## Bio Instagram (150 caractères max)
-Machinal■ — ce que l'IA fait au travail, à l'école, à la santé, à la démocratie.
+Machinal — ce que l'IA fait au travail, à l'école, à la santé, à la démocratie.
 Faits vérifiés, sources citées. Par Paolo, étudiant en journalisme.
 
 ## Texte de la vidéo épinglée (≈ 45 s)

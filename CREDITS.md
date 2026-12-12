@@ -4,8 +4,17 @@ Tout ce qui est utilisé est gratuit et autorise un usage commercial.
 
 | Élément | Auteur / origine | Licence |
 |---|---|---|
-| Police **Fraunces** | Undercase Type (Phaedra Charles, Flavia Zimbardi), via Google Fonts | SIL Open Font License 1.1 (`docs/assets/fonts/OFL-Fraunces.txt`) |
-| Police **Schibsted Grotesk** | Schibsted Media Group / Bakken & Bæck, via Google Fonts | SIL Open Font License 1.1 (`docs/assets/fonts/OFL-Schibsted.txt`) |
+| Police **Big Shoulders** (charte actuelle : titres, chiffres, logo) | XO Type Co, Patric King | SIL Open Font License 1.1 (`video/polices/machinal/BigShoulders-LICENCE.txt`, `docs/assets/fonts/OFL-BigShoulders.txt`) |
+| Police **Familjen Grotesk** (charte actuelle : texte, sous-titres) | Familjen STHLM (Anders Wikström, Jonas Bäckman, Matilda Gysing, Kristian Möller) | SIL Open Font License 1.1 (`video/polices/machinal/FamiljenGrotesk-LICENCE.txt`, `docs/assets/fonts/OFL-FamiljenGrotesk.txt`) |
+| Police **Martian Mono** (charte actuelle : sources, documents) | Evil Martians, Roman Shamin | SIL Open Font License 1.1 (`video/polices/machinal/MartianMono-LICENCE.txt`, `docs/assets/fonts/OFL-MartianMono.txt`) |
+| Police **Gloock** (piste B testée, non retenue) | Duarte Pinto | SIL Open Font License 1.1 (`video/polices/machinal/Gloock-LICENCE.txt`) |
+| Police **Newsreader** (piste B testée, non retenue) | Production Type, Hugues Gentile | SIL Open Font License 1.1 (`video/polices/machinal/Newsreader-LICENCE.txt`) |
+| Police **Compagnon** (piste B testée, non retenue) | Velvetyne (Juliette Duhé, Léa Pradine, Sébastien Riollier, Chloé Lozano) | SIL Open Font License 1.1 (`video/polices/machinal/Compagnon-LICENCE.txt`) |
+| Police **Le Murmure** (piste C testée, non retenue) | Velvetyne, Jérémy Landes (Studio Triple) ; nom réservé « Murmure » / « Le Murmure » | SIL Open Font License 1.1 (`video/polices/machinal/LeMurmure-LICENCE.txt`) |
+| Police **Atkinson Hyperlegible Next** (piste C testée, non retenue) | Braille Institute / Applied Design Works (Elliott Scott, Megan Eiswerth), Letters from Sweden | SIL Open Font License 1.1 (`video/polices/machinal/AtkinsonHyperlegibleNext-LICENCE.txt`) |
+| Police **Necto Mono** (piste C testée, non retenue) | Collletttivo, Marco Condello | SIL Open Font License 1.1 (`video/polices/machinal/NectoMono-LICENCE.txt`) |
+| Police **Fraunces** (ancienne charte, encore utilisée par `video/calques.py`) | Undercase Type (Phaedra Charles, Flavia Zimbardi), via Google Fonts | SIL Open Font License 1.1 (`docs/assets/fonts/OFL-Fraunces.txt`) |
+| Police **Schibsted Grotesk** (ancienne charte, encore utilisée par `video/calques.py`) | Schibsted Media Group / Bakken & Bæck, via Google Fonts | SIL Open Font License 1.1 (`docs/assets/fonts/OFL-Schibsted.txt`) |
 | Fonds de carte (pays) | Natural Earth, 1:50m Admin 0 Countries | Domaine public |
 | Musiques `fond-veille`, `fond-tension`, sons `transition`, `generique` | Composés par code pour le média (`video/musique.py`) | Création originale : libre, usage commercial |
 | Modèle de traduction anglais → français | Argos Translate (Argos Open Technologies), modèle OPUS-MT | MIT / CC0 (modèle téléchargé à la volée, non redistribué) |

@@ -4,181 +4,315 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#10243F">
 <title>Charte graphique · Machinal</title>
 <link rel="icon" href="../assets/logo/favicon.svg">
 <style>
-@font-face { font-family: "Fraunces"; src: url("../assets/fonts/Fraunces.ttf") format("truetype"); font-weight: 100 900; }
-@font-face { font-family: "Fraunces"; src: url("../assets/fonts/Fraunces-Italic.ttf") format("truetype"); font-weight: 100 900; font-style: italic; }
-@font-face { font-family: "Schibsted"; src: url("../assets/fonts/SchibstedGrotesk.ttf") format("truetype"); font-weight: 400 900; }
-:root { --papier:#F4EFE6; --papier2:#ECE5D8; --encre:#16130F; --encre2:#3B352D; --rouge:#D7381B; --gris:#7C7366; --filet:#D8CFBF; --bleu:#1F3B5C;
-  --serif:"Fraunces",Georgia,serif; --sans:"Schibsted",-apple-system,Arial,sans-serif; }
+@font-face { font-family: "Big Shoulders"; src: url("../assets/fonts/BigShoulders-VF.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Familjen"; src: url("../assets/fonts/FamiljenGrotesk-VF.ttf") format("truetype"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "Familjen"; src: url("../assets/fonts/FamiljenGrotesk-Italic-VF.ttf") format("truetype"); font-weight: 400 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Martian Mono"; src: url("../assets/fonts/MartianMono-VF.ttf") format("truetype"); font-weight: 100 800; font-display: swap; }
+:root {
+  --bleu:#10243F; --profond:#0A1729; --papier:#F2F1EC; --papier2:#E7E6DF; --encre:#14181F; --encre2:#3A4556;
+  --jaune:#EEFF41; --rouge:#FF5B3A; --rouge-texte:#C63A1E; --attenu:#8FA3BF; --gris:#5A6678; --filet:#D3D2C9;
+  --titre:"Big Shoulders","Arial Narrow",Impact,sans-serif; --texte:"Familjen",-apple-system,Arial,sans-serif; --mono:"Martian Mono",ui-monospace,Menlo,monospace;
+  --trait:url("../assets/logo/trait.svg");
+}
 * { box-sizing: border-box; }
 html { background: var(--papier); color: var(--encre); }
-body { margin: 0; font: 400 17px/1.55 var(--sans); -webkit-font-smoothing: antialiased; }
-.page { max-width: 1080px; margin: 0 auto; padding: 56px 28px 120px; }
-.une { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: end; border-bottom: 2px solid var(--encre); padding-bottom: 36px; }
-.surtitre { font: 700 15px/1 var(--sans); color: var(--rouge); margin-bottom: 18px; }
-h1 { font: 650 clamp(52px, 9vw, 104px)/.95 var(--serif); letter-spacing: -.03em; margin: 0; font-variation-settings: "opsz" 144, "SOFT" 0, "WONK" 0; }
-h1 i, .carre { display: inline-block; width: .16em; height: .16em; background: var(--rouge); margin-left: .05em; }
-.chapo { font: italic 420 22px/1.4 var(--serif); color: var(--encre2); margin: 0; }
-section { padding: 56px 0 8px; border-bottom: 1px solid var(--filet); }
-h2 { font: 650 38px/1.05 var(--serif); letter-spacing: -.02em; margin: 0 0 8px; font-variation-settings: "opsz" 96, "SOFT" 0; }
-h2 small { display: block; font: 700 14px/1 var(--sans); color: var(--rouge); margin-bottom: 12px; letter-spacing: 0; }
-p.intro { max-width: 680px; color: var(--encre2); margin: 0 0 28px; }
+body { margin: 0; font: 400 17px/1.55 var(--texte); -webkit-font-smoothing: antialiased; }
+.page { max-width: 1080px; margin: 0 auto; padding: 0 28px 120px; }
+.retour { display: inline-block; margin: 22px 0; font: 500 13px/1 var(--mono); color: var(--attenu); text-decoration: none; }
+.retour:hover { color: var(--jaune); }
+/* La une : sur bleu de Prusse */
+.une-fond { background: var(--bleu); color: var(--papier); position: relative; overflow: hidden; }
+.une-fond::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5;
+  background-image: radial-gradient(rgba(242,241,236,.09) 1px, transparent 1.3px); background-size: 6px 6px; }
+.une { position: relative; z-index: 1; display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; align-items: end; padding: 0 0 48px; }
+.source { font: 500 12.5px/1.4 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--attenu); }
+.une .source { margin-bottom: 22px; }
+.une img { width: 100%; max-width: 520px; display: block; margin-left: -4%; }
+.chapo { font: 500 22px/1.4 var(--texte); margin: 0; color: #DCE3EC; }
+.chapo b { color: var(--jaune); font-weight: 600; }
+/* Sections */
+section { padding: 60px 0 10px; border-bottom: 1px solid var(--filet); }
+h2 { font: 880 clamp(40px, 6vw, 58px)/.95 var(--titre); text-transform: uppercase; letter-spacing: .005em; margin: 0 0 14px; }
+h2 small { display: block; font: 500 12.5px/1 var(--mono); letter-spacing: .06em; color: var(--gris); margin-bottom: 12px; }
+h3 { font: 700 19px/1.25 var(--texte); margin: 0 0 6px; }
+.sl { padding: 0 .12em 0 .04em; margin-left: -.04em; background: var(--trait) 0 100% / 100% 50% no-repeat; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+p.intro { max-width: 700px; color: var(--encre2); margin: 0 0 28px; }
 .grille { display: grid; gap: 18px; }
-.g2 { grid-template-columns: repeat(2, 1fr); } .g3 { grid-template-columns: repeat(3, 1fr); } .g4 { grid-template-columns: repeat(4, 1fr); } .g5 { grid-template-columns: repeat(5, 1fr); }
+.g2 { grid-template-columns: repeat(2, minmax(0,1fr)); } .g3 { grid-template-columns: repeat(3, minmax(0,1fr)); } .g4 { grid-template-columns: repeat(4, minmax(0,1fr)); }
 figure { margin: 0; }
-figcaption { font: 500 14px/1.35 var(--sans); color: var(--gris); margin-top: 8px; }
-.logo { border-radius: 6px; padding: 40px; display: flex; align-items: center; justify-content: center; min-height: 200px; }
-.logo img { max-width: 100%; max-height: 120px; }
-.avatar img { width: 120px; height: 120px; border-radius: 50%; }
-.nuance { border-radius: 6px; overflow: hidden; border: 1px solid var(--filet); background: #fff; }
-.nuance .c { height: 120px; }
-.nuance div.t { padding: 12px 14px; font: 500 14px/1.35 var(--sans); }
-.nuance b { display: block; font: 700 16px/1.2 var(--sans); }
-.nuance code { color: var(--gris); }
-.police { border-top: 2px solid var(--encre); padding-top: 16px; }
-.police .ex { font-size: 64px; line-height: 1; margin: 10px 0 14px; }
-.plans img { width: 100%; border-radius: 10px; display: block; box-shadow: 0 18px 40px -22px rgba(22,19,15,.6); }
-.zones { display: grid; grid-template-columns: 300px 1fr; gap: 36px; align-items: start; }
+figcaption { font: 500 14px/1.4 var(--texte); color: var(--gris); margin-top: 8px; }
+code { font: 12.5px/1.4 var(--mono); background: var(--papier2); padding: 1px 5px; border-radius: 3px; }
+.logo { border-radius: 4px; padding: 36px; display: flex; align-items: center; justify-content: center; min-height: 200px; }
+.logo img { max-width: 100%; max-height: 130px; }
+.avatar img { width: 110px; height: 110px; border-radius: 50%; }
+/* Couleurs */
+.nuance { border-radius: 4px; overflow: hidden; border: 1px solid var(--filet); background: #fff; }
+.nuance .c { height: 110px; overflow-wrap: anywhere; display: flex; align-items: flex-end; padding: 10px 12px; font: 880 30px/1 var(--titre); text-transform: uppercase; }
+.nuance .t { padding: 12px 14px; font: 400 14px/1.4 var(--texte); }
+.nuance b { display: block; font: 700 16px/1.2 var(--texte); }
+.nuance code { background: none; padding: 0; color: var(--gris); }
+.regle-couleur { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 22px; }
+.regle-couleur div { background: var(--bleu); color: var(--papier); border-radius: 4px; padding: 22px 24px; }
+.regle-couleur .chiffre { font: 880 clamp(46px, 11vw, 64px)/1 var(--titre); white-space: nowrap; }
+/* Polices */
+.police { border-top: 3px solid var(--encre); padding-top: 14px; }
+.police .nom { font: 600 13px/1.3 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--gris); }
+.police .ex { margin: 14px 0 12px; }
+.police ul { margin: 0; padding-left: 18px; font-size: 15px; color: var(--encre2); }
+table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 18px 0 0; }
+th, td { text-align: left; border-bottom: 1px solid var(--filet); padding: 8px 8px 8px 0; vertical-align: top; }
+th { border-bottom: 2px solid var(--encre); font-weight: 700; }
+td.num { font: 500 13.5px/1.5 var(--mono); white-space: nowrap; }
+/* Signature et gestes (démo sur bleu) */
+.plateau { background: var(--bleu); color: var(--papier); border-radius: 4px; padding: 34px 30px; position: relative; overflow: hidden; }
+.plateau .source { margin-bottom: 14px; }
+.plateau .gros { font: 880 clamp(48px, 8vw, 92px)/.92 var(--titre); text-transform: uppercase; }
+.surligne { position: relative; z-index: 0; color: var(--encre); padding: 0 .1em; }
+.surligne::before { content: ""; position: absolute; z-index: -1; left: -.06em; right: -.16em; top: .02em; bottom: .08em; background: var(--trait) 0 0 / 100% 100% no-repeat; }
+.feuille { background: var(--papier); color: var(--encre); padding: 22px 24px 24px; transform: rotate(-1.4deg); position: relative; margin: 8px 8px 14px;
+  box-shadow: 0 1px 1px rgba(10,23,41,.35), 0 3px 6px -2px rgba(10,23,41,.35), 0 22px 40px -14px rgba(10,23,41,.65); }
+.feuille::before { content: ""; position: absolute; top: -12px; left: 50%; width: 92px; height: 26px; transform: translateX(-50%) rotate(2deg);
+  background: rgba(235,232,215,.62); clip-path: polygon(0 8%, 6% 0, 12% 10%, 18% 0, 100% 4%, 94% 100%, 88% 90%, 82% 100%, 0 96%); }
+.feuille .source { color: var(--gris); }
+.feuille p { font: 400 17px/1.5 var(--mono); margin: 8px 0 0; letter-spacing: -.01em; }
+.feuille p .surligne { color: inherit; }
+.barre { position: relative; display: inline-block; color: var(--attenu); }
+.barre svg { position: absolute; left: -4%; top: 38%; width: 108%; height: 30%; overflow: visible; }
+.tampon { display: inline-block; font: 800 15px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--rouge); border: 3px solid var(--rouge); padding: 9px 12px 8px; transform: rotate(-7deg); border-radius: 3px;
+  -webkit-mask-image: radial-gradient(circle at 30% 40%, #000 60%, rgba(0,0,0,.75) 61%, #000 75%); }
+.entoure { position: relative; display: inline-block; }
+.entoure svg { position: absolute; left: -16%; top: -14%; width: 132%; height: 128%; overflow: visible; }
+.gestes { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 14px; }
+.geste { background: var(--bleu); color: var(--papier); border-radius: 4px; padding: 24px 18px 18px; min-height: 210px; display: flex; flex-direction: column; justify-content: space-between; }
+.geste .demo { font: 880 54px/1 var(--titre); text-transform: uppercase; text-align: center; padding: 18px 0; }
+.geste p { margin: 0; font-size: 14px; line-height: 1.4; color: #C9D3E1; }
+.geste p b { color: var(--papier); }
+/* Matière */
+.matiere { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px; }
+.matiere > div { border-radius: 4px; min-height: 170px; position: relative; overflow: hidden; background: var(--bleu); }
+.matiere .grain::after { content: ""; position: absolute; inset: 0; opacity: .55; mix-blend-mode: screen;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .6 0 0 0 0 .65 0 0 0 0 .75 0 0 0 .35 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.matiere .trame { background-color: var(--bleu); background-image: radial-gradient(rgba(242,241,236,.22) 1.1px, transparent 1.5px); background-size: 7px 7px; }
+.matiere .vignette { background: radial-gradient(ellipse at 50% 40%, var(--bleu) 30%, var(--profond) 100%); }
+.matiere span { position: absolute; left: 14px; bottom: 12px; font: 500 12px/1.3 var(--mono); letter-spacing: .05em; text-transform: uppercase; color: var(--papier); }
+/* Mouvement et zones */
 .regles { margin: 0; padding: 0; list-style: none; }
 .regles li { padding: 12px 0; border-top: 1px solid var(--filet); }
-.regles li b { font-weight: 700; }
-.son { background: var(--papier2); border-radius: 6px; padding: 16px; }
-.son b { display: block; font: 650 20px/1.2 var(--serif); margin-bottom: 4px; }
+.zones { display: grid; grid-template-columns: 300px 1fr; gap: 36px; align-items: start; }
+.courbes { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px; margin-top: 22px; }
+.courbes figure { background: #fff; border: 1px solid var(--filet); border-radius: 4px; padding: 14px; }
+.courbes svg { width: 100%; height: auto; display: block; }
+/* Pistes */
+.piste { display: grid; grid-template-columns: 1.4fr 1fr; gap: 28px; padding: 26px 0; border-top: 1px solid var(--filet); align-items: start; }
+.piste .images { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px; }
+.piste .images img { width: 100%; display: block; border-radius: 3px; box-shadow: 0 10px 24px -14px rgba(10,23,41,.6); }
+.piste h3 { font: 880 34px/1 var(--titre); text-transform: uppercase; margin-bottom: 10px; }
+.piste .verdict { display: inline-block; font: 700 12px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; padding: 6px 8px; margin-bottom: 12px; border-radius: 2px; }
+.piste .verdict.oui { background: var(--jaune); color: var(--encre); }
+.piste .verdict.non { border: 2px solid var(--rouge-texte); color: var(--rouge-texte); }
+.pastilles { display: flex; gap: 6px; margin: 10px 0; }
+.pastilles i { width: 30px; height: 30px; border-radius: 50%; border: 1px solid rgba(0,0,0,.15); }
+.piste p { margin: 0 0 10px; font-size: 15.5px; color: var(--encre2); }
+/* Son, bio, interdits */
+.son { background: var(--papier2); border-radius: 4px; padding: 16px; }
+.son b { display: block; font: 700 17px/1.25 var(--texte); margin-bottom: 4px; }
 .son p { margin: 0 0 10px; font-size: 14px; color: var(--encre2); }
 audio { width: 100%; height: 36px; }
-.bio { background: #fff; border: 1px solid var(--filet); border-radius: 6px; padding: 20px; white-space: pre-line; }
-.bio b { display: block; font: 700 13px/1 var(--sans); color: var(--rouge); margin-bottom: 10px; }
+.bio { background: #fff; border: 1px solid var(--filet); border-radius: 4px; padding: 20px; white-space: pre-line; }
+.bio b { display: block; font: 600 12px/1 var(--mono); letter-spacing: .05em; text-transform: uppercase; color: var(--gris); margin-bottom: 10px; }
 .interdits { display: flex; flex-wrap: wrap; gap: 8px; }
-.interdits span { border: 1.5px solid var(--encre); border-radius: 99px; padding: 6px 14px; font-weight: 600; text-decoration: line-through; text-decoration-color: var(--rouge); text-decoration-thickness: 2px; }
-.retour { font: 600 15px/1 var(--sans); color: var(--encre); text-decoration: none; border-bottom: 2px solid var(--rouge); }
-@media (max-width: 760px) {
-  .une, .zones { grid-template-columns: 1fr; }
-  .g3, .g4, .g5 { grid-template-columns: repeat(2, 1fr); }
-  .police .ex { font-size: 44px; }
+.interdits span { border: 1.5px solid var(--encre); border-radius: 99px; padding: 6px 14px; font-weight: 600; text-decoration: line-through; text-decoration-color: var(--rouge); text-decoration-thickness: 3px; }
+@media (max-width: 860px) {
+  .une, .zones, .piste, .regle-couleur { grid-template-columns: 1fr; }
+  .g3, .g4, .gestes, .matiere, .courbes { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 520px) {
+  .page { padding: 0 18px 90px; }
+  .g2, .g3, .gestes, .matiere, .courbes { grid-template-columns: 1fr; }
+  .g4 { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .chapo { font-size: 19px; }
+  .une { gap: 22px; padding-bottom: 36px; }
+  table { font-size: 13.5px; }
 }
 </style>
 </head>
 <body>
+<div class="une-fond">
+  <div class="page" style="padding-bottom:0">
+    <a class="retour" href="../#/identite">← Retour à la rédaction</a>
+    <header class="une">
+      <div>
+        <div class="source">▸ Charte graphique · version 2 · décembre 2026 · piste A « Rotative »</div>
+        <img src="../assets/logo/logo-sombre.svg" alt="Machinal">
+      </div>
+      <p class="chapo">La salle de rédaction, la nuit, au moment où la rotative tourne : des épreuves en papier sur un plan de travail bleu, et un surligneur qui marque <b>ce qui compte</b>. Le rouge-orange corrige ce qui est faux, contesté ou non compté.</p>
+    </header>
+  </div>
+</div>
+
 <div class="page">
-  <p><a class="retour" href="../#/identite">← Retour à la rédaction</a></p>
-  <header class="une">
-    <div>
-      <div class="surtitre">Charte graphique · version 1, décembre 2026</div>
-      <h1>Machinal<i></i></h1>
-    </div>
-    <p class="chapo">Une page de journal posée dans le fil TikTok : du papier, de l'encre, un seul vermillon. Ce contraste se reconnaît en une demi-seconde, sans cerveau lumineux ni circuit imprimé.</p>
-  </header>
 
   <section>
-    <h2><small>1</small>Le logo</h2>
-    <p class="intro">Le nom en Fraunces, une police à empattements qui rappelle la grande presse, suivi d'un <b>carré vermillon</b> : le point final, le coup porté. Le carré est le signe du média : il termine les titres, sert de puce, remplit la barre de progression des vidéos.</p>
+    <h2><small>01 · LE LOGO</small>Un nom, <span class="sl">un trait</span></h2>
+    <p class="intro">Le nom en <b>Big Shoulders</b>, capitales, graisse 880, barré d'un <b>trait de surligneur jaune</b> tracé à la main : bords qui ondulent, attaque arrondie, fin qui s'effiloche. Sur fond sombre, la moitié basse des lettres passe à l'encre sous le jaune, comme un mot surligné sur une épreuve. Les fichiers sont vectorisés (aucune police à installer) ; ils sont produits par <code>da/outils/logo_machinal.py</code>.</p>
     <div class="grille g2">
-      <figure><div class="logo" style="background:var(--papier2)"><img src="../assets/logo/logo-clair.svg" alt="Logo, version claire"></div><figcaption>Version claire (encre sur papier)</figcaption></figure>
-      <figure><div class="logo" style="background:var(--encre)"><img src="../assets/logo/logo-sombre.svg" alt="Logo, version sombre"></div><figcaption>Version sombre (papier sur encre)</figcaption></figure>
+      <figure><div class="logo" style="background:var(--bleu)"><img src="../assets/logo/logo-sombre.svg" alt="Logo sur bleu de Prusse"></div><figcaption>Version principale, sur bleu de Prusse (<code>logo-sur-encre</code>, <code>logo-sombre</code> sans fond)</figcaption></figure>
+      <figure><div class="logo" style="background:var(--papier2)"><img src="../assets/logo/logo-clair.svg" alt="Logo sur papier"></div><figcaption>Version papier (<code>logo-sur-papier</code>, <code>logo-clair</code> sans fond)</figcaption></figure>
     </div>
     <div class="grille g4" style="margin-top:18px">
-      <figure class="avatar"><div class="logo" style="background:var(--papier2)"><img src="../assets/logo/avatar.png" alt="Photo de profil sombre"></div><figcaption>Photo de profil (TikTok, Instagram)</figcaption></figure>
-      <figure class="avatar"><div class="logo" style="background:var(--encre)"><img src="../assets/logo/avatar-clair.png" alt="Photo de profil claire"></div><figcaption>Photo de profil, variante claire</figcaption></figure>
-      <figure><div class="logo" style="background:#fff"><img src="../assets/logo/favicon.svg" alt="Favicon" style="height:64px"></div><figcaption>Icône du site</figcaption></figure>
-      <figure><div class="logo" style="display:block;background:var(--papier2);font:600 15px/1.5 var(--sans);text-align:left;color:var(--encre2);padding:28px">Changer de nom : modifier <code>docs/data/media.json</code> puis lancer <code>python da/outils/logo.py</code>. Logos, plateforme, vidéos et covers suivent.</div><figcaption>La charte ne dépend pas du nom</figcaption></figure>
+      <figure class="avatar"><div class="logo" style="background:var(--papier2)"><img src="../assets/logo/avatar.png" alt="Photo de profil sur bleu"></div><figcaption>Photo de profil TikTok et Instagram : le « M » surligné, lisible à 110 px de diamètre</figcaption></figure>
+      <figure class="avatar"><div class="logo" style="background:var(--bleu)"><img src="../assets/logo/avatar-clair.png" alt="Photo de profil sur papier"></div><figcaption>Variante papier</figcaption></figure>
+      <figure><div class="logo" style="background:#fff"><img src="../assets/logo/favicon.svg" alt="Icône" style="height:64px;width:64px"></div><figcaption>Icône du site (favicon, icône d'application)</figcaption></figure>
+      <figure><div class="logo" style="display:block;background:var(--papier2);font:400 15px/1.5 var(--texte);text-align:left;color:var(--encre2);padding:24px">Zone de protection : la hauteur d'une capitale tout autour. Jamais de contour, d'ombre ou de dégradé sur le logo. Le trait ne change pas de couleur.</div><figcaption>Règles d'usage</figcaption></figure>
     </div>
   </section>
 
   <section>
-    <h2><small>2</small>Les couleurs</h2>
-    <p class="intro">Une seule couleur vive. Jamais plus d'un élément vermillon dominant par plan. Pas de dégradé, pas de violet, pas de néon ; un léger grain de papier sur les fonds vidéo.</p>
+    <h2><small>02 · LES COULEURS</small>Un fond, deux encres, deux gestes</h2>
+    <p class="intro">Le fond bleu de Prusse porte tout. Le papier et l'encre servent aux documents. Il n'y a que deux couleurs vives, et chacune a un seul sens.</p>
+    <div class="grille g4">
+      <div class="nuance"><div class="c" style="background:#10243F;color:#F2F1EC">Fond</div><div class="t"><b>Bleu de Prusse</b><code>#10243F</code> · fond de toutes les vidéos et des covers</div></div>
+      <div class="nuance"><div class="c" style="background:#0A1729;color:#8FA3BF">Profondeur</div><div class="t"><b>Profondeur</b><code>#0A1729</code> · vignettage, ombres, plans de fond</div></div>
+      <div class="nuance"><div class="c" style="background:#F2F1EC;color:#14181F">Papier</div><div class="t"><b>Papier</b><code>#F2F1EC</code> · documents, texte sur bleu</div></div>
+      <div class="nuance"><div class="c" style="background:#14181F;color:#F2F1EC">Encre</div><div class="t"><b>Encre</b><code>#14181F</code> · texte sur papier et sur jaune</div></div>
+      <div class="nuance"><div class="c" style="background:#EEFF41;color:#14181F">Compte</div><div class="t"><b>Jaune surligneur</b><code>#EEFF41</code> · ce qui compte : chiffre clé, mot clé, trait</div></div>
+      <div class="nuance"><div class="c" style="background:#FF5B3A;color:#14181F">Contesté</div><div class="t"><b>Rouge-orange</b><code>#FF5B3A</code> · ratures, tampons, « contesté », « non compté »</div></div>
+      <div class="nuance"><div class="c" style="background:#8FA3BF;color:#10243F">Atténué</div><div class="t"><b>Texte atténué</b><code>#8FA3BF</code> · sources, légendes, chiffres barrés</div></div>
+      <div class="nuance"><div class="c" style="background:#fff;color:#14181F;font:400 14px/1.45 var(--texte);text-transform:none;align-items:flex-start;height:auto;min-height:110px">Contrastes vérifiés : papier sur bleu 13,8:1 · jaune sur bleu 14,1:1 · encre sur jaune 16,1:1 · atténué sur bleu 6,1:1 · rouge-orange sur bleu 5,1:1.</div><div class="t"><b>Lisibilité</b>Le rouge-orange ne sert jamais de texte sur papier (2,7:1) : utiliser <code>#C63A1E</code>.</div></div>
+    </div>
+    <div class="regle-couleur">
+      <div><div class="source" style="margin-bottom:10px">▸ La règle</div><div class="chiffre" style="color:var(--jaune)">5 000</div><p style="margin:8px 0 0">Le jaune, c'est <b>ce qui compte</b> : le bon chiffre, le mot qu'il faut retenir. Un seul élément jaune dominant par plan.</p></div>
+      <div><div class="source" style="margin-bottom:10px">▸ La règle</div><div class="chiffre"><span class="barre">30 000 000<svg viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M1 7 C 30 4, 60 6, 99 2" stroke="#FF5B3A" stroke-width="4" fill="none" stroke-linecap="round" vector-effect="non-scaling-stroke" style="stroke-width:6px"/></svg></span></div><p style="margin:8px 0 0">Le rouge-orange, c'est <b>ce qui est contesté, barré, non compté</b> : l'erreur, la promesse, le chiffre qu'on écarte.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2><small>03 · LES POLICES</small>Affiche, texte, document</h2>
+    <p class="intro">Trois familles libres (SIL Open Font License 1.1 : usage commercial, vidéo et site autorisés). Fichiers : <code>video/polices/machinal/</code> pour les vidéos, <code>docs/assets/fonts/</code> pour le site, licences à côté.</p>
     <div class="grille g3">
-      <div class="nuance"><div class="c" style="background:#F4EFE6"></div><div class="t"><b>Papier</b><code>#F4EFE6</code> · fond principal</div></div>
-      <div class="nuance"><div class="c" style="background:#16130F"></div><div class="t"><b>Encre</b><code>#16130F</code> · texte, accroche et chute</div></div>
-      <div class="nuance"><div class="c" style="background:#D7381B"></div><div class="t"><b>Vermillon</b><code>#D7381B</code> · chiffres, mots-clés, carré</div></div>
-      <div class="nuance"><div class="c" style="background:#7C7366"></div><div class="t"><b>Gris chaud</b><code>#7C7366</code> · sources, mentions</div></div>
-      <div class="nuance"><div class="c" style="background:#D8CFBF"></div><div class="t"><b>Filet</b><code>#D8CFBF</code> · lignes, pays non cités</div></div>
-      <div class="nuance"><div class="c" style="background:#1F3B5C"></div><div class="t"><b>Bleu de Prusse</b><code>#1F3B5C</code> · 2ᵉ série d'un schéma, rarement</div></div>
+      <div class="police"><div class="nom">Big Shoulders · XO Type Co</div>
+        <div class="ex" style="font:880 64px/.92 var(--titre);text-transform:uppercase">30 000 000<br>questions</div>
+        <ul><li>Titres et chiffres, en capitales.</li><li>Graisse 850 à 900, interligne 0,9.</li><li>Chiffres alignés, espace fine entre les milliers.</li></ul></div>
+      <div class="police"><div class="nom">Familjen Grotesk · Familjen STHLM</div>
+        <div class="ex" style="font:650 30px/1.15 var(--texte)">Pour toi, ça change quoi&nbsp;? <span style="font-weight:400;color:var(--encre2)">Le calcul d'OpenAI, refait avec la moyenne.</span></div>
+        <ul><li>Sous-titres (600-700), légendes et texte (400-500).</li><li>Casse de phrase.</li><li>Compacte : une ligne de sous-titre tient plus de mots.</li></ul></div>
+      <div class="police"><div class="nom">Martian Mono · Evil Martians</div>
+        <div class="ex"><div class="source" style="color:var(--gris);font-size:14px">▸ OpenAI · AFP · calcul Machinal</div><div style="font:400 16px/1.5 var(--mono);margin-top:10px">« 0,34 Wh par requête en moyenne »</div></div>
+        <ul><li>Sources, documents, données, sorties de modèle.</li><li>Ligne de source en capitales espacées, précédée de ▸.</li></ul></div>
+    </div>
+    <table>
+      <tr><th>Tailles minimales sur téléphone (vidéo 1080 × 1920)</th><th>Police</th><th>Minimum</th><th>Courant</th></tr>
+      <tr><td>Chiffre clé</td><td>Big Shoulders 880</td><td class="num">200 px</td><td class="num">260-420 px</td></tr>
+      <tr><td>Titre de plan</td><td>Big Shoulders 850</td><td class="num">96 px</td><td class="num">110-160 px</td></tr>
+      <tr><td>Sous-titres (voix)</td><td>Familjen Grotesk 650</td><td class="num">58 px</td><td class="num">64-72 px</td></tr>
+      <tr><td>Légende sous un chiffre</td><td>Familjen Grotesk 500</td><td class="num">38 px</td><td class="num">40-46 px</td></tr>
+      <tr><td>Texte d'un document (citation)</td><td>Martian Mono 400</td><td class="num">32 px</td><td class="num">34-40 px</td></tr>
+      <tr><td>Ligne de source</td><td>Martian Mono 500, capitales</td><td class="num">26 px</td><td class="num">26-30 px</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2><small>04 · LA SIGNATURE</small>Le surligneur dessiné</h2>
+    <p class="intro">Une bande jaune aux bords irréguliers qui <b>se trace</b> sur les mots importants, de gauche à droite, comme un feutre sur une épreuve. C'est l'élément qu'on doit reconnaître en une demi-seconde dans le fil.</p>
+    <div class="plateau">
+      <div class="source">▸ OpenAI · juillet 2026 · Wh par requête</div>
+      <div class="gros">Premier piège&nbsp;:<br><span class="surligne">la médiane</span></div>
+    </div>
+    <ul class="regles" style="margin-top:22px">
+      <li><b>Tracé.</b> Il se dessine en 0,35 à 0,5 s, au moment où le mot est prononcé, avec une courbe qui démarre vite et ralentit (sortie exponentielle). Jamais posé d'un coup.</li>
+      <li><b>Forme.</b> Légèrement penché (−1 à −4°), bords qui ondulent, attaque arrondie, fin effilochée. Jamais un rectangle parfait. Chaque trait a sa propre forme (graine aléatoire).</li>
+      <li><b>Place.</b> Derrière le texte. Sur le bleu, les lettres couvertes passent à l'encre. Sur le papier, il couvre la moitié basse des minuscules ou les deux tiers des capitales.</li>
+      <li><b>Dose.</b> Un trait par plan, deux au maximum. Jamais plus de six mots surlignés à la fois.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><small>05 · LES GESTES</small>Faits à la main</h2>
+    <p class="intro">Les annotations se tracent avec le geste, au rythme de la voix. Le jaune montre, le rouge-orange conteste.</p>
+    <div class="gestes">
+      <div class="geste"><div class="demo"><span class="entoure" style="color:var(--jaune)">5 000<svg viewBox="0 0 120 60" preserveAspectRatio="none"><path d="M70 6 C 30 2, 4 14, 6 32 C 8 52, 60 58, 98 50 C 120 44, 118 14, 84 7 C 70 4, 58 6, 50 9" stroke="#EEFF41" stroke-width="2.5" fill="none" stroke-linecap="round" vector-effect="non-scaling-stroke" style="stroke-width:3px"/></svg></span></div><p><b>Entourage</b> jaune, ouvert, qui dépasse un peu de son point de départ. Pour le chiffre à retenir.</p></div>
+      <div class="geste"><div class="demo"><svg viewBox="0 0 160 60" width="140" height="56" aria-hidden="true"><path d="M8 46 C 40 50, 90 44, 140 16" stroke="#F2F1EC" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M122 12 L141 15 L135 33" stroke="#F2F1EC" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><p><b>Flèche</b> tracée, courbe, la pointe dessinée en dernier. Relie une source à un chiffre.</p></div>
+      <div class="geste"><div class="demo"><span class="barre" style="color:var(--attenu)">30 M<svg viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M1 8 C 30 4, 60 6, 99 1" stroke="#FF5B3A" fill="none" stroke-linecap="round" style="stroke-width:5px" vector-effect="non-scaling-stroke"/></svg></span></div><p><b>Rature</b> rouge-orange, d'un seul trait, sur un chiffre passé en texte atténué.</p></div>
+      <div class="geste"><div class="demo"><span class="tampon">Non compté</span></div><p><b>Tampon</b> Martian Mono, penché, encre irrégulière. Il s'écrase en 0,12 s avec le son « tampon ».</p></div>
     </div>
   </section>
 
   <section>
-    <h2><small>3</small>Les polices</h2>
-    <p class="intro">Deux familles gratuites, licence SIL Open Font License (usage commercial autorisé). Casse de phrase partout, jamais de petites étiquettes en majuscules espacées ; apostrophes et espaces insécables à la française.</p>
-    <div class="grille g2">
-      <div class="police"><b>Fraunces</b> · titres, chiffres, citations
-        <div class="ex" style="font-family:var(--serif);font-weight:650;letter-spacing:-.025em;font-variation-settings:'opsz' 144,'SOFT' 0,'WONK' 0">Ce que l'IA fait à la société<span class="carre"></span></div>
-        <div style="font:italic 420 26px/1.3 var(--serif)">« Le mot article désigne un objet tangible. »</div>
+    <h2><small>06 · LA MATIÈRE</small>Papier, scotch, grain</h2>
+    <p class="intro">Tout doit sembler posé sur une table et filmé, pas généré. Les documents sont de vraies feuilles ; le fond a du grain et une trame d'impression.</p>
+    <div class="grille g2" style="align-items:center">
+      <div class="plateau" style="padding:40px 30px">
+        <div class="feuille"><div class="source">▸ Rapport OpenAI · p. 14</div><p>La consommation d'une requête <span class="surligne">médiane</span> est estimée à 0,34 Wh.</p></div>
       </div>
-      <div class="police"><b>Schibsted Grotesk</b> · sous-titres, interface, sources
-        <div class="ex" style="font-family:var(--sans);font-weight:800;letter-spacing:-.018em">Pour toi, ça change <span style="background:var(--rouge);color:#fff;padding:0 .08em">quoi</span> ?</div>
-        <div style="font:500 17px/1.4 var(--sans);color:var(--gris)">Source · France Inter, 10 déc. 2026 ; AFP</div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <h2><small>4</small>Le système vidéo</h2>
-    <p class="intro">1080 × 1920, 30 images par seconde. Chaque élément est dessiné par le navigateur (vraies polices, vrai crénage) puis animé : les titres montent depuis un cache, les mots-clés se révèlent en vermillon, les fonds passent de l'encre au papier par un volet vertical. Images ci-dessous : extraites des vraies vidéos.</p>
-    <div class="zones">
-      <svg viewBox="0 0 1080 1920" style="width:100%;border-radius:10px;background:var(--papier2)" role="img" aria-label="Zones de sécurité">
-        <rect x="0" y="0" width="1080" height="180" fill="#16130F" opacity=".12"/>
-        <rect x="0" y="1450" width="1080" height="470" fill="#16130F" opacity=".12"/>
-        <rect x="936" y="180" width="144" height="1270" fill="#16130F" opacity=".12"/>
-        <rect x="72" y="190" width="864" height="75" fill="none" stroke="#16130F" stroke-width="4"/>
-        <rect x="72" y="330" width="864" height="745" fill="#D7381B" opacity=".14" stroke="#D7381B" stroke-width="4"/>
-        <rect x="72" y="1150" width="864" height="270" fill="none" stroke="#16130F" stroke-width="4" stroke-dasharray="16 12"/>
-        <g font-family="Schibsted" font-weight="700" font-size="40" fill="#16130F">
-          <text x="90" y="240">Bandeau · nom + domaine</text>
-          <text x="90" y="720" fill="#D7381B" font-size="52">Zone visuelle</text>
-          <text x="90" y="780" fill="#D7381B">titre, chiffre, carte, article</text>
-          <text x="90" y="1300">Sous-titres mot par mot</text>
-          <text x="90" y="110" opacity=".6">Onglets TikTok</text>
-          <text x="90" y="1600" opacity=".6">Légende, musique, barre</text>
-          <text x="960" y="820" opacity=".6" transform="rotate(90 960 820)">Boutons</text>
-        </g>
-      </svg>
       <ul class="regles">
-        <li><b>Zones de sécurité.</b> Rien d'important au-dessus de 180 px, sous 1 450 px, ni à droite de 936 px. Le contenu vit dans la colonne 72 → 936.</li>
-        <li><b>Bandeau.</b> Nom du média à gauche, domaine en vermillon à droite, un filet qui se remplit à mesure que la vidéo avance.</li>
-        <li><b>Sous-titres.</b> Schibsted 800, 66 px, mot par mot ; les mots-clés sur fond vermillon ; jamais une ligne qui finit sur « de » ou « la ».</li>
-        <li><b>Rythme.</b> Accroche et chute sur encre, développement sur papier.</li>
-        <li><b>Sources.</b> Une ligne grise sous chaque visuel factuel ; les articles sont recomposés (média, date, titre, chapô), sans photo de presse.</li>
-        <li><b>Générique.</b> 0,5 s au début (le nom sur encre), 3 s à la fin : nom, devise, sources, @pseudo, et « Voix reconstruite par IA » quand c'est le cas.</li>
+        <li><b>Documents.</b> Feuilles papier <code>#F2F1EC</code>, légèrement penchées (±1 à 3°), tenues par un morceau de scotch translucide aux bords dentelés.</li>
+        <li><b>Ombre réaliste.</b> Deux ombres : une ombre de contact courte et sombre, une ombre ambiante large et douce décalée vers le bas. Quand la feuille se pose, l'ombre se resserre.</li>
+        <li><b>Grain argentique</b> animé sur toute l'image (opacité 4 à 6 %) et <b>trame d'impression</b> discrète sur le bleu.</li>
+        <li><b>Vignettage</b> léger vers la profondeur <code>#0A1729</code>.</li>
       </ul>
     </div>
-    <div class="grille g5 plans" style="margin-top:32px">
-      <figure><img src="images/plan-accroche.jpg" alt=""><figcaption>Accroche : le chiffre clé, sur encre</figcaption></figure>
-      <figure><img src="images/plan-article.jpg" alt=""><figcaption>Article recomposé, source dessous</figcaption></figure>
-      <figure><img src="images/plan-comparaison.jpg" alt=""><figcaption>Comparaison de chiffres</figcaption></figure>
-      <figure><img src="images/plan-schema.jpg" alt=""><figcaption>Schéma pas à pas</figcaption></figure>
-      <figure><img src="images/plan-chronologie.jpg" alt=""><figcaption>Chronologie</figcaption></figure>
-      <figure><img src="images/plan-carte.jpg" alt=""><figcaption>Carte (Natural Earth), essai</figcaption></figure>
-      <figure><img src="images/plan-citation.jpg" alt=""><figcaption>Citation, traduite et signalée</figcaption></figure>
-      <figure><img src="images/plan-fin.jpg" alt=""><figcaption>Générique de fin</figcaption></figure>
-      <figure><img src="images/plan-facecam.jpg" alt=""><figcaption>Habillage facecam (essai, vidéo CC BY)</figcaption></figure>
+    <div class="matiere" style="margin-top:22px">
+      <div class="grain"><span>Grain argentique</span></div>
+      <div class="trame"><span>Trame d'impression</span></div>
+      <div class="vignette"><span>Vignettage</span></div>
     </div>
   </section>
 
   <section>
-    <h2><small>5</small>L'habillage facecam</h2>
-    <p class="intro">Recadrage 9:16 qui suit le visage ; mêmes sous-titres que le format 1, blancs avec une ombre douce ; un bandeau papier au début (domaine en vermillon, titre en Fraunces, filet vermillon à gauche) pendant 3 s ; le nom du média en petit en haut à gauche ; zooms lents (×1,08) sur les mots forts ; les blancs et les « euh » coupés ; fin sur papier.</p>
-  </section>
-
-  <section>
-    <h2><small>6</small>Les covers</h2>
-    <p class="intro">Toutes construites pareil, pour une grille de profil cohérente : papier, filet, domaine en vermillon, un chiffre énorme (facultatif), un titre court en Fraunces. L'essentiel tient dans la zone 3:4 que TikTok montre sur le profil.</p>
-    <div class="grille g5 plans">
-      <img src="../videos/samu-ia-google/cover.jpg" alt="">
-      <img src="../videos/chatgpt-eau-electricite/cover.jpg" alt="">
-      <img src="../videos/jouets-ia-enfants/cover.jpg" alt="">
-      <img src="../videos/presidentielle-ia-electeurs/cover.jpg" alt="">
-      <img src="../videos/getty-stability-droit-auteur/cover.jpg" alt="">
+    <h2><small>07 · LE MOUVEMENT</small>Rien d'immobile</h2>
+    <ul class="regles">
+      <li><b>Rien d'immobile plus de 2 à 3 s.</b> Si rien n'entre, la caméra dérive (1 à 2 % de zoom ou de glissement), le grain vit, un geste se trace.</li>
+      <li><b>Courbes jamais linéaires.</b> Entrées en sortie exponentielle, caméra en accélération-décélération, objets posés avec un léger ressort. Seul le grain bouge de façon constante.</li>
+      <li><b>Transitions motivées.</b> On zoome dans le document, on pousse vers la suite, la caméra glisse sur le plateau, une page se tourne. Pas de fondu gratuit, pas de glitch, pas de rotation 3D.</li>
+      <li><b>Calé sur la voix.</b> Chaque apparition tombe sur le mot prononcé ; un élément nouveau toutes les 1 à 2 s.</li>
+      <li><b>Chiffres qui se construisent.</b> Le compteur défile, la barre pousse, la courbe se trace ; un graphique n'apparaît jamais fini.</li>
+    </ul>
+    <div class="courbes">
+      <figure><svg viewBox="0 0 120 88"><path d="M10 70 L110 10" stroke="#C63A1E" stroke-width="2.5" fill="none" stroke-dasharray="5 4"/><text x="60" y="84" font-family="Martian Mono" font-size="5.2" fill="#5A6678" text-anchor="middle">LINÉAIRE · INTERDIT</text></svg></figure>
+      <figure><svg viewBox="0 0 120 88"><path d="M10 70 C 22 18, 50 10, 110 10" stroke="#14181F" stroke-width="3" fill="none"/><text x="60" y="84" font-family="Martian Mono" font-size="5.2" fill="#5A6678" text-anchor="middle">SORTIE EXPO · ENTRÉES</text></svg></figure>
+      <figure><svg viewBox="0 0 120 88"><path d="M10 70 C 50 70, 70 10, 110 10" stroke="#14181F" stroke-width="3" fill="none"/><text x="60" y="84" font-family="Martian Mono" font-size="5.2" fill="#5A6678" text-anchor="middle">ACCÉL.-DÉCÉL. · CAMÉRA</text></svg></figure>
     </div>
   </section>
 
   <section>
-    <h2><small>7</small>L'identité sonore</h2>
-    <p class="intro">Composée par programme pour le média : aucune licence à gérer, aucun risque de blocage pour droits d'auteur. La musique baisse toute seule quand la voix parle.</p>
+    <h2><small>08 · LE CADRE</small>Zones de sécurité TikTok</h2>
+    <div class="zones">
+      <svg viewBox="0 0 1080 1920" style="width:100%;border-radius:6px;background:#10243F" role="img" aria-label="Zones de sécurité d'une vidéo 1080 par 1920">
+        <rect x="0" y="0" width="1080" height="170" fill="#0A1729" opacity=".85"/>
+        <rect x="0" y="1490" width="1080" height="430" fill="#0A1729" opacity=".85"/>
+        <rect x="950" y="170" width="130" height="1320" fill="#0A1729" opacity=".85"/>
+        <g font-family="Martian Mono" font-size="30" fill="#8FA3BF">
+          <text x="66" y="250">▸ SOURCE · DATE</text>
+          <text x="66" y="110" opacity=".8">170 PX · ONGLETS</text>
+          <text x="66" y="1720" opacity=".8">430 PX · LÉGENDE, MUSIQUE</text>
+          <text x="1030" y="1000" opacity=".8" transform="rotate(90 1030 1000)">130 PX · BOUTONS</text>
+        </g>
+        <text x="66" y="560" font-family="Big Shoulders" font-weight="880" font-size="190" fill="#EEFF41">5 000</text>
+        <text x="66" y="660" font-family="Familjen" font-weight="500" font-size="44" fill="#F2F1EC">requêtes, avec la moyenne</text>
+        <rect x="66" y="1270" width="860" height="200" fill="none" stroke="#F2F1EC" stroke-width="4" stroke-dasharray="16 12"/>
+        <text x="90" y="1350" font-family="Familjen" font-weight="650" font-size="62" fill="#F2F1EC">Sous-titres : 1 à 2 lignes,</text>
+        <text x="90" y="1430" font-family="Familjen" font-weight="650" font-size="62" fill="#F2F1EC">au-dessus de l'interface</text>
+      </svg>
+      <ul class="regles">
+        <li><b>Haut : 170 px.</b> Rien d'important au-dessus (onglets « Pour toi », « Abonnements »). La ligne de source se place juste en dessous.</li>
+        <li><b>Bas : 430 px.</b> La légende, le nom du compte et la musique couvrent le bas. Rien d'important sous y = 1 490.</li>
+        <li><b>Droite : 130 px.</b> Les boutons (j'aime, commentaires, partage) occupent la droite. Le contenu vit entre x = 66 et x = 950.</li>
+        <li><b>Sous-titres.</b> Familjen Grotesk 650, 64-72 px, 1 à 2 lignes, posés juste au-dessus de la zone basse ; le mot clé surligné en jaune. Jamais une ligne qui finit sur « de » ou « la ».</li>
+        <li><b>Marges.</b> Tout s'aligne sur la même marge gauche (64 à 70 px).</li>
+        <li><b>Covers.</b> Bleu de Prusse, source en Martian Mono, un chiffre ou un titre court en Big Shoulders, un seul trait jaune. L'essentiel tient dans la zone 3:4 du centre (grille du profil).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2><small>09 · L'IDENTITÉ SONORE</small>Papier, feutre, tampon</h2>
+    <p class="intro">Composée par programme pour le média : aucune licence à gérer. Chaque geste a son son (papier, feutre, tampon), mixé bas et jamais deux fois identique de suite. La musique baisse sous la voix et se tait une demi-seconde avant le chiffre le plus fort.</p>
     <div class="grille g4">
-      <div class="son"><b>Fond « veille »</b><p>Nappe en ré mineur, piano feutré, tic d'horloge discret. La plupart des sujets.</p><audio controls preload="none" src="sons/fond-veille.mp3"></audio></div>
+      <div class="son"><b>Fond « veille »</b><p>Nappe en ré mineur, piano feutré. La plupart des sujets.</p><audio controls preload="none" src="sons/fond-veille.mp3"></audio></div>
       <div class="son"><b>Fond « tension »</b><p>Même famille, plus grave. Politique, guerre, justice.</p><audio controls preload="none" src="sons/fond-tension.mp3"></audio></div>
       <div class="son"><b>Transition</b><p>Un tic de papier aux changements de plan.</p><audio controls preload="none" src="sons/transition.mp3"></audio></div>
       <div class="son"><b>Signature</b><p>Deux notes de piano (quinte descendante), au générique.</p><audio controls preload="none" src="sons/generique.mp3"></audio></div>
@@ -186,19 +320,45 @@ audio { width: 100%; height: 36px; }
   </section>
 
   <section>
-    <h2><small>8</small>Bio et vidéo épinglée</h2>
+    <h2><small>10 · BIO</small>Bio et vidéo épinglée</h2>
     <div class="grille g2">
       <div class="bio"><b>TikTok (80 caractères max)</b>Ce que l'IA fait à la société. Vérifié, sourcé, expliqué. Par un étudiant journaliste.</div>
-      <div class="bio"><b>Instagram (150 caractères max)</b>Machinal■ — ce que l'IA fait au travail, à l'école, à la santé, à la démocratie.
+      <div class="bio"><b>Instagram (150 caractères max)</b>Machinal — ce que l'IA fait au travail, à l'école, à la santé, à la démocratie.
 Faits vérifiés, sources citées. Par Paolo, étudiant en journalisme.</div>
     </div>
-    <p class="intro" style="margin-top:18px">Le texte de la vidéo épinglée (45 s, qui je suis, comment je vérifie, comment j'utilise l'IA) est dans <code>da/BIO.md</code> et dans le module Identité.</p>
+    <p class="intro" style="margin-top:18px">Le texte de la vidéo épinglée est dans <code>da/BIO.md</code> et dans le module Identité.</p>
+  </section>
+
+  <section>
+    <h2><small>11 · LES 3 PISTES TESTÉES</small>Pourquoi la Rotative</h2>
+    <p class="intro">Les trois pistes ont été appliquées à la même scène (le calcul de l'eau de ChatGPT), image à 0,19 s, 0,7 s et 1,5 s. Les images sont réduites ; les originaux 1080 × 1920 sont dans <code>travail/pistes/</code>.</p>
+    <div class="piste">
+      <div class="images"><img src="pistes/rotative-190.jpg" alt="Piste A, image 1"><img src="pistes/rotative-700.jpg" alt="Piste A, image 2"><img src="pistes/rotative-1500.jpg" alt="Piste A, image 3"></div>
+      <div><span class="verdict oui">Choisie</span><h3>A · Rotative</h3>
+        <div class="pastilles"><i style="background:#10243F"></i><i style="background:#F2F1EC"></i><i style="background:#14181F"></i><i style="background:#EEFF41"></i><i style="background:#FF5B3A"></i><i style="background:#8FA3BF"></i></div>
+        <p>Big Shoulders + Familjen Grotesk + Martian Mono. Signature : le surligneur.</p>
+        <p><b>Pourquoi A.</b> Les gros chiffres tiennent sur une ligne et se lisent de loin ; le jaune sur bleu ressort dans un fil sombre sans ressembler à un néon ; les deux couleurs vives ont un sens fixe (compte / contesté), ce qui sert le propos de vérification ; le surligneur et les ratures donnent la sensation du travail à la main, à l'opposé de l'esthétique « faite par IA » de l'ancienne charte.</p></div>
+    </div>
+    <div class="piste">
+      <div class="images"><img src="pistes/archive-190.jpg" alt="Piste B, image 1" loading="lazy"><img src="pistes/archive-700.jpg" alt="Piste B, image 2" loading="lazy"><img src="pistes/archive-1500.jpg" alt="Piste B, image 3" loading="lazy"></div>
+      <div><span class="verdict non">Écartée</span><h3>B · Archive</h3>
+        <div class="pastilles"><i style="background:#1C2B24"></i><i style="background:#E4DDCB"></i><i style="background:#FF6A13"></i><i style="background:#2F6BFF"></i></div>
+        <p>Gloock + Newsreader + Compagnon. Signature : le tampon.</p>
+        <p><b>Pourquoi pas.</b> Gloock est trop large pour les grands chiffres : « 30 000 000 » déborde de l'écran. Le ton « archive » est élégant mais plus lent.</p></div>
+    </div>
+    <div class="piste">
+      <div class="images"><img src="pistes/labo-190.jpg" alt="Piste C, image 1" loading="lazy"><img src="pistes/labo-700.jpg" alt="Piste C, image 2" loading="lazy"><img src="pistes/labo-1500.jpg" alt="Piste C, image 3" loading="lazy"></div>
+      <div><span class="verdict non">Écartée</span><h3>C · Labo</h3>
+        <div class="pastilles"><i style="background:#EDEEF0"></i><i style="background:#0B0B0C"></i><i style="background:#5A2EFF"></i><i style="background:#00C27A"></i></div>
+        <p>Le Murmure + Atkinson Hyperlegible Next + Necto Mono. Signature : les traits à la main.</p>
+        <p><b>Pourquoi pas.</b> Trop fragile en petit : Le Murmure devient difficile sous 60 px, et le fond blanc froid se perd dans un fil lumineux.</p></div>
+    </div>
   </section>
 
   <section style="border:0">
-    <h2><small>9</small>Ce qu'on ne fait jamais</h2>
+    <h2><small>12 · INTERDITS</small>Ce qu'on ne fait jamais</h2>
     <div class="interdits">
-      <span>cerveaux lumineux</span><span>circuits imprimés</span><span>robots</span><span>mains qui se touchent</span><span>dégradés violets</span><span>néons</span><span>« Matrix »</span><span>bonshommes 3D</span><span>emojis à l'écran</span><span>effets glitch</span><span>zooms brutaux</span><span>sons « whoosh »</span><span>voix de synthèse générique</span>
+      <span>cerveaux lumineux</span><span>circuits imprimés</span><span>robots</span><span>mains qui se touchent</span><span>dégradés lisses</span><span>néons</span><span>violet « IA »</span><span>« Matrix »</span><span>bonshommes 3D</span><span>emojis à l'écran</span><span>glitch</span><span>mouvements linéaires</span><span>plan figé plus de 3 s</span><span>surligneur rectangulaire</span><span>texte rouge-orange sur papier</span>
     </div>
   </section>
 </div>
