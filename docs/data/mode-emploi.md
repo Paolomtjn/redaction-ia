@@ -20,7 +20,7 @@ Les vidéos sont désormais faites avec **Remotion** (vidéo écrite en React, r
 - `components/main.tsx` : les gestes faits main : `Surligneur`, `Entourage`, `Souligne`, `Barre` (rature), `Fleche`, `Tampon`.
 - `components/texte.tsx` : `Titre` (mots qui sortent d'un masque ; balisage `*accent*`, `==surligné==`, `~~barré~~`), `Frappe` (machine à écrire), `Compteur`.
 - `components/objets.tsx` : `Papier` (document posé avec ombre réaliste), `Scotch`, `Son` (effet sonore à variantes).
-- `components/soustitres.tsx` : sous-titres 1-2 lignes, 3-7 mots, mot prononcé mis en avant, mots-clés en jaune, au-dessus de l'interface TikTok.
+- `components/soustitres.tsx` : sous-titres 1-2 lignes, 3-7 mots, sans boîtes : le mot prononcé est souligné par un trait de feutre qui se trace, mots-clés en jaune, halo sombre diffus pour la lisibilité, au-dessus de l'interface TikTok.
 - `scenes/eau.tsx` : les 8 scènes sur mesure de la vidéo de référence ; `scenes/generiques.tsx` : chiffre, article, chronologie, comparaison, liste/étapes, citation, texte.
 - Transitions (`Video.tsx`) : `zoom`, `poussee`, `page`, `balayage`, `coupe`, chacune avec son son.
 - `theme.ts` : les 3 pistes de DA (A Rotative = choisie, B Archive, C Labo).

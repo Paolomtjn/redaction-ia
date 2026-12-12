@@ -25,7 +25,7 @@ import script_md  # noqa: E402
 
 W, H = 1080, 1350
 X0, LARG = 72, 936
-CORPS_CSS = "font-family:Fraunces;font-weight:420;font-size:39px;line-height:1.28;letter-spacing:-.005em;font-variation-settings:'opsz' 36"
+CORPS_CSS = "font-family:Familjen;font-weight:500;font-size:40px;line-height:1.3;letter-spacing:-.003em"
 
 
 def typo(t: str) -> str:
@@ -68,9 +68,11 @@ def tete(fond: Image.Image, atelier: C.Atelier, sombre: bool, n: int, total: int
     for r in rs:
         coller(fond, r, r["x"], r["y"])
     d = ImageDraw.Draw(fond)
-    couleur = (59, 53, 45) if sombre else (216, 207, 191)
+    # filet de progression : neutre (le jaune est réservé à un seul élément par image)
+    couleur = (42, 65, 102) if sombre else (207, 205, 196)
+    plein = (143, 163, 191) if sombre else (20, 24, 31)
     d.rectangle((X0, 132, W - X0, 134), fill=couleur)
-    d.rectangle((X0, 132, X0 + int((W - 2 * X0) * n / total), 134), fill=(215, 56, 27))
+    d.rectangle((X0, 132, X0 + int((W - 2 * X0) * n / total), 134), fill=plein)
 
 
 def creer(dossier: Path) -> Path:
@@ -98,9 +100,9 @@ def creer(dossier: Path) -> Path:
         tete(f, atelier, True, 1, total, domaine)
         ch = meta.get("cover_chiffre", "")
         taille = int(min(260, 1100 / max(1, len(ch) * 0.5))) if ch else 0
-        html = (f'<div class="calque c chiffre" data-id="ch" style="top:300px;font-size:{taille}px;color:var(--rouge)">{C.esc(ch)}</div>' if ch else "")
-        html += f'<div class="calque c titre" data-id="t" style="top:{330 + int(taille * .95) if ch else 380}px;font-size:92px;color:var(--papier)">{C.inline(meta.get("titre", sujet.get("titre", "")))}</div>'
-        html += '<div class="calque c" data-id="g" style="top:1180px;font:700 32px/1 Schibsted;color:var(--rouge)">Glisse pour comprendre →</div>'
+        html = (f'<div class="calque c chiffre" data-id="ch" style="top:300px;font-size:{taille}px;color:var(--jaune)">{C.esc(ch)}</div>' if ch else "")
+        html += f'<div class="calque c titre" data-id="t" style="top:{330 + int(taille * .95) if ch else 380}px;font-size:{96 if ch else 112}px;color:var(--papier)">{C.inline(meta.get("titre", sujet.get("titre", "")))}</div>'
+        html += '<div class="calque c" data-id="g" style="top:1190px;font:500 28px/1 Martian;letter-spacing:.06em;text-transform:uppercase;color:var(--attenue)">Glisse pour comprendre →</div>'
         for r in atelier.rendre(html, sombre=True):
             coller(f, r, r["x"], r["y"])
         fichiers.append(f)
@@ -132,15 +134,15 @@ def creer(dossier: Path) -> Path:
         tete(f, atelier, False, total, total, domaine)
         srcs = "".join(f'<div style="margin-bottom:18px"><b>{C.esc(s.get("media", ""))}</b> — {C.esc(s.get("titre", ""))[:140]}'
                        f'{(" (" + C.esc(s.get("date", "")) + ")") if s.get("date") else ""}</div>' for s in sujet.get("sources", [])[:8])
-        html = (f'<div class="calque c" data-id="h" style="top:200px;font:650 64px/1 Fraunces;letter-spacing:-.02em">Nos sources</div>'
-                f'<div class="calque c" data-id="s" style="top:310px;font:500 27px/1.35 Schibsted;color:var(--t2)">{srcs}</div>')
+        html = (f'<div class="calque c" data-id="h" style="top:200px;font:880 84px/.9 BigShoulders;text-transform:uppercase">Nos sources</div>'
+                f'<div class="calque c" data-id="s" style="top:310px;font:400 24px/1.45 Martian;color:var(--t2)">{srcs}</div>')
         rs = atelier.rendre(html)
         for r in rs:
             if r["id"] == "h":
                 coller(f, r, r["x"], r["y"])
         ajuster([r for r in rs if r["id"] == "s"], 310, 1040, f, centre=False, gauche=True)
         fin = atelier.rendre(f'<div class="calque c" data-id="f" style="top:1100px"><span class="marque" style="font-size:56px">{C.esc(M.MEDIA["nom"])}<i></i></span>'
-                             f'<div style="font:italic 420 32px/1.3 Fraunces;color:var(--t2);margin-top:10px">{C.esc(M.MEDIA.get("baseline", ""))} Suis @{C.esc(M.MEDIA.get("pseudo", ""))}</div></div>')
+                             f'<div style="font:500 32px/1.3 Familjen;color:var(--t2);margin-top:14px">{C.esc(M.MEDIA.get("baseline", ""))} Suis @{C.esc(M.MEDIA.get("pseudo", ""))}</div></div>')
         for r in fin:
             coller(f, r, r["x"], r["y"])
         fichiers.append(f)

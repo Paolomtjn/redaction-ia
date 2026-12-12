@@ -3,7 +3,7 @@ Cover (image de couverture) d'une vidéo, 1080×1920.
 Pensée pour la grille du profil TikTok, qui recadre au centre en 3:4 (1080×1440) :
 tout l'essentiel (domaine, titre court, chiffre) tient dans cette zone centrale.
 Toutes les covers partagent la même construction → la grille du profil est cohérente.
-Clés utiles dans l'en-tête du script.md : cover (titre court), cover_chiffre, cover_fond (papier|encre|rouge).
+Clés utiles dans l'en-tête du script.md : cover (titre court), cover_chiffre, cover_fond (encre = bleu de Prusse, par défaut | papier).
 """
 from __future__ import annotations
 
@@ -28,20 +28,29 @@ def creer(sc: dict, sujet: dict, domaine: str, sortie: Path, atelier: C.Atelier 
     chiffre = m.get("cover_chiffre", "")
     # taille du chiffre selon sa longueur : il ne doit jamais déborder sur le titre
     taille_ch = int(min(300, 1000 / max(1, len(chiffre) * 0.46)))
-    fond = m.get("cover_fond", "papier")
-    couleurs = {"papier": ("#F4EFE6", "#16130F", "#D7381B", "#7C7366"), "encre": ("#16130F", "#F4EFE6", "#D7381B", "#A89F90"),
-                "rouge": ("#D7381B", "#FBF8F2", "#16130F", "#F6DCD3")}[fond]
-    bg, txt, acc, gris = couleurs
-    carre = "" if titre.rstrip()[-1:] in "?!…" else f"<span style=\"display:inline-block;width:.16em;height:.16em;background:{acc if fond != 'rouge' else txt};margin-left:.06em\"></span>"
-    taille = 150 if len(titre) < 28 else 126 if len(titre) < 48 else 104
+    fond = m.get("cover_fond", "encre")
+    # Charte Machinal « Rotative » : bleu de Prusse par défaut (« encre » et l'ancien « rouge » y mènent), papier en option.
+    # Un seul élément jaune : le chiffre s'il existe, sinon un trait de surligneur sous le titre.
+    if fond == "papier":
+        bg, txt, acc, gris, jaune_txt = "#F2F1EC", "#14181F", "#14181F", "#5B6B80", False
+    else:
+        bg, txt, acc, gris, jaune_txt = "#10243F", "#F2F1EC", "#EEFF41", "#8FA3BF", True
+    trait = "" if chiffre else ('<div style="width:46%;height:.2em;margin-top:.16em;background:#EEFF41;border-radius:.1em .04em .12em .03em;'
+                                'transform:rotate(-2deg);opacity:.95"></div>')
+    taille = 160 if len(titre) < 28 else 132 if len(titre) < 48 else 108
+    chiffre_html = ""
+    if chiffre:
+        surl = "" if jaune_txt else "background:linear-gradient(transparent 55%,#EEFF41 55%,#EEFF41 90%,transparent 90%);"
+        chiffre_html = (f'<div style="position:absolute;left:66px;top:{470 + (300 - taille_ch) // 2}px;white-space:nowrap;'
+                        f'font:880 {taille_ch}px/.86 BigShoulders;color:{acc};{surl}">{C.esc(chiffre)}</div>')
     html_ = f"""
     <div class="calque" data-id="cover" style="position:relative;width:1080px;height:1920px;background:{bg};color:{txt};overflow:hidden">
       <div style="position:absolute;left:72px;right:72px;top:300px;height:1;border-top:3px solid {txt}"></div>
-      <div style="position:absolute;left:72px;top:330px;font:700 44px/1 Schibsted;color:{acc}">{C.esc(THEMES.get(domaine, ''))}</div>
-      <div style="position:absolute;right:72px;top:330px;font:650 44px/1 Fraunces;letter-spacing:-.02em;font-variation-settings:'opsz' 72">{C.esc(MEDIA['nom'])}<i style="display:inline-block;width:.17em;height:.17em;background:{acc if fond != 'rouge' else txt};margin-left:.05em"></i></div>
-      {f'<div style="position:absolute;left:66px;top:{470 + (300 - taille_ch) // 2}px;white-space:nowrap;font:800 {taille_ch}px/.86 Fraunces;letter-spacing:-.05em;color:{acc};font-variation-settings:{chr(39)}opsz{chr(39)} 144">{C.esc(chiffre)}</div>' if chiffre else ''}
+      <div style="position:absolute;left:72px;top:334px;font:500 34px/1 Martian;letter-spacing:.06em;text-transform:uppercase;color:{gris}">▸ {C.esc(THEMES.get(domaine, ''))}</div>
+      <div style="position:absolute;right:72px;top:326px;font:880 48px/1 BigShoulders;text-transform:uppercase;letter-spacing:.01em">{C.esc(MEDIA['nom'])}</div>
+      {chiffre_html}
       <div style="position:absolute;left:72px;right:72px;top:{820 if chiffre else 520}px;bottom:{290}px;display:flex;align-items:{'flex-start' if chiffre else 'center'}">
-        <div style="font-family:Fraunces;font-weight:650;font-size:{taille}px;line-height:.98;letter-spacing:-.03em;font-variation-settings:'opsz' 144,'SOFT' 0,'WONK' 0;text-wrap:balance">{C.inline(titre)}{carre}</div>
+        <div><div style="font-family:BigShoulders;font-weight:850;font-size:{taille}px;line-height:.9;text-transform:uppercase;text-wrap:balance">{C.inline(titre)}</div>{trait}</div>
       </div>
       <div style="position:absolute;left:72px;right:72px;bottom:240px;border-top:3px solid {txt}"></div>
     </div>"""

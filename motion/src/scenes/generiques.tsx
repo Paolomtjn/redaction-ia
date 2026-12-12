@@ -238,7 +238,7 @@ export const GListe: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   const f = useCurrentFrame();
   const pts: string[] = (p.points || p.etapes || '').split('|').map((x: string) => x.trim()).filter(Boolean);
   const n = pts.length;
-  const pas = Math.min(200, 740 / n);
+  const pas = Math.min(200, 640 / n);
   const etapes = !!p.etapes;
   return (
     <AbsoluteFill>

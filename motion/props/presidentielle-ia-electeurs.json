@@ -1,0 +1,172 @@
+{
+ "piste": "rotative",
+ "scenesDe": "generique",
+ "segments": [
+  {
+   "id": "s1",
+   "duree": 10.833333333333334,
+   "mots": []
+  },
+  {
+   "id": "s2",
+   "duree": 13.75,
+   "mots": []
+  },
+  {
+   "id": "s3",
+   "duree": 11.666666666666668,
+   "mots": []
+  },
+  {
+   "id": "s4",
+   "duree": 14.166666666666668,
+   "mots": []
+  },
+  {
+   "id": "s5",
+   "duree": 15,
+   "mots": []
+  },
+  {
+   "id": "s6",
+   "duree": 15.833333333333334,
+   "mots": []
+  },
+  {
+   "id": "s7",
+   "duree": 14.166666666666668,
+   "mots": []
+  },
+  {
+   "id": "s8",
+   "duree": 10.416666666666668,
+   "mots": []
+  }
+ ],
+ "plan": [
+  {
+   "id": "s1",
+   "debut": 8,
+   "duree": 348,
+   "transition": "coupe"
+  },
+  {
+   "id": "s2",
+   "debut": 356,
+   "duree": 425,
+   "transition": "poussee"
+  },
+  {
+   "id": "s3",
+   "debut": 781,
+   "duree": 375,
+   "transition": "page"
+  },
+  {
+   "id": "s4",
+   "debut": 1156,
+   "duree": 450,
+   "transition": "balayage"
+  },
+  {
+   "id": "s5",
+   "debut": 1606,
+   "duree": 475,
+   "transition": "zoom"
+  },
+  {
+   "id": "s6",
+   "debut": 2081,
+   "duree": 500,
+   "transition": "poussee"
+  },
+  {
+   "id": "s7",
+   "debut": 2581,
+   "duree": 450,
+   "transition": "page"
+  },
+  {
+   "id": "s8",
+   "debut": 3031,
+   "duree": 326,
+   "transition": "zoom"
+  }
+ ],
+ "total": 3441,
+ "finDuree": 84,
+ "musique": {
+  "fichier": "musique/demi-mystere.mp3",
+  "volume": 0.5,
+  "sousVoix": 0.07,
+  "debut": 0
+ },
+ "motsCles": [
+  "IA",
+  "intention",
+  "réel",
+  "trancher",
+  "influence",
+  "assuré",
+  "invisible",
+  "vote",
+  "choisit",
+  "quart",
+  "Français"
+ ],
+ "silences": [],
+ "sources": "Terra Nova, Toluna Harris Interactive, franceinfo, Fondation Jean-Jaurès, Autoriteit Persoonsgegevens",
+ "mentionVoix": false,
+ "donnees": {
+  "s1": {
+   "ecran": "chiffre",
+   "valeur": "42 %",
+   "legende": "des Français envisagent de consulter une IA pour choisir leur président",
+   "source": "Toluna Harris Interactive pour Terra Nova, déc. 2026"
+  },
+  "s2": {
+   "ecran": "article",
+   "url": "https://www.franceinfo.fr/elections/pour-l-election-presidentielle-42-des-francais-envisagent-de-consulter-un-outil-d-intelligence-artificielle-pour-les-aider-a-faire-leur-choix_8322942.html",
+   "surligne": "42% des Français envisagent de consulter un outil d'intelligence artificielle",
+   "source": "franceinfo, 10 déc. 2026",
+   "titre": "Pour l'élection présidentielle, 42% des Français envisagent de consulter un outil d'intelligence artificielle pour les aider à faire leur choix",
+   "media": "franceinfo"
+  },
+  "s3": {
+   "ecran": "chronologie",
+   "dates": "Mars 2026=16 % ont consulté une IA (municipales) | Déc. 2026=42 % l'envisagent (présidentielle)",
+   "titre": "L'IA entre dans l'isoloir",
+   "source": "Terra Nova, franceinfo"
+  },
+  "s4": {
+   "ecran": "comparaison",
+   "barres": "Consulter une IA pour choisir=42 | Pour départager des candidats=15 | Pour trouver son candidat=10",
+   "unite": "%",
+   "titre": "Consulter une IA pour voter, et pourquoi",
+   "source": "Terra Nova, déc. 2026"
+  },
+  "s5": {
+   "ecran": "citation",
+   "texte": "Les mouvements de la campagne, ralliements et candidatures, sont mal saisis.",
+   "auteur": "Fondation Jean-Jaurès",
+   "role": "étude avec Onclusive sur ChatGPT et Perplexity",
+   "source": "Fondation Jean-Jaurès, 28 sept. 2026"
+  },
+  "s6": {
+   "ecran": "chiffre",
+   "valeur": "+ de 56 %",
+   "legende": "des conseils de vote de 4 chatbots désignaient les deux mêmes partis",
+   "source": "Autoriteit Persoonsgegevens, oct. 2025"
+  },
+  "s7": {
+   "ecran": "liste",
+   "points": "Une intention, pas un vote | Question exacte non publiée | 48 % doutent qu'elle trie vrai et faux",
+   "titre": "Les limites du chiffre",
+   "source": "Terra Nova, déc. 2026"
+  },
+  "s8": {
+   "ecran": "texte",
+   "texte": "Qui choisit les sources de *ta* réponse ?"
+  }
+ }
+}

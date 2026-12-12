@@ -70,7 +70,8 @@ class Donnees(unittest.TestCase):
             if not v:
                 continue
             with self.subTest(sujet=s["slug"]):
-                self.assertTrue((ROOT / "docs" / v["mp4"]).exists())
+                if not v["mp4"].startswith(("http://", "https://")):  # vidéos publiées en release GitHub : pas de fichier local
+                    self.assertTrue((ROOT / "docs" / v["mp4"]).exists())
                 self.assertTrue((ROOT / "docs" / v["cover"]).exists())
                 for c in v.get("carrousel", []):
                     self.assertTrue((ROOT / "docs" / c).exists())

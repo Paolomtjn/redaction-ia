@@ -7,7 +7,7 @@ Ce que fait l'outil, tout seul :
   1. transcrit ta voix mot par mot (Whisper, en local, gratuit) ;
   2. coupe les blancs, les « euh » isolés et les prises ratées (phrase recommencée, « je recommence ») ;
   3. recadre en 9:16 en suivant ton visage (détection de visage OpenCV) ;
-  4. ajoute les sous-titres mot par mot dans la charte (mots-clés en vermillon),
+  4. ajoute les sous-titres mot par mot dans la charte (mots-clés en jaune surligneur),
      le bandeau de titre au début, le nom du média, des zooms lents sur les mots forts ;
   5. ajoute la musique (très bas, sous ta voix) et le générique de fin.
 
@@ -303,7 +303,7 @@ def monter_facecam(rush: Path, titre: str = "", domaine: str = "", sortie_nom: s
             else:
                 e.update(texte=v[0], source=v[1] if len(v) > 1 else "")
             if inc["type"] == "chiffre":
-                html = (f'<div class="chiffre" style="font-size:150px;color:var(--rouge)">{C.esc(e["valeur"])}</div>'
+                html = (f'<div class="chiffre" style="font-size:150px;color:var(--accent)">{C.esc(e["valeur"])}</div>'
                         f'<div class="legende" style="font-size:46px;margin-top:18px">{C.inline(e["legende"])}</div>')
             else:
                 html = f'<div class="texte-cle" style="font-size:62px">{C.inline(e["texte"])}</div>'
@@ -433,12 +433,12 @@ def monter_facecam(rush: Path, titre: str = "", domaine: str = "", sortie_nom: s
 
 
 def cover_facecam(video: Path, titre: str, domaine: str, sortie: Path, t: float = 2.0) -> None:
-    """Cover d'une facecam : une image de la vidéo, voile encre en bas, domaine + titre en Fraunces, nom du média."""
+    """Cover d'une facecam : une image de la vidéo, voile encre en bas, domaine + titre en Big Shoulders, nom du média."""
     brut = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(video), "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
                           capture_output=True, check=True).stdout
     img = Image.frombytes("RGB", (W, H), brut[: W * H * 3]).convert("RGBA")
     a = np.clip((np.arange(H) - 900) / 700, 0, 1) ** 1.3 * 0.88
-    voile = Image.new("RGBA", (W, H), (22, 19, 15, 0))
+    voile = Image.new("RGBA", (W, H), (10, 23, 41, 0))
     voile.putalpha(Image.fromarray((np.repeat(a[:, None], W, axis=1) * 255).astype(np.uint8)))
     img.alpha_composite(voile)
     atelier = C.Atelier()
@@ -460,7 +460,7 @@ def _voile() -> Image.Image:
     y = np.arange(H)
     prof = np.clip((y - 1000) / 600, 0, 1) ** 1.5 * 0.55
     a[:] = prof[:, None]
-    im = Image.new("RGBA", (W, H), (22, 19, 15, 0))
+    im = Image.new("RGBA", (W, H), (10, 23, 41, 0))
     im.putalpha(Image.fromarray((a * 255).astype(np.uint8)))
     return im
 

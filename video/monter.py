@@ -139,7 +139,7 @@ class Calque:
 def fond(nom: str) -> Image.Image:
     """Papier ou encre, avec un grain très léger (évite l'aplat numérique et les bandes de compression)."""
     base = np.zeros((H, W, 3), np.float32)
-    base[:] = RGB["papier"] if nom == "papier" else RGB["encre"]
+    base[:] = RGB["papier"] if nom == "papier" else RGB["bleu"]   # « encre » = fond bleu de Prusse (charte Machinal)
     rng = np.random.default_rng(3 if nom == "papier" else 5)
     grain = rng.normal(0, 1.0, (H // 2, W // 2)).astype(np.float32)
     grain = np.kron(grain, np.ones((2, 2), np.float32))
@@ -156,7 +156,7 @@ def fond(nom: str) -> Image.Image:
 # Découpage des sous-titres et calage du temps
 # ------------------------------------------------------------------
 def mots_de(texte: str) -> list[dict]:
-    """Découpe le texte en mots ; **mot** = mot-clé mis en avant (fond vermillon)."""
+    """Découpe le texte en mots ; **mot** = mot-clé mis en avant (en jaune surligneur)."""
     out = []
     cle = False
     for brut in texte.split():
@@ -304,7 +304,7 @@ def html_element(e: dict, dossier: Path, sombre: bool) -> tuple[str, dict]:
         e = {**e, "points": e["liste"]}         # on accepte « liste: » comme « points: »
     if typ in ("titre", "accroche"):
         if e.get("texte", "").rstrip().endswith(".") and not e["texte"].rstrip().endswith(".."):
-            e = {**e, "texte": e["texte"].rstrip()[:-1]}   # le carré vermillon fait office de point final
+            e = {**e, "texte": e["texte"].rstrip()[:-1]}   # (ancienne charte : carré final ; masqué dans la charte Machinal)
         pt = "" if e.get("texte", "").rstrip()[-1:] in "?!…" else '<span class="pt"></span>'
         kick = f'<div class="calque c kicker" data-id="k">{C.esc(e["surtitre"])}</div>' if e.get("surtitre") else ""
         h = f'<div class="pile">{kick}<div class="calque c titre" data-id="t" style="margin-top:22px;position:relative;font-size:{e.get("taille", 104)}px">{C.inline(e.get("texte", ""))}{pt}</div></div>'
@@ -313,7 +313,7 @@ def html_element(e: dict, dossier: Path, sombre: bool) -> tuple[str, dict]:
         val = e.get("valeur", "")
         taille = int(e.get("taille", 0)) or (300 if len(val) <= 4 else 240 if len(val) <= 6 else 180 if len(val) <= 9 else 130)
         kick = f'<div class="calque c kicker" data-id="k" style="position:relative;margin-bottom:26px">{C.esc(e["surtitre"])}</div>' if e.get("surtitre") else ""
-        h = (f'<div class="pile">{kick}<div class="calque c chiffre" data-id="v" style="position:relative;font-size:{taille}px;color:var(--rouge)">{C.esc(val)}</div>'
+        h = (f'<div class="pile">{kick}<div class="calque c chiffre" data-id="v" style="position:relative;font-size:{taille}px;color:var(--accent)">{C.esc(val)}</div>'
              f'<div class="calque c legende" data-id="l" style="position:relative;margin-top:34px">{C.inline(e.get("legende", ""))}</div></div>')
         anim = {"k": ("monte", 0.0), "v": ("masque", 0.05), "l": ("monte", 0.35)}
     elif typ == "citation":
@@ -526,7 +526,7 @@ def construire_intro_outro(atelier: C.Atelier, sources: list[str], voix: str) ->
              f'<div class="calque fin-base c" data-id="b" style="top:820px">{C.esc(MEDIA.get("baseline", ""))}</div>'
              + (f'<div class="calque fin-src c" data-id="s" style="top:1010px"><b>Sources</b> · {C.esc(srcs)}<br>Liens complets en description.</div>' if srcs.strip() else "")
              + (f'<div class="calque c" data-id="ia" style="top:1180px"><span class="mention-ia">{C.esc(mention)}</span></div>' if mention else "")
-             + f'<div class="calque c" data-id="suivre" style="top:1260px;font:700 34px/1 Schibsted;color:var(--rouge)">@{C.esc(MEDIA.get("pseudo", ""))}</div>')
+             + f'<div class="calque c" data-id="suivre" style="top:1260px;font:500 30px/1 Martian;letter-spacing:.04em;color:var(--attenue)">@{C.esc(MEDIA.get("pseudo", ""))}</div>')
     fin = {r["id"]: r for r in atelier.rendre(corps)}
     intro = {r["id"]: r for r in atelier.rendre(
         f'<div class="calque fin-titre" data-id="t" style="position:absolute;left:72px;top:820px;color:var(--papier)">{C.esc(MEDIA["nom"])}<i></i></div>', sombre=True)}
@@ -710,7 +710,7 @@ def monter(dossier: Path, apercu: bool = False, qualite: str = "normale") -> Pat
                 frame.paste(fonds[nom_fond].crop((0, H - hh, W, H)), (0, H - hh))
         else:
             frame = fonds[nom_fond].copy()
-        # générique de début : carré vermillon + nom, 0,5 s
+        # générique de début : nom du média, 0,5 s
         if t < INTRO + 0.25:
             pr = ease(t / 0.3)
             c = int(150 * pr)
@@ -725,9 +725,9 @@ def monter(dossier: Path, apercu: bool = False, qualite: str = "normale") -> Pat
             for r in jeu.values():
                 frame.alpha_composite(r["img"], (int(r["x"]), int(r["y"])))
             dr = ImageDraw.Draw(frame)
-            dr.rectangle((72, 262, W - 72, 264), fill=(59, 53, 45) if nom_fond == "encre" else RGB["filet"])
+            dr.rectangle((72, 262, W - 72, 264), fill=(42, 65, 102) if nom_fond == "encre" else RGB["filet"])
             prog = max(0.0, min(1, (t - INTRO) / max(1, t_outro - INTRO)))
-            dr.rectangle((72, 261, 72 + int((W - 144) * prog), 265), fill=RGB["rouge"])
+            dr.rectangle((72, 261, 72 + int((W - 144) * prog), 265), fill=RGB["attenue"] if nom_fond == "encre" else RGB["encre"])
         for c in tri:
             if c.t_in > t:
                 break
