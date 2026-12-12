@@ -83,7 +83,7 @@ blockquote {{ margin: 0 0 18px; font: italic 420 21px/1.45 Fraunces, Georgia, se
 code {{ background: #E2D9C8; padding: 1px 6px; border-radius: 4px; font-size: .9em; }}
 a {{ color: #16130F; text-decoration-color: #D7381B; text-decoration-thickness: 2px; }}
 li {{ margin: 4px 0; }}
-</style></head><body><main><div class="sur">Contrecoup · {html.escape(date)}</div>
+</style></head><body><main><div class="sur">Machinal · {html.escape(date)}</div>
 {md_html(t)}
 <p style="margin-top:48px;color:#7C7366;font-size:14px">Version en ligne : <a href="https://paolomtjn.github.io/redaction-ia/#/rapport">paolomtjn.github.io/redaction-ia/#/rapport</a></p>
 </main></body></html>"""

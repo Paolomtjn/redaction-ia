@@ -1,0 +1,83 @@
+{
+ "scenesDe": "generique",
+ "piste": "rotative",
+ "musique": "cap-tenu",
+ "sources": "Terra Nova, Toluna Harris Interactive, franceinfo, Fondation Jean-Jaurès, Autoriteit Persoonsgegevens",
+ "transitions": {
+  "s2": "poussee",
+  "s3": "page",
+  "s4": "balayage",
+  "s5": "zoom",
+  "s6": "poussee",
+  "s7": "page",
+  "s8": "zoom"
+ },
+ "motsCles": [
+  "ChatGPT",
+  "Harris",
+  "IA",
+  "Interactive",
+  "Toluna",
+  "comparer",
+  "conforter",
+  "dix",
+  "intention",
+  "invisibles",
+  "réel",
+  "sept",
+  "sur",
+  "trancher"
+ ],
+ "respiration": 0.45,
+ "finDuree": 2.8,
+ "donnees": {
+  "s1": {
+   "ecran": "chiffre",
+   "valeur": "42 %",
+   "legende": "des Français envisagent de consulter une IA pour choisir leur président",
+   "source": "Toluna Harris Interactive pour Terra Nova, déc. 2026"
+  },
+  "s2": {
+   "ecran": "article",
+   "url": "https://www.franceinfo.fr/elections/pour-l-election-presidentielle-42-des-francais-envisagent-de-consulter-un-outil-d-intelligence-artificielle-pour-les-aider-a-faire-leur-choix_8322942.html",
+   "surligne": "42% des Français envisagent de consulter un outil d'intelligence artificielle",
+   "source": "franceinfo, 10 déc. 2026"
+  },
+  "s3": {
+   "ecran": "chronologie",
+   "dates": "Mars 2026=16 % ont consulté une IA (municipales) | Déc. 2026=42 % l'envisagent (présidentielle)",
+   "titre": "L'IA entre dans l'isoloir",
+   "source": "Terra Nova, franceinfo"
+  },
+  "s4": {
+   "ecran": "comparaison",
+   "barres": "Consulter une IA pour choisir=42 | Pour départager des candidats=15 | Pour trouver son candidat=10",
+   "unite": "%",
+   "titre": "Consulter une IA pour voter, et pourquoi",
+   "source": "Terra Nova, déc. 2026"
+  },
+  "s5": {
+   "ecran": "citation",
+   "texte": "Les mouvements de la campagne, ralliements et candidatures, sont mal saisis.",
+   "auteur": "Fondation Jean-Jaurès",
+   "role": "étude avec Onclusive sur ChatGPT et Perplexity",
+   "source": "Fondation Jean-Jaurès, 28 sept. 2026"
+  },
+  "s6": {
+   "ecran": "chiffre",
+   "valeur": "+ de 56 %",
+   "legende": "des conseils de vote de 4 chatbots désignaient les deux mêmes partis",
+   "source": "Autoriteit Persoonsgegevens, oct. 2025"
+  },
+  "s7": {
+   "ecran": "liste",
+   "points": "Une intention, pas un vote | Question exacte non publiée | 48 % doutent qu'elle trie vrai et faux",
+   "titre": "Les limites du chiffre",
+   "source": "Terra Nova, déc. 2026"
+  },
+  "s8": {
+   "ecran": "texte",
+   "texte": "Qui choisit les sources de *ta* réponse ?"
+  }
+ }
+}

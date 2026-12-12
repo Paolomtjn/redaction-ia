@@ -1,0 +1,91 @@
+import React from 'react';
+import {useCurrentFrame} from 'remotion';
+import {E, prog, rnd} from '../lib/anim';
+import {useTheme} from './base';
+import {cheminSurligneur} from './main';
+
+// Surligneur étiré sur un mot (s'adapte à la taille du mot)
+export const SurligneurBloc: React.FC<{debut: number; duree?: number; seed?: number; couleur?: string}> = ({debut, duree = 12, seed = 4, couleur}) => {
+  const t = useTheme();
+  const f = useCurrentFrame();
+  const p = prog(f, debut, duree, E.feutre);
+  const W = 400, H = 100, id = 'sb' + seed + debut;
+  return (
+    <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" style={{position: 'absolute', left: '-6%', right: '-6%', top: '8%', bottom: '-4%', width: '112%', height: '96%', zIndex: -1, overflow: 'visible', mixBlendMode: t.surligneurMelange as any}}>
+      <defs><clipPath id={id}><rect x={-40} y={-40} width={(W + 80) * p} height={H + 80} /></clipPath></defs>
+      <path clipPath={`url(#${id})`} d={cheminSurligneur(W, H, seed)} fill={couleur || t.accent} opacity={0.95} />
+    </svg>
+  );
+};
+
+type Mot = {t: string; accent?: boolean; surligne?: boolean; barre?: boolean; br?: boolean};
+// Mini-balisage : *mot* = couleur d'accent ; ==mot== = surligné ; ~~mot~~ = barré ; | = retour à la ligne
+export const parse = (s: string): Mot[] => {
+  const out: Mot[] = [];
+  const re = /(==[^=]+==|\*[^*]+\*|~~[^~]+~~|\||[^\s|]+)/g;
+  let m;
+  while ((m = re.exec(s))) {
+    const x = m[0];
+    if (x === '|') { out.push({t: '', br: true}); continue; }
+    const mk = (inner: string, k: Partial<Mot>) => inner.split(/\s+/).forEach((w) => out.push({t: w, ...k}));
+    if (x.startsWith('==')) mk(x.slice(2, -2), {surligne: true});
+    else if (x.startsWith('*')) mk(x.slice(1, -1), {accent: true});
+    else if (x.startsWith('~~')) mk(x.slice(2, -2), {barre: true});
+    else out.push({t: x});
+  }
+  return out;
+};
+
+// Titre qui apparaît mot par mot, chaque mot sort d'un masque (monte), avec léger décalage
+export const Titre: React.FC<{texte: string; debut?: number; ecart?: number; taille?: number; couleur?: string; police?: 'titre' | 'texte' | 'doc'; casse?: boolean; style?: React.CSSProperties; alignement?: 'left' | 'center'; couleurSurligne?: string; graisse?: number; interligne?: number; sortie?: number}> = ({texte, debut = 0, ecart = 3, taille = 120, couleur, police = 'titre', casse, style, alignement = 'left', couleurSurligne, graisse, interligne, sortie}) => {
+  const t = useTheme();
+  const f = useCurrentFrame();
+  const mots = parse(texte);
+  let k = 0;
+  const fam = police === 'titre' ? t.titre : police === 'doc' ? t.doc : t.texte;
+  const upper = (casse ?? police === 'titre') && t.titreCasse === 'upper';
+  const so = sortie !== undefined ? prog(f, sortie, 12, E.entree) : 0;
+  return (
+    <div style={{fontFamily: fam, fontSize: taille, lineHeight: interligne ?? (police === 'titre' ? t.titreInterligne : 1.15), letterSpacing: police === 'titre' ? `${t.titreInterlettre}em` : undefined, fontWeight: graisse ?? (police === 'titre' ? t.titreGraisse : 500), color: couleur || t.texteFond, textTransform: upper ? 'uppercase' : 'none', textAlign: alignement, ...style}}>
+      {mots.map((m, i) => {
+        if (m.br) return <br key={i} />;
+        const d = debut + k++ * ecart;
+        const p = prog(f, d, 14, E.sortie);
+        const y = (1 - p) * 105 + so * -105;
+        return (
+          <span key={i} style={{display: 'inline-block', overflow: 'hidden', verticalAlign: 'top', padding: '0.06em 0.04em 0.02em', margin: '-0.06em 0.22em -0.02em 0'}}>
+            <span style={{display: 'inline-block', transform: `translateY(${y}%) rotate(${(1 - p) * 4}deg)`, position: 'relative', zIndex: 0, color: m.surligne && f > d + 10 ? t.encre : m.accent ? t.accent : undefined, textDecoration: 'none'}}>
+              {m.surligne && <SurligneurBloc debut={d + 8} seed={i + 2} couleur={couleurSurligne} />}
+              {m.t}
+              {m.barre && <span style={{position: 'absolute', left: '-4%', right: '-4%', top: '52%', height: '0.09em', background: t.accent2, transformOrigin: 'left', transform: `scaleX(${prog(f, d + 14, 10, E.feutre)}) rotate(-2deg)`}} />}
+            </span>
+          </span>
+        );
+      })}
+    </div>
+  );
+};
+
+// Machine à écrire (citations, sources)
+export const Frappe: React.FC<{texte: string; debut: number; vitesse?: number; style?: React.CSSProperties; curseur?: boolean}> = ({texte, debut, vitesse = 1.4, style, curseur = true}) => {
+  const t = useTheme();
+  const f = useCurrentFrame();
+  const n = Math.max(0, Math.floor((f - debut) * vitesse));
+  const fini = n >= texte.length;
+  return (
+    <div style={{fontFamily: t.doc, ...style}}>
+      {texte.slice(0, n)}
+      {curseur && <span style={{opacity: fini ? (Math.floor(f / 15) % 2 ? 0 : 1) : 1}}>▌</span>}
+    </div>
+  );
+};
+
+// Compteur qui défile (chiffres tabulaires) ; "flou" pendant la course
+export const Compteur: React.FC<{de?: number; a: number; debut: number; duree: number; decimales?: number; style?: React.CSSProperties; suffixe?: string; ease?: (t: number) => number}> = ({de = 0, a, debut, duree, decimales = 0, style, suffixe = '', ease = E.es}) => {
+  const f = useCurrentFrame();
+  const p = prog(f, debut, duree, ease);
+  const v = de + (a - de) * p;
+  const vitesse = Math.abs(prog(f, debut, duree, ease) - prog(f - 1, debut, duree, ease));
+  const txt = v.toLocaleString('fr-FR', {minimumFractionDigits: decimales, maximumFractionDigits: decimales}).replace(/[  ]/g, ' ');
+  return <span style={{fontVariantNumeric: 'tabular-nums', filter: vitesse > 0.02 ? `blur(${Math.min(3, vitesse * 60)}px)` : undefined, ...style}}>{txt}{suffixe}</span>;
+};

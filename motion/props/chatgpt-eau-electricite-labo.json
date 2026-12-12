@@ -1,0 +1,119 @@
+{
+ "piste": "labo",
+ "scenesDe": "eau",
+ "segments": [
+  {
+   "id": "s1",
+   "duree": 8.75,
+   "mots": []
+  },
+  {
+   "id": "s2",
+   "duree": 10.833333333333334,
+   "mots": []
+  },
+  {
+   "id": "s3",
+   "duree": 14.166666666666668,
+   "mots": []
+  },
+  {
+   "id": "s4",
+   "duree": 14.583333333333334,
+   "mots": []
+  },
+  {
+   "id": "s5",
+   "duree": 14.583333333333334,
+   "mots": []
+  },
+  {
+   "id": "s6",
+   "duree": 9.166666666666668,
+   "mots": []
+  },
+  {
+   "id": "s7",
+   "duree": 16.25,
+   "mots": []
+  },
+  {
+   "id": "s8",
+   "duree": 8.75,
+   "mots": []
+  }
+ ],
+ "plan": [
+  {
+   "id": "s1",
+   "debut": 8,
+   "duree": 281,
+   "transition": "coupe"
+  },
+  {
+   "id": "s2",
+   "debut": 289,
+   "duree": 339,
+   "transition": "zoom"
+  },
+  {
+   "id": "s3",
+   "debut": 628,
+   "duree": 439,
+   "transition": "poussee"
+  },
+  {
+   "id": "s4",
+   "debut": 1067,
+   "duree": 463,
+   "transition": "balayage"
+  },
+  {
+   "id": "s5",
+   "debut": 1530,
+   "duree": 451,
+   "transition": "page"
+  },
+  {
+   "id": "s6",
+   "debut": 1981,
+   "duree": 288,
+   "transition": "zoom"
+  },
+  {
+   "id": "s7",
+   "debut": 2269,
+   "duree": 501,
+   "transition": "poussee"
+  },
+  {
+   "id": "s8",
+   "debut": 2770,
+   "duree": 276,
+   "transition": "page"
+  }
+ ],
+ "total": 3130,
+ "finDuree": 84,
+ "motsCles": [
+  "OpenAI",
+  "médiane",
+  "moyenne",
+  "trompeur",
+  "électricité",
+  "eau",
+  "puces",
+  "entraînement",
+  "milliards",
+  "goutte",
+  "gouttes",
+  "vérifiés",
+  "locale",
+  "mille"
+ ],
+ "silences": [
+  1480
+ ],
+ "sources": "OpenAI (9 déc. 2026) · AFP / franceinfo · Le Monde · Next · Axios",
+ "mentionVoix": false
+}

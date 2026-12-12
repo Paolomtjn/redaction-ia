@@ -1,0 +1,82 @@
+{
+ "scenesDe": "generique",
+ "piste": "rotative",
+ "musique": "cap-tenu",
+ "sources": "France Inter, franceinfo, ICI, AFP, JIM, Google",
+ "transitions": {
+  "s2": "poussee",
+  "s3": "page",
+  "s4": "balayage",
+  "s5": "zoom",
+  "s6": "poussee",
+  "s7": "page"
+ },
+ "motsCles": [
+  "Samu",
+  "Google",
+  "prudence",
+  "quinze",
+  "prouvé",
+  "charge",
+  "IA",
+  "urgence",
+  "humain",
+  "millions",
+  "Aperçus"
+ ],
+ "respiration": 0.45,
+ "finDuree": 2.8,
+ "donnees": {
+  "s1": {
+   "ecran": "chiffre",
+   "valeur": "+25 %",
+   "legende": "d'appels au *Samu* en un an, en région parisienne",
+   "source": "France Inter, 10 déc. 2026"
+  },
+  "s2": {
+   "ecran": "comparaison",
+   "titre": "Hausse des appels au 15, jusqu'à…",
+   "barres": "Toulouse=5 | Lyon=10 | Nantes=10 | Marseille=17 | Région parisienne=25",
+   "unite": "%",
+   "source": "France Inter, sept. 2025 - sept. 2026"
+  },
+  "s3": {
+   "ecran": "article",
+   "url": "https://www.franceinfo.fr/sante/hopital/info-radio-france-l-ia-de-google-suspecte-de-surcharger-les-centres-de-regulation-du-samu-les-appels-en-forte-hausse-sur-un-an_8323029.html",
+   "surligne": "les appels en forte hausse sur un an",
+   "media": "franceinfo · Radio France",
+   "date": "10/12/2026",
+   "source": "France Inter, franceinfo, ICI",
+   "titre": "L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an"
+  },
+  "s4": {
+   "ecran": "schema",
+   "titre": "Le mécanisme *soupçonné*",
+   "etapes": "Tu cherches un symptôme | L'IA résume | « Appelle le 15 » | Un assistant décroche | Un médecin rappelle",
+   "source": "France Inter, franceinfo"
+  },
+  "s5": {
+   "ecran": "citation",
+   "texte": "On n'est clairement pas dimensionnés pour faire face à ces appels en plus.",
+   "auteur": "Un urgentiste de Nantes",
+   "role": "cité par France Inter",
+   "source": "franceinfo, JIM"
+  },
+  "s6": {
+   "ecran": "liste",
+   "titre": "Ce qui tempère",
+   "points": "Aucune étude de causalité | Hausse nationale : 5 %, selon le ministère | Épidémies d'hiver en cours | Aucune réponse de Google relayée",
+   "source": "France Inter, AFP"
+  },
+  "s7": {
+   "ecran": "texte",
+   "texte": "Une réponse prudente, répétée des *millions* de fois, devient une charge."
+  }
+ },
+ "silences": [
+  [
+   "s6",
+   "mais"
+  ]
+ ]
+}

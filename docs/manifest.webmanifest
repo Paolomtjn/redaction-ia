@@ -1,1 +1,1 @@
-{ "name": "Rédaction · Contrecoup", "short_name": "Rédaction", "start_url": "./", "display": "standalone", "background_color": "#F4EFE6", "theme_color": "#16130F", "icons": [{ "src": "assets/logo/icone-512.png", "sizes": "512x512", "type": "image/png" }] }
+{ "name": "Rédaction · Machinal", "short_name": "Rédaction", "start_url": "./", "display": "standalone", "background_color": "#F4EFE6", "theme_color": "#16130F", "icons": [{ "src": "assets/logo/icone-512.png", "sizes": "512x512", "type": "image/png" }] }

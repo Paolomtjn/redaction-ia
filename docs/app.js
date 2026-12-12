@@ -204,7 +204,7 @@ window.enFaireUneVideo = enFaireUneVideo;
 /* ---------- Chargement ---------- */
 async function chargerDonnees() {
   const [media, veille, sujets, calendrier] = await Promise.all([
-    json("data/media.json", { nom: "Contrecoup" }),
+    json("data/media.json", { nom: "Machinal" }),
     json("data/veille.json", null),
     json("data/sujets.json", { sujets: [] }),
     json("data/calendrier.json", { creneaux: [] }),
@@ -577,14 +577,14 @@ async function pageIdentite() {
   ${da.bio ? `<h2 class="rubrique">Bio des réseaux</h2><div class="grille g2">${da.bio.map((b) => `<div class="panneau"><h3>${esc(b.reseau)}</h3><div class="description" id="bio-${esc(b.reseau)}">${esc(b.texte)}</div><button class="btn mini" style="margin-top:8px" onclick="copier(document.getElementById('bio-${esc(b.reseau)}').textContent,this)">Copier</button></div>`).join("")}</div>` : ""}
   ` : '<div class="vide">La charte arrive (chantier 3).</div>'}
   <h2 class="rubrique">Le nom du média</h2>
-  ${noms ? `<p class="chapo" style="margin-top:0">${esc(noms.intro || "")}</p>
-  <div class="noms">${noms.shortlist.map((n) => carteNom(n, n.nom === noms.favori)).join("")}</div>
+  ${noms ? `${noms.decision ? `<p class="chapo" style="margin-top:0"><b>${esc(noms.decision)}</b></p>` : ""}<p class="chapo" style="margin-top:0">${esc(noms.intro || "")}</p>
+  <div class="noms">${noms.shortlist.map((n) => carteNom(n, n.nom === (noms.choisi || noms.favori), n.nom === noms.ancien_favori)).join("")}</div>
   <details style="margin-top:16px"><summary style="cursor:pointer"><b>Les ${noms.tous.length} propositions</b></summary>
   <div class="texte" style="max-width:none"><table><tr><th>Nom</th><th>Sens</th><th>Disponibilité</th></tr>${noms.tous.map((n) => `<tr><td><b>${esc(n.nom)}</b></td><td>${esc(n.sens)}</td><td class="petit">${esc(n.dispo_resume || "")}</td></tr>`).join("")}</table></div></details>` : '<div class="vide">Propositions en cours (chantier 2).</div>'}`;
 }
-function carteNom(n, fav) {
+function carteNom(n, fav, ancien) {
   const p = (k, v) => `<span class="pastille ${v === "libre" ? "vert" : v === "pris" ? "rouge" : ""}">${k} : ${v || "?"}</span>`;
-  return `<div class="nom-carte ${fav ? "favori" : ""}"><div><div class="nom">${esc(n.nom)}</div>${fav ? '<p class="petit" style="color:var(--rouge);font-weight:700;margin:6px 0 0">Mon favori</p>' : ""}<p class="petit muet" style="margin:4px 0 0">@${esc(n.pseudo)}</p></div>
+  return `<div class="nom-carte ${fav ? "favori" : ""}"><div><div class="nom">${esc(n.nom)}</div>${fav ? '<p class="petit" style="color:var(--rouge);font-weight:700;margin:6px 0 0">Choisi par Paolo</p>' : ""}${ancien ? '<p class="petit muet" style="margin:6px 0 0">Ancien favori</p>' : ""}<p class="petit muet" style="margin:4px 0 0">@${esc(n.pseudo)}</p></div>
   <div><p style="margin:0 0 6px"><b>Le sens.</b> ${esc(n.sens)}</p><p style="margin:0 0 6px"><b>Pourquoi il marche.</b> ${esc(n.pourquoi)}</p>
   <div class="dispo">${p("TikTok", n.tiktok)}${p("Instagram", n.instagram)}${p(".fr", n.fr)}${p(".com", n.com)}</div>${n.note ? `<p class="petit muet" style="margin:8px 0 0">${esc(n.note)}</p>` : ""}</div></div>`;
 }

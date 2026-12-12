@@ -1,0 +1,26 @@
+{
+  "verifie_le": "2026-12-12T21:05+01:00",
+  "domaines": [
+    {"nom": "machinal.fr", "statut": "pris", "methode": "RDAP rdap.nic.fr : 200, actif, enregistré le 22/08/2025, expire le 22/08/2027 (bureau d'enregistrement PlanetHoster). Le site est en ligne : « Machinal : tutoriels, pannes et guides d’achat Android et iPhone ». Collision de nom dans le même univers (la tech grand public)."},
+    {"nom": "machinal.com", "statut": "pris", "methode": "RDAP rdap.verisign.com : 200, enregistré depuis le 19/10/2003, verrous client actifs, expire le 19/10/2027."},
+    {"nom": "machinal.media", "statut": "libre (probable)", "methode": "RDAP rdap.identitydigital.services (serveur indiqué par data.iana.org/rdap/dns.json pour .media) : 404 « Object not found ». Témoin social.media : 200."},
+    {"nom": "machinalmedia.fr", "statut": "libre (probable)", "methode": "RDAP rdap.nic.fr : 404. Témoin lemonde.fr : 200."},
+    {"nom": "machinal-media.fr", "statut": "libre (probable)", "methode": "RDAP rdap.nic.fr : 404."},
+    {"nom": "lemachinal.fr", "statut": "libre (probable)", "methode": "RDAP rdap.nic.fr : 404."}
+  ],
+  "pseudos": [
+    {"plateforme": "TikTok", "pseudo": "machinal", "statut": "pris", "fiabilite": "élevée : la page renvoie statusCode 0 et uniqueId « machinal » (compte public créé en janvier 2019, 6 vidéos, 24 abonnés, sans bio : dormant mais pris)."},
+    {"plateforme": "TikTok", "pseudo": "machinal.media", "statut": "libre (probable)", "fiabilite": "moyenne : statusCode 10221 (utilisateur introuvable), identique au témoin inexistant. Un compte banni ou supprimé récemment peut aussi donner 10221 et rester réservé."},
+    {"plateforme": "TikTok", "pseudo": "machinal.fr", "statut": "libre (probable)", "fiabilite": "moyenne : statusCode 10221."},
+    {"plateforme": "TikTok", "pseudo": "machinalmedia", "statut": "libre (probable)", "fiabilite": "moyenne : statusCode 10221."},
+    {"plateforme": "TikTok", "pseudo": "lemachinal", "statut": "libre (probable)", "fiabilite": "moyenne : statusCode 10221."},
+    {"plateforme": "TikTok", "pseudo": "machinal_media", "statut": "libre (probable)", "fiabilite": "moyenne : statusCode 10221."},
+    {"plateforme": "Instagram", "pseudo": "machinal", "statut": "inconnu", "fiabilite": "nulle : sans connexion, Instagram renvoie la même page générique (200, sans balise og:title) pour un compte existant (témoin khaby.lame) et pour un pseudo inexistant ; l'API web publique répond 404 à tous. À vérifier à la main dans l'appli, au moment de créer le compte."},
+    {"plateforme": "Instagram", "pseudo": "machinal.media", "statut": "inconnu", "fiabilite": "nulle : même raison."},
+    {"plateforme": "Instagram", "pseudo": "machinal.fr", "statut": "inconnu", "fiabilite": "nulle : même raison."},
+    {"plateforme": "Instagram", "pseudo": "machinalmedia", "statut": "inconnu", "fiabilite": "nulle : même raison."},
+    {"plateforme": "Instagram", "pseudo": "lemachinal", "statut": "inconnu", "fiabilite": "nulle : même raison."},
+    {"plateforme": "Instagram", "pseudo": "machinal_media", "statut": "inconnu", "fiabilite": "nulle : même raison."}
+  ],
+  "recommandation": "Prendre « machinal.media » partout : libre sur TikTok (probable), et le domaine machinal.media est libre, donc le pseudo et l'adresse du site sont identiques. Repli si Instagram le refuse : « machinalmedia » (sans point, plus facile à dicter), avec machinalmedia.fr. À réserver en même temps : machinalmedia.fr (redirection, peu cher). Point d'attention : machinal.fr est un site actif de tutoriels Android/iPhone, créé en août 2025. C'est une collision dans la même thématique (tech). Le risque de confusion est faible pour un média éditorial, mais il faut faire une recherche INPI/EUIPO sur la marque « Machinal » (classes 38 et 41) avant de lancer."
+}

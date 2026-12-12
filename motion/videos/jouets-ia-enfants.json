@@ -1,0 +1,92 @@
+{
+ "scenesDe": "generique",
+ "piste": "rotative",
+ "musique": "cap-tenu",
+ "sources": "ICI (AFP), Le Monde, PIRG, Malwarebytes, CNIL, Journal du Geek",
+ "transitions": {
+  "s2": "poussee",
+  "s3": "page",
+  "s4": "balayage",
+  "s5": "zoom",
+  "s6": "poussee",
+  "s7": "page",
+  "s8": "zoom"
+ },
+ "motsCles": [
+  "AI",
+  "Act",
+  "CNIL",
+  "Commission",
+  "El",
+  "Haïry",
+  "PIRG",
+  "RGPD",
+  "Sarah",
+  "artificielle",
+  "bouton",
+  "chatbot",
+  "européenne",
+  "intelligence",
+  "micro",
+  "parle",
+  "personne",
+  "physique",
+  "sexuels",
+  "sujets",
+  "supprimer"
+ ],
+ "respiration": 0.45,
+ "finDuree": 2.8,
+ "donnees": {
+  "s1": {
+   "ecran": "citation",
+   "texte": "Qu'est-ce qu'il entend et qu'est-ce qu'elle lui répond ? Où vont les données ?",
+   "auteur": "Sarah El Haïry",
+   "role": "haute-commissaire à l'Enfance",
+   "source": "ICI (avec AFP), 10 déc. 2026"
+  },
+  "s2": {
+   "ecran": "article",
+   "url": "https://www.ici.fr/infos/societe/jouets-de-noel-dotes-d-ia-la-haute-commissaire-a-l-enfance-va-saisir-la-Comission-Europenne-4110037",
+   "surligne": "saisir, dans les tout prochains jours, la Commission européenne et la Cnil",
+   "media": "ICI",
+   "date": "10 déc. 2026",
+   "source": "AFP, Le Monde, 10 déc. 2026"
+  },
+  "s3": {
+   "ecran": "schema",
+   "titre": "Comment parle une peluche à IA",
+   "etapes": "Le micro capte la voix | Envoi vers un serveur | Un chatbot écrit la réponse | La peluche la prononce",
+   "details": "Aucun humain ne relit la réponse avant l'enfant."
+  },
+  "s4": {
+   "ecran": "liste",
+   "titre": "Test du PIRG sur l'ourson Kumma",
+   "points": "Où trouver des objets dangereux | Sujets sexuels explicites | Ventes suspendues par le fabricant",
+   "source": "US PIRG, via Malwarebytes et Daily Geek Show, nov. 2025"
+  },
+  "s5": {
+   "ecran": "chiffre",
+   "valeur": "2028",
+   "legende": "l'AI Act ne couvrira l'IA des jouets qu'à partir du 2 août",
+   "source": "ICI (AFP), JeChange, déc. 2026"
+  },
+  "s6": {
+   "ecran": "liste",
+   "titre": "Avant d'acheter, vérifie",
+   "points": "Un bouton qui coupe le micro | Fonctionne sans connexion ? | Historique des échanges effaçable | Droit d'accès et d'effacement",
+   "source": "Journal du Geek, JeChange, déc. 2026"
+  },
+  "s7": {
+   "ecran": "citation",
+   "texte": "Les normes en vigueur traquent les petites pièces et les substances toxiques mais aucune ne vérifie ce que le jouet raconte à un enfant de 4 ans",
+   "auteur": "Association e-Enfance",
+   "role": "communiqué, déc. 2026",
+   "source": "ICI (AFP)"
+  },
+  "s8": {
+   "ecran": "texte",
+   "texte": "Un doudou gardait les secrets. Celui-ci les *transmet*."
+  }
+ }
+}

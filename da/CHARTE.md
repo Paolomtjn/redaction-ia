@@ -1,9 +1,9 @@
-# Charte graphique : Contrecoup.
+# Charte graphique : Machinal.
 
 > Version visuelle : `docs/da/charte.html` (en ligne : https://paolomtjn.github.io/redaction-ia/da/charte.html)
 
 ## L'idée
-**Une page de journal qu'on aurait posée dans le fil TikTok.** Le fil est sombre, saturé, rapide. Contrecoup arrive sur du **papier** (un blanc chaud, pas un blanc d'écran), avec de l'**encre** noire et un seul **vermillon**, la couleur du tampon, du stylo de correction, du « coup ». Rien d'autre. Ce contraste se reconnaît en une demi-seconde, sans cerveau lumineux ni circuit imprimé.
+**Une page de journal qu'on aurait posée dans le fil TikTok.** Le fil est sombre, saturé, rapide. Machinal arrive sur du **papier** (un blanc chaud, pas un blanc d'écran), avec de l'**encre** noire et un seul **vermillon**, la couleur du tampon, du stylo de correction, du « coup ». Rien d'autre. Ce contraste se reconnaît en une demi-seconde, sans cerveau lumineux ni circuit imprimé.
 
 Les références : la sobriété d'Arte (*Le Dessous des cartes*), la hiérarchie typographique de la grande presse (*Le Monde*, *Libération*), les cartes et schémas plats, très lisibles.
 

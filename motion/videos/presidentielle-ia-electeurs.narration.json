@@ -1,0 +1,34 @@
+[
+ {
+  "id": "s1",
+  "texte": "Près d'un Français sur deux pourrait demander de l'aide à une IA pour choisir son président. Ou un sur quatre, selon d'autres titres. Lequel croire ?"
+ },
+ {
+  "id": "s2",
+  "texte": "L'étude vient de l'institut Toluna Harris Interactive, pour le think tank Terra Nova. 2 435 Français interrogés les 2 et 3 décembre. Chez les 18-34 ans, c'est environ sept sur dix. Après 65 ans, un sur cinq."
+ },
+ {
+  "id": "s3",
+  "texte": "Aux municipales de mars, 16 % des électeurs avaient déjà interrogé une IA avant de voter. Attention : là, c'était un usage réel. Cette fois, c'est une intention."
+ },
+ {
+  "id": "s4",
+  "texte": "Les deux chiffres sont justes. 42 %, ce sont tous ceux qui veulent consulter une IA au moment de choisir, y compris pour conforter un choix déjà fait. Le quart, ce sont ceux qui comptent sur elle pour trancher : départager des candidats, ou trouver le leur. C'est là que l'influence peut se jouer."
+ },
+ {
+  "id": "s5",
+  "texte": "Or un chatbot, c'est un programme qui rédige des réponses à partir de textes trouvés en ligne. Il prend un ton assuré, même quand il se trompe. En septembre, la Fondation Jean-Jaurès a posé 50 questions sur la campagne à ChatGPT et Perplexity. Les deux présentaient Jordan Bardella ou Gérald Darmanin comme candidats. Et ChatGPT s'appuyait en partie sur des articles vieux d'un an ou plus."
+ },
+ {
+  "id": "s6",
+  "texte": "Aux Pays-Bas, l'autorité de protection des données a testé quatre chatbots comme aides au vote. Dans plus de 56 % des cas, ils recommandaient l'un des deux mêmes partis, situés aux deux pôles opposés. Les partis du centre étaient presque invisibles."
+ },
+ {
+  "id": "s7",
+  "texte": "Ce sondage mesure une intention, pas un comportement. Le libellé exact de la question n'est pas publié. Et selon Terra Nova, les sondés veulent surtout comparer des programmes, pas recevoir une consigne de vote. Près d'un Français sur deux doute d'ailleurs que l'IA sache distinguer le vrai du faux."
+ },
+ {
+  "id": "s8",
+  "texte": "Une IA ne vote pas à ta place. Mais elle choisit ce que tu lis avant de voter. Reste à savoir qui choisit pour elle."
+ }
+]

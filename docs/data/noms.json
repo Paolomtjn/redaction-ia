@@ -1,44 +1,121 @@
 {
-  "favori": "Contrecoup",
+  "choisi": "Machinal",
+  "choisi_par": "Paolo",
+  "ancien_favori": "Contrecoup",
+  "decision": "Paolo a choisi Machinal. Contrecoup était le favori de la nuit (nom provisoire jusqu'ici) ; il reste ici pour l'historique.",
   "intro": "Cahier des charges : un nom comme « Contre-pied », avec un vrai sens, un double sens si possible, court, facile à dire, pas ridicule en anglais, sans « IA / Tech / Neuro / Futur ». Disponibilités vérifiées cette nuit : domaines dans les registres officiels (fiable), TikTok sur la page publique du profil (fiable), Instagram sur l'aperçu public (fiable pour dire qu'un compte existe ; « libre » veut seulement dire qu'aucun profil public n'existe). Pas de recherche INPI : à faire avant de déposer quoi que ce soit.",
   "shortlist": [
     {
-      "nom": "Contrecoup", "pseudo": "contrecoup.media",
-      "sens": "Le contrecoup, c'est la conséquence indirecte d'un choc : « par contrecoup » veut dire « par répercussion ». L'IA est le choc ; nous, on raconte ses contrecoups sur le travail, l'école, la santé, la démocratie.",
-      "pourquoi": "C'est la ligne éditoriale en un mot : pas l'annonce, ce qu'elle fait aux gens. Il vient de la même famille que Contre-pied (ton histoire de créateur), il a un écho sportif (le coup, la riposte), il se dit en trois syllabes nettes, et en anglais « contrecoup » existe aussi (terme médical), donc pas de contresens ridicule.",
-      "tiktok": "pris", "instagram": "pris", "fr": "pris", "com": "pris",
-      "note": "Le pseudo exact est pris, mais @contrecoup.media et @contrecoupmedia sont libres sur TikTok et Instagram, et les domaines contrecoupmedia.fr, contrecoup-media.fr et contrecoupmedia.com sont libres. Aucun média homonyme notable trouvé."
-    },
-    {
-      "nom": "Machinal", "pseudo": "lemachinal",
+      "nom": "Machinal",
+      "pseudo": "machinal.media",
+      "statut": "choisi",
       "sens": "Un geste machinal, c'est un geste qu'on fait sans y penser. Double sens : ce que les machines font, et tout ce qu'on finit par faire machinalement avec elles (demander à ChatGPT, scroller, déléguer).",
       "pourquoi": "Il pose une question critique sans faire peur : qu'est-ce qui devient automatique dans nos vies ? Un seul mot, facile à retenir, élégant, et « machinal » se lit sans problème en anglais (machine).",
-      "tiktok": "pris", "instagram": "pris", "fr": "pris", "com": "pris",
+      "tiktok": "pris",
+      "instagram": "pris",
+      "fr": "pris",
+      "com": "pris",
       "note": "@lemachinal, @machinal.media et @machinalmedia sont libres sur TikTok et Instagram ; lemachinal.fr et lemachinal.com sont libres. Aucun média homonyme trouvé."
     },
     {
-      "nom": "Retombées", "pseudo": "retombees",
+      "nom": "Contrecoup",
+      "pseudo": "contrecoup.media",
+      "statut": "ancien favori",
+      "sens": "Le contrecoup, c'est la conséquence indirecte d'un choc : « par contrecoup » veut dire « par répercussion ». L'IA est le choc ; nous, on raconte ses contrecoups sur le travail, l'école, la santé, la démocratie.",
+      "pourquoi": "C'est la ligne éditoriale en un mot : pas l'annonce, ce qu'elle fait aux gens. Il vient de la même famille que Contre-pied (ton histoire de créateur), il a un écho sportif (le coup, la riposte), il se dit en trois syllabes nettes, et en anglais « contrecoup » existe aussi (terme médical), donc pas de contresens ridicule.",
+      "tiktok": "pris",
+      "instagram": "pris",
+      "fr": "pris",
+      "com": "pris",
+      "note": "Le pseudo exact est pris, mais @contrecoup.media et @contrecoupmedia sont libres sur TikTok et Instagram, et les domaines contrecoupmedia.fr, contrecoup-media.fr et contrecoupmedia.com sont libres. Aucun média homonyme notable trouvé."
+    },
+    {
+      "nom": "Retombées",
+      "pseudo": "retombees",
       "sens": "Les retombées, c'est ce qui redescend après une explosion ou une annonce : les conséquences concrètes, qui touchent tout le monde, même loin du centre.",
       "pourquoi": "C'est le nom le plus disponible de la liste (domaines .fr et .com, TikTok exact). Il dit exactement le sujet. Limites : il est plus long, il a un accent, et en relations presse on parle de « retombées médiatiques », ce qui peut brouiller.",
-      "tiktok": "libre", "instagram": "pris", "fr": "libre", "com": "libre",
+      "tiktok": "libre",
+      "instagram": "pris",
+      "fr": "libre",
+      "com": "libre",
       "note": "Instagram exact pris, mais @retombees.media et @retombeesmedia sont libres partout."
     }
   ],
   "tous": [
-    {"nom": "Contrecoup", "sens": "La conséquence indirecte d'un choc. L'IA est le choc, on raconte ses répercussions.", "dispo_resume": "Exact pris partout ; @contrecoup.media libre (TikTok, Insta) ; contrecoupmedia.fr/.com libres"},
-    {"nom": "Machinal", "sens": "Ce qu'on fait sans y penser, et ce que font les machines.", "dispo_resume": "Exact pris ; @lemachinal libre partout ; lemachinal.fr/.com libres"},
-    {"nom": "Retombées", "sens": "Ce qui redescend après l'explosion : les conséquences pour tout le monde.", "dispo_resume": ".fr et .com libres, TikTok libre, Insta pris (@retombees.media libre)"},
-    {"nom": "Biais", "sens": "Le biais des algorithmes, et prendre l'actu « de biais », par un angle.", "dispo_resume": "Domaines pris, TikTok pris, Insta libre ; @biais.media libre partout"},
-    {"nom": "Contrechamp", "sens": "Au cinéma, le plan qui montre l'autre côté : ceux qui subissent l'IA.", "dispo_resume": "Tout pris (dont une publication AlloCiné) : écarté"},
-    {"nom": "Hors-champ", "sens": "Ce qui est hors du cadre de l'annonce.", "dispo_resume": "Tout pris (revue de cinéma, podcasts) : écarté"},
-    {"nom": "Revers", "sens": "Le revers de la médaille, et un coup de tennis.", "dispo_resume": "Domaines pris, Insta exact libre, @revers.media libre sur TikTok"},
-    {"nom": "Garde-fou", "sens": "Ce qui empêche la chute : les règles qu'on se donne face à l'IA.", "dispo_resume": "Exact pris ; @gardefou.media libre partout"},
-    {"nom": "Faux-semblant", "sens": "Ce qui a l'air vrai et ne l'est pas : deepfakes, promesses, chiffres gonflés.", "dispo_resume": ".com libre, reste pris ; @fauxsemblant.media libre"},
-    {"nom": "Contre-jour", "sens": "Regarder face à la lumière : voir les contours de ce qui éblouit.", "dispo_resume": "Insta exact libre ; @contrejourmedia libre ; une revue porte déjà ce nom"},
-    {"nom": "Calque", "sens": "Ce qui copie un original : l'IA qui imite l'humain.", "dispo_resume": "Exact pris ; @calque.media libre"},
-    {"nom": "Pas de côté", "sens": "Faire un pas de côté pour regarder autrement.", "dispo_resume": "Pris ; nombreux podcasts du même nom"},
-    {"nom": "Onde de choc", "sens": "La vague qui se propage après l'impact.", "dispo_resume": ".fr libre ; @ondedechoc.media libre ; trois mots, moins percutant"},
-    {"nom": "Sillage", "sens": "La trace laissée derrière le bateau : ce que l'IA laisse derrière elle.", "dispo_resume": "Tout pris (émission TV 2025) : écarté"},
-    {"nom": "Ricochet", "sens": "Les effets en cascade.", "dispo_resume": "Écarté : Ricochet Media existe déjà (journalisme, Québec)"}
+    {
+      "nom": "Machinal",
+      "sens": "Ce qu'on fait sans y penser, et ce que font les machines.",
+      "dispo_resume": "Exact pris ; @lemachinal libre partout ; lemachinal.fr/.com libres"
+    },
+    {
+      "nom": "Contrecoup",
+      "sens": "La conséquence indirecte d'un choc. L'IA est le choc, on raconte ses répercussions.",
+      "dispo_resume": "Exact pris partout ; @contrecoup.media libre (TikTok, Insta) ; contrecoupmedia.fr/.com libres"
+    },
+    {
+      "nom": "Retombées",
+      "sens": "Ce qui redescend après l'explosion : les conséquences pour tout le monde.",
+      "dispo_resume": ".fr et .com libres, TikTok libre, Insta pris (@retombees.media libre)"
+    },
+    {
+      "nom": "Biais",
+      "sens": "Le biais des algorithmes, et prendre l'actu « de biais », par un angle.",
+      "dispo_resume": "Domaines pris, TikTok pris, Insta libre ; @biais.media libre partout"
+    },
+    {
+      "nom": "Contrechamp",
+      "sens": "Au cinéma, le plan qui montre l'autre côté : ceux qui subissent l'IA.",
+      "dispo_resume": "Tout pris (dont une publication AlloCiné) : écarté"
+    },
+    {
+      "nom": "Hors-champ",
+      "sens": "Ce qui est hors du cadre de l'annonce.",
+      "dispo_resume": "Tout pris (revue de cinéma, podcasts) : écarté"
+    },
+    {
+      "nom": "Revers",
+      "sens": "Le revers de la médaille, et un coup de tennis.",
+      "dispo_resume": "Domaines pris, Insta exact libre, @revers.media libre sur TikTok"
+    },
+    {
+      "nom": "Garde-fou",
+      "sens": "Ce qui empêche la chute : les règles qu'on se donne face à l'IA.",
+      "dispo_resume": "Exact pris ; @gardefou.media libre partout"
+    },
+    {
+      "nom": "Faux-semblant",
+      "sens": "Ce qui a l'air vrai et ne l'est pas : deepfakes, promesses, chiffres gonflés.",
+      "dispo_resume": ".com libre, reste pris ; @fauxsemblant.media libre"
+    },
+    {
+      "nom": "Contre-jour",
+      "sens": "Regarder face à la lumière : voir les contours de ce qui éblouit.",
+      "dispo_resume": "Insta exact libre ; @contrejourmedia libre ; une revue porte déjà ce nom"
+    },
+    {
+      "nom": "Calque",
+      "sens": "Ce qui copie un original : l'IA qui imite l'humain.",
+      "dispo_resume": "Exact pris ; @calque.media libre"
+    },
+    {
+      "nom": "Pas de côté",
+      "sens": "Faire un pas de côté pour regarder autrement.",
+      "dispo_resume": "Pris ; nombreux podcasts du même nom"
+    },
+    {
+      "nom": "Onde de choc",
+      "sens": "La vague qui se propage après l'impact.",
+      "dispo_resume": ".fr libre ; @ondedechoc.media libre ; trois mots, moins percutant"
+    },
+    {
+      "nom": "Sillage",
+      "sens": "La trace laissée derrière le bateau : ce que l'IA laisse derrière elle.",
+      "dispo_resume": "Tout pris (émission TV 2025) : écarté"
+    },
+    {
+      "nom": "Ricochet",
+      "sens": "Les effets en cascade.",
+      "dispo_resume": "Écarté : Ricochet Media existe déjà (journalisme, Québec)"
+    }
   ]
 }

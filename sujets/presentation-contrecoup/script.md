@@ -1,5 +1,5 @@
 ---
-titre: Contrecoup, c'est quoi ?
+titre: Machinal, c'est quoi ?
 cover: Ce que l'IA fait à la société
 domaine: info
 description: L'IA est partout dans l'actu, mais on parle surtout des machines. Ici, on parle de ce qu'elles font aux gens : au travail, à l'école, à l'hôpital, en politique. Chaque info vérifiée sur au moins deux sources, toujours citées en description.
@@ -36,6 +36,6 @@ Les scripts sont écrits et vérifiés par moi. Le montage est automatisé. Et s
 
 ## chute
 ecran: texte
-texte: Une technologie, on la juge à ses *conséquences*.
+texte: L'IA change aussi ce qu'on fait *sans y penser*.
 
-Contrecoup : parce qu'une technologie, on la juge à ses **conséquences**. Abonne-toi, et dis-moi en commentaire quel sujet tu veux qu'on creuse.
+Machinal : parce que l'IA change aussi ce qu'on fait **sans y penser**. Abonne-toi, et dis-moi en commentaire quel sujet tu veux qu'on creuse.

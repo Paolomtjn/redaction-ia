@@ -1,0 +1,10 @@
+[
+ {"id":"s1","texte":"Trente millions de questions à ChatGPT pour une seule douche. C'est le calcul d'OpenAI. Il est exact. Et il est trompeur."},
+ {"id":"s2","texte":"Le neuf décembre, OpenAI a publié ses premiers chiffres détaillés sur l'eau et l'électricité de ChatGPT. Mesurés sur un seul mois : juillet deux mille vingt-six."},
+ {"id":"s3","texte":"Premier piège : la douche repose sur la médiane, la requête du milieu. Zéro virgule trente-trois wattheure. Mais la moyenne est neuf fois plus haute, tirée par les tâches lourdes, comme écrire du code."},
+ {"id":"s4","texte":"Et l'eau comptée, c'est seulement celle qui refroidit les serveurs. Ajoutez l'eau qu'il faut pour produire l'électricité, prenez la moyenne : la douche ne vaut plus trente millions de requêtes. Elle en vaut cinq mille."},
+ {"id":"s5","texte":"Deuxième piège : ce qui reste hors du calcul. L'entraînement des modèles. La fabrication des puces. La construction des data centers. Et l'étude ne couvre qu'un peu plus d'un quart de sa capacité de calcul."},
+ {"id":"s6","texte":"Or, en deux mille vingt-cinq, OpenAI revendiquait déjà deux milliards et demi de messages par jour. Une goutte, multipliée par des milliards."},
+ {"id":"s7","texte":"Surtout, l'eau ne manque pas en moyenne. Elle manque quelque part. « L'eau est par nature une ressource locale et saisonnière », rappelle le chercheur Shaolei Ren. Et selon l'AFP, ces chiffres n'ont pas été vérifiés de façon indépendante."},
+ {"id":"s8","texte":"Une requête, c'est une goutte. La vraie question, c'est le nombre de gouttes. Et ce chiffre-là, OpenAI ne le donne pas."}
+]

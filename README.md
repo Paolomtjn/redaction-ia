@@ -1,6 +1,6 @@
 # → https://paolomtjn.github.io/redaction-ia/
 
-**Rédaction** : la plateforme du média (nom provisoire : *Contrecoup*), sur l'impact de l'IA dans la société.
+**Rédaction** : la plateforme du média *Machinal*, sur l'impact de l'IA dans la société.
 Veille traduite en français, conférence de rédaction, scripts, montage vidéo automatique, calendrier, charte graphique.
 
 - **En ligne** : ouvre le lien ci-dessus (ordi ou téléphone).

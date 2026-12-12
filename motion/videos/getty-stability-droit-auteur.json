@@ -1,0 +1,89 @@
+{
+ "scenesDe": "generique",
+ "piste": "rotative",
+ "musique": "cap-tenu",
+ "sources": "Court of Appeal, Pinsent Masons, The Next Web, Anadolu, Commission européenne",
+ "transitions": {
+  "s2": "poussee",
+  "s3": "page",
+  "s4": "balayage",
+  "s5": "zoom",
+  "s6": "poussee",
+  "s7": "page",
+  "s8": "zoom"
+ },
+ "motsCles": [
+  "3",
+  "Cour",
+  "Getty",
+  "Images",
+  "contrefaisante",
+  "copie",
+  "d'appel",
+  "de",
+  "données",
+  "et",
+  "filigranes",
+  "fouille",
+  "milliards",
+  "millions",
+  "où",
+  "photos",
+  "poids",
+  "territorial",
+  "textes"
+ ],
+ "respiration": 0.45,
+ "finDuree": 2.8,
+ "donnees": {
+  "s1": {
+   "ecran": "texte",
+   "texte": "Pour la justice britannique, ce modèle n'est *pas une copie*.",
+   "fond": "encre"
+  },
+  "s2": {
+   "ecran": "article",
+   "url": "https://www.pinsentmasons.com/out-law/news/getty-loses-appeal-over-ai-copyright-claims",
+   "titre": "Getty loses appeal over AI copyright claims",
+   "media": "Pinsent Masons",
+   "date": "10/12/2026",
+   "surligne": "Getty loses appeal",
+   "source": "Court of Appeal, 10 déc. 2026 ; Pinsent Masons"
+  },
+  "s3": {
+   "ecran": "chronologie",
+   "dates": "2023=Getty porte plainte | juin 2025=Volet entraînement abandonné | nov. 2025=Défaite en première instance | déc. 2026=Appel rejeté",
+   "source": "The Next Web ; Anadolu ; High Court"
+  },
+  "s4": {
+   "ecran": "schema",
+   "titre": "Entraîner un modèle d'images",
+   "etapes": "Une image et sa légende | Le modèle devine, se trompe | Il ajuste ses réglages | Des milliards de fois",
+   "source": "High Court, 4 nov. 2025"
+  },
+  "s5": {
+   "ecran": "citation",
+   "texte": "Le mot « article », aux sections 22 et 23, désigne un objet tangible.",
+   "auteur": "Lord Justice Arnold",
+   "role": "Cour d'appel d'Angleterre et du pays de Galles (traduit de l'anglais)",
+   "source": "[2026] EWCA Civ 1599, § 110"
+  },
+  "s6": {
+   "ecran": "liste",
+   "titre": "Ce qui reste aux créateurs britanniques",
+   "points": "Les marques : les filigranes | Pas l'entraînement fait ailleurs | Réclamer de la transparence",
+   "source": "Pinsent Masons ; Anadolu"
+  },
+  "s7": {
+   "ecran": "liste",
+   "titre": "Ce que prévoit l'Europe",
+   "points": "Fouille de données permise, sauf refus | AI Act : respecter ce refus | Peu importe le lieu d'entraînement",
+   "source": "Directive 2019/790 ; AI Act, considérant 106"
+  },
+  "s8": {
+   "ecran": "texte",
+   "texte": "Pour les artistes, la question n'est plus seulement *qui* copie. C'est *où*.",
+   "fond": "encre"
+  }
+ }
+}

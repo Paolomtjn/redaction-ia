@@ -1,0 +1,12 @@
+{
+  "scenesDe": "eau",
+  "piste": "rotative",
+  "sources": "OpenAI (9 déc. 2026) · AFP / franceinfo · Le Monde · Next · Axios",
+  "transitions": {"s2": "zoom", "s3": "poussee", "s4": "balayage", "s5": "page", "s6": "zoom", "s7": "poussee", "s8": "page"},
+  "motsCles": ["OpenAI", "médiane", "moyenne", "trompeur", "électricité", "eau", "puces", "entraînement", "milliards", "goutte", "gouttes", "vérifiés", "locale", "mille"],
+  "silences": [["s4", "cinq"]],
+  "pauses": {"s1": 0.2, "s4": 0.4},
+  "respiration": 0.45,
+  "finDuree": 2.8,
+  "musique": "demi-mystere"
+}

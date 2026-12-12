@@ -33,3 +33,9 @@ video/.atelier.html
 sujets/*/medias/*.jpg
 sujets/*/medias/*.png
 sujets/*/medias/*.webp
+# Moteur motion (Remotion)
+motion/node_modules/
+motion/out/
+motion/public/voix/
+motion/public/musique/*.mp3
+!motion/public/sons/*.wav

@@ -1,0 +1,254 @@
+// Scènes génériques, pilotées par les scripts (sujets/<sujet>/script.md → props). Même grammaire que la vidéo de référence.
+import React from 'react';
+import {AbsoluteFill, useCurrentFrame} from 'remotion';
+import {E, prog, rnd} from '../lib/anim';
+import {quand} from '../lib/temps';
+import {Camera, Couche, Fond, Source, useTheme} from '../components/base';
+import {Titre, Frappe, Compteur} from '../components/texte';
+import {Entourage, Souligne, Fleche, Tampon} from '../components/main';
+import {Papier, Son} from '../components/objets';
+import {SceneProps} from './communs';
+
+const md = (s = '') => s.replace(/\*([^*]+)\*/g, '*$1*');
+// Moment où un élément doit apparaître : sur son premier mot s'il est prononcé, sinon réparti sur la scène
+const moment = (mots: any, texte: string, i: number, n: number, duree: number) => {
+  const premier = (texte || '').replace(/[«»"':,.]/g, ' ').split(/\s+/).find((w) => w.length > 4);
+  const defaut = ((0.12 + (0.7 * i) / Math.max(1, n)) * duree) / 30;
+  if (!premier || !mots) return Math.round(defaut * 30);
+  const f = quand(mots, premier, -1);
+  return f > 0 && f < duree ? f - 6 : Math.round(defaut * 30);
+};
+
+// Nombre affichable → valeur numérique pour le compteur (« 3 milliards » → 3 + suffixe)
+const decouperNombre = (v: string) => {
+  const m = v.match(/^([^\d]*)([\d\s.,]+)(.*)$/);
+  if (!m) return null;
+  const brut = m[2].trim();
+  const dec = brut.includes(',') ? brut.split(',')[1].length : 0;
+  const n = parseFloat(brut.replace(/\s/g, '').replace(',', '.'));
+  if (isNaN(n)) return null;
+  return {avant: m[1], n, dec, apres: m[3]};
+};
+
+export const GTexte: React.FC<SceneProps> = ({duree, mots, g, p}) => {
+  const t = useTheme();
+  const f = useCurrentFrame();
+  const taille = (p.texte || '').length > 60 ? 104 : 132;
+  return (
+    <AbsoluteFill>
+      <Fond />
+      <Camera duree={duree} poussee={0.06} graine={g}>
+        {p.source && <Source texte={p.source} />}
+        <div style={{position: 'absolute', left: 68, right: 70, top: 380}}>
+          <Titre texte={md(p.texte)} debut={4} ecart={4} taille={taille} />
+        </div>
+        <Souligne w={420} x={72} y={1150} debut={Math.min(duree - 30, 40)} seed={g} epaisseur={10} />
+      </Camera>
+      <Son nom="feutre" a={Math.min(duree - 30, 40)} graine={g} volume={0.35} />
+    </AbsoluteFill>
+  );
+};
+
+export const GChiffre: React.FC<SceneProps> = ({duree, mots, g, p}) => {
+  const t = useTheme();
+  const f = useCurrentFrame();
+  const nb = decouperNombre(p.valeur || '');
+  const long = (p.valeur || '').length;
+  const taille = long > 12 ? 150 : long > 8 ? 200 : 260;
+  const fin = 34;
+  return (
+    <AbsoluteFill>
+      <Fond />
+      <Camera duree={duree} poussee={0.05} graine={g} cadres={[{f: fin + 10, y: 900, z: 1.03}]}>
+        {p.source && <Source texte={p.source} />}
+        <div style={{position: 'absolute', left: 64, right: 60, top: 420, fontFamily: t.titre, fontWeight: t.titreGraisse, fontSize: taille, lineHeight: 0.9, color: t.accent, textTransform: 'uppercase', whiteSpace: long > 12 ? 'normal' : 'nowrap'}}>
+          {nb ? <>{nb.avant}<Compteur a={nb.n} decimales={nb.dec} debut={2} duree={fin} />{nb.apres}</> : p.valeur}
+        </div>
+        <div style={{position: 'absolute', left: 68, right: 80, top: 420 + taille * (long > 12 ? 2 : 1) + 60}}>
+          <Titre texte={md(p.legende || '')} debut={fin - 6} ecart={2} taille={56} police="texte" graisse={600} />
+        </div>
+        <Entourage w={Math.min(980, long * taille * 0.48 + 80)} h={taille * 1.25} x={20} y={420 - taille * 0.18} debut={fin + 14} seed={g} />
+      </Camera>
+      <Son nom="compteur" a={2} graine={g} volume={0.3} />
+      <Son nom="impact" a={fin + 2} graine={g} volume={0.45} />
+      <Son nom="feutre" a={fin + 14} graine={g} volume={0.35} />
+    </AbsoluteFill>
+  );
+};
+
+export const GArticle: React.FC<SceneProps> = ({duree, mots, g, p}) => {
+  const t = useTheme();
+  const f = useCurrentFrame();
+  const titre: string = p.titre || '';
+  const sl: string = p.surligne || '';
+  const k = sl ? titre.toLowerCase().indexOf(sl.toLowerCase()) : -1;
+  const tSurl = 34;
+  const lignes = [0.92, 0.97, 0.88, 0.95, 0.7, 0.93, 0.85];
+  return (
+    <AbsoluteFill>
+      <Fond />
+      <Camera duree={duree} poussee={0.02} graine={g} cadres={[{f: 4, y: 800}, {f: tSurl - 8, y: 620, z: 1.18}, {f: Math.max(tSurl + 50, duree * 0.6), y: 820, z: 1.0}]}>
+        {p.source && <Source texte={p.source} />}
+        <Papier x={90} y={300} w={900} h={980} rot={-1.8 + rnd(g) * 3} debut={0} depuis={g % 2 ? 'droite' : 'bas'}>
+          <div style={{padding: '56px 64px'}}>
+            <div style={{fontFamily: t.texte, fontWeight: 800, fontSize: 30, letterSpacing: '0.02em', color: '#14181F'}}>{p.media}</div>
+            <div style={{height: 2, background: '#1112', margin: '22px 0 30px'}} />
+            <div style={{fontFamily: t.texte, fontWeight: 700, fontSize: titre.length > 90 ? 46 : 56, lineHeight: 1.12, color: t.encre}}>
+              {k >= 0 ? (
+                <>
+                  {titre.slice(0, k)}
+                  <span style={{backgroundImage: `linear-gradient(${t.accent}, ${t.accent})`, backgroundRepeat: 'no-repeat', backgroundPosition: '0 70%', backgroundSize: `${prog(f, tSurl, 22, E.feutre) * 100}% 78%`, WebkitBoxDecorationBreak: 'clone', boxDecorationBreak: 'clone', padding: '0 4px', borderRadius: 6}}>{titre.slice(k, k + sl.length)}</span>
+                  {titre.slice(k + sl.length)}
+                </>
+              ) : titre}
+            </div>
+            <div style={{fontFamily: t.doc, fontSize: 22, color: '#777', margin: '26px 0 34px'}}>{p.date ? `Publié le ${p.date}` : ''}</div>
+            {lignes.map((l, i) => <div key={i} style={{height: 16, width: `${l * 100}%`, background: '#14181F', opacity: 0.13, borderRadius: 3, marginBottom: 22}} />)}
+          </div>
+        </Papier>
+      </Camera>
+      <Son nom="papier" a={0} graine={g} volume={0.6} />
+      <Son nom="feutre" a={tSurl} graine={g} volume={0.45} />
+    </AbsoluteFill>
+  );
+};
+
+export const GChronologie: React.FC<SceneProps> = ({duree, mots, g, p}) => {
+  const t = useTheme();
+  const f = useCurrentFrame();
+  const items: [string, string][] = (p.dates || '').split('|').map((x: string) => x.split('=').map((y) => y.trim()) as [string, string]);
+  const n = items.length;
+  const y0 = 520, pas = Math.min(210, 720 / Math.max(1, n - 1));
+  const ligne = prog(f, 6, Math.max(30, duree * 0.6), E.es);
+  return (
+    <AbsoluteFill>
+      <Fond />
+      <Camera duree={duree} poussee={0.03} graine={g} cadres={[{f: 0, y: 860}, {f: duree * 0.5, y: 1000}]}>
+        {p.source && <Source texte={p.source} />}
+        <div style={{position: 'absolute', left: 68, right: 70, top: 260}}>
+          <Titre texte={md(p.titre || 'Les dates')} taille={100} debut={0} />
+        </div>
+        <div style={{position: 'absolute', left: 140, top: y0, width: 5, height: pas * (n - 1) * ligne, background: t.texteFond, opacity: 0.6}} />
+        {items.map(([d, txt], i) => {
+          const a = 6 + Math.max(30, duree * 0.6) * (i / Math.max(1, n - 1)) * 0.95;
+          const pp = prog(f, a, 14, E.ressort);
+          return (
+            <React.Fragment key={i}>
+              <div style={{position: 'absolute', left: 142 - 18 * pp, top: y0 + i * pas - 18 * pp, width: 36 * pp, height: 36 * pp, borderRadius: '50%', background: i === n - 1 ? t.accent : t.texteFond}} />
+              <div style={{position: 'absolute', left: 200, top: y0 + i * pas - 30, right: 70, opacity: prog(f, a, 10), transform: `translateX(${(1 - prog(f, a, 16)) * 40}px)`}}>
+                <div style={{fontFamily: t.doc, fontSize: 30, color: i === n - 1 ? t.accent : t.attenue, textTransform: 'uppercase'}}>{d}</div>
+                <div style={{fontFamily: t.texte, fontWeight: 700, fontSize: 48, color: t.texteFond, lineHeight: 1.1}}>{txt}</div>
+              </div>
+            </React.Fragment>
+          );
+        })}
+      </Camera>
+      {items.map((_, i) => <Son key={i} nom="clic" a={6 + Math.max(30, duree * 0.6) * (i / Math.max(1, n - 1)) * 0.95} graine={g + i} volume={0.4} />)}
+    </AbsoluteFill>
+  );
+};
+
+export const GComparaison: React.FC<SceneProps> = ({duree, mots, g, p}) => {
+  const t = useTheme();
+  const f = useCurrentFrame();
+  const barres: [string, number, string][] = (p.barres || '').split('|').map((x: string) => {
+    const [a, b] = x.split('=').map((y) => y.trim());
+    return [a, parseFloat((b || '0').replace(/\s/g, '').replace(',', '.')), b];
+  });
+  const max = Math.max(...barres.map((b) => b[1])) || 1;
+  const n = barres.length, base = 1230, H = 600, larg = Math.min(300, 820 / n - 40);
+  return (
+    <AbsoluteFill>
+      <Fond />
+      <Camera duree={duree} poussee={0.035} graine={g}>
+        {p.source && <Source texte={p.source} />}
+        <div style={{position: 'absolute', left: 68, right: 70, top: 260}}>
+          <Titre texte={md(p.titre || '')} taille={96} debut={0} />
+          {p.unite && <div style={{fontFamily: t.doc, fontSize: 28, color: t.attenue, marginTop: 14, opacity: prog(f, 10, 10), textTransform: 'uppercase'}}>{p.unite}</div>}
+        </div>
+        <div style={{position: 'absolute', left: 80, width: 920, top: base, height: 4, background: t.texteFond, opacity: 0.5}} />
+        {barres.map(([lab, v, brut], i) => {
+          const a = moment(mots, lab, i, n, duree);
+          const h = (v / max) * H * prog(f, a, 30, E.es);
+          const x = 100 + i * (920 / n) + (920 / n - larg) / 2 - 20;
+          const der = i === n - 1;
+          return (
+            <React.Fragment key={i}>
+              <div style={{position: 'absolute', left: x, width: larg, top: base - h, height: h, background: der ? t.accent : t.papier}} />
+              <div style={{position: 'absolute', left: x - 30, width: larg + 60, top: base - h - 110, textAlign: 'center', fontFamily: t.titre, fontWeight: t.titreGraisse, fontSize: 92, color: der ? t.accent : t.texteFond, opacity: prog(f, a, 8)}}>{brut}</div>
+              <div style={{position: 'absolute', left: x - 30, width: larg + 60, top: base + 18, textAlign: 'center', fontFamily: t.doc, fontSize: 26, color: t.attenue, textTransform: 'uppercase', opacity: prog(f, a, 10)}}>{lab}</div>
+            </React.Fragment>
+          );
+        })}
+      </Camera>
+      {barres.map(([lab], i) => <Son key={i} nom="clic" a={moment(mots, lab, i, n, duree)} graine={g + i} volume={0.4} />)}
+    </AbsoluteFill>
+  );
+};
+
+export const GListe: React.FC<SceneProps> = ({duree, mots, g, p}) => {
+  const t = useTheme();
+  const f = useCurrentFrame();
+  const pts: string[] = (p.points || p.etapes || '').split('|').map((x: string) => x.trim()).filter(Boolean);
+  const n = pts.length;
+  const pas = Math.min(160, 760 / n);
+  const etapes = !!p.etapes;
+  return (
+    <AbsoluteFill>
+      <Fond />
+      <Camera duree={duree} poussee={0.03} graine={g} cadres={[{f: 0, y: 900}, {f: duree * 0.7, y: 1000, z: 1.03}]}>
+        {p.source && <Source texte={p.source} />}
+        <div style={{position: 'absolute', left: 68, right: 70, top: 250}}>
+          <Titre texte={md(p.titre || '')} taille={(p.titre || '').length > 30 ? 88 : 110} debut={0} />
+        </div>
+        {pts.map((txt, i) => {
+          const a = moment(mots, txt, i, n, duree);
+          const y = 540 + i * pas;
+          return (
+            <React.Fragment key={i}>
+              <Papier x={80 + (i % 2) * 30} y={y} w={860} h={pas - 30} rot={[-1.2, 0.9, -0.5, 1.4, -0.8][i % 5]} debut={a} depuis={i % 2 ? 'droite' : 'gauche'} scotch={false}>
+                <div style={{display: 'flex', alignItems: 'center', height: '100%', padding: '0 34px', gap: 24}}>
+                  <div style={{fontFamily: t.titre, fontWeight: t.titreGraisse, fontSize: 64, color: t.encre, minWidth: 40}}>{etapes ? i + 1 : '·'}</div>
+                  <div style={{fontFamily: t.texte, fontWeight: 700, fontSize: txt.length > 34 ? 36 : 44, lineHeight: 1.1}}>{txt}</div>
+                </div>
+              </Papier>
+              {etapes && i < n - 1 && <Fleche x1={150} y1={y + pas - 36} x2={170} y2={y + pas + 4} debut={a + 14} duree={8} seed={g + i} epaisseur={5} />}
+            </React.Fragment>
+          );
+        })}
+      </Camera>
+      {pts.map((txt, i) => <Son key={i} nom="papier" a={moment(mots, txt, i, n, duree)} graine={g + i} volume={0.45} />)}
+    </AbsoluteFill>
+  );
+};
+
+export const GCitation: React.FC<SceneProps> = ({duree, mots, g, p}) => {
+  const t = useTheme();
+  const f = useCurrentFrame();
+  const cit = `« ${(p.texte || '').replace(/^«\s*|\s*»$/g, '')} »`;
+  const a = 14;
+  return (
+    <AbsoluteFill>
+      <Fond />
+      <Camera duree={duree} poussee={0.04} graine={g}>
+        {p.source && <Source texte={p.source} />}
+        <div style={{position: 'absolute', left: 60, top: 250, fontFamily: t.titre, fontSize: 380, lineHeight: 0.8, color: t.accent, opacity: 0.9 * prog(f, 0, 14)}}>«</div>
+        <Papier x={70} y={520} w={940} h={Math.min(760, 260 + cit.length * 2.6)} rot={-1.2 + rnd(g) * 2} debut={2} depuis="bas">
+          <div style={{padding: '58px 60px'}}>
+            <Frappe texte={cit} debut={a} vitesse={Math.max(1.2, cit.length / Math.max(30, duree * 0.55))} style={{fontSize: cit.length > 110 ? 42 : 50, lineHeight: 1.32, color: t.encre}} />
+            <div style={{fontFamily: t.texte, fontSize: 30, color: '#555', marginTop: 34, opacity: prog(f, a + cit.length / 1.4, 12)}}>
+              <b style={{color: t.encre}}>{p.auteur}</b>{p.role ? `, ${p.role}` : ''}
+            </div>
+          </div>
+        </Papier>
+      </Camera>
+      <Son nom="papier" a={2} graine={g} volume={0.5} />
+      <Son nom="machine" a={a} graine={g} volume={0.3} />
+    </AbsoluteFill>
+  );
+};
+
+export const SCENES_GENERIQUES: Record<string, React.FC<SceneProps>> = {
+  texte: GTexte, titre: GTexte, chiffre: GChiffre, article: GArticle, chronologie: GChronologie,
+  comparaison: GComparaison, liste: GListe, etapes: GListe, schema: GListe, citation: GCitation,
+};
