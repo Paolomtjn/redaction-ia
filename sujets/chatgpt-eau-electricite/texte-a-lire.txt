@@ -1,0 +1,26 @@
+À lire à voix haute — ChatGPT, l'eau et l'électricité : ce que les chiffres d'OpenAI ne disent pas
+(380 mots, environ 150 s. Ton posé, phrases courtes, souris un peu. Une respiration entre chaque bloc.)
+
+[accroche]
+Trente millions de questions à ChatGPT pour remplir une seule douche. C'est la comparaison choisie par OpenAI. Elle est exacte. Et elle est trompeuse.
+
+[fait]
+Le 9 décembre, OpenAI a publié sa première étude détaillée sur l'eau et l'électricité consommées par ChatGPT et Codex, son assistant de programmation. Les mesures portent sur un seul mois : juillet 2026. Résultat : 2,9 wattheures en moyenne par requête. Un peu plus de deux minutes de télévision.
+
+[contexte]
+Pourquoi maintenant ? Parce que les data centers, ces entrepôts remplis de serveurs, suscitent une vive opposition de riverains aux États-Unis. En juin 2025, Sam Altman, le patron d'OpenAI, avançait 0,34 wattheure par requête, sans détailler sa méthode. Voici enfin des données.
+
+[explication]
+Premier piège : médiane et moyenne. La médiane, c'est la requête du milieu : la moitié consomme moins de 0,33 wattheure. La moyenne est neuf fois plus haute, tirée par une minorité de tâches lourdes, comme réécrire du code. Or la douche repose sur la médiane, et sur la seule eau qui refroidit les serveurs : 0,002 millilitre. Prends la moyenne, ajoute l'eau utilisée pour produire l'électricité : on passe à 12 millilitres. La douche, c'est alors environ 5 000 requêtes.
+
+[explication]
+Deuxième piège : ce qui n'est pas compté. L'entraînement, cette phase où le modèle apprend sur d'immenses volumes de textes. OpenAI l'estime pourtant à environ 2,43 wattheures par requête pour un modèle récent, mais le laisse hors du chiffre principal. Ni la fabrication des puces, ni la construction des bâtiments. Ni l'API, l'accès réservé aux développeurs.
+
+[concret]
+Pour toi, une question simple coûte peu. OpenAI le dit elle-même : demander une recette consomme bien moins que retravailler du code. Mais ces petites quantités se multiplient. En 2025, l'entreprise revendiquait déjà deux milliards et demi de messages par jour. Et elle reconnaît que sa consommation totale peut encore augmenter.
+
+[nuance]
+C'est l'étude la plus complète jamais publiée par un développeur d'IA, selon la chercheuse Sasha Luccioni, citée par l'AFP. Mais une moyenne ne dit pas quel village manque d'eau près d'un data center. OpenAI loue ses serveurs et dit ne pas avoir ces données locales. Et selon l'AFP, ses résultats n'ont pas été vérifiés de façon indépendante.
+
+[chute]
+Une requête, c'est une goutte. La vraie question, c'est le nombre de gouttes. Et ce chiffre-là, OpenAI ne le donne pas.

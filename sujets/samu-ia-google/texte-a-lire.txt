@@ -1,0 +1,23 @@
+À lire à voix haute — L'IA de Google fait-elle déborder le Samu ?
+(367 mots, environ 145 s. Ton posé, phrases courtes, souris un peu. Une respiration entre chaque bloc.)
+
+[accroche]
+Jusqu'à un quart d'appels en plus au Samu en un an. Aucune épidémie particulière pour l'expliquer, selon les urgentistes. Alors certains regardent ailleurs : vers Google.
+
+[fait]
+L'information vient de France Inter, le 10 décembre. Entre septembre 2025 et septembre 2026, les appels au 15 ont nettement augmenté dans de nombreux Samu. Deux d'entre eux ont ouvert des enquêtes internes. Et le ministère de la Santé a contacté Google pour qu'il ne renvoie plus systématiquement vers le 15.
+
+[contexte]
+Pourquoi Google ? Parce que le calendrier colle. Fin juillet, Google a lancé en France ses Aperçus IA : un résumé écrit par une intelligence artificielle, affiché tout en haut des résultats, avant les liens. Les centres antipoison ont vu le même pic cet été. À Paris, leur activité a plus que doublé.
+
+[explication]
+Le mécanisme soupçonné est simple. Tu tapes un symptôme banal : de la fièvre, un mal de ventre. L'IA ne connaît ni ton âge, ni ton dossier. Alors, par prudence, elle conclut souvent : appelle le 15. France Inter cite un message de Gemini, l'IA de Google : « Il est très important que tu contactes un service d'urgence médicale ». Au bout du fil, un assistant de régulation décroche, puis passe l'appel à un médecin. Chaque appel coûte du temps humain. Et c'est la ligne des soins non urgents qui déborde.
+
+[concret]
+Pour toi, la conséquence est directe. Plus la ligne est occupée, plus l'attente s'allonge, y compris pour une vraie urgence. Un directeur médical de Samu note aussi que les patients emploient des termes médicaux qu'ils ne maîtrisent pas. Résultat : des secours partent parfois sans nécessité.
+
+[nuance]
+Mais rien n'est prouvé. Un médecin régulateur le dit lui-même : « La causalité scientifique n'est pas encore avérée. » Les chiffres viennent des Samu, sans étude qui isole l'effet de l'IA. À l'échelle nationale, le ministère parle d'une hausse de 5 % entre septembre et novembre, selon l'AFP. Il l'attribue en partie aux épidémies d'hiver, et juge difficile, pour l'instant, de mesurer le rôle de l'IA. Google, lui, ne s'est pas exprimé dans ces articles.
+
+[chute]
+Une réponse prudente pour une personne, c'est raisonnable. Répétée des millions de fois, elle devient une charge pour un service public. Alors, quand tu cherches un symptôme : qui t'a répondu, et qui assume la réponse ?
