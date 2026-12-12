@@ -46,7 +46,12 @@ def construire() -> list[dict]:
                 "duree": meta.get("duree", 0),
                 "voix": meta.get("voix", "aucune"),
                 "rendu_le": meta.get("rendu_le", ""),
+                "format": meta.get("format", "motion"),
             }
+            car = sorted((vd / "carrousel").glob("*.jpg")) if (vd / "carrousel").exists() else []
+            if car:
+                s["video"]["carrousel"] = [f"videos/{d.name}/carrousel/{p.name}" for p in car]
+                s["video"]["carrousel_zip"] = f"videos/{d.name}/carrousel/carrousel.zip"
         out.append(s)
     out.sort(key=lambda s: (ORDRE.index(s.get("statut", "idee")) if s.get("statut") in ORDRE else 0, s.get("cree_le", "")), reverse=True)
     (DOCS / "data").mkdir(parents=True, exist_ok=True)

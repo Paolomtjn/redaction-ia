@@ -314,3 +314,5 @@ dl.infos dd { margin: 0; }
 h2.rubrique { flex-wrap: wrap; row-gap: 2px; }
 @media (max-width: 760px) { .une-carte h3 { font-size: 17px; } .une { grid-template-columns: 1fr; } }
 .champ { border: 1px solid var(--filet); background: var(--blanc); border-radius: var(--rayon); padding: 8px 10px; }
+.carrousel-apercu { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; scroll-snap-type: x mandatory; }
+.carrousel-apercu img { height: 120px; width: 96px; object-fit: cover; border-radius: 4px; border: 1px solid var(--filet); scroll-snap-align: start; }

@@ -499,14 +499,16 @@ function carteVideo(s) {
   return `<article class="video-carte">
     <video controls playsinline preload="none" poster="${esc(v.cover)}" src="${esc(v.mp4)}"></video>
     <div class="corps">
-      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">${domaineTag(s.domaine)}<span class="pastille ${s.statut === "publie" ? "vert" : "rouge"}">${s.statut === "publie" ? "Publiée" : "Prête"}</span><span class="muet petit">${Math.round(v.duree)} s</span></div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">${domaineTag(s.domaine)}<span class="pastille ${s.statut === "publie" ? "vert" : "rouge"}">${s.statut === "publie" ? "Publiée" : s.origine === "essai" ? "Essai" : "Prête"}</span><span class="muet petit">${Math.round(v.duree)} s</span></div>
       <h3 style="font-size:19px"><a href="#/sujet/${s.slug}" style="text-decoration:none">${esc(s.titre)}</a></h3>
       <div class="description" id="desc-${s.slug}">${esc(v.description)}</div>
       <div style="display:flex;gap:6px;flex-wrap:wrap">
         <button class="btn mini plein" onclick="copier(document.getElementById('desc-${s.slug}').textContent, this)">Copier la description</button>
         <a class="btn mini" href="${esc(v.mp4)}" download>Télécharger la vidéo</a>
         <a class="btn mini discret" href="${esc(v.cover)}" download>Cover</a>
+        ${v.carrousel_zip ? `<a class="btn mini discret" href="${esc(v.carrousel_zip)}" download>Carrousel Instagram (${v.carrousel.length} images)</a>` : ""}
       </div>
+      ${v.carrousel ? `<div class="carrousel-apercu">${v.carrousel.map((c) => `<a href="${esc(c)}" target="_blank"><img loading="lazy" src="${esc(c)}" alt=""></a>`).join("")}</div>` : ""}
       ${v.voix === "aucune" ? '<p class="petit muet" style="margin:0">Sans voix (texte à l\'écran + musique) : en attente de la voix de Paolo.</p>' : v.voix === "clone" ? '<p class="petit muet" style="margin:0">Voix reconstruite par IA : coche l\'étiquette « contenu IA » sur TikTok.</p>' : ""}
     </div></article>`;
 }
