@@ -44,7 +44,7 @@ J'ai préféré soigner 5 vidéos plutôt que de les faire toutes. La voix de «
 ## Pour la prochaine session
 
 - **Présidentielle et IA** : la voix se génère encore à minuit ; la vidéo sera montée en premier.
-- Le zoom sur les articles est réduit à 23h50 (Samu et Getty republiées). Jouets suit si son rendu finit avant minuit.
+- Le zoom sur les articles est réduit à 23h50 (Samu et Getty republiées). Jouets aussi, à 23h59.
 - Resserrer l'accroche des 10 premières secondes (conseil de Claude) et remplir le bas de l'écran sur les plans « chiffre ».
 - Les fichiers des anciennes polices (Fraunces, Schibsted) sont encore dans `docs/assets/fonts/`, mais plus rien ne les utilise. Je ne les ai pas supprimés : à toi de dire si je peux le faire.
 
