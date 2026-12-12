@@ -742,6 +742,7 @@ def monter(dossier: Path, apercu: bool = False, qualite: str = "normale") -> Pat
     enc.wait()
     if enc.returncode != 0:
         raise RuntimeError("ffmpeg a échoué")
+    wav.unlink(missing_ok=True)   # le mixage intermédiaire ne sert plus (disque)
 
     # métadonnées, description, cover
     meta = {"duree": round(duree, 1), "voix": voix_type, "rendu_le": dt.datetime.now().strftime("%Y-%m-%d %H:%M"), "blocs": len(blocs), "format": sc["meta"].get("format", "motion"),
