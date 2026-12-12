@@ -92,11 +92,11 @@ def preparer(dossier: Path) -> int:
                   "hashtags: #IA #apprendresurtiktok",
                   "sources_ecran: " + ", ".join(sorted(medias))[:120], "---", "",
                   f"<!-- ANGLE : {s.get('angle', '')} -->", ""]
-        plan = [("accroche", "ecran: titre\ntitre: (le titre choc mais exact)", "À ÉCRIRE : la phrase qui donne envie de rester (un chiffre, une scène, une question)."),
+        plan = [("accroche", "ecran: titre\ntexte: (le titre choc mais exact)", "À ÉCRIRE : la phrase qui donne envie de rester (un chiffre, une scène, une question)."),
                 ("fait", f"ecran: article\nurl: {lien(0)}", "À ÉCRIRE : ce qui s'est passé, qui l'a révélé, quand."),
                 ("contexte", "ecran: chiffre\nvaleur: \nlegende: \nsource: ", "À ÉCRIRE : le chiffre ou le contexte qui fait comprendre l'ampleur."),
                 ("concret", "ecran: etapes\netapes: A | B | C", "À ÉCRIRE : concrètement, pour toi, ça change quoi ?"),
-                ("nuance", "ecran: liste\nliste: \nsource: ", "À ÉCRIRE : ce qu'on ne sait pas, ce qui tempère."),
+                ("nuance", "ecran: liste\npoints: \nsource: ", "À ÉCRIRE : ce qu'on ne sait pas, ce qui tempère."),
                 ("chute", "ecran: texte\ntexte: ", "À ÉCRIRE : la phrase qui reste, puis la question ouverte.")]
         corps = []
         for k, (partie, ecran, voix) in enumerate(plan):

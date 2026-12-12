@@ -92,7 +92,7 @@ class Editorial(unittest.TestCase):
 
     def test_au_moins_deux_medias(self):
         for d, s in self.sujets():
-            if s.get("origine") in ("essai", "facecam") or s.get("statut") == "idee":
+            if s.get("origine") in ("essai", "facecam", "presentation") or s.get("statut") == "idee":
                 continue
             with self.subTest(sujet=d.name):
                 self.assertGreaterEqual(len({x.get("media") for x in s.get("sources", [])}), 2)
@@ -107,6 +107,8 @@ class Editorial(unittest.TestCase):
             with self.subTest(sujet=d.name):
                 if p["meta"].get("format") == "breaking":
                     self.assertLessEqual(p["mots"], 60)
+                elif s.get("origine") == "presentation":
+                    self.assertLessEqual(p["mots"], 200)
                 else:
                     self.assertTrue(200 <= p["mots"] <= 420, f"{p['mots']} mots")
                 for b in p["blocs"]:

@@ -1,6 +1,113 @@
 {
  "sujets": [
   {
+   "titre": "Vidéo épinglée : Contrecoup, c'est quoi ?",
+   "statut": "pret",
+   "domaine": "info",
+   "format": "motion",
+   "angle": "La vidéo de présentation à épingler sur le profil : qui, quoi, comment on vérifie, comment on utilise l'IA. Proposition à valider par Paolo (texte modifiable dans script.md).",
+   "resume": "Présentation du média en 45 s environ : l'angle (les conséquences de l'IA sur les gens), la méthode (2 sources, sources en description), la transparence sur l'usage de l'IA.",
+   "cree_le": "2026-12-12 03:20",
+   "origine": "presentation",
+   "sources": [],
+   "faits": [],
+   "slug": "presentation-contrecoup",
+   "script": {
+    "mots": 133,
+    "duree": 53.6,
+    "blocs": [
+     {
+      "partie": "accroche",
+      "ecran": {
+       "type": "titre",
+       "surtitre": "Bienvenue",
+       "titre": "Pas les machines. Ce qu'elles font aux gens."
+      },
+      "voix": "L'IA est partout dans l'actu. Mais on parle surtout des **machines**. Ici, on parle de ce qu'elles font aux **gens**.",
+      "mots": 20,
+      "duree": 8.19,
+      "debut": 0.0
+     },
+     {
+      "partie": "fait",
+      "ecran": {
+       "type": "liste",
+       "titre": "Les sujets",
+       "liste": [
+        "Le travail",
+        "L'école",
+        "La santé",
+        "La démocratie",
+        "Nos relations"
+       ]
+      },
+      "voix": "Je m'appelle Paolo, j'ai 20 ans, je suis étudiant en journalisme à Paris. Chaque semaine, un sujet sur ce que l'intelligence artificielle change **concrètement** dans nos vies.",
+      "mots": 27,
+      "duree": 10.88,
+      "debut": 8.19
+     },
+     {
+      "partie": "explication",
+      "ecran": {
+       "type": "etapes",
+       "titre": "La méthode",
+       "etapes": [
+        "Deux sources minimum par info",
+        "Les sources en description",
+        "Ce qu'on ne sait pas, on le dit"
+       ]
+      },
+      "voix": "Chaque info est vérifiée sur **au moins deux sources**, et les sources sont toujours en description. Pas de panique, pas de pub : des faits, du contexte, et ce qu'on ne sait pas encore.",
+      "mots": 33,
+      "duree": 13.19,
+      "debut": 19.07
+     },
+     {
+      "partie": "nuance",
+      "ecran": {
+       "type": "texte",
+       "texte": "Un média sur l'IA doit dire *comment il l'utilise*."
+      },
+      "voix": "Les scripts sont écrits et vérifiés par moi. Le montage est automatisé. Et si un jour une voix est reconstruite par IA, ce sera **la mienne**, et ce sera écrit à l'écran.",
+      "mots": 32,
+      "duree": 12.81,
+      "debut": 32.26
+     },
+     {
+      "partie": "chute",
+      "ecran": {
+       "type": "texte",
+       "texte": "Une technologie, on la juge à ses *conséquences*."
+      },
+      "voix": "Contrecoup : parce qu'une technologie, on la juge à ses **conséquences**. Abonne-toi, et dis-moi en commentaire quel sujet tu veux qu'on creuse.",
+      "mots": 21,
+      "duree": 8.58,
+      "debut": 45.07
+     }
+    ],
+    "sources_ecran": ""
+   },
+   "video": {
+    "mp4": "videos/presentation-contrecoup/video.mp4",
+    "cover": "videos/presentation-contrecoup/cover.jpg",
+    "description": "Contrecoup, c'est quoi ?\n\nL'IA est partout dans l'actu, mais on parle surtout des machines. Ici, on parle de ce qu'elles font aux gens : au travail, à l'école, à l'hôpital, en politique. Chaque info vérifiée sur au moins deux sources, toujours citées en description.\n\nScript écrit et vérifié par la rédaction. Montage automatisé, musique originale.\n\n#IA #intelligenceartificielle #journalisme #apprendresurtiktok\n",
+    "duree": 56.7,
+    "voix": "aucune",
+    "rendu_le": "2026-12-12 03:18",
+    "format": "motion",
+    "carrousel": [
+     "videos/presentation-contrecoup/carrousel/01.jpg",
+     "videos/presentation-contrecoup/carrousel/02.jpg",
+     "videos/presentation-contrecoup/carrousel/03.jpg",
+     "videos/presentation-contrecoup/carrousel/04.jpg",
+     "videos/presentation-contrecoup/carrousel/05.jpg",
+     "videos/presentation-contrecoup/carrousel/06.jpg",
+     "videos/presentation-contrecoup/carrousel/07.jpg"
+    ],
+    "carrousel_zip": "videos/presentation-contrecoup/carrousel/carrousel.zip"
+   }
+  },
+  {
    "titre": "Dernière minute : le Samu débordé, l'IA de Google soupçonnée",
    "statut": "pret",
    "domaine": "sante",

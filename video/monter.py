@@ -298,7 +298,13 @@ def html_element(e: dict, dossier: Path, sombre: bool) -> tuple[str, dict]:
     anim: dict[str, tuple[str, float]] = {}   # id -> (animation, délai)
     h = ""
     src = f'<div class="calque c source" data-id="src">{C.inline(e["source"])}</div>' if e.get("source") else ""
+    if typ in ("titre", "accroche") and not e.get("texte") and e.get("titre"):
+        e = {**e, "texte": e["titre"]}          # on accepte « titre: » comme « texte: »
+    if typ == "liste" and not e.get("points") and e.get("liste"):
+        e = {**e, "points": e["liste"]}         # on accepte « liste: » comme « points: »
     if typ in ("titre", "accroche"):
+        if e.get("texte", "").rstrip().endswith(".") and not e["texte"].rstrip().endswith(".."):
+            e = {**e, "texte": e["texte"].rstrip()[:-1]}   # le carré vermillon fait office de point final
         pt = "" if e.get("texte", "").rstrip()[-1:] in "?!…" else '<span class="pt"></span>'
         kick = f'<div class="calque c kicker" data-id="k">{C.esc(e["surtitre"])}</div>' if e.get("surtitre") else ""
         h = f'<div class="pile">{kick}<div class="calque c titre" data-id="t" style="margin-top:22px;position:relative;font-size:{e.get("taille", 104)}px">{C.inline(e.get("texte", ""))}{pt}</div></div>'
@@ -518,7 +524,7 @@ def construire_intro_outro(atelier: C.Atelier, sources: list[str], voix: str) ->
     srcs = " · ".join(sources[:5])
     corps = (f'<div class="calque fin-titre" data-id="t" style="position:absolute;left:72px;top:640px">{C.esc(MEDIA["nom"])}<i></i></div>'
              f'<div class="calque fin-base c" data-id="b" style="top:820px">{C.esc(MEDIA.get("baseline", ""))}</div>'
-             f'<div class="calque fin-src c" data-id="s" style="top:1010px"><b>Sources</b> · {C.esc(srcs)}<br>Liens complets en description.</div>'
+             + (f'<div class="calque fin-src c" data-id="s" style="top:1010px"><b>Sources</b> · {C.esc(srcs)}<br>Liens complets en description.</div>' if srcs.strip() else "")
              + (f'<div class="calque c" data-id="ia" style="top:1180px"><span class="mention-ia">{C.esc(mention)}</span></div>' if mention else "")
              + f'<div class="calque c" data-id="suivre" style="top:1260px;font:700 34px/1 Schibsted;color:var(--rouge)">@{C.esc(MEDIA.get("pseudo", ""))}</div>')
     fin = {r["id"]: r for r in atelier.rendre(corps)}
