@@ -1,7 +1,7 @@
 {
  "scenesDe": "generique",
  "piste": "rotative",
- "musique": "cap-tenu",
+ "musique": "piano-brady",
  "sources": "Court of Appeal, Pinsent Masons, The Next Web, Anadolu, Commission européenne",
  "transitions": {
   "s2": "poussee",
@@ -13,25 +13,17 @@
   "s8": "zoom"
  },
  "motsCles": [
-  "3",
-  "Cour",
   "Getty",
-  "Images",
-  "contrefaisante",
   "copie",
-  "d'appel",
-  "de",
-  "données",
-  "et",
-  "filigranes",
-  "fouille",
-  "milliards",
-  "millions",
-  "où",
-  "photos",
-  "poids",
   "territorial",
-  "textes"
+  "réglages",
+  "filigranes",
+  "Europe",
+  "refus",
+  "où",
+  "milliards",
+  "contrefaisante",
+  "physiques"
  ],
  "respiration": 0.45,
  "finDuree": 2.8,
@@ -57,7 +49,7 @@
   },
   "s4": {
    "ecran": "schema",
-   "titre": "Entraîner un modèle d'images",
+   "titre": "Entraîner un *modèle*",
    "etapes": "Une image et sa légende | Le modèle devine, se trompe | Il ajuste ses réglages | Des milliards de fois",
    "source": "High Court, 4 nov. 2025"
   },

@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import http.server
 import json
+import re
 import subprocess
 import sys
 import threading
@@ -22,6 +23,10 @@ sys.path.insert(0, str(ICI))
 import construire  # noqa: E402
 import nouveau_sujet  # noqa: E402
 
+RUSHES = ROOT.parent / "rushes"
+RUSH_MAX = 8 * 1024**3          # 8 Go : ~1 h 20 à 12 Mb/s
+RUSH_EXT = {".mp4", ".webm", ".mov", ".m4v"}
+
 JOBS: dict[str, dict] = {}
 ACTIONS = {
     # action : commande (liste) ; {slug} remplacé par le sujet
@@ -34,6 +39,46 @@ ACTIONS = {
     "construire": [PY, str(ICI / "construire.py")],
     "recuperer": ["bash", "-c", "git pull --rebase --autostash && " + PY + " outils/construire.py"],
 }
+
+
+def nom_rush(nom: str, ext: str) -> str:
+    """Nom de fichier sûr et horodaté : facecam-2026-12-12_14h05-mon-sujet.mp4 (jamais de chemin)."""
+    import unicodedata
+    base = unicodedata.normalize("NFKD", Path(nom or "").stem).encode("ascii", "ignore").decode()
+    base = re.sub(r"[^a-z0-9]+", "-", base.lower()).strip("-")[:60] or "prise"
+    ext = ext.lower() if ext.lower() in RUSH_EXT else ".webm"
+    return f"facecam-{time.strftime('%Y-%m-%d_%Hh%Mm%S')}-{base}{ext}"
+
+
+def recevoir_rush(flux, taille: int, nom: str, ext: str) -> Path:
+    """Écrit le corps de la requête dans ~/media-ia/rushes/ (fichier temporaire puis renommage)."""
+    if taille <= 0:
+        raise ValueError("fichier vide")
+    if taille > RUSH_MAX:
+        raise ValueError("fichier trop gros (8 Go maximum)")
+    RUSHES.mkdir(parents=True, exist_ok=True)
+    dest = (RUSHES / nom_rush(nom, ext)).resolve()
+    origine, i = dest, 2
+    while dest.exists():   # jamais d'écrasement
+        dest = origine.with_name(f"{origine.stem}-{i}{origine.suffix}")
+        i += 1
+    if dest.parent != RUSHES.resolve():
+        raise ValueError("chemin refusé")
+    tmp = dest.with_name("." + dest.name + ".part")
+    reste = taille
+    try:
+        with open(tmp, "wb") as f:
+            while reste > 0:
+                bloc = flux.read(min(reste, 1 << 20))
+                if not bloc:
+                    raise ValueError("envoi interrompu")
+                f.write(bloc)
+                reste -= len(bloc)
+        tmp.rename(dest)
+    except BaseException:
+        tmp.unlink(missing_ok=True)
+        raise
+    return dest
 
 
 def lancer_job(cmd: list[str]) -> str:
@@ -93,6 +138,25 @@ class Gestion(http.server.SimpleHTTPRequestHandler):
 
     def do_POST(self):
         n = int(self.headers.get("Content-Length") or 0)
+        if self.path.split("?")[0] == "/api/rush":
+            # Vidéo envoyée par la page « Studio d'enregistrement » (docs/enregistrer.html).
+            # L'en-tête personnalisé oblige un site tiers à passer par une requête CORS préalable, que le studio refuse.
+            if self.headers.get("X-Machinal") != "rush":
+                return self._json(403, {"erreur": "en-tête X-Machinal manquant"})
+            from urllib.parse import parse_qs, urlsplit
+            try:   # http.server décode l'adresse en latin-1 : on récupère l'UTF-8 d'origine
+                brut = self.path.encode("latin-1").decode("utf-8")
+            except UnicodeError:
+                brut = self.path
+            q = parse_qs(urlsplit(brut).query)
+            ext = (q.get("ext") or [""])[0]
+            ext = ext if ext.startswith(".") else "." + ext
+            try:
+                f = recevoir_rush(self.rfile, n, (q.get("nom") or [""])[0], ext)
+            except ValueError as e:
+                self.close_connection = True
+                return self._json(400, {"erreur": str(e)})
+            return self._json(200, {"ok": True, "fichier": f.name, "taille": f.stat().st_size, "dossier": "~/media-ia/rushes/"})
         try:
             corps = json.loads(self.rfile.read(n) or b"{}")
         except Exception:

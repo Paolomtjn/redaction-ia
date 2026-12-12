@@ -36,11 +36,12 @@ def construire() -> list[dict]:
             if not s.get("titre"):
                 s["titre"] = p["meta"].get("titre", d.name)
         vd = DOCS / "videos" / d.name
-        if (vd / "video.mp4").exists():
-            meta = json.loads((vd / "meta.json").read_text(encoding="utf-8")) if (vd / "meta.json").exists() else {}
+        meta = json.loads((vd / "meta.json").read_text(encoding="utf-8")) if (vd / "meta.json").exists() else {}
+        # Depuis décembre 2026 : les MP4 sont publiés en « release » GitHub (meta.json → mp4_url), plus dans git
+        if (vd / "video.mp4").exists() or meta.get("mp4_url"):
             desc = (vd / "description.txt").read_text(encoding="utf-8") if (vd / "description.txt").exists() else ""
             s["video"] = {
-                "mp4": f"videos/{d.name}/video.mp4",
+                "mp4": meta.get("mp4_url") or f"videos/{d.name}/video.mp4",
                 "cover": f"videos/{d.name}/cover.jpg",
                 "description": desc,
                 "duree": meta.get("duree", 0),

@@ -53,48 +53,54 @@
   {
    "id": "s2",
    "debut": 289,
-   "duree": 339,
+   "duree": 342,
    "transition": "zoom"
   },
   {
    "id": "s3",
-   "debut": 628,
-   "duree": 439,
+   "debut": 631,
+   "duree": 449,
    "transition": "poussee"
   },
   {
    "id": "s4",
-   "debut": 1067,
-   "duree": 463,
+   "debut": 1080,
+   "duree": 476,
    "transition": "balayage"
   },
   {
    "id": "s5",
-   "debut": 1530,
-   "duree": 451,
+   "debut": 1556,
+   "duree": 449,
    "transition": "page"
   },
   {
    "id": "s6",
-   "debut": 1981,
-   "duree": 288,
+   "debut": 2005,
+   "duree": 301,
    "transition": "zoom"
   },
   {
    "id": "s7",
-   "debut": 2269,
-   "duree": 501,
+   "debut": 2306,
+   "duree": 500,
    "transition": "poussee"
   },
   {
    "id": "s8",
-   "debut": 2770,
+   "debut": 2806,
    "duree": 276,
    "transition": "page"
   }
  ],
- "total": 3130,
+ "total": 3166,
  "finDuree": 84,
+ "musique": {
+  "fichier": "musique/demi-mystere.mp3",
+  "volume": 0.5,
+  "sousVoix": 0.075,
+  "debut": 0
+ },
  "motsCles": [
   "OpenAI",
   "médiane",
@@ -112,7 +118,7 @@
   "mille"
  ],
  "silences": [
-  1480
+  1493
  ],
  "sources": "OpenAI (9 déc. 2026) · AFP / franceinfo · Le Monde · Next · Axios",
  "mentionVoix": false

@@ -1,31 +1,31 @@
 [
  {
   "id": "s1",
-  "texte": "Une IA entraînée aux États-Unis sur des millions de photos, diffusée au Royaume-Uni : pour la cour d'appel de Londres, dans ce dossier précis, elle ne viole pas le droit d'auteur britannique."
+  "texte": "Une IA entraînée sur des millions de photos aux États-Unis, puis diffusée au Royaume-Uni. Pour la justice britannique, dans ce dossier précis, ce n'est pas une copie."
  },
  {
   "id": "s2",
-  "texte": "Le 10 décembre, la Cour d'appel d'Angleterre a rejeté, à l'unanimité de ses trois juges, le recours de Getty Images, la grande banque de photos, contre Stability AI, l'entreprise qui a créé le générateur d'images Stable Diffusion."
+  "texte": "Le dix décembre, la Cour d'appel d'Angleterre a rejeté, à l'unanimité, le recours de Getty Images, la grande banque de photos, contre Stability AI, le créateur du générateur d'images Stable Diffusion."
  },
  {
   "id": "s3",
-  "texte": "Getty accusait Stability d'avoir utilisé des millions de ses images sans autorisation. Mais l'entraînement s'est fait hors du Royaume-Uni, surtout aux États-Unis selon les juges. Or le droit d'auteur est territorial : chaque pays juge ce qui se passe chez lui. Getty a donc dû renoncer à attaquer l'entraînement lui-même."
+  "texte": "Getty accusait Stability d'avoir utilisé ses images sans autorisation. Mais l'entraînement s'est fait hors du Royaume-Uni. Or le droit d'auteur est territorial : chaque pays juge ce qui se passe chez lui. Getty a donc dû abandonner ce volet."
  },
  {
   "id": "s4",
-  "texte": "Entraîner, c'est montrer au programme des images accompagnées de leur description. Stable Diffusion a appris sur environ 3 milliards de paires image-texte, selon le jugement de première instance. À chaque essai, le modèle ajuste ses poids, c'est-à-dire des réglages numériques. À la fin, il ne garde pas les photos, seulement ces réglages. Getty lui-même l'a admis : le modèle ne contient aucune copie de ses images."
+  "texte": "Entraîner, c'est montrer au programme des images avec leur légende : environ trois milliards, selon le jugement. À chaque essai, il ajuste ses réglages. À la fin, il ne garde pas les photos, seulement ces réglages. Getty l'a admis lui-même."
  },
  {
   "id": "s5",
-  "texte": "Getty plaidait autre chose : importer un modèle né d'une copie massive, ce serait importer une copie contrefaisante. Les juges répondent non, deux fois. Une copie contrefaisante doit contenir l'œuvre. Et la loi vise des objets physiques, pas un fichier téléchargé."
+  "texte": "Getty plaidait autre chose : importer ce modèle, ce serait importer une copie contrefaisante. Les juges répondent non. Une copie doit contenir l'œuvre. Et la loi vise des objets physiques, pas un fichier."
  },
  {
   "id": "s6",
-  "texte": "Pour un photographe ou une illustratrice au Royaume-Uni, attaquer un modèle entraîné à l'étranger devient très difficile. Getty garde une petite victoire sur ses filigranes, ces logos reproduits dans certaines images générées. Et il réclame au gouvernement plus de transparence sur les données utilisées."
+  "texte": "Pour un photographe britannique, attaquer un modèle entraîné à l'étranger devient très difficile. Getty garde une petite victoire sur ses filigranes, ces logos reproduits dans certaines images générées."
  },
  {
   "id": "s7",
-  "texte": "L'Europe a choisi une autre logique. Depuis une directive de 2019, la fouille de textes et de données est autorisée, sauf si l'auteur s'y oppose, par exemple de façon lisible par une machine. L'AI Act oblige les créateurs de modèles à respecter ce refus et à résumer leurs données d'entraînement. Il précise : peu importe où l'entraînement a lieu. Mais cette phrase figure dans un considérant, non contraignant, et sa portée est contestée. Et la question clé n'est pas tranchée outre-Manche : entraîner une IA au Royaume-Uni exige-t-il une licence ?"
+  "texte": "L'Europe a choisi une autre logique. La fouille de données y est permise, sauf si l'auteur s'y oppose. L'AI Act demande de respecter ce refus, peu importe où l'entraînement a eu lieu. Mais cette phrase n'est pas contraignante, et sa portée est contestée."
  },
  {
   "id": "s8",

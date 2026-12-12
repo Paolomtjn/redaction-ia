@@ -5,6 +5,30 @@ La Rédaction existe en deux versions :
 - **En ligne** : https://paolomtjn.github.io/redaction-ia/ (sur ton téléphone ou n'importe quel ordinateur). Tu y lis la veille, la conférence de rédaction, les scripts et les vidéos ; tu peux proposer un sujet. Tu ne peux rien monter en ligne.
 - **Le studio, sur ton Mac** : dans le Terminal, `cd ~/media-ia/redaction-ia` puis `./studio.sh`. La même plateforme s'ouvre dans ton navigateur, avec en plus les boutons qui fabriquent les vidéos. Pour l'arrêter : `Ctrl + C` dans le Terminal.
 
+## Le moteur motion design (nouveau, décembre 2026)
+
+Les vidéos sont désormais faites avec **Remotion** (vidéo écrite en React, rendue par Chrome) dans le dossier `motion/`. L'ancien moteur (`video.sh`) reste disponible pour la facecam et les carrousels.
+
+**Faire une vidéo :**
+1. Le script : `sujets/<sujet>/script.md` (même format qu'avant). Puis `python3 motion/outils/depuis_script.py <sujet>` crée `motion/videos/<sujet>.json` (réglages : scènes, transitions, musique, mots-clés) et `motion/videos/<sujet>.narration.json` (le texte lu, une entrée par scène ; écris les nombres en toutes lettres).
+2. La voix : `motion/outils/voix.sh <sujet>` fabrique la voix reconstruite (Chatterbox, à partir de `voix/ma-voix.aifc`) et les temps de chaque mot dans `motion/public/voix/<sujet>/` (jamais publié). Sans voix, la vidéo se fait quand même, texte à l'écran seul.
+3. Le rendu : `motion/outils/rendre.sh <sujet>` → calcule le plan (scènes calées sur la voix et sur les temps de la musique), rend la vidéo, normalise le son à -14 LUFS, fabrique la planche de contrôle.
+4. Pour voir et retoucher en direct : `cd motion && npx remotion studio`.
+
+**La bibliothèque (dans `motion/src/`) :**
+- `components/base.tsx` : `Camera` (poussée lente, flottement, cadrages sur un point), `Couche` (parallaxe), `Fond` (trame d'impression), `Grain` (grain argentique animé), `Source`.
+- `components/main.tsx` : les gestes faits main : `Surligneur`, `Entourage`, `Souligne`, `Barre` (rature), `Fleche`, `Tampon`.
+- `components/texte.tsx` : `Titre` (mots qui sortent d'un masque ; balisage `*accent*`, `==surligné==`, `~~barré~~`), `Frappe` (machine à écrire), `Compteur`.
+- `components/objets.tsx` : `Papier` (document posé avec ombre réaliste), `Scotch`, `Son` (effet sonore à variantes).
+- `components/soustitres.tsx` : sous-titres 1-2 lignes, 3-7 mots, mot prononcé mis en avant, mots-clés en jaune, au-dessus de l'interface TikTok.
+- `scenes/eau.tsx` : les 8 scènes sur mesure de la vidéo de référence ; `scenes/generiques.tsx` : chiffre, article, chronologie, comparaison, liste/étapes, citation, texte.
+- Transitions (`Video.tsx`) : `zoom`, `poussee`, `page`, `balayage`, `coupe`, chacune avec son son.
+- `theme.ts` : les 3 pistes de DA (A Rotative = choisie, B Archive, C Labo).
+
+**Le son :** `motion/public/sons/` (33 sons fabriqués par `motion/outils/sons.py`, voir `SONS.md`), musiques dans `motion/public/musique/` (Kevin MacLeod, CC BY 4.0 : **crédit obligatoire en description**). La musique baisse sous la voix, se tait une demi-seconde avant le chiffre fort (`silences` dans les réglages), et les changements de scène tombent sur ses temps.
+
+**Les vidéos finies** ne vont plus dans git : elles sont publiées comme fichiers d'une *release* GitHub (`gh release upload videos-machinal ...`) et la plateforme les lit depuis là.
+
 ## Faire une vidéo en 3 étapes
 
 1. **Choisir le sujet.** Dans *Veille*, clique sur « En faire une vidéo » sous un sujet. Le studio crée la fiche (`sujets/<nom>/sujet.json`) avec toutes les sources qui en parlent, le domaine et un angle proposé. Le sujet apparaît dans la *Conférence de rédaction*, colonne « Idée ».

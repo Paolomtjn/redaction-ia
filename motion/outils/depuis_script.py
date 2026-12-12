@@ -6,7 +6,8 @@ ici = os.path.dirname(os.path.abspath(__file__))
 racine = os.path.join(ici, '..')
 sujet = sys.argv[1]
 musique = sys.argv[sys.argv.index('--musique') + 1] if '--musique' in sys.argv else 'cap-tenu'
-src = open(os.path.join(racine, '..', 'sujets', sujet, 'script.md'), encoding='utf-8').read()
+import unicodedata
+src = unicodedata.normalize('NFC', open(os.path.join(racine, '..', 'sujets', sujet, 'script.md'), encoding='utf-8').read())
 _, entete, corps = src.split('---', 2)
 meta = dict(l.split(':', 1) for l in entete.strip().splitlines() if ':' in l)
 meta = {k.strip(): v.strip() for k, v in meta.items()}

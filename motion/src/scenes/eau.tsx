@@ -25,7 +25,7 @@ export const S1Accroche: React.FC<SceneProps> = ({duree, mots, g}) => {
   return (
     <AbsoluteFill>
       <Fond />
-      <Camera duree={duree} poussee={0.04} graine={g} cadres={[{f: tExact - 4, y: 1010, z: 1.04}]}>
+      <Camera duree={duree} poussee={0.04} graine={g} cadres={[{f: tExact - 4, y: 920, z: 1.04}]}>
         <Source texte="OpenAI · étude du 9 déc. 2026" debut={2} />
         <div style={{position: 'absolute', left: 64, top: 250, right: 60}}>
           <Compteur a={30000000} debut={0} duree={Math.max(18, tMil)} style={{fontFamily: t.titre, fontWeight: t.titreGraisse, fontSize: 212, lineHeight: 0.9, color: t.accent, letterSpacing: '-0.01em', whiteSpace: 'nowrap'}} />
@@ -36,16 +36,16 @@ export const S1Accroche: React.FC<SceneProps> = ({duree, mots, g}) => {
         </div>
         {/* douche dessinée à la main + gouttes qui tombent */}
         <Couche profondeur={1.4}>
-          <Picto d={DOUCHE} debut={tDouche - 8} duree={22} w={300} h={160} x={640} y={720} vb="0 0 260 140" ep={7} couleur={t.texteFond} />
+          <Picto d={DOUCHE} debut={tDouche - 8} duree={22} w={300} h={160} x={770} y={700} vb="0 0 260 140" ep={7} couleur={t.texteFond} />
           {chute.map((_, i) => {
             const d0 = tDouche + 8 + (i % 13) * 3 + Math.floor(i / 13) * 20;
             const ff = f - d0;
             if (ff < 0) return null;
-            const y = 870 + ((ff * 22 + i * 37) % 420);
-            const x = 795 + (rnd(i + g) - 0.5) * 150;
+            const y = 850 + ((ff * 22 + i * 37) % 430);
+            const x = 930 + (rnd(i + g) - 0.5) * 110;
             return <div key={i} style={{position: 'absolute', left: x, top: y, width: 7, height: 26, borderRadius: 6, background: t.accent, opacity: 0.85 * prog(f, d0, 6)}} />;
           })}
-          <div style={{position: 'absolute', left: 660, top: 1160, fontFamily: t.doc, color: t.attenue, fontSize: 30, opacity: prog(f, tDouche + 14, 12)}}>= 60 litres</div>
+          <div style={{position: 'absolute', left: 820, top: 1290, fontFamily: t.doc, color: t.attenue, fontSize: 30, opacity: prog(f, tDouche + 14, 12)}}>= 60 litres</div>
         </Couche>
         <div style={{position: 'absolute', left: 68, top: 790, width: 560}}>
           <Titre texte="Le calcul d'OpenAI." debut={tCalc} ecart={2} taille={58} police="texte" graisse={600} couleur={t.attenue} />
@@ -56,7 +56,7 @@ export const S1Accroche: React.FC<SceneProps> = ({duree, mots, g}) => {
             <Titre texte="==Trompeur.==" debut={tTromp} taille={150} couleurSurligne={t.accent} />
           </div>
         </div>
-        {f > tExact && <Picto d="M 0,30 L 22,52 L 70,0" debut={tExact + 6} duree={10} w={80} h={60} x={430} y={975} ep={11} couleur={t.accent} />}
+        {f > tExact && <Picto d="M 0,30 L 22,52 L 70,0" debut={tExact + 6} duree={10} w={80} h={60} x={410} y={985} ep={12} couleur={t.accent} />}
       </Camera>
       <Son nom="compteur" a={0} graine={g} volume={0.35} />
       <Son nom="impact" a={tMil} graine={g} volume={0.55} />
@@ -78,7 +78,7 @@ export const S2Document: React.FC<SceneProps> = ({duree, mots, g}) => {
   return (
     <AbsoluteFill>
       <Fond />
-      <Camera duree={duree} poussee={0.02} graine={g} cadres={[{f: 4, x: 540, y: 820, z: 1.0}, {f: tEau - 6, x: 520, y: 640, z: 1.22}, {f: tMois - 10, x: 560, y: 880, z: 0.98}]}>
+      <Camera duree={duree} poussee={0.02} graine={g} cadres={[{f: 4, x: 540, y: 730, z: 1.0}, {f: tEau - 6, x: 520, y: 550, z: 1.22}, {f: tMois - 10, x: 560, y: 790, z: 0.98}]}>
         <Source texte="franceinfo · AFP · 10 déc. 2026" debut={4} />
         <Papier x={90} y={300} w={900} h={1000} rot={-2.2} debut={0} depuis="bas">
           <div style={{padding: '56px 64px'}}>
@@ -128,7 +128,7 @@ export const S3Mediane: React.FC<SceneProps> = ({duree, mots, g}) => {
   return (
     <AbsoluteFill>
       <Fond />
-      <Camera duree={duree} poussee={0.035} graine={g} cadres={[{f: tMoy, y: 880, z: 1.02}]}>
+      <Camera duree={duree} poussee={0.035} graine={g} cadres={[{f: tMoy, y: 790, z: 1.02}]}>
         <Source texte="OpenAI · juillet 2026 · Wh par requête" debut={3} />
         <div style={{position: 'absolute', left: 68, top: 250, right: 70}}>
           <Titre texte="Premier piège" debut={0} taille={66} police="doc" casse={false} couleur={t.accent} graisse={600} />
@@ -244,7 +244,7 @@ export const S5HorsCalcul: React.FC<SceneProps> = ({duree, mots, g}) => {
   return (
     <AbsoluteFill>
       <Fond />
-      <Camera duree={duree} poussee={0.03} graine={g} cadres={[{f: tEtude - 6, y: 1060, z: 1.05}]}>
+      <Camera duree={duree} poussee={0.03} graine={g} cadres={[{f: tEtude - 6, y: 970, z: 1.05}]}>
         <Source texte="OpenAI · AFP · Next" debut={3} />
         <div style={{position: 'absolute', left: 68, top: 250}}>
           <Titre texte="Deuxième piège" debut={0} taille={66} police="doc" casse={false} couleur={t.accent} graisse={600} />
@@ -254,10 +254,10 @@ export const S5HorsCalcul: React.FC<SceneProps> = ({duree, mots, g}) => {
           const d = quand(mots, it.m, it.d) - 4;
           return (
             <React.Fragment key={i}>
-              <Papier x={80 + (i % 2) * 40} y={560 + i * 150} w={820} h={116} rot={[-1.5, 1.2, -0.6][i]} debut={d} depuis={i % 2 ? 'droite' : 'gauche'} scotch={false}>
-                <div style={{padding: '30px 36px', fontFamily: t.texte, fontWeight: 700, fontSize: 46}}>{it.txt}</div>
+              <Papier x={80 + (i % 2) * 40} y={560 + i * 150} w={760} h={116} rot={[-1.5, 1.2, -0.6][i]} debut={d} depuis={i % 2 ? 'droite' : 'gauche'} scotch={false}>
+                <div style={{padding: '32px 34px', fontFamily: t.texte, fontWeight: 700, fontSize: 42}}>{it.txt}</div>
               </Papier>
-              <Tampon texte="non compté" debut={d + 16} x={860 - (i % 2) * 30} y={620 + i * 150} rot={-10 + i * 5} taille={30} seed={g + i} />
+              <Tampon texte="non compté" debut={d + 16} x={900 - (i % 2) * 20} y={620 + i * 150} rot={-10 + i * 5} taille={30} seed={g + i} />
             </React.Fragment>
           );
         })}
@@ -339,8 +339,8 @@ export const S7Nuance: React.FC<SceneProps> = ({duree, mots, g}) => {
   return (
     <AbsoluteFill>
       <Fond />
-      <Camera duree={duree} poussee={0.03} graine={g} cadres={[{f: tAfp - 10, y: 1000, z: 1.03}]}>
-        <AbsoluteFill style={{transform: `translateY(${-glisse * 140}px)`, opacity: 1 - glisse * 0.75}}>
+      <Camera duree={duree} poussee={0.03} graine={g} cadres={[{f: tAfp - 10, y: 910, z: 1.03}]}>
+        <AbsoluteFill style={{transform: `translateY(${-glisse * 140}px)`, opacity: 1 - glisse}}>
           <div style={{position: 'absolute', left: 68, top: 250}}>
             <Titre texte="L'eau ne manque pas" debut={0} taille={80} police="titre" />
             <div style={{position: 'relative', display: 'inline-block'}}>

@@ -87,8 +87,10 @@ li {{ margin: 4px 0; }}
 {md_html(t)}
 <p style="margin-top:48px;color:#7C7366;font-size:14px">Version en ligne : <a href="https://paolomtjn.github.io/redaction-ia/#/rapport">paolomtjn.github.io/redaction-ia/#/rapport</a></p>
 </main></body></html>"""
-    (ROOT.parent / "RAPPORT_DU_MATIN.html").write_text(page, encoding="utf-8")
-    print(f"✓ Rapport publié ({date}) : docs/data/rapport.json + ~/media-ia/RAPPORT_DU_MATIN.html")
+    import sys
+    nom = "RAPPORT_DU_SOIR.html" if "--soir" in sys.argv else "RAPPORT_DU_MATIN.html"
+    (ROOT.parent / nom).write_text(page, encoding="utf-8")
+    print(f"✓ Rapport publié ({date}) : docs/data/rapport.json + ~/media-ia/" + nom)
 
 
 if __name__ == "__main__":

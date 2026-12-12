@@ -1,0 +1,171 @@
+{
+ "piste": "rotative",
+ "scenesDe": "generique",
+ "segments": [
+  {
+   "id": "s1",
+   "duree": 11.25,
+   "mots": []
+  },
+  {
+   "id": "s2",
+   "duree": 12.916666666666668,
+   "mots": []
+  },
+  {
+   "id": "s3",
+   "duree": 16.25,
+   "mots": []
+  },
+  {
+   "id": "s4",
+   "duree": 16.666666666666668,
+   "mots": []
+  },
+  {
+   "id": "s5",
+   "duree": 13.75,
+   "mots": []
+  },
+  {
+   "id": "s6",
+   "duree": 11.666666666666668,
+   "mots": []
+  },
+  {
+   "id": "s7",
+   "duree": 17.916666666666668,
+   "mots": []
+  },
+  {
+   "id": "s8",
+   "duree": 7.5,
+   "mots": []
+  }
+ ],
+ "plan": [
+  {
+   "id": "s1",
+   "debut": 8,
+   "duree": 358,
+   "transition": "coupe"
+  },
+  {
+   "id": "s2",
+   "debut": 366,
+   "duree": 401,
+   "transition": "poussee"
+  },
+  {
+   "id": "s3",
+   "debut": 767,
+   "duree": 501,
+   "transition": "page"
+  },
+  {
+   "id": "s4",
+   "debut": 1268,
+   "duree": 524,
+   "transition": "balayage"
+  },
+  {
+   "id": "s5",
+   "debut": 1792,
+   "duree": 431,
+   "transition": "zoom"
+  },
+  {
+   "id": "s6",
+   "debut": 2223,
+   "duree": 363,
+   "transition": "poussee"
+  },
+  {
+   "id": "s7",
+   "debut": 2586,
+   "duree": 560,
+   "transition": "page"
+  },
+  {
+   "id": "s8",
+   "debut": 3146,
+   "duree": 238,
+   "transition": "zoom"
+  }
+ ],
+ "total": 3468,
+ "finDuree": 84,
+ "musique": {
+  "fichier": "musique/piano-brady.mp3",
+  "volume": 0.5,
+  "sousVoix": 0.075,
+  "debut": 0
+ },
+ "motsCles": [
+  "Getty",
+  "copie",
+  "territorial",
+  "réglages",
+  "filigranes",
+  "Europe",
+  "refus",
+  "où",
+  "milliards",
+  "contrefaisante",
+  "physiques"
+ ],
+ "silences": [],
+ "sources": "Court of Appeal, Pinsent Masons, The Next Web, Anadolu, Commission européenne",
+ "mentionVoix": false,
+ "donnees": {
+  "s1": {
+   "ecran": "texte",
+   "texte": "Pour la justice britannique, ce modèle n'est *pas une copie*.",
+   "fond": "encre"
+  },
+  "s2": {
+   "ecran": "article",
+   "url": "https://www.pinsentmasons.com/out-law/news/getty-loses-appeal-over-ai-copyright-claims",
+   "titre": "Getty loses appeal over AI copyright claims",
+   "media": "Pinsent Masons",
+   "date": "10/12/2026",
+   "surligne": "Getty loses appeal",
+   "source": "Court of Appeal, 10 déc. 2026 ; Pinsent Masons"
+  },
+  "s3": {
+   "ecran": "chronologie",
+   "dates": "2023=Getty porte plainte | juin 2025=Volet entraînement abandonné | nov. 2025=Défaite en première instance | déc. 2026=Appel rejeté",
+   "source": "The Next Web ; Anadolu ; High Court"
+  },
+  "s4": {
+   "ecran": "schema",
+   "titre": "Entraîner un *modèle*",
+   "etapes": "Une image et sa légende | Le modèle devine, se trompe | Il ajuste ses réglages | Des milliards de fois",
+   "source": "High Court, 4 nov. 2025"
+  },
+  "s5": {
+   "ecran": "citation",
+   "texte": "Le mot « article », aux sections 22 et 23, désigne un objet tangible.",
+   "auteur": "Lord Justice Arnold",
+   "role": "Cour d'appel d'Angleterre et du pays de Galles (traduit de l'anglais)",
+   "source": "[2026] EWCA Civ 1599, § 110"
+  },
+  "s6": {
+   "ecran": "liste",
+   "titre": "Ce qui reste aux créateurs britanniques",
+   "points": "Les marques : les filigranes | Pas l'entraînement fait ailleurs | Réclamer de la transparence",
+   "source": "Pinsent Masons ; Anadolu"
+  },
+  "s7": {
+   "ecran": "liste",
+   "titre": "Ce que prévoit l'Europe",
+   "points": "Fouille de données permise, sauf refus | AI Act : respecter ce refus | Peu importe le lieu d'entraînement",
+   "source": "Directive 2019/790 ; AI Act, considérant 106"
+  },
+  "s8": {
+   "ecran": "texte",
+   "texte": "Pour les artistes, la question n'est plus seulement *qui* copie. C'est *où*.",
+   "fond": "encre"
+  }
+ }
+}

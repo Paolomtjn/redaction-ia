@@ -22,16 +22,20 @@ type Mot = {t: string; accent?: boolean; surligne?: boolean; barre?: boolean; br
 // Mini-balisage : *mot* = couleur d'accent ; ==mot== = surligné ; ~~mot~~ = barré ; | = retour à la ligne
 export const parse = (s: string): Mot[] => {
   const out: Mot[] = [];
-  const re = /(==[^=]+==|\*[^*]+\*|~~[^~]+~~|\||[^\s|]+)/g;
+  s = s.normalize('NFC');
+  const re = /(==[^=]+==[.,;:!?…»]*|\*[^*]+\*[.,;:!?…»]*|~~[^~]+~~[.,;:!?…»]*|\||[^\s|]+)/g;
   let m;
   while ((m = re.exec(s))) {
-    const x = m[0];
+    let x = m[0];
+    const ponct = x.match(/^(==|\*|~~).*?(==|\*|~~)([.,;:!?…»]+)$/);
+    if (ponct) x = x.slice(0, x.length - ponct[3].length);
     if (x === '|') { out.push({t: '', br: true}); continue; }
     const mk = (inner: string, k: Partial<Mot>) => inner.split(/\s+/).forEach((w) => out.push({t: w, ...k}));
     if (x.startsWith('==')) mk(x.slice(2, -2), {surligne: true});
     else if (x.startsWith('*')) mk(x.slice(1, -1), {accent: true});
     else if (x.startsWith('~~')) mk(x.slice(2, -2), {barre: true});
     else out.push({t: x});
+    if (ponct) out[out.length - 1].t += ponct[3];
   }
   return out;
 };
@@ -53,7 +57,7 @@ export const Titre: React.FC<{texte: string; debut?: number; ecart?: number; tai
         const p = prog(f, d, 14, E.sortie);
         const y = (1 - p) * 105 + so * -105;
         return (
-          <span key={i} style={{display: 'inline-block', overflow: 'hidden', verticalAlign: 'top', padding: '0.06em 0.04em 0.02em', margin: '-0.06em 0.22em -0.02em 0'}}>
+          <span key={i} style={{display: 'inline-block', overflow: 'hidden', verticalAlign: 'top', padding: '0.24em 0.04em 0.04em', margin: '-0.24em 0.22em -0.04em 0'}}>
             <span style={{display: 'inline-block', transform: `translateY(${y}%) rotate(${(1 - p) * 4}deg)`, position: 'relative', zIndex: 0, color: m.surligne && f > d + 10 ? t.encre : m.accent ? t.accent : undefined, textDecoration: 'none'}}>
               {m.surligne && <SurligneurBloc debut={d + 8} seed={i + 2} couleur={couleurSurligne} />}
               {m.t}

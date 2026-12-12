@@ -5,6 +5,8 @@ voix/
 *.wav
 *.m4a
 *.aiff
+*.aif
+*.aifc
 *.flac
 voix_*.mp3
 # Rushes facecam et fichiers de travail lourds

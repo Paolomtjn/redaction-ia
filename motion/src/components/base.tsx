@@ -33,13 +33,15 @@ export const Grain: React.FC<{force?: number}> = ({force = 0.16}) => {
 };
 
 // Caméra : poussée lente continue + petit flottement "à l'épaule" + cadrages (keyframes) sur des points d'intérêt.
+// Centre de cadrage par défaut : 90 px au-dessus du centre, pour descendre la composition et occuper la hauteur utile (les sous-titres prennent la bande 1320-1450)
+const Y0 = 870;
 export type Cadre = {f: number; x?: number; y?: number; z?: number; r?: number};
 export const Camera: React.FC<{children: React.ReactNode; duree: number; poussee?: number; cadres?: Cadre[]; flottement?: number; graine?: number}> = ({children, duree, poussee = 0.05, cadres = [], flottement = 1, graine = 1}) => {
   const f = useCurrentFrame();
-  let x = 540, y = 960, z = 1, r = 0;
+  let x = 540, y = Y0, z = 1, r = 0;
   if (cadres.length) {
     const tri = [...cadres].sort((a, b) => a.f - b.f);
-    let prev: Cadre = {f: 0, x: 540, y: 960, z: 1, r: 0};
+    let prev: Cadre = {f: 0, x: 540, y: Y0, z: 1, r: 0};
     x = prev.x!; y = prev.y!; z = prev.z!; r = prev.r!;
     for (const c of tri) {
       const cur = {x: c.x ?? prev.x, y: c.y ?? prev.y, z: c.z ?? prev.z, r: c.r ?? prev.r, f: c.f};

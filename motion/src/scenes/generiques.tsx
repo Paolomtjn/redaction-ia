@@ -59,7 +59,7 @@ export const GChiffre: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   return (
     <AbsoluteFill>
       <Fond />
-      <Camera duree={duree} poussee={0.05} graine={g} cadres={[{f: fin + 10, y: 900, z: 1.03}]}>
+      <Camera duree={duree} poussee={0.05} graine={g} cadres={[{f: fin + 10, y: 810, z: 1.03}]}>
         {p.source && <Source texte={p.source} />}
         <div style={{position: 'absolute', left: 64, right: 60, top: 420, fontFamily: t.titre, fontWeight: t.titreGraisse, fontSize: taille, lineHeight: 0.9, color: t.accent, textTransform: 'uppercase', whiteSpace: long > 12 ? 'normal' : 'nowrap'}}>
           {nb ? <>{nb.avant}<Compteur a={nb.n} decimales={nb.dec} debut={2} duree={fin} />{nb.apres}</> : p.valeur}
@@ -87,7 +87,7 @@ export const GArticle: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   return (
     <AbsoluteFill>
       <Fond />
-      <Camera duree={duree} poussee={0.02} graine={g} cadres={[{f: 4, y: 800}, {f: tSurl - 8, y: 620, z: 1.18}, {f: Math.max(tSurl + 50, duree * 0.6), y: 820, z: 1.0}]}>
+      <Camera duree={duree} poussee={0.02} graine={g} cadres={[{f: 4, y: 710}, {f: tSurl - 8, y: 530, z: 1.18}, {f: Math.max(tSurl + 50, duree * 0.6), y: 730, z: 1.0}]}>
         {p.source && <Source texte={p.source} />}
         <Papier x={90} y={300} w={900} h={980} rot={-1.8 + rnd(g) * 3} debut={0} depuis={g % 2 ? 'droite' : 'bas'}>
           <div style={{padding: '56px 64px'}}>
@@ -123,7 +123,7 @@ export const GChronologie: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   return (
     <AbsoluteFill>
       <Fond />
-      <Camera duree={duree} poussee={0.03} graine={g} cadres={[{f: 0, y: 860}, {f: duree * 0.5, y: 1000}]}>
+      <Camera duree={duree} poussee={0.03} graine={g} cadres={[{f: 0, y: 770}, {f: duree * 0.5, y: 910}]}>
         {p.source && <Source texte={p.source} />}
         <div style={{position: 'absolute', left: 68, right: 70, top: 260}}>
           <Titre texte={md(p.titre || 'Les dates')} taille={100} debut={0} />
@@ -196,7 +196,7 @@ export const GListe: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   return (
     <AbsoluteFill>
       <Fond />
-      <Camera duree={duree} poussee={0.03} graine={g} cadres={[{f: 0, y: 900}, {f: duree * 0.7, y: 1000, z: 1.03}]}>
+      <Camera duree={duree} poussee={0.03} graine={g} cadres={[{f: 0, y: 810}, {f: duree * 0.7, y: 910, z: 1.03}]}>
         {p.source && <Source texte={p.source} />}
         <div style={{position: 'absolute', left: 68, right: 70, top: 250}}>
           <Titre texte={md(p.titre || '')} taille={(p.titre || '').length > 30 ? 88 : 110} debut={0} />
