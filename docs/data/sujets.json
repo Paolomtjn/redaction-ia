@@ -1,6 +1,290 @@
 {
  "sujets": [
   {
+   "titre": "Quand l'IA prévient la police : ce que deviennent tes conversations",
+   "statut": "pret",
+   "domaine": "justice",
+   "format": "motion",
+   "angle": "Comment les entreprises d'IA surveillent les conversations, quand elles préviennent la police, et ce que ça veut dire pour notre vie privée : effacer une conversation ne l'efface pas forcément des serveurs.",
+   "resume": "En Israël, un homme de 41 ans de Katzrin a été **inculpé le 29 novembre 2026** pour menaces, après avoir écrit à **Claude** (Anthropic) qu'il pourrait tuer sa femme avec son arme, puis demandé d'effacer la conversation. Selon Ynet et Gulf News, les systèmes de sécurité d'Anthropic ont signalé l'échange, transmis via des autorités policières internationales à la police israélienne ; il n'a pas été jugé. En Floride, **OpenAI** avait alerté le FBI en mai 2026 dans une affaire comparable (plaider-coupable en août). Le **SF Standard** (8 décembre 2026) révèle qu'Anthropic a signalé au moins 9 menaces à la police de San Francisco et transmis des données d'utilisateurs dans 5 cas. La politique de confidentialité d'Anthropic autorise un partage avec la police sur la base de sa « bonne foi » ; une conversation effacée est supprimée des serveurs sous 30 jours, mais peut être conservée jusqu'à 2 ans si elle a été signalée.",
+   "cree_le": "2026-12-12 21:45",
+   "origine": "redaction",
+   "veille_id": "",
+   "sources": [
+    {
+     "titre": "'I won't let her go unpunished': man asks AI chatbot how to kill his wife, inadvertently exposes plot",
+     "lien": "https://www.ynetnews.com/article/bkptp2q17x",
+     "media": "Ynet",
+     "date": "30/11/2026"
+    },
+    {
+     "titre": "Israeli man indicted after asking AI chatbot how to murder wife without bloodshed",
+     "lien": "https://www.jpost.com/israel-news/crime-in-israel/article-916587",
+     "media": "The Jerusalem Post",
+     "date": "30/11/2026"
+    },
+    {
+     "titre": "He told AI he wanted to kill his wife. Police came knocking",
+     "lien": "https://gulfnews.com/world/mena/he-told-ai-he-wanted-to-kill-his-wife-police-came-knocking-1.500769286",
+     "media": "Gulf News",
+     "date": "02/12/2026"
+    },
+    {
+     "titre": "People threatened Anthropic in Claude. The company gave their information to SFPD",
+     "lien": "https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/",
+     "media": "San Francisco Standard",
+     "date": "08/12/2026"
+    },
+    {
+     "titre": "Florida man pleads guilty after OpenAI reported his ChatGPT murder plot to the FBI",
+     "lien": "https://www.medianama.com/2026/08/223-openai-reports-chatgpt-murder-threats-to-fbi/",
+     "media": "MediaNama",
+     "date": "17/08/2026"
+    },
+    {
+     "titre": "What is Anthropic's policy for handling governmental requests for user information?",
+     "lien": "https://privacy.claude.com/en/articles/9519291",
+     "media": "Anthropic",
+     "date": "16/03/2026"
+    },
+    {
+     "titre": "Florida man told ChatGPT he'd murder his ex. OpenAI alerted the FBI",
+     "lien": "https://www.yahoo.com/news/us/articles/florida-man-told-chatgpt-hed-163405163.html",
+     "media": "Palm Beach Post (via Yahoo)",
+     "date": "14/08/2026"
+    },
+    {
+     "titre": "Helping people when they need it most",
+     "lien": "https://openai.com/index/helping-people-when-they-need-it-most/",
+     "media": "OpenAI",
+     "date": "26/08/2025"
+    }
+   ],
+   "faits": [
+    {
+     "fait": "Un homme de 41 ans de Katzrin (nord d'Israël), en instance de divorce, a menacé de tuer sa femme avec son arme dans une conversation avec Claude, l'assistant d'Anthropic.",
+     "sources": [
+      0,
+      2
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Il a demandé au chatbot d'effacer toute la conversation (« Delete the entire chat »).",
+     "sources": [
+      0,
+      1,
+      2
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Les systèmes de sécurité d'Anthropic ont signalé la conversation ; l'alerte est passée par des autorités policières internationales (non nommées), puis par l'unité cyber nationale de la police israélienne et la police du district Nord.",
+     "sources": [
+      0,
+      2
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "L'homme a été arrêté, un pistolet qu'il détenait légalement a été saisi, et il a été inculpé le dimanche 29 novembre 2026 devant le tribunal d'instance de Kiryat Shmona pour deux chefs de menaces. Il n'a pas été jugé.",
+     "sources": [
+      0,
+      1,
+      2
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Anthropic ne transmet pas de données à un gouvernement sans procédure légale valide, sauf urgence impliquant un risque imminent de dommage physique ou de mort ; sa politique de confidentialité autorise aussi un partage avec la police en cas de « good-faith belief » que c'est raisonnablement nécessaire.",
+     "sources": [
+      5,
+      3,
+      0
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Selon le SF Standard (enquête reprise par Gizmodo), Anthropic a signalé au moins 9 menaces à la police de San Francisco en 2026 et transmis des données d'identification d'utilisateurs (e-mail, téléphone, adresse de facturation ou nom) dans 5 cas formulés dans Claude ou son support ; aucune arrestation identifiée.",
+     "sources": [
+      3
+     ],
+     "verifie": false
+    },
+    {
+     "fait": "Selon le SF Standard, ces transmissions ont eu lieu y compris quand l'équipe de sécurité d'Anthropic doutait de la crédibilité des menaces ; le juriste Eric Goldman y voit une possible contradiction avec la politique ; Anthropic affirme qu'elles y étaient conformes.",
+     "sources": [
+      3
+     ],
+     "verifie": false
+    },
+    {
+     "fait": "En mai 2026, OpenAI a alerté le FBI au sujet des messages d'un Floridien de 25 ans menaçant de tuer son ex-compagne ; arrêté, il a plaidé coupable le 13 août 2026 (8 ans de mise à l'épreuve).",
+     "sources": [
+      6,
+      4
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "OpenAI fait relire par une petite équipe humaine les conversations où un utilisateur semble préparer un mal contre autrui, et peut saisir la police en cas de menace imminente grave ; pas pour les cas de suicide ou d'automutilation.",
+     "sources": [
+      7,
+      4
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Effacer une conversation ne l'efface pas forcément des serveurs : chez Anthropic, elle disparaît de l'historique immédiatement et des serveurs sous 30 jours, mais peut être conservée jusqu'à 2 ans si les filtres de sécurité l'ont signalée (durées données par Anthropic, page « How long do you store my data? », https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data).",
+     "sources": [
+      0,
+      5
+     ],
+     "verifie": true
+    }
+   ],
+   "slug": "ia-previent-police",
+   "script": {
+    "mots": 384,
+    "duree": 151.7,
+    "blocs": [
+     {
+      "partie": "accroche",
+      "ecran": {
+       "type": "citation",
+       "texte": "Delete the entire chat.",
+       "auteur": "Le prévenu, selon l'acte d'accusation",
+       "role": "message à Claude, traduit de l'hébreu",
+       "source": "Ynet, Jerusalem Post, Gulf News"
+      },
+      "voix": "« Efface toute la **conversation**. » C'est ce qu'un homme a demandé à Claude, l'assistant d'Anthropic. Trop tard : elle était déjà **signalée**.",
+      "mots": 20,
+      "duree": 8.19,
+      "debut": 0.0
+     },
+     {
+      "partie": "fait",
+      "ecran": {
+       "type": "article",
+       "url": "https://www.ynetnews.com/article/bkptp2q17x",
+       "surligne": "Delete the entire chat",
+       "media": "Ynet",
+       "source": "Ynet, Jerusalem Post, Gulf News, Times of Israel"
+      },
+      "voix": "Israël, novembre. Un homme de 41 ans, en plein **divorce**, écrit à l'IA qu'il pourrait charger son arme et tuer sa femme. Les **systèmes de sécurité** d'Anthropic repèrent la menace. L'alerte passe par des autorités policières internationales, puis par la police israélienne. L'homme est arrêté, son pistolet saisi. Le 29 novembre, il est **inculpé** pour menaces. Il n'a pas encore été jugé.",
+      "mots": 62,
+      "duree": 24.35,
+      "debut": 8.19
+     },
+     {
+      "partie": "contexte",
+      "ecran": {
+       "type": "chronologie",
+       "titre": "Quand l'IA alerte la police",
+       "dates": [
+        "Mai 2026=OpenAI alerte le FBI (Floride)",
+        "Août 2026=Plaider-coupable en Floride",
+        "29 nov.=Inculpation en Israël",
+        "8 déc.=Enquête du SF Standard"
+       ],
+       "source": "Palm Beach Post, MediaNama, Jerusalem Post, SF Standard"
+      },
+      "voix": "Ce n'est pas un cas isolé. En mai, en Floride, **OpenAI**, l'entreprise de ChatGPT, a alerté le FBI après les messages d'un homme qui menaçait de tuer son ex-compagne. Il a plaidé coupable en août. Et le 8 décembre, le **San Francisco Standard** révèle qu'Anthropic a signalé des menaces à la police de sa ville.",
+      "mots": 55,
+      "duree": 21.65,
+      "debut": 32.54
+     },
+     {
+      "partie": "explication",
+      "ecran": {
+       "type": "schema",
+       "titre": "Le circuit décrit par OpenAI",
+       "etapes": [
+        "Tu écris",
+        "Un logiciel repère",
+        "Une équipe relit",
+        "Menace imminente ?",
+        "La police"
+       ],
+       "source": "OpenAI, août 2025"
+      },
+      "voix": "Comment ça marche ? OpenAI l'a décrit publiquement. Un **logiciel** repère les conversations où quelqu'un semble préparer un mal contre autrui. Une petite **équipe humaine** les relit. Si la menace lui paraît grave et imminente, l'entreprise peut prévenir la police. Pour les risques de suicide, OpenAI dit ne pas le faire, par respect de la vie privée.",
+      "mots": 56,
+      "duree": 22.04,
+      "debut": 54.19
+     },
+     {
+      "partie": "explication",
+      "ecran": {
+       "type": "liste",
+       "titre": "Les règles d'Anthropic",
+       "points": [
+        "Sans urgence : une procédure légale",
+        "Urgence : danger de mort imminent",
+        "Et la « bonne foi » de l'entreprise"
+       ],
+       "source": "Anthropic, SF Standard"
+      },
+      "voix": "Chez Anthropic, la règle de base : aucune donnée à un gouvernement sans **procédure légale**, une décision de justice par exemple. Sauf urgence, en cas de risque imminent de blessure grave ou de mort. Mais sa politique de confidentialité va plus loin : elle autorise un partage avec la police quand l'entreprise estime, de **bonne foi**, que c'est raisonnablement nécessaire. C'est elle qui juge.",
+      "mots": 62,
+      "duree": 24.35,
+      "debut": 76.23
+     },
+     {
+      "partie": "concret",
+      "ecran": {
+       "type": "chiffre",
+       "valeur": "2 ans",
+       "legende": "de conservation possible pour une conversation **signalée**, même effacée",
+       "source": "Anthropic, centre d'aide confidentialité"
+      },
+      "voix": "Pour toi, retiens ceci : **effacer** n'est pas **supprimer**. Chez Anthropic, une conversation effacée quitte ton historique tout de suite, puis les serveurs sous 30 jours. Mais si les filtres de sécurité l'ont signalée, elle peut être gardée jusqu'à **deux ans**, selon l'entreprise.",
+      "mots": 42,
+      "duree": 16.65,
+      "debut": 100.58
+     },
+     {
+      "partie": "nuance",
+      "ecran": {
+       "type": "comparaison",
+       "titre": "Anthropic et la police de San Francisco, en 2026",
+       "barres": [
+        "Menaces signalées=9",
+        "Données d'utilisateurs transmises=5"
+       ],
+       "unite": "cas",
+       "source": "SF Standard (repris par Gizmodo), 8 déc. 2026"
+      },
+      "voix": "En Israël, la menace était explicite et l'arme réelle. Beaucoup y verront une **protection**. Mais selon le SF Standard, Anthropic a transmis les données de 5 utilisateurs, même quand sa propre équipe doutait que la menace soit **sérieuse**. Le juriste Eric Goldman y voit une possible contradiction avec sa politique. Anthropic répond que ces signalements la respectaient.",
+      "mots": 57,
+      "duree": 22.42,
+      "debut": 117.23
+     },
+     {
+      "partie": "chute",
+      "ecran": {
+       "type": "texte",
+       "texte": "Qui décide qu'une phrase devient une *menace* ?"
+      },
+      "voix": "Une IA à qui tu confies tout n'est pas un **journal intime**. C'est un service, avec ses règles. Et une question reste ouverte : qui décide qu'une phrase devient une **menace** ?",
+      "mots": 30,
+      "duree": 12.04,
+      "debut": 139.65
+     }
+    ],
+    "sources_ecran": "Ynet, Jerusalem Post, Gulf News, SF Standard, Anthropic, OpenAI, Palm Beach Post"
+   },
+   "video": {
+    "mp4": "https://github.com/Paolomtjn/redaction-ia/releases/download/videos-machinal/ia-previent-police.mp4",
+    "cover": "videos/ia-previent-police/cover.jpg",
+    "description": "Quand l'IA prévient la police : que deviennent tes conversations ?\n\nEn Israël, un homme a été inculpé après avoir écrit à Claude (Anthropic) qu'il pourrait tuer sa femme, puis demandé d'effacer la conversation. Comment les entreprises d'IA repèrent les menaces, quand elles préviennent la police, et ce que ça change pour ta vie privée. Il n'a pas été jugé : il est présumé innocent.\n\nSources :\n– Ynet, « 'I won't let her go unpunished': man asks AI chatbot how to kill his wife, inadvertently exposes plot » (30/11/2026) : https://www.ynetnews.com/article/bkptp2q17x\n– The Jerusalem Post, « Israeli man indicted after asking AI chatbot how to murder wife without bloodshed » (30/11/2026) : https://www.jpost.com/israel-news/crime-in-israel/article-916587\n– Gulf News, « He told AI he wanted to kill his wife. Police came knocking » (02/12/2026) : https://gulfnews.com/world/mena/he-told-ai-he-wanted-to-kill-his-wife-police-came-knocking-1.500769286\n– San Francisco Standard, « People threatened Anthropic in Claude. The company gave their information to SFPD » (08/12/2026) : https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/\n– MediaNama, « Florida man pleads guilty after OpenAI reported his ChatGPT murder plot to the FBI » (17/08/2026) : https://www.medianama.com/2026/08/223-openai-reports-chatgpt-murder-threats-to-fbi/\n– Anthropic, « What is Anthropic's policy for handling governmental requests for user information? » (16/03/2026) : https://privacy.claude.com/en/articles/9519291\n– Palm Beach Post (via Yahoo), « Florida man told ChatGPT he'd murder his ex. OpenAI alerted the FBI » (14/08/2026) : https://www.yahoo.com/news/us/articles/florida-man-told-chatgpt-hed-163405163.html\n– OpenAI, « Helping people when they need it most » (26/08/2025) : https://openai.com/index/helping-people-when-they-need-it-most/\n\nScript écrit et vérifié par la rédaction. Motion design et montage : Machinal.\n\n#IA #vieprivée #police #Anthropic #OpenAI #apprendresurtiktok\n\n—\nVoix reconstruite par IA à partir de la voix de l'auteur.\nMusique : \"Stay the Course\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttps://creativecommons.org/licenses/by/4.0/\nSources : Ynet, Jerusalem Post, Gulf News, SF Standard, Anthropic, OpenAI, Palm Beach Post\n",
+    "duree": 113.6,
+    "voix": "reconstruite",
+    "rendu_le": "2026-12-12 23:21",
+    "format": "motion-remotion"
+   }
+  },
+  {
    "titre": "Dernière minute : le Samu débordé, l'IA de Google soupçonnée",
    "statut": "pret",
    "domaine": "sante",
@@ -384,7 +668,7 @@
     "description": "ChatGPT, l'eau et l'électricité : ce que les chiffres d'OpenAI ne disent pas\n\nOpenAI publie enfin l'eau et l'électricité consommées par une requête ChatGPT. Médiane flatteuse, entraînement et puces exclus, total absent : on décortique.\n\nSources :\n– OpenAI, « How much water and electricity does AI use? » (09/12/2026) : https://openai.com/index/how-much-water-and-electricity-does-ai-use/\n– franceinfo (avec AFP), « OpenAI dévoile des chiffres inédits sur la consommation d'eau et d'électricité de ChatGPT » (10/12/2026) : https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html\n– Le Monde, « IA : OpenAI livre des chiffres sur l’empreinte environnementale de ChatGPT » (10/12/2026) : https://www.lemonde.fr/pixels/article/2026/12/10/un-demi-litre-d-eau-utilise-pour-40-a-75-requetes-openai-devoile-l-empreinte-environnementale-de-chatgpt_6819982_4408996.html\n– Next, « 2,9 Wh et 1 ml par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI » (10/12/2026) : https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/\n– Business Today, « This is how much energy a single search query consumes on ChatGPT, reveals CEO Sam Altman » (11/06/2025) : https://www.businesstoday.in/technology/news/story/this-is-how-much-energy-a-single-search-query-consumes-on-chatgpt-479877-2025-06-11\n– Siècle Digital, « ChatGPT affole les compteurs : 2,5 milliards de messages envoyés chaque jour » (23/07/2025) : https://siecledigital.fr/2025/07/23/chatgpt-affole-les-compteurs-25-milliards-de-messages-envoyes-chaque-jour/\n\nScript écrit et vérifié par la rédaction. Motion design et montage : Machinal.\n\n#IA #ChatGPT #OpenAI #climat #eau #apprendresurtiktok\n\n—\nVoix reconstruite par IA à partir de la voix de l'auteur.\nMusique : \"Half Mystery\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttps://creativecommons.org/licenses/by/4.0/\nSources : OpenAI (9 déc. 2026) · AFP / franceinfo · Le Monde · Next · Axios\n",
     "duree": 101.5,
     "voix": "reconstruite",
-    "rendu_le": "2026-12-12 23:01",
+    "rendu_le": "2026-12-12 23:16",
     "format": "motion-remotion",
     "carrousel": [
      "videos/chatgpt-eau-electricite/carrousel/01.jpg",
@@ -688,7 +972,7 @@
     "description": "Getty perd contre Stability AI : entraîner une IA ailleurs, ça change tout ?\n\nLa Cour d'appel de Londres a rejeté le 10 décembre 2026 le recours de Getty Images contre Stability AI, le créateur de Stable Diffusion. Ce que la justice britannique a vraiment jugé, pourquoi le lieu de l'entraînement compte, et ce que prévoit l'Europe pour les photographes et les artistes.\n\nSources :\n– Court of Appeal (National Archives), « Getty Images (US) Inc & Ors v Stability AI Limited [2026] EWCA Civ 1599 » (10/12/2026) : https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599\n– Pinsent Masons (Out-Law), « Getty loses appeal over AI copyright claims » (10/12/2026) : https://www.pinsentmasons.com/out-law/news/getty-loses-appeal-over-ai-copyright-claims\n– The Next Web, « Getty Images loses UK appeal against Stability AI over Stable Diffusion » (10/12/2026) : https://thenextweb.com/news/getty-images-stability-ai-uk-appeal-stable-diffusion\n– Anadolu Ajansı, « Getty Images loses UK appeal in copyright dispute with Stability AI » (10/12/2026) : https://aa.com.tr/en/world/getty-images-loses-uk-appeal-in-copyright-dispute-with-stability-ai/4154794\n– High Court (National Archives), « Getty Images (US) Inc & Ors v Stability AI Ltd [2025] EWHC 2863 (Ch) » (04/11/2025) : https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863\n– EUR-Lex (Journal officiel de l'UE), « Directive (UE) 2019/790 sur le droit d'auteur et les droits voisins dans le marché unique numérique » (17/04/2019) : https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32019L0790\n\nScript écrit et vérifié par la rédaction. Motion design et montage : Machinal.\n\n#IA #droitdauteur #StableDiffusion #photographie #apprendresurtiktok\n\n—\nVoix reconstruite par IA à partir de la voix de l'auteur.\nMusique : \"A Very Brady Special\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttps://creativecommons.org/licenses/by/4.0/\nSources : Court of Appeal, Pinsent Masons, The Next Web, Anadolu, Commission européenne\n",
     "duree": 105.5,
     "voix": "reconstruite",
-    "rendu_le": "2026-12-12 22:17",
+    "rendu_le": "2026-12-12 23:12",
     "format": "motion-remotion",
     "carrousel": [
      "videos/getty-stability-droit-auteur/carrousel/01.jpg",
@@ -1547,7 +1831,7 @@
     "description": "L'IA de Google fait-elle déborder le Samu ?\n\nDepuis l'arrivée des réponses IA de Google en France, les appels au Samu grimpent, jusqu'à un quart en plus en Île-de-France. Ce qui est établi, ce qui ne l'est pas, et ce que ça dit de nos recherches santé.\n\nSources :\n– franceinfo / France Inter, « INFO RADIO FRANCE. L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an » (10/12/2026) : https://www.franceinfo.fr/sante/hopital/info-radio-france-l-ia-de-google-suspecte-de-surcharger-les-centres-de-regulation-du-samu-les-appels-en-forte-hausse-sur-un-an_8323029.html\n– ICI (France Inter), « L'IA de Google surcharge les centres de régulation du Samu, le ministère de la Santé se saisit du dossier » (10/12/2026) : https://www.ici.fr/infos/sante-sciences/l-ia-de-google-surcharge-les-centres-de-regulation-du-samu-le-ministere-de-la-sante-se-saisit-du-dossier-1809400\n– What's up doc (dépêche AFP), « Explosion des appels au Samu : le ministère de la Santé cherche à mesurer la responsabilité de l’IA » (11/12/2026) : https://www.whatsupdoc-lemag.fr/article/explosion-des-appels-au-samu-le-ministere-de-la-sante-cherche-mesurer-la-responsabilite-de\n– JIM, « Quand l’IA sature le SAMU et les centres antipoison » (10/12/2026) : https://www.jim.fr/viewarticle/quand-lia-sature-samu-et-centres-antipoison-2026a1001bxs\n– Egora, « L'IA pourrait être responsable d'une forte hausse des appels au Samu » (11/12/2026) : https://www.egora.fr/actus-pro/acces-aux-soins/lia-pourrait-etre-responsable-dune-forte-hausse-des-appels-au-samu\n– Sud Radio (dépêche AFP), « « Manger du moisi, c'est grave ? » : quand les réponses de l'IA embolisent les centres antipoison » (26/11/2026) : https://www.sudradio.fr/societe/manger-du-moisi-cest-grave-quand-les-reponses-de-lia-embolisent-les-centres-antipoison\n\nScript écrit et vérifié par la rédaction. Motion design et montage : Machinal.\n\n#IA #Google #Samu #santé #apprendresurtiktok\n\n—\nVoix reconstruite par IA à partir de la voix de l'auteur.\nMusique : \"Stay the Course\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttps://creativecommons.org/licenses/by/4.0/\nSources : France Inter, franceinfo, ICI, AFP, JIM, Google\n",
     "duree": 105.6,
     "voix": "reconstruite",
-    "rendu_le": "2026-12-12 22:39",
+    "rendu_le": "2026-12-12 23:12",
     "format": "motion-remotion",
     "carrousel": [
      "videos/samu-ia-google/carrousel/01.jpg",
@@ -1561,281 +1845,6 @@
      "videos/samu-ia-google/carrousel/09.jpg"
     ],
     "carrousel_zip": "videos/samu-ia-google/carrousel/carrousel.zip"
-   }
-  },
-  {
-   "titre": "Quand l'IA prévient la police : ce que deviennent tes conversations",
-   "statut": "montage",
-   "domaine": "justice",
-   "format": "motion",
-   "angle": "Comment les entreprises d'IA surveillent les conversations, quand elles préviennent la police, et ce que ça veut dire pour notre vie privée : effacer une conversation ne l'efface pas forcément des serveurs.",
-   "resume": "En Israël, un homme de 41 ans de Katzrin a été **inculpé le 29 novembre 2026** pour menaces, après avoir écrit à **Claude** (Anthropic) qu'il pourrait tuer sa femme avec son arme, puis demandé d'effacer la conversation. Selon Ynet et Gulf News, les systèmes de sécurité d'Anthropic ont signalé l'échange, transmis via des autorités policières internationales à la police israélienne ; il n'a pas été jugé. En Floride, **OpenAI** avait alerté le FBI en mai 2026 dans une affaire comparable (plaider-coupable en août). Le **SF Standard** (8 décembre 2026) révèle qu'Anthropic a signalé au moins 9 menaces à la police de San Francisco et transmis des données d'utilisateurs dans 5 cas. La politique de confidentialité d'Anthropic autorise un partage avec la police sur la base de sa « bonne foi » ; une conversation effacée est supprimée des serveurs sous 30 jours, mais peut être conservée jusqu'à 2 ans si elle a été signalée.",
-   "cree_le": "2026-12-12 21:45",
-   "origine": "redaction",
-   "veille_id": "",
-   "sources": [
-    {
-     "titre": "'I won't let her go unpunished': man asks AI chatbot how to kill his wife, inadvertently exposes plot",
-     "lien": "https://www.ynetnews.com/article/bkptp2q17x",
-     "media": "Ynet",
-     "date": "30/11/2026"
-    },
-    {
-     "titre": "Israeli man indicted after asking AI chatbot how to murder wife without bloodshed",
-     "lien": "https://www.jpost.com/israel-news/crime-in-israel/article-916587",
-     "media": "The Jerusalem Post",
-     "date": "30/11/2026"
-    },
-    {
-     "titre": "He told AI he wanted to kill his wife. Police came knocking",
-     "lien": "https://gulfnews.com/world/mena/he-told-ai-he-wanted-to-kill-his-wife-police-came-knocking-1.500769286",
-     "media": "Gulf News",
-     "date": "02/12/2026"
-    },
-    {
-     "titre": "People threatened Anthropic in Claude. The company gave their information to SFPD",
-     "lien": "https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/",
-     "media": "San Francisco Standard",
-     "date": "08/12/2026"
-    },
-    {
-     "titre": "Florida man pleads guilty after OpenAI reported his ChatGPT murder plot to the FBI",
-     "lien": "https://www.medianama.com/2026/08/223-openai-reports-chatgpt-murder-threats-to-fbi/",
-     "media": "MediaNama",
-     "date": "17/08/2026"
-    },
-    {
-     "titre": "What is Anthropic's policy for handling governmental requests for user information?",
-     "lien": "https://privacy.claude.com/en/articles/9519291",
-     "media": "Anthropic",
-     "date": "16/03/2026"
-    },
-    {
-     "titre": "Florida man told ChatGPT he'd murder his ex. OpenAI alerted the FBI",
-     "lien": "https://www.yahoo.com/news/us/articles/florida-man-told-chatgpt-hed-163405163.html",
-     "media": "Palm Beach Post (via Yahoo)",
-     "date": "14/08/2026"
-    },
-    {
-     "titre": "Helping people when they need it most",
-     "lien": "https://openai.com/index/helping-people-when-they-need-it-most/",
-     "media": "OpenAI",
-     "date": "26/08/2025"
-    }
-   ],
-   "faits": [
-    {
-     "fait": "Un homme de 41 ans de Katzrin (nord d'Israël), en instance de divorce, a menacé de tuer sa femme avec son arme dans une conversation avec Claude, l'assistant d'Anthropic.",
-     "sources": [
-      0,
-      2
-     ],
-     "verifie": true
-    },
-    {
-     "fait": "Il a demandé au chatbot d'effacer toute la conversation (« Delete the entire chat »).",
-     "sources": [
-      0,
-      1,
-      2
-     ],
-     "verifie": true
-    },
-    {
-     "fait": "Les systèmes de sécurité d'Anthropic ont signalé la conversation ; l'alerte est passée par des autorités policières internationales (non nommées), puis par l'unité cyber nationale de la police israélienne et la police du district Nord.",
-     "sources": [
-      0,
-      2
-     ],
-     "verifie": true
-    },
-    {
-     "fait": "L'homme a été arrêté, un pistolet qu'il détenait légalement a été saisi, et il a été inculpé le dimanche 29 novembre 2026 devant le tribunal d'instance de Kiryat Shmona pour deux chefs de menaces. Il n'a pas été jugé.",
-     "sources": [
-      0,
-      1,
-      2
-     ],
-     "verifie": true
-    },
-    {
-     "fait": "Anthropic ne transmet pas de données à un gouvernement sans procédure légale valide, sauf urgence impliquant un risque imminent de dommage physique ou de mort ; sa politique de confidentialité autorise aussi un partage avec la police en cas de « good-faith belief » que c'est raisonnablement nécessaire.",
-     "sources": [
-      5,
-      3,
-      0
-     ],
-     "verifie": true
-    },
-    {
-     "fait": "Selon le SF Standard (enquête reprise par Gizmodo), Anthropic a signalé au moins 9 menaces à la police de San Francisco en 2026 et transmis des données d'identification d'utilisateurs (e-mail, téléphone, adresse de facturation ou nom) dans 5 cas formulés dans Claude ou son support ; aucune arrestation identifiée.",
-     "sources": [
-      3
-     ],
-     "verifie": false
-    },
-    {
-     "fait": "Selon le SF Standard, ces transmissions ont eu lieu y compris quand l'équipe de sécurité d'Anthropic doutait de la crédibilité des menaces ; le juriste Eric Goldman y voit une possible contradiction avec la politique ; Anthropic affirme qu'elles y étaient conformes.",
-     "sources": [
-      3
-     ],
-     "verifie": false
-    },
-    {
-     "fait": "En mai 2026, OpenAI a alerté le FBI au sujet des messages d'un Floridien de 25 ans menaçant de tuer son ex-compagne ; arrêté, il a plaidé coupable le 13 août 2026 (8 ans de mise à l'épreuve).",
-     "sources": [
-      6,
-      4
-     ],
-     "verifie": true
-    },
-    {
-     "fait": "OpenAI fait relire par une petite équipe humaine les conversations où un utilisateur semble préparer un mal contre autrui, et peut saisir la police en cas de menace imminente grave ; pas pour les cas de suicide ou d'automutilation.",
-     "sources": [
-      7,
-      4
-     ],
-     "verifie": true
-    },
-    {
-     "fait": "Effacer une conversation ne l'efface pas forcément des serveurs : chez Anthropic, elle disparaît de l'historique immédiatement et des serveurs sous 30 jours, mais peut être conservée jusqu'à 2 ans si les filtres de sécurité l'ont signalée (durées données par Anthropic, page « How long do you store my data? », https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data).",
-     "sources": [
-      0,
-      5
-     ],
-     "verifie": true
-    }
-   ],
-   "slug": "ia-previent-police",
-   "script": {
-    "mots": 384,
-    "duree": 151.7,
-    "blocs": [
-     {
-      "partie": "accroche",
-      "ecran": {
-       "type": "citation",
-       "texte": "Delete the entire chat.",
-       "auteur": "Le prévenu, selon l'acte d'accusation",
-       "role": "message à Claude, traduit de l'hébreu",
-       "source": "Ynet, Jerusalem Post, Gulf News"
-      },
-      "voix": "« Efface toute la **conversation**. » C'est ce qu'un homme a demandé à Claude, l'assistant d'Anthropic. Trop tard : elle était déjà **signalée**.",
-      "mots": 20,
-      "duree": 8.19,
-      "debut": 0.0
-     },
-     {
-      "partie": "fait",
-      "ecran": {
-       "type": "article",
-       "url": "https://www.ynetnews.com/article/bkptp2q17x",
-       "surligne": "Delete the entire chat",
-       "media": "Ynet",
-       "source": "Ynet, Jerusalem Post, Gulf News, Times of Israel"
-      },
-      "voix": "Israël, novembre. Un homme de 41 ans, en plein **divorce**, écrit à l'IA qu'il pourrait charger son arme et tuer sa femme. Les **systèmes de sécurité** d'Anthropic repèrent la menace. L'alerte passe par des autorités policières internationales, puis par la police israélienne. L'homme est arrêté, son pistolet saisi. Le 29 novembre, il est **inculpé** pour menaces. Il n'a pas encore été jugé.",
-      "mots": 62,
-      "duree": 24.35,
-      "debut": 8.19
-     },
-     {
-      "partie": "contexte",
-      "ecran": {
-       "type": "chronologie",
-       "titre": "Quand l'IA alerte la police",
-       "dates": [
-        "Mai 2026=OpenAI alerte le FBI (Floride)",
-        "Août 2026=Plaider-coupable en Floride",
-        "29 nov.=Inculpation en Israël",
-        "8 déc.=Enquête du SF Standard"
-       ],
-       "source": "Palm Beach Post, MediaNama, Jerusalem Post, SF Standard"
-      },
-      "voix": "Ce n'est pas un cas isolé. En mai, en Floride, **OpenAI**, l'entreprise de ChatGPT, a alerté le FBI après les messages d'un homme qui menaçait de tuer son ex-compagne. Il a plaidé coupable en août. Et le 8 décembre, le **San Francisco Standard** révèle qu'Anthropic a signalé des menaces à la police de sa ville.",
-      "mots": 55,
-      "duree": 21.65,
-      "debut": 32.54
-     },
-     {
-      "partie": "explication",
-      "ecran": {
-       "type": "schema",
-       "titre": "Le circuit décrit par OpenAI",
-       "etapes": [
-        "Tu écris",
-        "Un logiciel repère",
-        "Une équipe relit",
-        "Menace imminente ?",
-        "La police"
-       ],
-       "source": "OpenAI, août 2025"
-      },
-      "voix": "Comment ça marche ? OpenAI l'a décrit publiquement. Un **logiciel** repère les conversations où quelqu'un semble préparer un mal contre autrui. Une petite **équipe humaine** les relit. Si la menace lui paraît grave et imminente, l'entreprise peut prévenir la police. Pour les risques de suicide, OpenAI dit ne pas le faire, par respect de la vie privée.",
-      "mots": 56,
-      "duree": 22.04,
-      "debut": 54.19
-     },
-     {
-      "partie": "explication",
-      "ecran": {
-       "type": "liste",
-       "titre": "Les règles d'Anthropic",
-       "points": [
-        "Sans urgence : une procédure légale",
-        "Urgence : danger de mort imminent",
-        "Et la « bonne foi » de l'entreprise"
-       ],
-       "source": "Anthropic, SF Standard"
-      },
-      "voix": "Chez Anthropic, la règle de base : aucune donnée à un gouvernement sans **procédure légale**, une décision de justice par exemple. Sauf urgence, en cas de risque imminent de blessure grave ou de mort. Mais sa politique de confidentialité va plus loin : elle autorise un partage avec la police quand l'entreprise estime, de **bonne foi**, que c'est raisonnablement nécessaire. C'est elle qui juge.",
-      "mots": 62,
-      "duree": 24.35,
-      "debut": 76.23
-     },
-     {
-      "partie": "concret",
-      "ecran": {
-       "type": "chiffre",
-       "valeur": "2 ans",
-       "legende": "de conservation possible pour une conversation **signalée**, même effacée",
-       "source": "Anthropic, centre d'aide confidentialité"
-      },
-      "voix": "Pour toi, retiens ceci : **effacer** n'est pas **supprimer**. Chez Anthropic, une conversation effacée quitte ton historique tout de suite, puis les serveurs sous 30 jours. Mais si les filtres de sécurité l'ont signalée, elle peut être gardée jusqu'à **deux ans**, selon l'entreprise.",
-      "mots": 42,
-      "duree": 16.65,
-      "debut": 100.58
-     },
-     {
-      "partie": "nuance",
-      "ecran": {
-       "type": "comparaison",
-       "titre": "Anthropic et la police de San Francisco, en 2026",
-       "barres": [
-        "Menaces signalées=9",
-        "Données d'utilisateurs transmises=5"
-       ],
-       "unite": "cas",
-       "source": "SF Standard (repris par Gizmodo), 8 déc. 2026"
-      },
-      "voix": "En Israël, la menace était explicite et l'arme réelle. Beaucoup y verront une **protection**. Mais selon le SF Standard, Anthropic a transmis les données de 5 utilisateurs, même quand sa propre équipe doutait que la menace soit **sérieuse**. Le juriste Eric Goldman y voit une possible contradiction avec sa politique. Anthropic répond que ces signalements la respectaient.",
-      "mots": 57,
-      "duree": 22.42,
-      "debut": 117.23
-     },
-     {
-      "partie": "chute",
-      "ecran": {
-       "type": "texte",
-       "texte": "Qui décide qu'une phrase devient une *menace* ?"
-      },
-      "voix": "Une IA à qui tu confies tout n'est pas un **journal intime**. C'est un service, avec ses règles. Et une question reste ouverte : qui décide qu'une phrase devient une **menace** ?",
-      "mots": 30,
-      "duree": 12.04,
-      "debut": 139.65
-     }
-    ],
-    "sources_ecran": "Ynet, Jerusalem Post, Gulf News, SF Standard, Anthropic, OpenAI, Palm Beach Post"
    }
   },
   {
