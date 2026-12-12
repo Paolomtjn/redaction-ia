@@ -37,7 +37,7 @@ Les enregistrements de ta voix ne partent **jamais** en ligne : `voix/`, `*.wav`
    ```
 3. Dans le studio : **Monter ma facecam**, ou dans le Terminal : `./facecam.sh ../rushes/ma-video.mp4 "Titre" travail`.
 
-L'outil transcrit ta voix (Whisper, sur le Mac), coupe les blancs et les « euh », recadre en 9:16, ajoute les sous-titres mot par mot, le bandeau de titre, le nom du média, des zooms lents sur les mots forts, la musique sous ta voix et le générique. Les rushes ne partent jamais en ligne ; seule la vidéo finie est publiée.
+L'outil transcrit ta voix (Whisper, sur le Mac), coupe les blancs, les « euh » et les prises ratées (quand tu recommences une phrase, ou que tu dis « je recommence » : la prise d'avant saute), recadre en 9:16, ajoute les sous-titres mot par mot, le bandeau de titre, le nom du média, des zooms lents sur les mots forts, la musique sous ta voix et le générique. Les rushes ne partent jamais en ligne ; seule la vidéo finie est publiée.
 
 ## Proposer un sujet depuis ton téléphone
 

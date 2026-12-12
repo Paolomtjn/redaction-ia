@@ -11,7 +11,7 @@ sources_ecran: OpenAI, AFP/franceinfo, Le Monde, Next
 ## accroche
 ecran: chiffre
 valeur: 30 millions
-legende: de questions à ChatGPT pour une douche de 60 litres, selon OpenAI
+legende: de questions « médianes » à ChatGPT pour une douche de 60 litres, selon OpenAI
 source: OpenAI, 9 déc. 2026
 
 Trente millions de questions à ChatGPT pour remplir une seule douche. C'est la comparaison choisie par **OpenAI**. Elle est exacte. Et elle est trompeuse.
@@ -25,7 +25,7 @@ date: 10/12/2026
 surligne: 2,9 wattheures d'électricité
 source: OpenAI ; AFP
 
-Le 9 décembre, OpenAI a publié sa première étude détaillée sur l'**eau** et l'**électricité** consommées par ChatGPT et Codex, son assistant de programmation. Les mesures portent sur un seul mois : juillet 2026. Résultat : 2,9 wattheures en moyenne par requête. Un peu plus de deux minutes de télévision.
+Le 9 décembre, OpenAI a publié son étude la plus complète à ce jour sur l'**eau** et l'**électricité** consommées par ChatGPT et Codex, son assistant de programmation. Les mesures portent sur un seul mois : juillet 2026. Résultat : 2,9 wattheures en moyenne par requête. Un peu plus de deux minutes de télévision.
 
 ## contexte
 ecran: chronologie
@@ -33,7 +33,7 @@ dates: Juin 2025=Altman : 0,34 Wh, sans méthode | Juillet 2026=Mois mesuré | 9
 titre: D'une phrase à une étude
 source: Business Today ; OpenAI ; AFP
 
-Pourquoi maintenant ? Parce que les **data centers**, ces entrepôts remplis de serveurs, suscitent une vive opposition de riverains aux États-Unis. En juin 2025, Sam Altman, le patron d'OpenAI, avançait 0,34 wattheure par requête, sans détailler sa méthode. Voici enfin des données.
+Le contexte : aux États-Unis, les **data centers**, ces entrepôts remplis de serveurs, suscitent une vive opposition de riverains. En juin 2025, Sam Altman, le patron d'OpenAI, avançait 0,34 wattheure par requête, sans détailler sa méthode. Voici enfin des données.
 
 ## explication
 ecran: comparaison
@@ -64,10 +64,10 @@ Pour toi, une question simple coûte peu. OpenAI le dit elle-même : demander un
 ecran: citation
 texte: L'eau est par nature une ressource locale et saisonnière.
 auteur: Shaolei Ren
-role: chercheur, université de Californie à Riverside
+role: chercheur, université de Californie à Riverside (traduit de l'anglais)
 source: AFP, via franceinfo
 
-C'est l'étude la plus complète jamais publiée par un développeur d'IA, selon la chercheuse Sasha Luccioni, citée par l'AFP. Mais une moyenne ne dit pas quel **village** manque d'eau près d'un data center. OpenAI loue ses serveurs et dit ne pas avoir ces données locales. Et selon l'AFP, ses résultats n'ont pas été **vérifiés** de façon indépendante.
+C'est l'étude la plus complète jamais publiée par un développeur d'IA, selon la chercheuse Sasha Luccioni, citée par l'AFP. Mais une moyenne ne dit pas quel **village** manque d'eau près d'un data center. OpenAI loue ses serveurs et dit ne pas avoir ces données locales. Ses chiffres ne couvrent d'ailleurs qu'un peu plus d'un quart de sa capacité de calcul. Et selon l'AFP, ses résultats n'ont pas été **vérifiés** de façon indépendante.
 
 ## chute
 ecran: texte

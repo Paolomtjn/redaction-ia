@@ -62,7 +62,7 @@ Composée par code pour le média (`video/musique.py`) : aucune licence à gére
 - `fond-tension.mp3` : même famille, plus grave. Pour politique, guerre, justice.
 - `transition.mp3` : un tic de papier aux changements de plan.
 - `generique.mp3` : deux notes de piano (quinte descendante), la signature sonore.
-La musique baisse automatiquement quand la voix parle.
+La musique baisse automatiquement quand la voix parle. Le son final est réglé à **-15 LUFS** avec voix (-16 sans voix), crêtes sous -1,5 dB : le niveau attendu par TikTok, Instagram et YouTube.
 
 ## Ce qu'on ne fait jamais
 Cerveaux lumineux, circuits imprimés, robots, mains qui se touchent, dégradés violets, néons, « Matrix », bonshommes 3D, emojis dans la vidéo, effets « glitch », zooms brutaux, sons « whoosh ».

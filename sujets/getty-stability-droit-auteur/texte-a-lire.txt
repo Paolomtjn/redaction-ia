@@ -1,8 +1,8 @@
 À lire à voix haute — Getty perd contre Stability AI : entraîner une IA ailleurs, ça change tout ?
-(367 mots, environ 145 s. Ton posé, phrases courtes, souris un peu. Une respiration entre chaque bloc.)
+(372 mots, environ 147 s. Ton posé, phrases courtes, souris un peu. Une respiration entre chaque bloc.)
 
 [accroche]
-Une IA nourrie de millions de photos aux États-Unis peut être diffusée au Royaume-Uni sans violer le droit d'auteur britannique. C'est ce qui découle d'une décision rendue à Londres.
+Une IA entraînée aux États-Unis sur des millions de photos, diffusée au Royaume-Uni : pour la cour d'appel de Londres, dans ce dossier précis, elle ne viole pas le droit d'auteur britannique.
 
 [fait]
 Le 10 décembre, la Cour d'appel d'Angleterre a rejeté, à l'unanimité de ses trois juges, le recours de Getty Images, la grande banque de photos, contre Stability AI, l'entreprise qui a créé le générateur d'images Stable Diffusion.
@@ -20,7 +20,7 @@ Getty plaidait autre chose : importer un modèle né d'une copie massive, ce ser
 Pour un photographe ou une illustratrice au Royaume-Uni, attaquer un modèle entraîné à l'étranger devient très difficile. Getty garde une petite victoire sur ses filigranes, ces logos reproduits dans certaines images générées. Et il réclame au gouvernement plus de transparence sur les données utilisées.
 
 [nuance]
-L'Europe a choisi une autre logique. Depuis 2019, la fouille de textes et de données est autorisée, sauf si l'auteur s'y oppose, par exemple de façon lisible par une machine. L'AI Act oblige les créateurs de modèles à respecter ce refus et à résumer leurs données d'entraînement. Il précise : peu importe où l'entraînement a lieu. Mais cette phrase figure dans un considérant, non contraignant, et sa portée est contestée. Et la question clé n'est pas tranchée outre-Manche : entraîner une IA au Royaume-Uni exige-t-il une licence ?
+L'Europe a choisi une autre logique. Depuis une directive de 2019, la fouille de textes et de données est autorisée, sauf si l'auteur s'y oppose, par exemple de façon lisible par une machine. L'AI Act oblige les créateurs de modèles à respecter ce refus et à résumer leurs données d'entraînement. Il précise : peu importe où l'entraînement a lieu. Mais cette phrase figure dans un considérant, non contraignant, et sa portée est contestée. Et la question clé n'est pas tranchée outre-Manche : entraîner une IA au Royaume-Uni exige-t-il une licence ?
 
 [chute]
 Pour les artistes, la question n'est plus seulement de savoir qui copie leurs œuvres. C'est de savoir où.

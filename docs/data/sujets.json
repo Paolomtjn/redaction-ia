@@ -93,7 +93,7 @@
     "description": "Contrecoup, c'est quoi ?\n\nL'IA est partout dans l'actu, mais on parle surtout des machines. Ici, on parle de ce qu'elles font aux gens : au travail, à l'école, à l'hôpital, en politique. Chaque info vérifiée sur au moins deux sources, toujours citées en description.\n\nScript écrit et vérifié par la rédaction. Montage automatisé, musique originale.\n\n#IA #intelligenceartificielle #journalisme #apprendresurtiktok\n",
     "duree": 56.7,
     "voix": "aucune",
-    "rendu_le": "2026-12-12 03:18",
+    "rendu_le": "2026-12-12 03:27",
     "format": "motion",
     "carrousel": [
      "videos/presentation-contrecoup/carrousel/01.jpg",
@@ -138,22 +138,18 @@
    ],
    "faits": [
     {
-     "fait": "Entre septembre 2025 et septembre 2026, les appels au Samu ont augmenté d'environ 5 % à Toulouse, 10 % à Lyon, Nantes et Angers, 17 % à Marseille et 20 à 25 % en région parisienne (enquête France Inter).",
+     "fait": "Entre septembre 2025 et septembre 2026, les appels au Samu ont augmenté jusqu'à 20 à 25 % en région parisienne (enquête France Inter).",
      "sources": [
       0,
-      1,
-      4,
-      7
+      1
      ],
      "verifie": true
     },
     {
-     "fait": "Au moins deux unités du Samu ont lancé des enquêtes internes ; le ministère de la Santé a contacté Google pour chercher une solution algorithmique.",
+     "fait": "Au moins deux unités du Samu ont lancé des enquêtes internes ; le ministère de la Santé a contacté Google.",
      "sources": [
       0,
-      1,
-      3,
-      4
+      1
      ],
      "verifie": true
     },
@@ -176,7 +172,7 @@
       "ecran": {
        "type": "chiffre",
        "valeur": "+25 %",
-       "legende": "d'appels au **Samu** en un an, en région parisienne",
+       "legende": "d'appels au **Samu** en un an, en région parisienne (fourchette : +20 à +25 %)",
        "source": "France Inter, 10 déc. 2026"
       },
       "voix": "Jusqu'à **un quart d'appels** en plus au Samu en un an.",
@@ -219,8 +215,297 @@
     "description": "Le Samu débordé : l'IA de Google soupçonnée\n\nJusqu'à 25 % d'appels en plus au Samu en un an. Des urgentistes soupçonnent les réponses IA de Google. Ce qu'on sait, ce qu'on ne sait pas encore. Version longue sur le compte.\n\nSources :\n– franceinfo / France Inter, « INFO RADIO FRANCE. L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an » (10/12/2026) : https://www.franceinfo.fr/sante/hopital/info-radio-france-l-ia-de-google-suspecte-de-surcharger-les-centres-de-regulation-du-samu-les-appels-en-forte-hausse-sur-un-an_8323029.html\n– ICI (France Inter), « L'IA de Google surcharge les centres de régulation du Samu, le ministère de la Santé se saisit du dossier » (10/12/2026) : https://www.ici.fr/infos/sante-sciences/l-ia-de-google-surcharge-les-centres-de-regulation-du-samu-le-ministere-de-la-sante-se-saisit-du-dossier-1809400\n– What's up doc (dépêche AFP), « Explosion des appels au Samu : le ministère de la Santé cherche à mesurer la responsabilité de l’IA » (11/12/2026) : https://www.whatsupdoc-lemag.fr/article/explosion-des-appels-au-samu-le-ministere-de-la-sante-cherche-mesurer-la-responsabilite-de\n\nScript écrit et vérifié par la rédaction. Montage automatisé, musique originale.\n\n#IA #Google #Samu #santé #actu\n",
     "duree": 22.0,
     "voix": "aucune",
-    "rendu_le": "2026-12-12 03:08",
-    "format": "motion"
+    "rendu_le": "2026-12-12 03:22",
+    "format": "breaking"
+   }
+  },
+  {
+   "titre": "ChatGPT, l'eau et l'électricité : ce que les chiffres d'OpenAI ne disent pas",
+   "statut": "pret",
+   "domaine": "planete",
+   "format": "motion",
+   "angle": "OpenAI publie l'eau et l'électricité d'une requête ChatGPT : derrière la comparaison flatteuse de la douche, une médiane choisie, des postes exclus (entraînement, puces, data centers) et aucun total.",
+   "resume": "Le 9 décembre 2026, OpenAI a publié une étude sur la consommation d'**électricité** et d'**eau** des requêtes ChatGPT et Codex, mesurée en juillet 2026 : 2,9 Wh en moyenne mais 0,33 Wh en médiane ; 0,97 mL d'eau directe en moyenne (0,002 mL en médiane), plus 11 mL d'eau indirecte liée à la production d'électricité (États-Unis seulement). La comparaison mise en avant (une douche de 60 L = 30 millions de requêtes) repose sur la médiane et l'eau directe seule ; avec la moyenne et l'eau indirecte, une douche correspond à environ 5 000 requêtes. L'étude exclut l'entraînement (estimé à part à ~2,43 Wh par requête pour un modèle récent), la fabrication des puces, la construction des data centers et l'API, et ne donne pas la consommation totale. Saluée comme la publication la plus complète du secteur (Sasha Luccioni), elle n'a pas été vérifiée de façon indépendante et ne dit rien des effets locaux sur l'eau.",
+   "cree_le": "2026-12-12 03:00",
+   "origine": "veille",
+   "veille_id": "f895f96401bd",
+   "sources": [
+    {
+     "titre": "How much water and electricity does AI use?",
+     "lien": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+     "media": "OpenAI",
+     "date": "09/12/2026"
+    },
+    {
+     "titre": "OpenAI dévoile des chiffres inédits sur la consommation d'eau et d'électricité de ChatGPT",
+     "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html",
+     "media": "franceinfo (avec AFP)",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "IA : OpenAI livre des chiffres sur l’empreinte environnementale de ChatGPT",
+     "lien": "https://www.lemonde.fr/pixels/article/2026/12/10/un-demi-litre-d-eau-utilise-pour-40-a-75-requetes-openai-devoile-l-empreinte-environnementale-de-chatgpt_6819982_4408996.html",
+     "media": "Le Monde",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "2,9 Wh et 1 ml par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI",
+     "lien": "https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/",
+     "media": "Next",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "This is how much energy a single search query consumes on ChatGPT, reveals CEO Sam Altman",
+     "lien": "https://www.businesstoday.in/technology/news/story/this-is-how-much-energy-a-single-search-query-consumes-on-chatgpt-479877-2025-06-11",
+     "media": "Business Today",
+     "date": "11/06/2025"
+    },
+    {
+     "titre": "ChatGPT affole les compteurs : 2,5 milliards de messages envoyés chaque jour",
+     "lien": "https://siecledigital.fr/2025/07/23/chatgpt-affole-les-compteurs-25-milliards-de-messages-envoyes-chaque-jour/",
+     "media": "Siècle Digital",
+     "date": "23/07/2025"
+    },
+    {
+     "titre": "Plus de 2 milliards de requêtes par jour : ChatGPT change le web",
+     "lien": "https://www.clubic.com/actualite-573726-plus-de-2-milliards-de-requetes-par-jour-chatgpt-change-le-web.html",
+     "media": "Clubic",
+     "date": "22/07/2025"
+    }
+   ],
+   "faits": [
+    {
+     "fait": "OpenAI a publié le 9 décembre 2026 une étude sur l'eau et l'électricité consommées par les requêtes ChatGPT et Codex, sur des données de juillet 2026.",
+     "sources": [
+      0,
+      1,
+      3
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Une requête consomme en moyenne 2,9 Wh d'électricité ; la médiane est de 0,33 Wh, soit environ neuf fois moins.",
+     "sources": [
+      0,
+      1,
+      3,
+      2
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Eau directe (refroidissement) : 0,002 mL en médiane, 0,97 mL en moyenne ; eau indirecte liée à l'électricité : 11 mL en moyenne (États-Unis seulement), soit environ 12 mL au total par requête moyenne.",
+     "sources": [
+      0,
+      1,
+      3
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "OpenAI compare une douche de 60 litres à 30 millions de requêtes médianes ; avec la moyenne eau directe + indirecte (12 mL), cela fait environ 5 000 requêtes (calcul à partir des chiffres d'OpenAI).",
+     "sources": [
+      0,
+      1
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "L'étude exclut l'entraînement des modèles, la fabrication des puces, la construction des data centers et l'API, et ne donne pas la consommation totale.",
+     "sources": [
+      0,
+      1,
+      3
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "OpenAI estime à part l'entraînement (pré-entraînement) d'un modèle phare récent à environ 2,43 Wh par requête à ce jour.",
+     "sources": [
+      0,
+      3
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "En juin 2025, Sam Altman avançait environ 0,34 Wh et 0,000085 gallon d'eau par requête moyenne, dans un billet de blog, sans méthode détaillée.",
+     "sources": [
+      4
+     ],
+     "verifie": false
+    },
+    {
+     "fait": "ChatGPT recevait plus de 2,5 milliards de messages par jour en juillet 2025, selon OpenAI (Axios).",
+     "sources": [
+      5,
+      6
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Sasha Luccioni juge l'étude la publication la plus complète d'un développeur d'IA ; Shaolei Ren rappelle que l'eau est une ressource locale et saisonnière ; les résultats n'ont pas été vérifiés de façon indépendante.",
+     "sources": [
+      1
+     ],
+     "verifie": false
+    },
+    {
+     "fait": "OpenAI loue ses capacités de calcul et dit ne pas disposer des données d'impact local de chaque data center.",
+     "sources": [
+      0
+     ],
+     "verifie": false
+    }
+   ],
+   "slug": "chatgpt-eau-electricite",
+   "script": {
+    "mots": 397,
+    "duree": 156.7,
+    "blocs": [
+     {
+      "partie": "accroche",
+      "ecran": {
+       "type": "chiffre",
+       "valeur": "30 millions",
+       "legende": "de questions « médianes » à ChatGPT pour une douche de 60 litres, selon OpenAI",
+       "source": "OpenAI, 9 déc. 2026"
+      },
+      "voix": "Trente millions de questions à ChatGPT pour remplir une seule douche. C'est la comparaison choisie par **OpenAI**. Elle est exacte. Et elle est trompeuse.",
+      "mots": 24,
+      "duree": 9.73,
+      "debut": 0.0
+     },
+     {
+      "partie": "fait",
+      "ecran": {
+       "type": "article",
+       "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html",
+       "titre": "OpenAI dévoile des chiffres inédits sur la consommation d'eau et d'électricité de ChatGPT",
+       "media": "franceinfo (AFP)",
+       "date": "10/12/2026",
+       "surligne": "2,9 wattheures d'électricité",
+       "source": "OpenAI ; AFP"
+      },
+      "voix": "Le 9 décembre, OpenAI a publié son étude la plus complète à ce jour sur l'**eau** et l'**électricité** consommées par ChatGPT et Codex, son assistant de programmation. Les mesures portent sur un seul mois : juillet 2026. Résultat : 2,9 wattheures en moyenne par requête. Un peu plus de deux minutes de télévision.",
+      "mots": 54,
+      "duree": 21.27,
+      "debut": 9.73
+     },
+     {
+      "partie": "contexte",
+      "ecran": {
+       "type": "chronologie",
+       "dates": [
+        "Juin 2025=Altman : 0,34 Wh, sans méthode",
+        "Juillet 2026=Mois mesuré",
+        "9 déc. 2026=Rapport d'OpenAI"
+       ],
+       "titre": "D'une phrase à une étude",
+       "source": "Business Today ; OpenAI ; AFP"
+      },
+      "voix": "Le contexte : aux États-Unis, les **data centers**, ces entrepôts remplis de serveurs, suscitent une vive opposition de riverains. En juin 2025, Sam Altman, le patron d'OpenAI, avançait 0,34 wattheure par requête, sans détailler sa méthode. Voici enfin des données.",
+      "mots": 40,
+      "duree": 15.88,
+      "debut": 31.0
+     },
+     {
+      "partie": "explication",
+      "ecran": {
+       "type": "comparaison",
+       "barres": [
+        "Médiane=0,33",
+        "Moyenne=2,9"
+       ],
+       "unite": "Wh par requête",
+       "titre": "Électricité d'une requête ChatGPT",
+       "source": "OpenAI, juillet 2026"
+      },
+      "voix": "Premier piège : **médiane** et moyenne. La médiane, c'est la requête du milieu : la moitié consomme moins de 0,33 wattheure. La moyenne est neuf fois plus haute, tirée par une minorité de tâches lourdes, comme réécrire du code. Or la douche repose sur la médiane, et sur la seule eau qui refroidit les serveurs : 0,002 millilitre. Prends la moyenne, ajoute l'eau utilisée pour produire l'électricité : on passe à 12 millilitres. La douche, c'est alors environ **5 000 requêtes**.",
+      "mots": 79,
+      "duree": 30.88,
+      "debut": 46.88
+     },
+     {
+      "partie": "explication",
+      "ecran": {
+       "type": "liste",
+       "points": [
+        "L'entraînement des modèles",
+        "La fabrication des puces",
+        "La construction des data centers",
+        "Les usages via l'API",
+        "La consommation totale"
+       ],
+       "titre": "Ce que l'étude ne compte pas",
+       "source": "OpenAI ; AFP ; Next"
+      },
+      "voix": "Deuxième piège : ce qui n'est pas compté. L'**entraînement**, cette phase où le modèle apprend sur d'immenses volumes de textes. OpenAI l'estime pourtant à environ 2,43 wattheures par requête pour un modèle récent, mais le laisse hors du chiffre principal. Ni la fabrication des **puces**, ni la construction des bâtiments. Ni l'API, l'accès réservé aux développeurs.",
+      "mots": 57,
+      "duree": 22.42,
+      "debut": 77.76
+     },
+     {
+      "partie": "concret",
+      "ecran": {
+       "type": "chiffre",
+       "valeur": "2,5 milliards",
+       "legende": "de messages envoyés chaque jour à ChatGPT, selon OpenAI en 2025",
+       "source": "Axios, via Siècle Digital et Clubic"
+      },
+      "voix": "Pour toi, une question simple coûte peu. OpenAI le dit elle-même : demander une recette consomme bien moins que retravailler du code. Mais ces petites quantités se **multiplient**. En 2025, l'entreprise revendiquait déjà deux milliards et demi de messages par jour. Et elle reconnaît que sa consommation totale peut encore augmenter.",
+      "mots": 50,
+      "duree": 19.73,
+      "debut": 100.18
+     },
+     {
+      "partie": "nuance",
+      "ecran": {
+       "type": "citation",
+       "texte": "L'eau est par nature une ressource locale et saisonnière.",
+       "auteur": "Shaolei Ren",
+       "role": "chercheur, université de Californie à Riverside (traduit de l'anglais)",
+       "source": "AFP, via franceinfo"
+      },
+      "voix": "C'est l'étude la plus complète jamais publiée par un développeur d'IA, selon la chercheuse Sasha Luccioni, citée par l'AFP. Mais une moyenne ne dit pas quel **village** manque d'eau près d'un data center. OpenAI loue ses serveurs et dit ne pas avoir ces données locales. Ses chiffres ne couvrent d'ailleurs qu'un peu plus d'un quart de sa capacité de calcul. Et selon l'AFP, ses résultats n'ont pas été **vérifiés** de façon indépendante.",
+      "mots": 72,
+      "duree": 28.19,
+      "debut": 119.91
+     },
+     {
+      "partie": "chute",
+      "ecran": {
+       "type": "texte",
+       "texte": "Une requête, c'est une goutte. Combien de *gouttes* ?"
+      },
+      "voix": "Une requête, c'est une goutte. La vraie question, c'est le **nombre** de gouttes. Et ce chiffre-là, OpenAI ne le donne pas.",
+      "mots": 21,
+      "duree": 8.58,
+      "debut": 148.1
+     }
+    ],
+    "sources_ecran": "OpenAI, AFP/franceinfo, Le Monde, Next"
+   },
+   "video": {
+    "mp4": "videos/chatgpt-eau-electricite/video.mp4",
+    "cover": "videos/chatgpt-eau-electricite/cover.jpg",
+    "description": "ChatGPT, l'eau et l'électricité : ce que les chiffres d'OpenAI ne disent pas\n\nOpenAI publie enfin l'eau et l'électricité consommées par une requête ChatGPT. Médiane flatteuse, entraînement et puces exclus, total absent : on décortique.\n\nSources :\n– OpenAI, « How much water and electricity does AI use? » (09/12/2026) : https://openai.com/index/how-much-water-and-electricity-does-ai-use/\n– franceinfo (avec AFP), « OpenAI dévoile des chiffres inédits sur la consommation d'eau et d'électricité de ChatGPT » (10/12/2026) : https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html\n– Le Monde, « IA : OpenAI livre des chiffres sur l’empreinte environnementale de ChatGPT » (10/12/2026) : https://www.lemonde.fr/pixels/article/2026/12/10/un-demi-litre-d-eau-utilise-pour-40-a-75-requetes-openai-devoile-l-empreinte-environnementale-de-chatgpt_6819982_4408996.html\n– Next, « 2,9 Wh et 1 ml par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI » (10/12/2026) : https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/\n– Business Today, « This is how much energy a single search query consumes on ChatGPT, reveals CEO Sam Altman » (11/06/2025) : https://www.businesstoday.in/technology/news/story/this-is-how-much-energy-a-single-search-query-consumes-on-chatgpt-479877-2025-06-11\n– Siècle Digital, « ChatGPT affole les compteurs : 2,5 milliards de messages envoyés chaque jour » (23/07/2025) : https://siecledigital.fr/2025/07/23/chatgpt-affole-les-compteurs-25-milliards-de-messages-envoyes-chaque-jour/\n\nScript écrit et vérifié par la rédaction. Montage automatisé, musique originale.\n\n#IA #ChatGPT #OpenAI #climat #eau #apprendresurtiktok\n",
+    "duree": 155.6,
+    "voix": "aucune",
+    "rendu_le": "2026-12-12 03:23",
+    "format": "motion",
+    "carrousel": [
+     "videos/chatgpt-eau-electricite/carrousel/01.jpg",
+     "videos/chatgpt-eau-electricite/carrousel/02.jpg",
+     "videos/chatgpt-eau-electricite/carrousel/03.jpg",
+     "videos/chatgpt-eau-electricite/carrousel/04.jpg",
+     "videos/chatgpt-eau-electricite/carrousel/05.jpg",
+     "videos/chatgpt-eau-electricite/carrousel/06.jpg",
+     "videos/chatgpt-eau-electricite/carrousel/07.jpg",
+     "videos/chatgpt-eau-electricite/carrousel/08.jpg",
+     "videos/chatgpt-eau-electricite/carrousel/09.jpg",
+     "videos/chatgpt-eau-electricite/carrousel/10.jpg"
+    ],
+    "carrousel_zip": "videos/chatgpt-eau-electricite/carrousel/carrousel.zip"
    }
   },
   {
@@ -375,19 +660,19 @@
    ],
    "slug": "getty-stability-droit-auteur",
    "script": {
-    "mots": 367,
-    "duree": 145.1,
+    "mots": 372,
+    "duree": 147.1,
     "blocs": [
      {
       "partie": "accroche",
       "ecran": {
        "type": "texte",
-       "texte": "Entraînée aux États-Unis, vendue au Royaume-Uni : *pas de contrefaçon*.",
+       "texte": "Pour la justice britannique, ce modèle n'est *pas une copie*.",
        "fond": "encre"
       },
-      "voix": "Une IA nourrie de **millions de photos** aux États-Unis peut être diffusée au Royaume-Uni sans violer le droit d'auteur britannique. C'est ce qui découle d'une décision rendue à Londres.",
-      "mots": 29,
-      "duree": 11.65,
+      "voix": "Une IA entraînée aux États-Unis sur des **millions de photos**, diffusée au Royaume-Uni : pour la cour d'appel de Londres, dans ce dossier précis, elle ne viole pas le droit d'auteur britannique.",
+      "mots": 31,
+      "duree": 12.42,
       "debut": 0.0
      },
      {
@@ -404,7 +689,7 @@
       "voix": "Le 10 décembre, la **Cour d'appel** d'Angleterre a rejeté, à l'unanimité de ses trois juges, le recours de **Getty Images**, la grande banque de photos, contre Stability AI, l'entreprise qui a créé le générateur d'images Stable Diffusion.",
       "mots": 37,
       "duree": 14.73,
-      "debut": 11.65
+      "debut": 12.42
      },
      {
       "partie": "contexte",
@@ -421,7 +706,7 @@
       "voix": "Getty accusait Stability d'avoir utilisé des millions de ses images sans autorisation. Mais l'entraînement s'est fait hors du Royaume-Uni, surtout aux États-Unis selon les juges. Or le droit d'auteur est **territorial** : chaque pays juge ce qui se passe chez lui. Getty a donc dû renoncer à attaquer l'entraînement lui-même.",
       "mots": 49,
       "duree": 19.35,
-      "debut": 26.38
+      "debut": 27.15
      },
      {
       "partie": "explication",
@@ -439,7 +724,7 @@
       "voix": "Entraîner, c'est montrer au programme des images accompagnées de leur description. Stable Diffusion a appris sur environ **3 milliards** de paires image-texte, selon le jugement de première instance. À chaque essai, le modèle ajuste ses **poids**, c'est-à-dire des réglages numériques. À la fin, il ne garde pas les photos, seulement ces réglages. Getty lui-même l'a admis : le modèle ne contient aucune copie de ses images.",
       "mots": 65,
       "duree": 25.5,
-      "debut": 45.73
+      "debut": 46.5
      },
      {
       "partie": "explication",
@@ -453,7 +738,7 @@
       "voix": "Getty plaidait autre chose : importer un modèle né d'une copie massive, ce serait importer une **copie contrefaisante**. Les juges répondent non, deux fois. Une copie contrefaisante doit contenir l'œuvre. Et la loi vise des objets physiques, pas un fichier téléchargé.",
       "mots": 40,
       "duree": 15.88,
-      "debut": 71.23
+      "debut": 72.0
      },
      {
       "partie": "concret",
@@ -461,7 +746,7 @@
        "type": "liste",
        "titre": "Ce qui reste aux créateurs britanniques",
        "points": [
-        "Attaquer les images produites",
+        "Les marques : les filigranes",
         "Pas l'entraînement fait ailleurs",
         "Réclamer de la transparence"
        ],
@@ -470,7 +755,7 @@
       "voix": "Pour un photographe ou une illustratrice au Royaume-Uni, attaquer un modèle entraîné à l'étranger devient très difficile. Getty garde une petite victoire sur ses **filigranes**, ces logos reproduits dans certaines images générées. Et il réclame au gouvernement plus de transparence sur les données utilisées.",
       "mots": 44,
       "duree": 17.42,
-      "debut": 87.11
+      "debut": 87.88
      },
      {
       "partie": "nuance",
@@ -484,10 +769,10 @@
        ],
        "source": "Directive 2019/790 ; AI Act, considérant 106"
       },
-      "voix": "L'Europe a choisi une autre logique. Depuis 2019, la **fouille de textes et de données** est autorisée, sauf si l'auteur s'y oppose, par exemple de façon lisible par une machine. L'AI Act oblige les créateurs de modèles à respecter ce refus et à résumer leurs données d'entraînement. Il précise : peu importe où l'entraînement a lieu. Mais cette phrase figure dans un considérant, non contraignant, et sa portée est contestée. Et la question clé n'est pas tranchée outre-Manche : entraîner une IA au Royaume-Uni exige-t-il une licence ?",
-      "mots": 85,
-      "duree": 33.19,
-      "debut": 104.53
+      "voix": "L'Europe a choisi une autre logique. Depuis une directive de 2019, la **fouille de textes et de données** est autorisée, sauf si l'auteur s'y oppose, par exemple de façon lisible par une machine. L'AI Act oblige les créateurs de modèles à respecter ce refus et à résumer leurs données d'entraînement. Il précise : peu importe où l'entraînement a lieu. Mais cette phrase figure dans un considérant, non contraignant, et sa portée est contestée. Et la question clé n'est pas tranchée outre-Manche : entraîner une IA au Royaume-Uni exige-t-il une licence ?",
+      "mots": 88,
+      "duree": 34.35,
+      "debut": 105.3
      },
      {
       "partie": "chute",
@@ -499,18 +784,18 @@
       "voix": "Pour les artistes, la question n'est plus seulement de savoir qui copie leurs œuvres. C'est de savoir **où**.",
       "mots": 18,
       "duree": 7.42,
-      "debut": 137.72
+      "debut": 139.65
      }
     ],
-    "sources_ecran": "Court of Appeal, Pinsent Masons, The Next Web, Anadolu, Commission européenne, Parlement européen"
+    "sources_ecran": "Court of Appeal, Pinsent Masons, The Next Web, Anadolu, Commission européenne"
    },
    "video": {
     "mp4": "videos/getty-stability-droit-auteur/video.mp4",
     "cover": "videos/getty-stability-droit-auteur/cover.jpg",
     "description": "Getty perd contre Stability AI : entraîner une IA ailleurs, ça change tout ?\n\nLa Cour d'appel de Londres a rejeté le 10 décembre 2026 le recours de Getty Images contre Stability AI, le créateur de Stable Diffusion. Ce que la justice britannique a vraiment jugé, pourquoi le lieu de l'entraînement compte, et ce que prévoit l'Europe pour les photographes et les artistes.\n\nSources :\n– Court of Appeal (National Archives), « Getty Images (US) Inc & Ors v Stability AI Limited [2026] EWCA Civ 1599 » (10/12/2026) : https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599\n– Pinsent Masons (Out-Law), « Getty loses appeal over AI copyright claims » (10/12/2026) : https://www.pinsentmasons.com/out-law/news/getty-loses-appeal-over-ai-copyright-claims\n– The Next Web, « Getty Images loses UK appeal against Stability AI over Stable Diffusion » (10/12/2026) : https://thenextweb.com/news/getty-images-stability-ai-uk-appeal-stable-diffusion\n– Anadolu Ajansı, « Getty Images loses UK appeal in copyright dispute with Stability AI » (10/12/2026) : https://aa.com.tr/en/world/getty-images-loses-uk-appeal-in-copyright-dispute-with-stability-ai/4154794\n– High Court (National Archives), « Getty Images (US) Inc & Ors v Stability AI Ltd [2025] EWHC 2863 (Ch) » (04/11/2025) : https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863\n– EUR-Lex (Journal officiel de l'UE), « Directive (UE) 2019/790 sur le droit d'auteur et les droits voisins dans le marché unique numérique » (17/04/2019) : https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32019L0790\n\nScript écrit et vérifié par la rédaction. Montage automatisé, musique originale.\n\n#IA #droitdauteur #StableDiffusion #photographie #apprendresurtiktok\n",
-    "duree": 145.9,
+    "duree": 147.6,
     "voix": "aucune",
-    "rendu_le": "2026-12-12 03:13",
+    "rendu_le": "2026-12-12 03:26",
     "format": "motion",
     "carrousel": [
      "videos/getty-stability-droit-auteur/carrousel/01.jpg",
@@ -665,8 +950,8 @@
    ],
    "slug": "jouets-ia-enfants",
    "script": {
-    "mots": 398,
-    "duree": 157.1,
+    "mots": 403,
+    "duree": 159.0,
     "blocs": [
      {
       "partie": "accroche",
@@ -675,7 +960,7 @@
        "texte": "Qu'est-ce qu'il entend et qu'est-ce qu'elle lui répond ? Où vont les données ?",
        "auteur": "Sarah El Haïry",
        "role": "haute-commissaire à l'Enfance",
-       "source": "France Inter, via ICI, déc. 2026"
+       "source": "ICI (avec AFP), 10 déc. 2026"
       },
       "voix": "Une peluche qui écoute ton enfant, lui répond grâce à une **intelligence artificielle**, et envoie ses mots sur internet. C'est l'un des cadeaux de ce Noël. Et l'État commence à s'en inquiéter.",
       "mots": 32,
@@ -727,9 +1012,9 @@
        ],
        "source": "US PIRG, via Malwarebytes et Daily Geek Show, nov. 2025"
       },
-      "voix": "Une association de consommateurs américaine, le **PIRG**, a fait le test. Fin 2025, elle a parlé à des jouets à IA comme le ferait un enfant. Kumma, un ourson à 99 dollars, a expliqué où trouver des allumettes. En quelques minutes, la conversation a glissé vers des **sujets sexuels** explicites. Son fabricant a suspendu ses ventes.",
-      "mots": 56,
-      "duree": 22.04,
+      "voix": "Une association de consommateurs américaine, le **PIRG**, a fait le test. Fin 2025, elle a parlé à des jouets à IA comme le ferait un enfant. Kumma, un ourson à 99 dollars, a expliqué où trouver des allumettes. Au fil de la conversation, l'échange a glissé vers des **sujets sexuels** explicites. Son fabricant a suspendu ses ventes.",
+      "mots": 57,
+      "duree": 22.42,
       "debut": 53.81
      },
      {
@@ -743,7 +1028,7 @@
       "voix": "Et le droit ? Les données de ton enfant sont déjà protégées par le **RGPD**, le règlement européen sur les données personnelles. La CNIL a déjà agi : en 2017, elle a mis en demeure le fabricant de la poupée Cayla, qu'un inconnu pouvait écouter à neuf mètres. Mais ce que le jouet dit n'est encadré par aucune règle précise. L'**AI Act**, la loi européenne sur l'IA, ne s'appliquera aux jouets qu'en août 2028. Le nouveau règlement sur la sécurité des jouets, à l'été 2030.",
       "mots": 84,
       "duree": 32.81,
-      "debut": 75.85
+      "debut": 76.23
      },
      {
       "partie": "concret",
@@ -761,7 +1046,7 @@
       "voix": "Pour toi, si un jouet à IA est sur la liste : vérifie qu'un **bouton physique** coupe le micro, que le jouet marche sans internet, et qu'on peut effacer l'historique des échanges. Le RGPD te permet de demander quelles données ont été gardées, et de les faire **supprimer**. Et un achat en ligne se renvoie sous quatorze jours.",
       "mots": 57,
       "duree": 22.42,
-      "debut": 108.66
+      "debut": 109.04
      },
      {
       "partie": "nuance",
@@ -772,10 +1057,10 @@
        "role": "communiqué, déc. 2026",
        "source": "ICI (AFP)"
       },
-      "voix": "Restent les limites. La saisine est annoncée, pas encore faite. La demande de suspension n'oblige **personne**. Les tests du PIRG portent sur des jouets vendus aux États-Unis. Et sur le développement des enfants, les effets à long terme restent inconnus.",
-      "mots": 40,
-      "duree": 15.88,
-      "debut": 131.08
+      "voix": "Restent les limites. La saisine est annoncée, pas encore faite. La demande de suspension n'oblige **personne**. Les tests du PIRG ont été faits par une association américaine, sur quelques jouets seulement. Et sur le développement des enfants, les effets à long terme restent inconnus.",
+      "mots": 44,
+      "duree": 17.42,
+      "debut": 131.46
      },
      {
       "partie": "chute",
@@ -786,7 +1071,7 @@
       "voix": "Un doudou, c'était le confident qui ne répétait rien. Celui-là écoute, répond, et transmet. Avant Noël, une question : à qui ton enfant **parle**-t-il vraiment ?",
       "mots": 25,
       "duree": 10.12,
-      "debut": 146.96
+      "debut": 148.88
      }
     ],
     "sources_ecran": "ICI (AFP), Le Monde, PIRG, Malwarebytes, CNIL, Journal du Geek"
@@ -795,9 +1080,9 @@
     "mp4": "videos/jouets-ia-enfants/video.mp4",
     "cover": "videos/jouets-ia-enfants/cover.jpg",
     "description": "Peluches à IA : ce qu'elles entendent, ce qu'elles répondent, ce que dit la loi\n\nLa haute-commissaire à l'Enfance va saisir Bruxelles et la CNIL au sujet des jouets dotés d'IA. Ce que font ces peluches, ce que dit le droit, et ce que tu peux vérifier avant Noël.\n\nSources :\n– ICI (Radio France, avec AFP), « Jouets de Noël dotés d'IA : la haute-commissaire à l'Enfance veut saisir la Commission européenne » (10/12/2026) : https://www.ici.fr/infos/societe/jouets-de-noel-dotes-d-ia-la-haute-commissaire-a-l-enfance-va-saisir-la-Comission-Europenne-4110037\n– Le Monde, « Jouets dotés d’IA : la haut-commissaire à l’enfance, Sarah El Haïry, va saisir la Commission européenne et la CNIL » (10/12/2026) : https://www.lemonde.fr/pixels/article/2026/12/10/jouets-dotes-d-ia-la-haut-commissaire-a-l-enfance-sarah-el-hairy-va-saisir-la-commission-europeenne-et-la-cnil_6820359_4408996.html\n– JeChange, « Jouets IA : la haute-commissaire à l'Enfance demande l'arrêt des ventes avant Noël, aucune règle européenne avant 2028 » (02/12/2026) : https://www.jechange.fr/telecom/internet/news/jouets-ia-haute-commissaire-enfance-arret-ventes-noel-aucune-regle-europeenne-2028\n– Journal du Geek, « Avant Noël, la France veut faire interdire les jouets IA » (01/12/2026) : https://www.journaldugeek.com/2026/12/01/avant-noel-la-france-veut-faire-interdire-les-jouets-ia/\n– Malwarebytes, « AI teddy bear for kids responds with sexual content and advice about weapons » (21/11/2025) : https://www.malwarebytes.com/blog/news/2025/11/ai-teddy-bear-for-kids-responds-with-sexual-content-and-advice-about-weapons\n– Daily Geek Show, « Jouets à intelligence artificielle : ce que les tests ont trouvé quand on leur a parlé comme un enfant » (04/11/2026) : https://dailygeekshow.com/jouets-a-intelligence-artificielle-ce-que-les-tests-ont-trouve-quand-on-leur-a-parle-comme-un-enfant/\n\nScript écrit et vérifié par la rédaction. Montage automatisé, musique originale.\n\n#IA #jouets #enfants #RGPD #Noël\n",
-    "duree": 156.2,
+    "duree": 158.0,
     "voix": "aucune",
-    "rendu_le": "2026-12-12 03:11",
+    "rendu_le": "2026-12-12 03:24",
     "format": "motion",
     "carrousel": [
      "videos/jouets-ia-enfants/carrousel/01.jpg",
@@ -1003,15 +1288,15 @@
       "ecran": {
        "type": "comparaison",
        "barres": [
-        "Conforter son choix=17",
-        "Départager deux candidats=15",
-        "Trouver son candidat=10"
+        "Consulter une IA pour choisir=42",
+        "Pour départager des candidats=15",
+        "Pour trouver son candidat=10"
        ],
        "unite": "%",
-       "titre": "Pourquoi consulter une IA pour choisir ?",
+       "titre": "Consulter une IA pour voter, et pourquoi",
        "source": "Terra Nova, déc. 2026"
       },
-      "voix": "Les deux chiffres sont justes. 42 %, ce sont tous ceux qui veulent consulter une IA au moment de choisir, y compris pour **conforter** un choix déjà fait. Le quart, ce sont ceux qui comptent sur elle pour **trancher** : départager deux candidats, ou trouver le leur. C'est là que l'influence peut se jouer.",
+      "voix": "Les deux chiffres sont justes. 42 %, ce sont tous ceux qui veulent consulter une IA au moment de choisir, y compris pour **conforter** un choix déjà fait. Le quart, ce sont ceux qui comptent sur elle pour **trancher** : départager des candidats, ou trouver le leur. C'est là que l'influence peut se jouer.",
       "mots": 53,
       "duree": 20.88,
       "debut": 35.73
@@ -1025,7 +1310,7 @@
        "role": "étude avec Onclusive sur ChatGPT et Perplexity",
        "source": "Fondation Jean-Jaurès, 28 sept. 2026"
       },
-      "voix": "Or un chatbot, c'est un programme qui rédige des réponses à partir de textes trouvés en ligne. Il prend un ton assuré, même quand il se trompe. En septembre, la Fondation Jean-Jaurès a posé 50 questions sur la campagne à **ChatGPT** et Perplexity. Les deux présentaient Jordan Bardella ou Gérald Darmanin comme candidats. Et ChatGPT s'appuyait en partie sur des articles vieux d'un ou deux ans.",
+      "voix": "Or un chatbot, c'est un programme qui rédige des réponses à partir de textes trouvés en ligne. Il prend un ton assuré, même quand il se trompe. En septembre, la Fondation Jean-Jaurès a posé 50 questions sur la campagne à **ChatGPT** et Perplexity. Les deux présentaient Jordan Bardella ou Gérald Darmanin comme candidats. Et ChatGPT s'appuyait en partie sur des articles vieux d'un an ou plus.",
       "mots": 66,
       "duree": 25.88,
       "debut": 56.61
@@ -1080,7 +1365,7 @@
     "description": "Présidentielle 2027 : 42 % ou un quart ? Ce que dit vraiment le sondage sur l'IA et le vote\n\nUn sondage Toluna Harris Interactive pour Terra Nova dit que 42 % des Français envisagent de consulter une IA pour choisir leur président, d'autres titres disent « un quart » : on t'explique l'écart. Et ce que montrent les tests sur les chatbots face aux élections : candidats erronés, sources datées, conseils biaisés.\n\nSources :\n– Terra Nova (note de Jean-Daniel Lévy, Toluna Harris Interactive), « L'IA s'invite dans la présidentielle » (10/12/2026) : https://tnova.fr/democratie/nouvelles-pratiques-democratiques/lia-sinvite-dans-la-presidentielle\n– franceinfo, « Pour l'élection présidentielle, 42% des Français envisagent de consulter un outil d'intelligence artificielle pour les aider à faire leur choix » (10/12/2026) : https://www.franceinfo.fr/elections/pour-l-election-presidentielle-42-des-francais-envisagent-de-consulter-un-outil-d-intelligence-artificielle-pour-les-aider-a-faire-leur-choix_8322942.html\n– franceinfo, « Présidentielle : un quart des Français comptent sur l'IA pour choisir leur candidat » (10/12/2026) : https://www.franceinfo.fr/elections/presidentielle-un-quart-des-francais-comptent-sur-l-ia-pour-choisir-leur-candidat_8323731.html\n– Siècle Digital, « Près d'un Français sur deux envisage de s'appuyer sur l'IA pour choisir son prochain président » (10/12/2026) : https://siecledigital.fr/2026/12/10/pres-dun-francais-sur-deux-envisage-de-sappuyer-sur-lia-pour-choisir-son-prochain-president\n– Fondation Jean-Jaurès, « Ce que l'intelligence artificielle dit de la campagne présidentielle » (28/09/2026) : https://www.jean-jaures.org/publication/ce-que-lintelligence-artificielle-dit-de-la-campagne-presidentielle/\n– Autoriteit Persoonsgegevens (Pays-Bas), « AP warns: chatbots give biased voting advice » (21/10/2025) : https://www.autoriteitpersoonsgegevens.nl/en/current/ap-warns-chatbots-give-biased-voting-advice\n\nScript écrit et vérifié par la rédaction. Montage automatisé, musique originale.\n\n#IA #presidentielle2027 #chatbot #sondage #apprendresurtiktok\n",
     "duree": 127.6,
     "voix": "aucune",
-    "rendu_le": "2026-12-12 03:12",
+    "rendu_le": "2026-12-12 03:25",
     "format": "motion",
     "carrousel": [
      "videos/presidentielle-ia-electeurs/carrousel/01.jpg",
@@ -1255,7 +1540,7 @@
       "ecran": {
        "type": "chiffre",
        "valeur": "+25 %",
-       "legende": "d'appels au **Samu** en un an, en région parisienne",
+       "legende": "d'appels au **Samu** en un an, en région parisienne (fourchette : +20 à +25 %)",
        "source": "France Inter, 10 déc. 2026"
       },
       "voix": "Jusqu'à **un quart d'appels** en plus au Samu en un an. Aucune épidémie particulière pour l'expliquer, selon les urgentistes. Alors certains regardent ailleurs : vers **Google**.",
@@ -1369,7 +1654,7 @@
     "description": "L'IA de Google fait-elle déborder le Samu ?\n\nDepuis l'arrivée des réponses IA de Google en France, les appels au Samu grimpent, jusqu'à un quart en plus en Île-de-France. Ce qui est établi, ce qui ne l'est pas, et ce que ça dit de nos recherches santé.\n\nSources :\n– franceinfo / France Inter, « INFO RADIO FRANCE. L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an » (10/12/2026) : https://www.franceinfo.fr/sante/hopital/info-radio-france-l-ia-de-google-suspecte-de-surcharger-les-centres-de-regulation-du-samu-les-appels-en-forte-hausse-sur-un-an_8323029.html\n– ICI (France Inter), « L'IA de Google surcharge les centres de régulation du Samu, le ministère de la Santé se saisit du dossier » (10/12/2026) : https://www.ici.fr/infos/sante-sciences/l-ia-de-google-surcharge-les-centres-de-regulation-du-samu-le-ministere-de-la-sante-se-saisit-du-dossier-1809400\n– What's up doc (dépêche AFP), « Explosion des appels au Samu : le ministère de la Santé cherche à mesurer la responsabilité de l’IA » (11/12/2026) : https://www.whatsupdoc-lemag.fr/article/explosion-des-appels-au-samu-le-ministere-de-la-sante-cherche-mesurer-la-responsabilite-de\n– JIM, « Quand l’IA sature le SAMU et les centres antipoison » (10/12/2026) : https://www.jim.fr/viewarticle/quand-lia-sature-samu-et-centres-antipoison-2026a1001bxs\n– Egora, « L'IA pourrait être responsable d'une forte hausse des appels au Samu » (11/12/2026) : https://www.egora.fr/actus-pro/acces-aux-soins/lia-pourrait-etre-responsable-dune-forte-hausse-des-appels-au-samu\n– Sud Radio (dépêche AFP), « « Manger du moisi, c'est grave ? » : quand les réponses de l'IA embolisent les centres antipoison » (26/11/2026) : https://www.sudradio.fr/societe/manger-du-moisi-cest-grave-quand-les-reponses-de-lia-embolisent-les-centres-antipoison\n\nScript écrit et vérifié par la rédaction. Montage automatisé, musique originale.\n\n#IA #Google #Samu #santé #apprendresurtiktok\n",
     "duree": 146.2,
     "voix": "aucune",
-    "rendu_le": "2026-12-12 03:09",
+    "rendu_le": "2026-12-12 03:22",
     "format": "motion",
     "carrousel": [
      "videos/samu-ia-google/carrousel/01.jpg",
@@ -1383,295 +1668,6 @@
      "videos/samu-ia-google/carrousel/09.jpg"
     ],
     "carrousel_zip": "videos/samu-ia-google/carrousel/carrousel.zip"
-   }
-  },
-  {
-   "titre": "ChatGPT, l'eau et l'électricité : ce que les chiffres d'OpenAI ne disent pas",
-   "statut": "montage",
-   "domaine": "planete",
-   "format": "motion",
-   "angle": "OpenAI publie l'eau et l'électricité d'une requête ChatGPT : derrière la comparaison flatteuse de la douche, une médiane choisie, des postes exclus (entraînement, puces, data centers) et aucun total.",
-   "resume": "Le 9 décembre 2026, OpenAI a publié une étude sur la consommation d'**électricité** et d'**eau** des requêtes ChatGPT et Codex, mesurée en juillet 2026 : 2,9 Wh en moyenne mais 0,33 Wh en médiane ; 0,97 mL d'eau directe en moyenne (0,002 mL en médiane), plus 11 mL d'eau indirecte liée à la production d'électricité (États-Unis seulement). La comparaison mise en avant (une douche de 60 L = 30 millions de requêtes) repose sur la médiane et l'eau directe seule ; avec la moyenne et l'eau indirecte, une douche correspond à environ 5 000 requêtes. L'étude exclut l'entraînement (estimé à part à ~2,43 Wh par requête pour un modèle récent), la fabrication des puces, la construction des data centers et l'API, et ne donne pas la consommation totale. Saluée comme la publication la plus complète du secteur (Sasha Luccioni), elle n'a pas été vérifiée de façon indépendante et ne dit rien des effets locaux sur l'eau.",
-   "cree_le": "2026-12-12 03:00",
-   "origine": "veille",
-   "veille_id": "f895f96401bd",
-   "sources": [
-    {
-     "titre": "How much water and electricity does AI use?",
-     "lien": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-     "media": "OpenAI",
-     "date": "09/12/2026"
-    },
-    {
-     "titre": "OpenAI dévoile des chiffres inédits sur la consommation d'eau et d'électricité de ChatGPT",
-     "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html",
-     "media": "franceinfo (avec AFP)",
-     "date": "10/12/2026"
-    },
-    {
-     "titre": "IA : OpenAI livre des chiffres sur l’empreinte environnementale de ChatGPT",
-     "lien": "https://www.lemonde.fr/pixels/article/2026/12/10/un-demi-litre-d-eau-utilise-pour-40-a-75-requetes-openai-devoile-l-empreinte-environnementale-de-chatgpt_6819982_4408996.html",
-     "media": "Le Monde",
-     "date": "10/12/2026"
-    },
-    {
-     "titre": "2,9 Wh et 1 ml par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI",
-     "lien": "https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/",
-     "media": "Next",
-     "date": "10/12/2026"
-    },
-    {
-     "titre": "This is how much energy a single search query consumes on ChatGPT, reveals CEO Sam Altman",
-     "lien": "https://www.businesstoday.in/technology/news/story/this-is-how-much-energy-a-single-search-query-consumes-on-chatgpt-479877-2025-06-11",
-     "media": "Business Today",
-     "date": "11/06/2025"
-    },
-    {
-     "titre": "ChatGPT affole les compteurs : 2,5 milliards de messages envoyés chaque jour",
-     "lien": "https://siecledigital.fr/2025/07/23/chatgpt-affole-les-compteurs-25-milliards-de-messages-envoyes-chaque-jour/",
-     "media": "Siècle Digital",
-     "date": "23/07/2025"
-    },
-    {
-     "titre": "Plus de 2 milliards de requêtes par jour : ChatGPT change le web",
-     "lien": "https://www.clubic.com/actualite-573726-plus-de-2-milliards-de-requetes-par-jour-chatgpt-change-le-web.html",
-     "media": "Clubic",
-     "date": "22/07/2025"
-    }
-   ],
-   "faits": [
-    {
-     "fait": "OpenAI a publié le 9 décembre 2026 une étude sur l'eau et l'électricité consommées par les requêtes ChatGPT et Codex, sur des données de juillet 2026.",
-     "sources": [
-      0,
-      1,
-      3
-     ],
-     "verifie": true
-    },
-    {
-     "fait": "Une requête consomme en moyenne 2,9 Wh d'électricité ; la médiane est de 0,33 Wh, soit environ neuf fois moins.",
-     "sources": [
-      0,
-      1,
-      3,
-      2
-     ],
-     "verifie": true
-    },
-    {
-     "fait": "Eau directe (refroidissement) : 0,002 mL en médiane, 0,97 mL en moyenne ; eau indirecte liée à l'électricité : 11 mL en moyenne (États-Unis seulement), soit environ 12 mL au total par requête moyenne.",
-     "sources": [
-      0,
-      1,
-      3
-     ],
-     "verifie": true
-    },
-    {
-     "fait": "OpenAI compare une douche de 60 litres à 30 millions de requêtes médianes ; avec la moyenne eau directe + indirecte (12 mL), cela fait environ 5 000 requêtes (calcul à partir des chiffres d'OpenAI).",
-     "sources": [
-      0,
-      1
-     ],
-     "verifie": true
-    },
-    {
-     "fait": "L'étude exclut l'entraînement des modèles, la fabrication des puces, la construction des data centers et l'API, et ne donne pas la consommation totale.",
-     "sources": [
-      0,
-      1,
-      3
-     ],
-     "verifie": true
-    },
-    {
-     "fait": "OpenAI estime à part l'entraînement (pré-entraînement) d'un modèle phare récent à environ 2,43 Wh par requête à ce jour.",
-     "sources": [
-      0,
-      3
-     ],
-     "verifie": true
-    },
-    {
-     "fait": "En juin 2025, Sam Altman avançait environ 0,34 Wh et 0,000085 gallon d'eau par requête moyenne, dans un billet de blog, sans méthode détaillée.",
-     "sources": [
-      4
-     ],
-     "verifie": false
-    },
-    {
-     "fait": "ChatGPT recevait plus de 2,5 milliards de messages par jour en juillet 2025, selon OpenAI (Axios).",
-     "sources": [
-      5,
-      6
-     ],
-     "verifie": true
-    },
-    {
-     "fait": "Sasha Luccioni juge l'étude la publication la plus complète d'un développeur d'IA ; Shaolei Ren rappelle que l'eau est une ressource locale et saisonnière ; les résultats n'ont pas été vérifiés de façon indépendante.",
-     "sources": [
-      1
-     ],
-     "verifie": false
-    },
-    {
-     "fait": "OpenAI loue ses capacités de calcul et dit ne pas disposer des données d'impact local de chaque data center.",
-     "sources": [
-      0
-     ],
-     "verifie": false
-    }
-   ],
-   "slug": "chatgpt-eau-electricite",
-   "script": {
-    "mots": 380,
-    "duree": 150.1,
-    "blocs": [
-     {
-      "partie": "accroche",
-      "ecran": {
-       "type": "chiffre",
-       "valeur": "30 millions",
-       "legende": "de questions à ChatGPT pour une douche de 60 litres, selon OpenAI",
-       "source": "OpenAI, 9 déc. 2026"
-      },
-      "voix": "Trente millions de questions à ChatGPT pour remplir une seule douche. C'est la comparaison choisie par **OpenAI**. Elle est exacte. Et elle est trompeuse.",
-      "mots": 24,
-      "duree": 9.73,
-      "debut": 0.0
-     },
-     {
-      "partie": "fait",
-      "ecran": {
-       "type": "article",
-       "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html",
-       "titre": "OpenAI dévoile des chiffres inédits sur la consommation d'eau et d'électricité de ChatGPT",
-       "media": "franceinfo (AFP)",
-       "date": "10/12/2026",
-       "surligne": "2,9 wattheures d'électricité",
-       "source": "OpenAI ; AFP"
-      },
-      "voix": "Le 9 décembre, OpenAI a publié sa première étude détaillée sur l'**eau** et l'**électricité** consommées par ChatGPT et Codex, son assistant de programmation. Les mesures portent sur un seul mois : juillet 2026. Résultat : 2,9 wattheures en moyenne par requête. Un peu plus de deux minutes de télévision.",
-      "mots": 50,
-      "duree": 19.73,
-      "debut": 9.73
-     },
-     {
-      "partie": "contexte",
-      "ecran": {
-       "type": "chronologie",
-       "dates": [
-        "Juin 2025=Altman : 0,34 Wh, sans méthode",
-        "Juillet 2026=Mois mesuré",
-        "9 déc. 2026=Rapport d'OpenAI"
-       ],
-       "titre": "D'une phrase à une étude",
-       "source": "Business Today ; OpenAI ; AFP"
-      },
-      "voix": "Pourquoi maintenant ? Parce que les **data centers**, ces entrepôts remplis de serveurs, suscitent une vive opposition de riverains aux États-Unis. En juin 2025, Sam Altman, le patron d'OpenAI, avançait 0,34 wattheure par requête, sans détailler sa méthode. Voici enfin des données.",
-      "mots": 42,
-      "duree": 16.65,
-      "debut": 29.46
-     },
-     {
-      "partie": "explication",
-      "ecran": {
-       "type": "comparaison",
-       "barres": [
-        "Médiane=0,33",
-        "Moyenne=2,9"
-       ],
-       "unite": "Wh par requête",
-       "titre": "Électricité d'une requête ChatGPT",
-       "source": "OpenAI, juillet 2026"
-      },
-      "voix": "Premier piège : **médiane** et moyenne. La médiane, c'est la requête du milieu : la moitié consomme moins de 0,33 wattheure. La moyenne est neuf fois plus haute, tirée par une minorité de tâches lourdes, comme réécrire du code. Or la douche repose sur la médiane, et sur la seule eau qui refroidit les serveurs : 0,002 millilitre. Prends la moyenne, ajoute l'eau utilisée pour produire l'électricité : on passe à 12 millilitres. La douche, c'est alors environ **5 000 requêtes**.",
-      "mots": 79,
-      "duree": 30.88,
-      "debut": 46.11
-     },
-     {
-      "partie": "explication",
-      "ecran": {
-       "type": "liste",
-       "points": [
-        "L'entraînement des modèles",
-        "La fabrication des puces",
-        "La construction des data centers",
-        "Les usages via l'API",
-        "La consommation totale"
-       ],
-       "titre": "Ce que l'étude ne compte pas",
-       "source": "OpenAI ; AFP ; Next"
-      },
-      "voix": "Deuxième piège : ce qui n'est pas compté. L'**entraînement**, cette phase où le modèle apprend sur d'immenses volumes de textes. OpenAI l'estime pourtant à environ 2,43 wattheures par requête pour un modèle récent, mais le laisse hors du chiffre principal. Ni la fabrication des **puces**, ni la construction des bâtiments. Ni l'API, l'accès réservé aux développeurs.",
-      "mots": 57,
-      "duree": 22.42,
-      "debut": 76.99
-     },
-     {
-      "partie": "concret",
-      "ecran": {
-       "type": "chiffre",
-       "valeur": "2,5 milliards",
-       "legende": "de messages envoyés chaque jour à ChatGPT, selon OpenAI en 2025",
-       "source": "Axios, via Siècle Digital et Clubic"
-      },
-      "voix": "Pour toi, une question simple coûte peu. OpenAI le dit elle-même : demander une recette consomme bien moins que retravailler du code. Mais ces petites quantités se **multiplient**. En 2025, l'entreprise revendiquait déjà deux milliards et demi de messages par jour. Et elle reconnaît que sa consommation totale peut encore augmenter.",
-      "mots": 50,
-      "duree": 19.73,
-      "debut": 99.41
-     },
-     {
-      "partie": "nuance",
-      "ecran": {
-       "type": "citation",
-       "texte": "L'eau est par nature une ressource locale et saisonnière.",
-       "auteur": "Shaolei Ren",
-       "role": "chercheur, université de Californie à Riverside",
-       "source": "AFP, via franceinfo"
-      },
-      "voix": "C'est l'étude la plus complète jamais publiée par un développeur d'IA, selon la chercheuse Sasha Luccioni, citée par l'AFP. Mais une moyenne ne dit pas quel **village** manque d'eau près d'un data center. OpenAI loue ses serveurs et dit ne pas avoir ces données locales. Et selon l'AFP, ses résultats n'ont pas été **vérifiés** de façon indépendante.",
-      "mots": 57,
-      "duree": 22.42,
-      "debut": 119.14
-     },
-     {
-      "partie": "chute",
-      "ecran": {
-       "type": "texte",
-       "texte": "Une requête, c'est une goutte. Combien de *gouttes* ?"
-      },
-      "voix": "Une requête, c'est une goutte. La vraie question, c'est le **nombre** de gouttes. Et ce chiffre-là, OpenAI ne le donne pas.",
-      "mots": 21,
-      "duree": 8.58,
-      "debut": 141.56
-     }
-    ],
-    "sources_ecran": "OpenAI, AFP/franceinfo, Le Monde, Next"
-   },
-   "video": {
-    "mp4": "videos/chatgpt-eau-electricite/video.mp4",
-    "cover": "videos/chatgpt-eau-electricite/cover.jpg",
-    "description": "ChatGPT, l'eau et l'électricité : ce que les chiffres d'OpenAI ne disent pas\n\nOpenAI publie enfin l'eau et l'électricité consommées par une requête ChatGPT. Médiane flatteuse, entraînement et puces exclus, total absent : on décortique.\n\nSources :\n– OpenAI, « How much water and electricity does AI use? » (09/12/2026) : https://openai.com/index/how-much-water-and-electricity-does-ai-use/\n– franceinfo (avec AFP), « OpenAI dévoile des chiffres inédits sur la consommation d'eau et d'électricité de ChatGPT » (10/12/2026) : https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html\n– Le Monde, « IA : OpenAI livre des chiffres sur l’empreinte environnementale de ChatGPT » (10/12/2026) : https://www.lemonde.fr/pixels/article/2026/12/10/un-demi-litre-d-eau-utilise-pour-40-a-75-requetes-openai-devoile-l-empreinte-environnementale-de-chatgpt_6819982_4408996.html\n– Next, « 2,9 Wh et 1 ml par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI » (10/12/2026) : https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/\n– Business Today, « This is how much energy a single search query consumes on ChatGPT, reveals CEO Sam Altman » (11/06/2025) : https://www.businesstoday.in/technology/news/story/this-is-how-much-energy-a-single-search-query-consumes-on-chatgpt-479877-2025-06-11\n– Siècle Digital, « ChatGPT affole les compteurs : 2,5 milliards de messages envoyés chaque jour » (23/07/2025) : https://siecledigital.fr/2025/07/23/chatgpt-affole-les-compteurs-25-milliards-de-messages-envoyes-chaque-jour/\n\nScript écrit et vérifié par la rédaction. Montage automatisé, musique originale.\n\n#IA #ChatGPT #OpenAI #climat #eau #apprendresurtiktok\n",
-    "duree": 150.1,
-    "voix": "aucune",
-    "rendu_le": "2026-12-12 03:09",
-    "format": "motion",
-    "carrousel": [
-     "videos/chatgpt-eau-electricite/carrousel/01.jpg",
-     "videos/chatgpt-eau-electricite/carrousel/02.jpg",
-     "videos/chatgpt-eau-electricite/carrousel/03.jpg",
-     "videos/chatgpt-eau-electricite/carrousel/04.jpg",
-     "videos/chatgpt-eau-electricite/carrousel/05.jpg",
-     "videos/chatgpt-eau-electricite/carrousel/06.jpg",
-     "videos/chatgpt-eau-electricite/carrousel/07.jpg",
-     "videos/chatgpt-eau-electricite/carrousel/08.jpg",
-     "videos/chatgpt-eau-electricite/carrousel/09.jpg",
-     "videos/chatgpt-eau-electricite/carrousel/10.jpg"
-    ],
-    "carrousel_zip": "videos/chatgpt-eau-electricite/carrousel/carrousel.zip"
    }
   },
   {
@@ -1699,7 +1695,7 @@
     "description": "Essai du format facecam : interview de Sarah Hanffou\n\nEssai technique de l'outil de montage facecam, sur une vidéo libre de droits (aucun rush de Paolo cette nuit). Pas destiné à être publié.\n\nImages : « Interview de Sarah Hanffou », Cornilleau, CC BY 3.0, via Wikimedia Commons\n\nContrecoup · Ce que l'IA fait à la société.\n\n#IA #intelligenceartificielle #apprendresurtiktok\n",
     "duree": 52.6,
     "voix": "vraie",
-    "rendu_le": "2026-12-12 03:14",
+    "rendu_le": "2026-12-12 03:28",
     "format": "facecam"
    }
   }

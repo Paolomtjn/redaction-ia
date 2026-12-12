@@ -5,7 +5,7 @@ Montage automatique d'une vidéo « facecam + incrustations » (format 2).
 
 Ce que fait l'outil, tout seul :
   1. transcrit ta voix mot par mot (Whisper, en local, gratuit) ;
-  2. coupe les blancs, les « euh » isolés et les silences trop longs ;
+  2. coupe les blancs, les « euh » isolés et les prises ratées (phrase recommencée, « je recommence ») ;
   3. recadre en 9:16 en suivant ton visage (détection de visage OpenCV) ;
   4. ajoute les sous-titres mot par mot dans la charte (mots-clés en vermillon),
      le bandeau de titre au début, le nom du média, des zooms lents sur les mots forts ;
@@ -82,16 +82,45 @@ def recoller(mots: list[dict]) -> list[dict]:
     return out
 
 
+RECOMMENCE = re.compile(r"\b(je|on) (recommence|reprends|la refais|refais)\b|\bcoupez\b|\bpardon,? je\b", re.I)
+
+
+def _norm(w: str) -> str:
+    return re.sub(r"[^\wà-ÿ]", "", w.lower())
+
+
+def enlever_rates(prises: list[list[dict]]) -> list[list[dict]]:
+    """Une « prise » = un morceau de parole entre deux silences.
+    - si la prise suivante recommence par les mêmes 3 mots, la prise en cours était ratée : on l'enlève ;
+    - si une prise contient « je recommence », « je reprends », « coupez »… : on l'enlève, avec la prise d'avant."""
+    garde = [True] * len(prises)
+    for i, p in enumerate(prises):
+        texte = " ".join(m["mot"] for m in p)
+        if RECOMMENCE.search(texte):
+            garde[i] = False
+            if i > 0:
+                garde[i - 1] = False
+    debut = [[_norm(m["mot"]) for m in p[:3]] for p in prises]
+    for i in range(len(prises) - 1):
+        if len(debut[i]) == 3 and debut[i] == debut[i + 1]:
+            garde[i] = False
+    return [p for p, g in zip(prises, garde) if g]
+
+
 def segments_a_garder(mots: list[dict], duree: float, marge=0.12, blanc_max=0.45) -> list[tuple[float, float]]:
-    """Garde la parole, coupe les blancs de plus de 0,45 s et les « euh » isolés."""
-    utiles = [m for m in mots if re.sub(r"[^\wà-ÿ]", "", m["mot"].lower()) not in REMPLISSAGE]
-    segs: list[list[float]] = []
+    """Garde la parole ; coupe les blancs de plus de 0,45 s, les « euh » isolés et les prises ratées."""
+    utiles = [m for m in mots if _norm(m["mot"]) not in REMPLISSAGE]
+    prises: list[list[dict]] = []
     for m in utiles:
-        a, b = max(0.0, m["debut"] - marge), min(duree, m["fin"] + marge)
-        if segs and a - segs[-1][1] <= blanc_max:
-            segs[-1][1] = max(segs[-1][1], b)
+        if prises and m["debut"] - prises[-1][-1]["fin"] <= blanc_max + 2 * marge:
+            prises[-1].append(m)
         else:
-            segs.append([a, b])
+            prises.append([m])
+    avant = len(prises)
+    prises = enlever_rates(prises)
+    if len(prises) < avant:
+        print(f"  {avant - len(prises)} prise(s) ratée(s) coupée(s)")
+    segs = [[max(0.0, p[0]["debut"] - marge), min(duree, p[-1]["fin"] + marge)] for p in prises]
     return [(a, b) for a, b in segs if b - a > 0.25]
 
 
@@ -307,6 +336,11 @@ def monter_facecam(rush: Path, titre: str = "", domaine: str = "", sortie_nom: s
     # 4) audio : voix + musique très basse + générique
     wav = travail / "mix.wav"
     voix = M.lire_audio(coupe, duree)
+    # voix ramenée à un niveau standard avant le mixage (un rush peut être très faible)
+    parle = np.abs(voix).mean(axis=1) > 0.005
+    rms = float(np.sqrt((voix[parle] ** 2).mean())) if parle.any() else 0.0
+    if rms > 0:
+        voix = voix * min(12.0, 0.1 / rms)
     mus = M.lire_audio(ICI / "sons" / ("fond-tension.mp3" if domaine in ("politique", "guerre", "justice") else "fond-veille.mp3"), duree)
     n = len(voix)
     env = np.convolve(np.abs(voix).mean(axis=1), np.ones(int(0.3 * SR)) / int(0.3 * SR), mode="same")
@@ -326,6 +360,7 @@ def monter_facecam(rush: Path, titre: str = "", domaine: str = "", sortie_nom: s
         w.setsampwidth(2)
         w.setframerate(SR)
         w.writeframes((mix * 32767).astype("<i2").tobytes())
+    M.normaliser(wav, -15.0)
 
     # 5) image par image : vidéo + zoom + incrustations
     sortie = ROOT / "docs" / "videos" / nom

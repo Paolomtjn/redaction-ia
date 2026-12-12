@@ -34,12 +34,12 @@ Aux municipales de mars, 16 % des électeurs avaient déjà interrogé une IA av
 
 ## explication
 ecran: comparaison
-barres: Conforter son choix=17 | Départager deux candidats=15 | Trouver son candidat=10
+barres: Consulter une IA pour choisir=42 | Pour départager des candidats=15 | Pour trouver son candidat=10
 unite: %
-titre: Pourquoi consulter une IA pour choisir ?
+titre: Consulter une IA pour voter, et pourquoi
 source: Terra Nova, déc. 2026
 
-Les deux chiffres sont justes. 42 %, ce sont tous ceux qui veulent consulter une IA au moment de choisir, y compris pour **conforter** un choix déjà fait. Le quart, ce sont ceux qui comptent sur elle pour **trancher** : départager deux candidats, ou trouver le leur. C'est là que l'influence peut se jouer.
+Les deux chiffres sont justes. 42 %, ce sont tous ceux qui veulent consulter une IA au moment de choisir, y compris pour **conforter** un choix déjà fait. Le quart, ce sont ceux qui comptent sur elle pour **trancher** : départager des candidats, ou trouver le leur. C'est là que l'influence peut se jouer.
 
 ## explication
 ecran: citation
@@ -48,7 +48,7 @@ auteur: Fondation Jean-Jaurès
 role: étude avec Onclusive sur ChatGPT et Perplexity
 source: Fondation Jean-Jaurès, 28 sept. 2026
 
-Or un chatbot, c'est un programme qui rédige des réponses à partir de textes trouvés en ligne. Il prend un ton assuré, même quand il se trompe. En septembre, la Fondation Jean-Jaurès a posé 50 questions sur la campagne à **ChatGPT** et Perplexity. Les deux présentaient Jordan Bardella ou Gérald Darmanin comme candidats. Et ChatGPT s'appuyait en partie sur des articles vieux d'un ou deux ans.
+Or un chatbot, c'est un programme qui rédige des réponses à partir de textes trouvés en ligne. Il prend un ton assuré, même quand il se trompe. En septembre, la Fondation Jean-Jaurès a posé 50 questions sur la campagne à **ChatGPT** et Perplexity. Les deux présentaient Jordan Bardella ou Gérald Darmanin comme candidats. Et ChatGPT s'appuyait en partie sur des articles vieux d'un an ou plus.
 
 ## concret
 ecran: chiffre

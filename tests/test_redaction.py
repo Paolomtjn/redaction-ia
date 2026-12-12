@@ -142,6 +142,25 @@ class SousTitres(unittest.TestCase):
                 self.assertNotIn(mots[g[-1]]["mot"].lower(), monter.PETITS, ligne)
 
 
+class Facecam(unittest.TestCase):
+    def test_prises_ratees(self):
+        import facecam
+        def w(t, a):
+            return {"mot": t, "debut": a, "fin": a + 0.3}
+        mots = [w("Aujourd'hui", 0), w("on", 0.4), w("parle", 0.8),                       # prise ratée…
+                w("Aujourd'hui", 3), w("on", 3.4), w("parle", 3.8), w("d'IA.", 4.2),      # …reprise juste après
+                w("Ça", 8), w("change", 8.4), w("tout.", 8.8), w("Je", 10), w("recommence.", 10.4),
+                w("Ça", 12), w("change", 12.4), w("beaucoup.", 12.8)]
+        segs = facecam.segments_a_garder(mots, 20)
+        self.assertEqual(len(segs), 2)
+        self.assertTrue(segs[0][0] > 2.5 and segs[1][0] > 11.5)
+
+    def test_apostrophes_recollees(self):
+        import facecam
+        r = facecam.recoller([{"mot": "l", "debut": 0, "fin": .1}, {"mot": "'école", "debut": .1, "fin": .5}, {"mot": "peut", "debut": .6, "fin": .8}, {"mot": "-être", "debut": .8, "fin": 1}])
+        self.assertEqual([m["mot"] for m in r], ["l’école", "peut-être"])
+
+
 class Veille(unittest.TestCase):
     def test_detection_anglais(self):
         from traduction import est_anglais

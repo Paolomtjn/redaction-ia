@@ -1,7 +1,7 @@
 ---
 titre: L'IA de Google fait-elle déborder le Samu ?
 cover: Google fait-il sonner le 15 ?
-cover_chiffre: +25 %
+cover_chiffre: +20 à 25 %
 domaine: sante
 description: Depuis l'arrivée des réponses IA de Google en France, les appels au Samu grimpent, jusqu'à un quart en plus en Île-de-France. Ce qui est établi, ce qui ne l'est pas, et ce que ça dit de nos recherches santé.
 hashtags: #IA #Google #Samu #santé #apprendresurtiktok
@@ -11,7 +11,7 @@ sources_ecran: France Inter, franceinfo, ICI, AFP, JIM, Google
 ## accroche
 ecran: chiffre
 valeur: +25 %
-legende: d'appels au **Samu** en un an, en région parisienne
+legende: d'appels au **Samu** en un an, en région parisienne (fourchette : +20 à +25 %)
 source: France Inter, 10 déc. 2026
 
 Jusqu'à **un quart d'appels** en plus au Samu en un an. Aucune épidémie particulière pour l'expliquer, selon les urgentistes. Alors certains regardent ailleurs : vers **Google**.

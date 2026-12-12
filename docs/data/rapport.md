@@ -34,6 +34,18 @@ Mon conseil : **enregistre-toi pour de vrai** avant de cloner. Pour chaque sujet
 
 Pour le clonage plus tard : il faut 2 à 3 min de lecture propre dans `~/media-ia/voix/echantillons/` et **environ 10 Go libres** (ton disque n'a qu'environ 2 Go libres). Tes enregistrements ne partent jamais en ligne : c'est bloqué à trois endroits (.gitignore, script de publication, test automatique).
 
+## La relecture des scripts
+
+Après l'écriture, une relecture indépendante a revérifié chaque chiffre, date et citation sur les sources (sauf Le Monde et le site de l'autorité néerlandaise, illisibles automatiquement). Tout le reste est confirmé. Corrigé avant montage :
+
+- **Samu** : « +25 % » devient « +20 à 25 % » (les sources donnent une fourchette).
+- **Présidentielle** : « départager *deux* candidats » devient « des candidats » (texte exact de Terra Nova) ; le chiffre de 17 %, non publié dans le texte de la note, est retiré du graphique.
+- **Jouets** : citation correctement attribuée à ICI (avec AFP) ; « en quelques minutes » retiré (les sources divergent).
+- **Getty** : l'accroche généralisait trop (« pas de contrefaçon ») : elle dit maintenant ce que la cour a jugé, dans ce dossier précis.
+- **ChatGPT** : « questions *médianes* », « l'étude la plus complète à ce jour » (pas « la première »), et la limite : les chiffres ne couvrent qu'un peu plus d'un quart de la capacité de calcul d'OpenAI.
+
+**À trancher par toi** : dans la vidéo Présidentielle, le bloc « concrètement » parle des Pays-Bas plus que du spectateur ; dans Getty, « paires image-texte » simplifie « paires lien-texte » du jugement. Rien de faux, mais tu peux préférer reformuler.
+
 ## Faire une vidéo en 3 étapes
 
 1. **Choisir** : dans la Veille, « En faire une vidéo ».
@@ -44,10 +56,11 @@ Pour le clonage plus tard : il faut 2 à 3 min de lecture propre dans `~/media-i
 
 1. **Regarder les 5 vidéos** et me dire ce qui ne va pas (ton, rythme, faits). Rien n'a été publié sur tes réseaux.
 2. **Activer les robots** (2 min, une seule fois) : dans le Terminal, `cd ~/media-ia/redaction-ia && ./activer-robots.sh`, puis autoriser dans le navigateur. Sans ça, la veille en ligne s'arrête à midi.
-3. **Choisir le nom** dans la short-list, vérifier l'INPI, puis créer les comptes toi-même.
-4. **T'enregistrer** sur un des sujets (le texte est prêt) pour tester ta vraie voix.
-5. **Filmer un vrai rush** facecam et le déposer dans `~/media-ia/rushes/`.
-6. Si tu veux le clonage : libérer de la place sur le disque.
+3. **Valider la vidéo épinglée** de présentation (« Contrecoup, c'est quoi ? », dans Vidéos) : elle parle à la première personne, en ton nom, donc c'est à toi de dire si le texte te va (`sujets/presentation-contrecoup/script.md`).
+4. **Choisir le nom** dans la short-list, vérifier l'INPI, puis créer les comptes toi-même.
+5. **T'enregistrer** sur un des sujets (le texte est prêt) pour tester ta vraie voix.
+6. **Filmer un vrai rush** facecam et le déposer dans `~/media-ia/rushes/`.
+7. Si tu veux le clonage : libérer de la place sur le disque.
 
 ## Problèmes rencontrés
 
@@ -61,5 +74,4 @@ Pour le clonage plus tard : il faut 2 à 3 min de lecture propre dans `~/media-i
 
 - Ta voix sur les 5 sujets (le montage se refait en 1 min par vidéo).
 - Un vrai rush facecam.
-- Une vidéo épinglée de présentation (le texte est dans la charte).
 - Choisir le rythme de publication (proposé dans le Calendrier : 3 vidéos par semaine).

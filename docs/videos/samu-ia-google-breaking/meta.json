@@ -1,7 +1,8 @@
 {
  "duree": 22.0,
  "voix": "aucune",
- "rendu_le": "2026-12-12 03:08",
+ "rendu_le": "2026-12-12 03:22",
  "blocs": 3,
- "temps_de_rendu_s": 9
+ "format": "breaking",
+ "temps_de_rendu_s": 11
 }

@@ -1,139 +1,139 @@
 {
- "titre": "ChatGPT, l'eau et l'électricité : ce que les chiffres d'OpenAI ne disent pas",
- "statut": "montage",
- "domaine": "planete",
- "format": "motion",
- "angle": "OpenAI publie l'eau et l'électricité d'une requête ChatGPT : derrière la comparaison flatteuse de la douche, une médiane choisie, des postes exclus (entraînement, puces, data centers) et aucun total.",
- "resume": "Le 9 décembre 2026, OpenAI a publié une étude sur la consommation d'**électricité** et d'**eau** des requêtes ChatGPT et Codex, mesurée en juillet 2026 : 2,9 Wh en moyenne mais 0,33 Wh en médiane ; 0,97 mL d'eau directe en moyenne (0,002 mL en médiane), plus 11 mL d'eau indirecte liée à la production d'électricité (États-Unis seulement). La comparaison mise en avant (une douche de 60 L = 30 millions de requêtes) repose sur la médiane et l'eau directe seule ; avec la moyenne et l'eau indirecte, une douche correspond à environ 5 000 requêtes. L'étude exclut l'entraînement (estimé à part à ~2,43 Wh par requête pour un modèle récent), la fabrication des puces, la construction des data centers et l'API, et ne donne pas la consommation totale. Saluée comme la publication la plus complète du secteur (Sasha Luccioni), elle n'a pas été vérifiée de façon indépendante et ne dit rien des effets locaux sur l'eau.",
- "cree_le": "2026-12-12 03:00",
- "origine": "veille",
- "veille_id": "f895f96401bd",
- "sources": [
-  {
-   "titre": "How much water and electricity does AI use?",
-   "lien": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-   "media": "OpenAI",
-   "date": "09/12/2026"
-  },
-  {
-   "titre": "OpenAI dévoile des chiffres inédits sur la consommation d'eau et d'électricité de ChatGPT",
-   "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html",
-   "media": "franceinfo (avec AFP)",
-   "date": "10/12/2026"
-  },
-  {
-   "titre": "IA : OpenAI livre des chiffres sur l’empreinte environnementale de ChatGPT",
-   "lien": "https://www.lemonde.fr/pixels/article/2026/12/10/un-demi-litre-d-eau-utilise-pour-40-a-75-requetes-openai-devoile-l-empreinte-environnementale-de-chatgpt_6819982_4408996.html",
-   "media": "Le Monde",
-   "date": "10/12/2026"
-  },
-  {
-   "titre": "2,9 Wh et 1 ml par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI",
-   "lien": "https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/",
-   "media": "Next",
-   "date": "10/12/2026"
-  },
-  {
-   "titre": "This is how much energy a single search query consumes on ChatGPT, reveals CEO Sam Altman",
-   "lien": "https://www.businesstoday.in/technology/news/story/this-is-how-much-energy-a-single-search-query-consumes-on-chatgpt-479877-2025-06-11",
-   "media": "Business Today",
-   "date": "11/06/2025"
-  },
-  {
-   "titre": "ChatGPT affole les compteurs : 2,5 milliards de messages envoyés chaque jour",
-   "lien": "https://siecledigital.fr/2025/07/23/chatgpt-affole-les-compteurs-25-milliards-de-messages-envoyes-chaque-jour/",
-   "media": "Siècle Digital",
-   "date": "23/07/2025"
-  },
-  {
-   "titre": "Plus de 2 milliards de requêtes par jour : ChatGPT change le web",
-   "lien": "https://www.clubic.com/actualite-573726-plus-de-2-milliards-de-requetes-par-jour-chatgpt-change-le-web.html",
-   "media": "Clubic",
-   "date": "22/07/2025"
-  }
- ],
- "faits": [
-  {
-   "fait": "OpenAI a publié le 9 décembre 2026 une étude sur l'eau et l'électricité consommées par les requêtes ChatGPT et Codex, sur des données de juillet 2026.",
-   "sources": [
-    0,
-    1,
-    3
-   ],
-   "verifie": true
-  },
-  {
-   "fait": "Une requête consomme en moyenne 2,9 Wh d'électricité ; la médiane est de 0,33 Wh, soit environ neuf fois moins.",
-   "sources": [
-    0,
-    1,
-    3,
-    2
-   ],
-   "verifie": true
-  },
-  {
-   "fait": "Eau directe (refroidissement) : 0,002 mL en médiane, 0,97 mL en moyenne ; eau indirecte liée à l'électricité : 11 mL en moyenne (États-Unis seulement), soit environ 12 mL au total par requête moyenne.",
-   "sources": [
-    0,
-    1,
-    3
-   ],
-   "verifie": true
-  },
-  {
-   "fait": "OpenAI compare une douche de 60 litres à 30 millions de requêtes médianes ; avec la moyenne eau directe + indirecte (12 mL), cela fait environ 5 000 requêtes (calcul à partir des chiffres d'OpenAI).",
-   "sources": [
-    0,
-    1
-   ],
-   "verifie": true
-  },
-  {
-   "fait": "L'étude exclut l'entraînement des modèles, la fabrication des puces, la construction des data centers et l'API, et ne donne pas la consommation totale.",
-   "sources": [
-    0,
-    1,
-    3
-   ],
-   "verifie": true
-  },
-  {
-   "fait": "OpenAI estime à part l'entraînement (pré-entraînement) d'un modèle phare récent à environ 2,43 Wh par requête à ce jour.",
-   "sources": [
-    0,
-    3
-   ],
-   "verifie": true
-  },
-  {
-   "fait": "En juin 2025, Sam Altman avançait environ 0,34 Wh et 0,000085 gallon d'eau par requête moyenne, dans un billet de blog, sans méthode détaillée.",
-   "sources": [
-    4
-   ],
-   "verifie": false
-  },
-  {
-   "fait": "ChatGPT recevait plus de 2,5 milliards de messages par jour en juillet 2025, selon OpenAI (Axios).",
-   "sources": [
-    5,
-    6
-   ],
-   "verifie": true
-  },
-  {
-   "fait": "Sasha Luccioni juge l'étude la publication la plus complète d'un développeur d'IA ; Shaolei Ren rappelle que l'eau est une ressource locale et saisonnière ; les résultats n'ont pas été vérifiés de façon indépendante.",
-   "sources": [
-    1
-   ],
-   "verifie": false
-  },
-  {
-   "fait": "OpenAI loue ses capacités de calcul et dit ne pas disposer des données d'impact local de chaque data center.",
-   "sources": [
-    0
-   ],
-   "verifie": false
-  }
- ]
+  "titre": "ChatGPT, l'eau et l'électricité : ce que les chiffres d'OpenAI ne disent pas",
+  "statut": "pret",
+  "domaine": "planete",
+  "format": "motion",
+  "angle": "OpenAI publie l'eau et l'électricité d'une requête ChatGPT : derrière la comparaison flatteuse de la douche, une médiane choisie, des postes exclus (entraînement, puces, data centers) et aucun total.",
+  "resume": "Le 9 décembre 2026, OpenAI a publié une étude sur la consommation d'**électricité** et d'**eau** des requêtes ChatGPT et Codex, mesurée en juillet 2026 : 2,9 Wh en moyenne mais 0,33 Wh en médiane ; 0,97 mL d'eau directe en moyenne (0,002 mL en médiane), plus 11 mL d'eau indirecte liée à la production d'électricité (États-Unis seulement). La comparaison mise en avant (une douche de 60 L = 30 millions de requêtes) repose sur la médiane et l'eau directe seule ; avec la moyenne et l'eau indirecte, une douche correspond à environ 5 000 requêtes. L'étude exclut l'entraînement (estimé à part à ~2,43 Wh par requête pour un modèle récent), la fabrication des puces, la construction des data centers et l'API, et ne donne pas la consommation totale. Saluée comme la publication la plus complète du secteur (Sasha Luccioni), elle n'a pas été vérifiée de façon indépendante et ne dit rien des effets locaux sur l'eau.",
+  "cree_le": "2026-12-12 03:00",
+  "origine": "veille",
+  "veille_id": "f895f96401bd",
+  "sources": [
+    {
+      "titre": "How much water and electricity does AI use?",
+      "lien": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "media": "OpenAI",
+      "date": "09/12/2026"
+    },
+    {
+      "titre": "OpenAI dévoile des chiffres inédits sur la consommation d'eau et d'électricité de ChatGPT",
+      "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html",
+      "media": "franceinfo (avec AFP)",
+      "date": "10/12/2026"
+    },
+    {
+      "titre": "IA : OpenAI livre des chiffres sur l’empreinte environnementale de ChatGPT",
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/10/un-demi-litre-d-eau-utilise-pour-40-a-75-requetes-openai-devoile-l-empreinte-environnementale-de-chatgpt_6819982_4408996.html",
+      "media": "Le Monde",
+      "date": "10/12/2026"
+    },
+    {
+      "titre": "2,9 Wh et 1 ml par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI",
+      "lien": "https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/",
+      "media": "Next",
+      "date": "10/12/2026"
+    },
+    {
+      "titre": "This is how much energy a single search query consumes on ChatGPT, reveals CEO Sam Altman",
+      "lien": "https://www.businesstoday.in/technology/news/story/this-is-how-much-energy-a-single-search-query-consumes-on-chatgpt-479877-2025-06-11",
+      "media": "Business Today",
+      "date": "11/06/2025"
+    },
+    {
+      "titre": "ChatGPT affole les compteurs : 2,5 milliards de messages envoyés chaque jour",
+      "lien": "https://siecledigital.fr/2025/07/23/chatgpt-affole-les-compteurs-25-milliards-de-messages-envoyes-chaque-jour/",
+      "media": "Siècle Digital",
+      "date": "23/07/2025"
+    },
+    {
+      "titre": "Plus de 2 milliards de requêtes par jour : ChatGPT change le web",
+      "lien": "https://www.clubic.com/actualite-573726-plus-de-2-milliards-de-requetes-par-jour-chatgpt-change-le-web.html",
+      "media": "Clubic",
+      "date": "22/07/2025"
+    }
+  ],
+  "faits": [
+    {
+      "fait": "OpenAI a publié le 9 décembre 2026 une étude sur l'eau et l'électricité consommées par les requêtes ChatGPT et Codex, sur des données de juillet 2026.",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Une requête consomme en moyenne 2,9 Wh d'électricité ; la médiane est de 0,33 Wh, soit environ neuf fois moins.",
+      "sources": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Eau directe (refroidissement) : 0,002 mL en médiane, 0,97 mL en moyenne ; eau indirecte liée à l'électricité : 11 mL en moyenne (États-Unis seulement), soit environ 12 mL au total par requête moyenne.",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "OpenAI compare une douche de 60 litres à 30 millions de requêtes médianes ; avec la moyenne eau directe + indirecte (12 mL), cela fait environ 5 000 requêtes (calcul à partir des chiffres d'OpenAI).",
+      "sources": [
+        0,
+        1
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "L'étude exclut l'entraînement des modèles, la fabrication des puces, la construction des data centers et l'API, et ne donne pas la consommation totale.",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "OpenAI estime à part l'entraînement (pré-entraînement) d'un modèle phare récent à environ 2,43 Wh par requête à ce jour.",
+      "sources": [
+        0,
+        3
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "En juin 2025, Sam Altman avançait environ 0,34 Wh et 0,000085 gallon d'eau par requête moyenne, dans un billet de blog, sans méthode détaillée.",
+      "sources": [
+        4
+      ],
+      "verifie": false
+    },
+    {
+      "fait": "ChatGPT recevait plus de 2,5 milliards de messages par jour en juillet 2025, selon OpenAI (Axios).",
+      "sources": [
+        5,
+        6
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Sasha Luccioni juge l'étude la publication la plus complète d'un développeur d'IA ; Shaolei Ren rappelle que l'eau est une ressource locale et saisonnière ; les résultats n'ont pas été vérifiés de façon indépendante.",
+      "sources": [
+        1
+      ],
+      "verifie": false
+    },
+    {
+      "fait": "OpenAI loue ses capacités de calcul et dit ne pas disposer des données d'impact local de chaque data center.",
+      "sources": [
+        0
+      ],
+      "verifie": false
+    }
+  ]
 }

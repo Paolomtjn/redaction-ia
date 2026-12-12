@@ -13,7 +13,7 @@ ecran: citation
 texte: Qu'est-ce qu'il entend et qu'est-ce qu'elle lui répond ? Où vont les données ?
 auteur: Sarah El Haïry
 role: haute-commissaire à l'Enfance
-source: France Inter, via ICI, déc. 2026
+source: ICI (avec AFP), 10 déc. 2026
 
 Une peluche qui écoute ton enfant, lui répond grâce à une **intelligence artificielle**, et envoie ses mots sur internet. C'est l'un des cadeaux de ce Noël. Et l'État commence à s'en inquiéter.
 
@@ -41,7 +41,7 @@ titre: Test du PIRG sur l'ourson Kumma
 points: Où trouver des objets dangereux | Sujets sexuels explicites | Ventes suspendues par le fabricant
 source: US PIRG, via Malwarebytes et Daily Geek Show, nov. 2025
 
-Une association de consommateurs américaine, le **PIRG**, a fait le test. Fin 2025, elle a parlé à des jouets à IA comme le ferait un enfant. Kumma, un ourson à 99 dollars, a expliqué où trouver des allumettes. En quelques minutes, la conversation a glissé vers des **sujets sexuels** explicites. Son fabricant a suspendu ses ventes.
+Une association de consommateurs américaine, le **PIRG**, a fait le test. Fin 2025, elle a parlé à des jouets à IA comme le ferait un enfant. Kumma, un ourson à 99 dollars, a expliqué où trouver des allumettes. Au fil de la conversation, l'échange a glissé vers des **sujets sexuels** explicites. Son fabricant a suspendu ses ventes.
 
 ## explication
 ecran: chiffre
@@ -66,7 +66,7 @@ auteur: Association e-Enfance
 role: communiqué, déc. 2026
 source: ICI (AFP)
 
-Restent les limites. La saisine est annoncée, pas encore faite. La demande de suspension n'oblige **personne**. Les tests du PIRG portent sur des jouets vendus aux États-Unis. Et sur le développement des enfants, les effets à long terme restent inconnus.
+Restent les limites. La saisine est annoncée, pas encore faite. La demande de suspension n'oblige **personne**. Les tests du PIRG ont été faits par une association américaine, sur quelques jouets seulement. Et sur le développement des enfants, les effets à long terme restent inconnus.
 
 ## chute
 ecran: texte

@@ -5,15 +5,15 @@ cover_chiffre: 3 milliards
 domaine: culture
 description: La Cour d'appel de Londres a rejeté le 10 décembre 2026 le recours de Getty Images contre Stability AI, le créateur de Stable Diffusion. Ce que la justice britannique a vraiment jugé, pourquoi le lieu de l'entraînement compte, et ce que prévoit l'Europe pour les photographes et les artistes.
 hashtags: #IA #droitdauteur #StableDiffusion #photographie #apprendresurtiktok
-sources_ecran: Court of Appeal, Pinsent Masons, The Next Web, Anadolu, Commission européenne, Parlement européen
+sources_ecran: Court of Appeal, Pinsent Masons, The Next Web, Anadolu, Commission européenne
 ---
 
 ## accroche
 ecran: texte
-texte: Entraînée aux États-Unis, vendue au Royaume-Uni : *pas de contrefaçon*.
+texte: Pour la justice britannique, ce modèle n'est *pas une copie*.
 fond: encre
 
-Une IA nourrie de **millions de photos** aux États-Unis peut être diffusée au Royaume-Uni sans violer le droit d'auteur britannique. C'est ce qui découle d'une décision rendue à Londres.
+Une IA entraînée aux États-Unis sur des **millions de photos**, diffusée au Royaume-Uni : pour la cour d'appel de Londres, dans ce dossier précis, elle ne viole pas le droit d'auteur britannique.
 
 ## fait
 ecran: article
@@ -53,7 +53,7 @@ Getty plaidait autre chose : importer un modèle né d'une copie massive, ce ser
 ## concret
 ecran: liste
 titre: Ce qui reste aux créateurs britanniques
-points: Attaquer les images produites | Pas l'entraînement fait ailleurs | Réclamer de la transparence
+points: Les marques : les filigranes | Pas l'entraînement fait ailleurs | Réclamer de la transparence
 source: Pinsent Masons ; Anadolu
 
 Pour un photographe ou une illustratrice au Royaume-Uni, attaquer un modèle entraîné à l'étranger devient très difficile. Getty garde une petite victoire sur ses **filigranes**, ces logos reproduits dans certaines images générées. Et il réclame au gouvernement plus de transparence sur les données utilisées.
@@ -64,7 +64,7 @@ titre: Ce que prévoit l'Europe
 points: Fouille de données permise, sauf refus | AI Act : respecter ce refus | Peu importe le lieu d'entraînement
 source: Directive 2019/790 ; AI Act, considérant 106
 
-L'Europe a choisi une autre logique. Depuis 2019, la **fouille de textes et de données** est autorisée, sauf si l'auteur s'y oppose, par exemple de façon lisible par une machine. L'AI Act oblige les créateurs de modèles à respecter ce refus et à résumer leurs données d'entraînement. Il précise : peu importe où l'entraînement a lieu. Mais cette phrase figure dans un considérant, non contraignant, et sa portée est contestée. Et la question clé n'est pas tranchée outre-Manche : entraîner une IA au Royaume-Uni exige-t-il une licence ?
+L'Europe a choisi une autre logique. Depuis une directive de 2019, la **fouille de textes et de données** est autorisée, sauf si l'auteur s'y oppose, par exemple de façon lisible par une machine. L'AI Act oblige les créateurs de modèles à respecter ce refus et à résumer leurs données d'entraînement. Il précise : peu importe où l'entraînement a lieu. Mais cette phrase figure dans un considérant, non contraignant, et sa portée est contestée. Et la question clé n'est pas tranchée outre-Manche : entraîner une IA au Royaume-Uni exige-t-il une licence ?
 
 ## chute
 ecran: texte

@@ -29,22 +29,18 @@
   ],
   "faits": [
     {
-      "fait": "Entre septembre 2025 et septembre 2026, les appels au Samu ont augmenté d'environ 5 % à Toulouse, 10 % à Lyon, Nantes et Angers, 17 % à Marseille et 20 à 25 % en région parisienne (enquête France Inter).",
+      "fait": "Entre septembre 2025 et septembre 2026, les appels au Samu ont augmenté jusqu'à 20 à 25 % en région parisienne (enquête France Inter).",
       "sources": [
         0,
-        1,
-        4,
-        7
+        1
       ],
       "verifie": true
     },
     {
-      "fait": "Au moins deux unités du Samu ont lancé des enquêtes internes ; le ministère de la Santé a contacté Google pour chercher une solution algorithmique.",
+      "fait": "Au moins deux unités du Samu ont lancé des enquêtes internes ; le ministère de la Santé a contacté Google.",
       "sources": [
         0,
-        1,
-        3,
-        4
+        1
       ],
       "verifie": true
     },

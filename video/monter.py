@@ -547,6 +547,18 @@ def lire_audio(chemin: Path, duree: float) -> np.ndarray:
     return x[:n]
 
 
+def normaliser(wav: Path, cible: float = -15.0) -> None:
+    """Met le son au bon volume pour les réseaux (≈ -15 LUFS, crêtes sous -1,5 dB), en deux passes (mesure, puis réglage)."""
+    mesure = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(wav), "-af", f"loudnorm=I={cible}:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
+                            capture_output=True, text=True).stderr
+    m = json.loads(mesure[mesure.rindex("{"): mesure.rindex("}") + 1])
+    filtre = (f"loudnorm=I={cible}:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
+              f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
+    tmp = wav.with_name(wav.stem + "-norm.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-af", filtre, "-ar", str(SR), str(tmp)], check=True)
+    tmp.replace(wav)
+
+
 def mixer(duree: float, blocs: list[dict], domaine: str, voix_wav: Path | None, t_voix: float, sortie: Path) -> None:
     n = int(duree * SR)
     musique_f = ICI / "sons" / ("fond-tension.mp3" if domaine in ("politique", "guerre", "justice") else "fond-veille.mp3")
@@ -666,6 +678,7 @@ def monter(dossier: Path, apercu: bool = False, qualite: str = "normale") -> Pat
     wav = travail / f"{slug}-mix.wav"
     print("• Mixage audio…")
     mixer(duree, blocs, domaine, voix_wav, t_debut, wav)
+    normaliser(wav, -15.0 if voix_wav else -16.0)
 
     mp4 = sortie_dir / "video.mp4"
     fps = 15 if apercu else FPS

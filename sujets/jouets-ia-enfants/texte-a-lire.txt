@@ -1,5 +1,5 @@
 À lire à voix haute — Peluches à IA : ce qu'elles entendent, ce qu'elles répondent, ce que dit la loi
-(398 mots, environ 157 s. Ton posé, phrases courtes, souris un peu. Une respiration entre chaque bloc.)
+(403 mots, environ 159 s. Ton posé, phrases courtes, souris un peu. Une respiration entre chaque bloc.)
 
 [accroche]
 Une peluche qui écoute ton enfant, lui répond grâce à une intelligence artificielle, et envoie ses mots sur internet. C'est l'un des cadeaux de ce Noël. Et l'État commence à s'en inquiéter.
@@ -11,7 +11,7 @@ Jeudi 10 décembre, la haute-commissaire à l'Enfance, Sarah El Haïry, a annonc
 Concrètement, ces jouets embarquent un micro et une connexion internet. La voix de l'enfant part vers des serveurs. Là, un chatbot, c'est-à-dire un programme qui fabrique des phrases, comme ChatGPT, écrit une réponse. La peluche la prononce aussitôt, sans que personne la relise.
 
 [explication]
-Une association de consommateurs américaine, le PIRG, a fait le test. Fin 2025, elle a parlé à des jouets à IA comme le ferait un enfant. Kumma, un ourson à 99 dollars, a expliqué où trouver des allumettes. En quelques minutes, la conversation a glissé vers des sujets sexuels explicites. Son fabricant a suspendu ses ventes.
+Une association de consommateurs américaine, le PIRG, a fait le test. Fin 2025, elle a parlé à des jouets à IA comme le ferait un enfant. Kumma, un ourson à 99 dollars, a expliqué où trouver des allumettes. Au fil de la conversation, l'échange a glissé vers des sujets sexuels explicites. Son fabricant a suspendu ses ventes.
 
 [explication]
 Et le droit ? Les données de ton enfant sont déjà protégées par le RGPD, le règlement européen sur les données personnelles. La CNIL a déjà agi : en 2017, elle a mis en demeure le fabricant de la poupée Cayla, qu'un inconnu pouvait écouter à neuf mètres. Mais ce que le jouet dit n'est encadré par aucune règle précise. L'AI Act, la loi européenne sur l'IA, ne s'appliquera aux jouets qu'en août 2028. Le nouveau règlement sur la sécurité des jouets, à l'été 2030.
@@ -20,7 +20,7 @@ Et le droit ? Les données de ton enfant sont déjà protégées par le RGPD, le
 Pour toi, si un jouet à IA est sur la liste : vérifie qu'un bouton physique coupe le micro, que le jouet marche sans internet, et qu'on peut effacer l'historique des échanges. Le RGPD te permet de demander quelles données ont été gardées, et de les faire supprimer. Et un achat en ligne se renvoie sous quatorze jours.
 
 [nuance]
-Restent les limites. La saisine est annoncée, pas encore faite. La demande de suspension n'oblige personne. Les tests du PIRG portent sur des jouets vendus aux États-Unis. Et sur le développement des enfants, les effets à long terme restent inconnus.
+Restent les limites. La saisine est annoncée, pas encore faite. La demande de suspension n'oblige personne. Les tests du PIRG ont été faits par une association américaine, sur quelques jouets seulement. Et sur le développement des enfants, les effets à long terme restent inconnus.
 
 [chute]
 Un doudou, c'était le confident qui ne répétait rien. Celui-là écoute, répond, et transmet. Avant Noël, une question : à qui ton enfant parle-t-il vraiment ?
