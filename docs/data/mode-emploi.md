@@ -21,6 +21,11 @@ Règle du média : **jamais de voix de synthèse générique.** Trois possibilit
 - **Ta vraie voix** (le mieux) : bouton **Générer la voix** → il crée `sujets/<nom>/texte-a-lire.txt`. Lis-le dans le Dictaphone (iPhone ou Mac), au calme, téléphone à 20 cm. Dépose le fichier dans `~/media-ia/voix/<nom>.m4a`, reclique sur **Générer la voix** : le son est nettoyé (bruit, volume) et les sous-titres se caleront exactement sur ta voix au montage.
 - **Ta voix reconstruite par IA** (clonage) : pas installé, faute de place sur le disque (il faut environ 10 Go libres) et faute d'enregistrement. Quand tu voudras : enregistre 2 à 3 minutes de lecture propre dans `~/media-ia/voix/echantillons/`, libère de la place, et demande à Claude d'installer le clonage. Les vidéos porteront alors la mention « Voix reconstruite par IA ».
 
+**Quel outil de clonage, le jour venu ?** Vérifié le 12 décembre 2026 :
+- **Chatterbox Multilingual** (Resemble AI) : licence MIT (usage commercial permis), parle français, clone à partir de quelques secondes d'enregistrement, et marque chaque fichier d'un filigrane audio invisible (PerTh) : cohérent avec la transparence du média. **C'est le choix recommandé.** Il demande PyTorch, d'où les ~10 Go.
+- **F5-TTS** : le code est libre, mais les poids officiels du modèle sont sous licence CC BY-NC (pas d'usage commercial) : **à écarter** pour un média qui veut un jour se financer.
+- Les voix « prêtes à l'emploi » des sites en ligne : exclues (voix génériques, comptes payants).
+
 Les enregistrements de ta voix ne partent **jamais** en ligne : `voix/`, `*.wav`, `*.m4a` sont exclus du dépôt, et `publier.sh` refuse d'envoyer quoi que ce soit qui ressemble à une voix.
 
 ## Le format facecam

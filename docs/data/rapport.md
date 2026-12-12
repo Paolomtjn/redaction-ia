@@ -32,7 +32,7 @@ La charte ne dépend pas du nom : si tu en choisis un autre, une commande refait
 
 Mon conseil : **enregistre-toi pour de vrai** avant de cloner. Pour chaque sujet, le texte à lire est prêt (`sujets/<nom>/texte-a-lire.txt`, sur ton Mac). Lis-le dans le Dictaphone, dépose le fichier dans `~/media-ia/voix/<nom>.m4a`, clique sur « Générer la voix » puis « Monter la vidéo » : le son est nettoyé et les sous-titres se calent sur ta voix. Ta vraie voix sera toujours meilleure et plus crédible qu'un clone.
 
-Pour le clonage plus tard : il faut 2 à 3 min de lecture propre dans `~/media-ia/voix/echantillons/` et **environ 10 Go libres** (ton disque n'a qu'environ 2 Go libres). Tes enregistrements ne partent jamais en ligne : c'est bloqué à trois endroits (.gitignore, script de publication, test automatique).
+Pour le clonage plus tard : il faut 2 à 3 min de lecture propre dans `~/media-ia/voix/echantillons/` et **environ 10 Go libres** (ton disque n'a qu'environ 2 Go libres). Outil recommandé : **Chatterbox Multilingual** (licence MIT, français, filigrane audio invisible) ; F5-TTS est écarté (poids du modèle interdits en usage commercial). Détails dans le mode d'emploi. Tes enregistrements ne partent jamais en ligne : c'est bloqué à trois endroits (.gitignore, script de publication, test automatique).
 
 ## La relecture des scripts
 
