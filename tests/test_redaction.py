@@ -167,6 +167,25 @@ class Veille(unittest.TestCase):
 
 
 class Outils(unittest.TestCase):
+    def test_sujet_depuis_issue(self):
+        """Un sujet proposé depuis le téléphone (issue GitHub) devient une fiche, sans réseau."""
+        import os
+        import tempfile
+        import nouveau_sujet
+        avant = nouveau_sujet.SUJETS
+        with tempfile.TemporaryDirectory() as tmp:
+            nouveau_sujet.SUJETS = Path(tmp)
+            try:
+                os.environ.update({"ISSUE_TITLE": "[Sujet] Les profs face aux devoirs écrits par l'IA", "ISSUE_NUMBER": "12",
+                                   "ISSUE_BODY": "Titre, lien(s), angle :\nhttps://www.lemonde.fr/pixels/article/x.html\nAngle : ce que ça change pour les notes"})
+                slug = nouveau_sujet.depuis_issue()
+                fiche = json.loads((Path(tmp) / slug / "sujet.json").read_text(encoding="utf-8"))
+            finally:
+                nouveau_sujet.SUJETS = avant
+        self.assertEqual(fiche["titre"], "Les profs face aux devoirs écrits par l'IA")
+        self.assertEqual(fiche["statut"], "idee")
+        self.assertIn("lemonde.fr", json.dumps(fiche["sources"]))
+
     def test_slug(self):
         from nouveau_sujet import slugifier
         self.assertEqual(slugifier("L'IA de Google fait-elle déborder le Samu ?"), "ia-google-fait-elle-deborder-samu")
