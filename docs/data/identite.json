@@ -1,0 +1,33 @@
+{
+  "logos": [
+    {"nom": "Logo, version claire", "src": "assets/logo/logo-sur-papier.png"},
+    {"nom": "Logo, version sombre", "src": "assets/logo/logo-sur-encre.png"},
+    {"nom": "Photo de profil", "src": "assets/logo/avatar.png", "fond": "#ECE5D8"}
+  ],
+  "couleurs": [
+    {"nom": "Papier", "hex": "#F4EFE6", "role": "fond principal"},
+    {"nom": "Encre", "hex": "#16130F", "role": "texte, fonds sombres"},
+    {"nom": "Vermillon", "hex": "#D7381B", "role": "la seule couleur vive : chiffres, mots-clés, carré"},
+    {"nom": "Gris chaud", "hex": "#7C7366", "role": "sources, mentions"},
+    {"nom": "Filet", "hex": "#D8CFBF", "role": "lignes, cartes"},
+    {"nom": "Bleu de Prusse", "hex": "#1F3B5C", "role": "schémas à deux séries"}
+  ],
+  "polices": [
+    {"nom": "Fraunces", "css": "Fraunces", "role": "titres, chiffres, citations", "licence": "SIL OFL (gratuite, usage commercial)", "exemple": "Ce que l'IA fait à la société.", "style": "font-weight:650;letter-spacing:-.02em"},
+    {"nom": "Schibsted Grotesk", "css": "Schibsted", "role": "sous-titres, interface, sources", "licence": "SIL OFL (gratuite, usage commercial)", "exemple": "Pour toi, ça change quoi ?", "style": "font-weight:800;letter-spacing:-.015em"}
+  ],
+  "images": [
+    {"src": "da/images/plan-accroche.jpg", "legende": "Accroche sur encre : chiffre clé"},
+    {"src": "da/images/plan-article.jpg", "legende": "Capture d'article recomposée"},
+    {"src": "da/images/plan-schema.jpg", "legende": "Schéma pas à pas"},
+    {"src": "da/images/plan-carte.jpg", "legende": "Carte"},
+    {"src": "da/images/plan-comparaison.jpg", "legende": "Comparaison de chiffres"},
+    {"src": "da/images/plan-citation.jpg", "legende": "Citation"},
+    {"src": "da/images/plan-fin.jpg", "legende": "Générique de fin"},
+    {"src": "da/images/plan-facecam.jpg", "legende": "Habillage facecam"}
+  ],
+  "bio": [
+    {"reseau": "TikTok", "texte": "Ce que l'IA fait à la société. Vérifié, sourcé, expliqué. Par un étudiant journaliste."},
+    {"reseau": "Instagram", "texte": "Contrecoup■ — ce que l'IA fait au travail, à l'école, à la santé, à la démocratie.\nFaits vérifiés, sources citées. Par Paolo, étudiant en journalisme."}
+  ]
+}

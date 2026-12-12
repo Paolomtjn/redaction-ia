@@ -1,3 +1,1414 @@
 {
- "sujets": []
+ "sujets": [
+  {
+   "titre": "ChatGPT, l'eau et l'électricité : ce que les chiffres d'OpenAI ne disent pas",
+   "statut": "montage",
+   "domaine": "planete",
+   "format": "motion",
+   "angle": "OpenAI publie l'eau et l'électricité d'une requête ChatGPT : derrière la comparaison flatteuse de la douche, une médiane choisie, des postes exclus (entraînement, puces, data centers) et aucun total.",
+   "resume": "Le 9 décembre 2026, OpenAI a publié une étude sur la consommation d'**électricité** et d'**eau** des requêtes ChatGPT et Codex, mesurée en juillet 2026 : 2,9 Wh en moyenne mais 0,33 Wh en médiane ; 0,97 mL d'eau directe en moyenne (0,002 mL en médiane), plus 11 mL d'eau indirecte liée à la production d'électricité (États-Unis seulement). La comparaison mise en avant (une douche de 60 L = 30 millions de requêtes) repose sur la médiane et l'eau directe seule ; avec la moyenne et l'eau indirecte, une douche correspond à environ 5 000 requêtes. L'étude exclut l'entraînement (estimé à part à ~2,43 Wh par requête pour un modèle récent), la fabrication des puces, la construction des data centers et l'API, et ne donne pas la consommation totale. Saluée comme la publication la plus complète du secteur (Sasha Luccioni), elle n'a pas été vérifiée de façon indépendante et ne dit rien des effets locaux sur l'eau.",
+   "cree_le": "2026-12-12 03:00",
+   "origine": "veille",
+   "veille_id": "f895f96401bd",
+   "sources": [
+    {
+     "titre": "How much water and electricity does AI use?",
+     "lien": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+     "media": "OpenAI",
+     "date": "09/12/2026"
+    },
+    {
+     "titre": "OpenAI dévoile des chiffres inédits sur la consommation d'eau et d'électricité de ChatGPT",
+     "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html",
+     "media": "franceinfo (avec AFP)",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "IA : OpenAI livre des chiffres sur l’empreinte environnementale de ChatGPT",
+     "lien": "https://www.lemonde.fr/pixels/article/2026/12/10/un-demi-litre-d-eau-utilise-pour-40-a-75-requetes-openai-devoile-l-empreinte-environnementale-de-chatgpt_6819982_4408996.html",
+     "media": "Le Monde",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "2,9 Wh et 1 ml par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI",
+     "lien": "https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/",
+     "media": "Next",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "This is how much energy a single search query consumes on ChatGPT, reveals CEO Sam Altman",
+     "lien": "https://www.businesstoday.in/technology/news/story/this-is-how-much-energy-a-single-search-query-consumes-on-chatgpt-479877-2025-06-11",
+     "media": "Business Today",
+     "date": "11/06/2025"
+    },
+    {
+     "titre": "ChatGPT affole les compteurs : 2,5 milliards de messages envoyés chaque jour",
+     "lien": "https://siecledigital.fr/2025/07/23/chatgpt-affole-les-compteurs-25-milliards-de-messages-envoyes-chaque-jour/",
+     "media": "Siècle Digital",
+     "date": "23/07/2025"
+    },
+    {
+     "titre": "Plus de 2 milliards de requêtes par jour : ChatGPT change le web",
+     "lien": "https://www.clubic.com/actualite-573726-plus-de-2-milliards-de-requetes-par-jour-chatgpt-change-le-web.html",
+     "media": "Clubic",
+     "date": "22/07/2025"
+    }
+   ],
+   "faits": [
+    {
+     "fait": "OpenAI a publié le 9 décembre 2026 une étude sur l'eau et l'électricité consommées par les requêtes ChatGPT et Codex, sur des données de juillet 2026.",
+     "sources": [
+      0,
+      1,
+      3
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Une requête consomme en moyenne 2,9 Wh d'électricité ; la médiane est de 0,33 Wh, soit environ neuf fois moins.",
+     "sources": [
+      0,
+      1,
+      3,
+      2
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Eau directe (refroidissement) : 0,002 mL en médiane, 0,97 mL en moyenne ; eau indirecte liée à l'électricité : 11 mL en moyenne (États-Unis seulement), soit environ 12 mL au total par requête moyenne.",
+     "sources": [
+      0,
+      1,
+      3
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "OpenAI compare une douche de 60 litres à 30 millions de requêtes médianes ; avec la moyenne eau directe + indirecte (12 mL), cela fait environ 5 000 requêtes (calcul à partir des chiffres d'OpenAI).",
+     "sources": [
+      0,
+      1
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "L'étude exclut l'entraînement des modèles, la fabrication des puces, la construction des data centers et l'API, et ne donne pas la consommation totale.",
+     "sources": [
+      0,
+      1,
+      3
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "OpenAI estime à part l'entraînement (pré-entraînement) d'un modèle phare récent à environ 2,43 Wh par requête à ce jour.",
+     "sources": [
+      0,
+      3
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "En juin 2025, Sam Altman avançait environ 0,34 Wh et 0,000085 gallon d'eau par requête moyenne, dans un billet de blog, sans méthode détaillée.",
+     "sources": [
+      4
+     ],
+     "verifie": false
+    },
+    {
+     "fait": "ChatGPT recevait plus de 2,5 milliards de messages par jour en juillet 2025, selon OpenAI (Axios).",
+     "sources": [
+      5,
+      6
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Sasha Luccioni juge l'étude la publication la plus complète d'un développeur d'IA ; Shaolei Ren rappelle que l'eau est une ressource locale et saisonnière ; les résultats n'ont pas été vérifiés de façon indépendante.",
+     "sources": [
+      1
+     ],
+     "verifie": false
+    },
+    {
+     "fait": "OpenAI loue ses capacités de calcul et dit ne pas disposer des données d'impact local de chaque data center.",
+     "sources": [
+      0
+     ],
+     "verifie": false
+    }
+   ],
+   "slug": "chatgpt-eau-electricite",
+   "script": {
+    "mots": 380,
+    "duree": 150.1,
+    "blocs": [
+     {
+      "partie": "accroche",
+      "ecran": {
+       "type": "chiffre",
+       "valeur": "30 millions",
+       "legende": "de questions à ChatGPT pour une douche de 60 litres, selon OpenAI",
+       "source": "OpenAI, 9 déc. 2026"
+      },
+      "voix": "Trente millions de questions à ChatGPT pour remplir une seule douche. C'est la comparaison choisie par **OpenAI**. Elle est exacte. Et elle est trompeuse.",
+      "mots": 24,
+      "duree": 9.73,
+      "debut": 0.0
+     },
+     {
+      "partie": "fait",
+      "ecran": {
+       "type": "article",
+       "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html",
+       "titre": "OpenAI dévoile des chiffres inédits sur la consommation d'eau et d'électricité de ChatGPT",
+       "media": "franceinfo (AFP)",
+       "date": "10/12/2026",
+       "surligne": "2,9 wattheures d'électricité",
+       "source": "OpenAI ; AFP"
+      },
+      "voix": "Le 9 décembre, OpenAI a publié sa première étude détaillée sur l'**eau** et l'**électricité** consommées par ChatGPT et Codex, son assistant de programmation. Les mesures portent sur un seul mois : juillet 2026. Résultat : 2,9 wattheures en moyenne par requête. Un peu plus de deux minutes de télévision.",
+      "mots": 50,
+      "duree": 19.73,
+      "debut": 9.73
+     },
+     {
+      "partie": "contexte",
+      "ecran": {
+       "type": "chronologie",
+       "dates": [
+        "Juin 2025=Altman : 0,34 Wh, sans méthode",
+        "Juillet 2026=Mois mesuré",
+        "9 déc. 2026=Rapport d'OpenAI"
+       ],
+       "titre": "D'une phrase à une étude",
+       "source": "Business Today ; OpenAI ; AFP"
+      },
+      "voix": "Pourquoi maintenant ? Parce que les **data centers**, ces entrepôts remplis de serveurs, suscitent une vive opposition de riverains aux États-Unis. En juin 2025, Sam Altman, le patron d'OpenAI, avançait 0,34 wattheure par requête, sans détailler sa méthode. Voici enfin des données.",
+      "mots": 42,
+      "duree": 16.65,
+      "debut": 29.46
+     },
+     {
+      "partie": "explication",
+      "ecran": {
+       "type": "comparaison",
+       "barres": [
+        "Médiane=0,33",
+        "Moyenne=2,9"
+       ],
+       "unite": "Wh par requête",
+       "titre": "Électricité d'une requête ChatGPT",
+       "source": "OpenAI, juillet 2026"
+      },
+      "voix": "Premier piège : **médiane** et moyenne. La médiane, c'est la requête du milieu : la moitié consomme moins de 0,33 wattheure. La moyenne est neuf fois plus haute, tirée par une minorité de tâches lourdes, comme réécrire du code. Or la douche repose sur la médiane, et sur la seule eau qui refroidit les serveurs : 0,002 millilitre. Prends la moyenne, ajoute l'eau utilisée pour produire l'électricité : on passe à 12 millilitres. La douche, c'est alors environ **5 000 requêtes**.",
+      "mots": 79,
+      "duree": 30.88,
+      "debut": 46.11
+     },
+     {
+      "partie": "explication",
+      "ecran": {
+       "type": "liste",
+       "points": [
+        "L'entraînement des modèles",
+        "La fabrication des puces",
+        "La construction des data centers",
+        "Les usages via l'API",
+        "La consommation totale"
+       ],
+       "titre": "Ce que l'étude ne compte pas",
+       "source": "OpenAI ; AFP ; Next"
+      },
+      "voix": "Deuxième piège : ce qui n'est pas compté. L'**entraînement**, cette phase où le modèle apprend sur d'immenses volumes de textes. OpenAI l'estime pourtant à environ 2,43 wattheures par requête pour un modèle récent, mais le laisse hors du chiffre principal. Ni la fabrication des **puces**, ni la construction des bâtiments. Ni l'API, l'accès réservé aux développeurs.",
+      "mots": 57,
+      "duree": 22.42,
+      "debut": 76.99
+     },
+     {
+      "partie": "concret",
+      "ecran": {
+       "type": "chiffre",
+       "valeur": "2,5 milliards",
+       "legende": "de messages envoyés chaque jour à ChatGPT, selon OpenAI en 2025",
+       "source": "Axios, via Siècle Digital et Clubic"
+      },
+      "voix": "Pour toi, une question simple coûte peu. OpenAI le dit elle-même : demander une recette consomme bien moins que retravailler du code. Mais ces petites quantités se **multiplient**. En 2025, l'entreprise revendiquait déjà deux milliards et demi de messages par jour. Et elle reconnaît que sa consommation totale peut encore augmenter.",
+      "mots": 50,
+      "duree": 19.73,
+      "debut": 99.41
+     },
+     {
+      "partie": "nuance",
+      "ecran": {
+       "type": "citation",
+       "texte": "L'eau est par nature une ressource locale et saisonnière.",
+       "auteur": "Shaolei Ren",
+       "role": "chercheur, université de Californie à Riverside",
+       "source": "AFP, via franceinfo"
+      },
+      "voix": "C'est l'étude la plus complète jamais publiée par un développeur d'IA, selon la chercheuse Sasha Luccioni, citée par l'AFP. Mais une moyenne ne dit pas quel **village** manque d'eau près d'un data center. OpenAI loue ses serveurs et dit ne pas avoir ces données locales. Et selon l'AFP, ses résultats n'ont pas été **vérifiés** de façon indépendante.",
+      "mots": 57,
+      "duree": 22.42,
+      "debut": 119.14
+     },
+     {
+      "partie": "chute",
+      "ecran": {
+       "type": "texte",
+       "texte": "Une requête, c'est une goutte. Combien de *gouttes* ?"
+      },
+      "voix": "Une requête, c'est une goutte. La vraie question, c'est le **nombre** de gouttes. Et ce chiffre-là, OpenAI ne le donne pas.",
+      "mots": 21,
+      "duree": 8.58,
+      "debut": 141.56
+     }
+    ],
+    "sources_ecran": "OpenAI, AFP/franceinfo, Le Monde, Next"
+   },
+   "video": {
+    "mp4": "videos/chatgpt-eau-electricite/video.mp4",
+    "cover": "videos/chatgpt-eau-electricite/cover.jpg",
+    "description": "ChatGPT, l'eau et l'électricité : ce que les chiffres d'OpenAI ne disent pas\n\nOpenAI publie enfin l'eau et l'électricité consommées par une requête ChatGPT. Médiane flatteuse, entraînement et puces exclus, total absent : on décortique.\n\nSources :\n– OpenAI, « How much water and electricity does AI use? » (09/12/2026) : https://openai.com/index/how-much-water-and-electricity-does-ai-use/\n– franceinfo (avec AFP), « OpenAI dévoile des chiffres inédits sur la consommation d'eau et d'électricité de ChatGPT » (10/12/2026) : https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html\n– Le Monde, « IA : OpenAI livre des chiffres sur l’empreinte environnementale de ChatGPT » (10/12/2026) : https://www.lemonde.fr/pixels/article/2026/12/10/un-demi-litre-d-eau-utilise-pour-40-a-75-requetes-openai-devoile-l-empreinte-environnementale-de-chatgpt_6819982_4408996.html\n– Next, « 2,9 Wh et 1 ml par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI » (10/12/2026) : https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/\n– Business Today, « This is how much energy a single search query consumes on ChatGPT, reveals CEO Sam Altman » (11/06/2025) : https://www.businesstoday.in/technology/news/story/this-is-how-much-energy-a-single-search-query-consumes-on-chatgpt-479877-2025-06-11\n– Siècle Digital, « ChatGPT affole les compteurs : 2,5 milliards de messages envoyés chaque jour » (23/07/2025) : https://siecledigital.fr/2025/07/23/chatgpt-affole-les-compteurs-25-milliards-de-messages-envoyes-chaque-jour/\n\nScript écrit et vérifié par la rédaction. Montage automatisé, musique originale.\n\n#IA #ChatGPT #OpenAI #climat #eau #apprendresurtiktok\n",
+    "duree": 150.1,
+    "voix": "aucune",
+    "rendu_le": "2026-12-12 02:46"
+   }
+  },
+  {
+   "titre": "Essai technique : le format facecam",
+   "statut": "montage",
+   "domaine": "culture",
+   "format": "facecam",
+   "angle": "Test de l'outil ./facecam.sh sur une interview libre de droits (CC BY 3.0), faute de rush de Paolo cette nuit. Ce n'est pas un sujet du média : à ne pas publier.",
+   "resume": "Rush de 75 s → 49 s après coupe automatique des blancs ; recadrage 9:16 qui suit le visage ; sous-titres mot par mot ; bandeau de titre ; zooms lents sur les mots forts ; musique sous la voix ; générique de fin.",
+   "cree_le": "2026-12-12 03:00",
+   "origine": "essai",
+   "sources": [
+    {
+     "titre": "Interview de Sarah Hanffou - Joueuse professionnelle de tennis de table",
+     "lien": "https://commons.wikimedia.org/wiki/File:Interview_de_Sarah_Hanffou_-_Joueuse_professionnelle_de_tennis_de_table.webm",
+     "media": "Cornilleau, CC BY 3.0, Wikimedia Commons",
+     "date": ""
+    }
+   ],
+   "faits": [],
+   "slug": "essai-facecam",
+   "video": {
+    "mp4": "videos/essai-facecam/video.mp4",
+    "cover": "videos/essai-facecam/cover.jpg",
+    "description": "Essai du format facecam : interview de Sarah Hanffou\n\nEssai technique de l'outil de montage facecam, sur une vidéo libre de droits (aucun rush de Paolo cette nuit). Pas destiné à être publié.\n\nImages : « Interview de Sarah Hanffou », Cornilleau, CC BY 3.0, via Wikimedia Commons\n\nContrecoup · Ce que l'IA fait à la société.\n\n#IA #intelligenceartificielle #apprendresurtiktok\n",
+    "duree": 52.6,
+    "voix": "vraie",
+    "rendu_le": "2026-12-12 02:55"
+   }
+  },
+  {
+   "titre": "Getty perd contre Stability AI : entraîner une IA ailleurs, ça change tout ?",
+   "statut": "montage",
+   "domaine": "culture",
+   "format": "motion",
+   "angle": "La Cour d'appel de Londres ne juge pas l'entraînement d'une IA légal : elle constate qu'un modèle entraîné à l'étranger, qui ne contient aucune copie des œuvres, échappe au droit d'auteur britannique, quand l'Europe veut au contraire appliquer ses règles quel que soit le lieu d'entraînement.",
+   "resume": "Le **10 décembre 2026**, la Cour d'appel d'Angleterre et du pays de Galles (juges Arnold, Meade et Moylan, unanimes) a rejeté l'appel de Getty Images contre Stability AI ([2026] EWCA Civ 1599). Getty avait abandonné dès 2025 ses griefs sur l'entraînement de Stable Diffusion, faute de preuve qu'il ait eu lieu au Royaume-Uni (il s'est déroulé surtout aux États-Unis). Restait la **contrefaçon secondaire** (importer ou distribuer une « copie contrefaisante ») : la Cour juge qu'une copie contrefaisante doit contenir tout ou partie substantielle de l'œuvre, ce que Getty admettait ne pas être le cas, et qu'un « article » au sens de la loi est un **objet tangible**, pas un fichier téléchargé. Elle écarte l'argument de l'« off-shoring » : le droit d'auteur est territorial. La victoire limitée de Getty en droit des marques (filigranes) reste acquise ; la question de savoir si entraîner une IA au Royaume-Uni exige une licence n'est pas tranchée. Dans l'UE, l'exception de fouille de textes et de données (directive 2019/790, art. 4) s'applique sauf opposition des ayants droit, et l'AI Act impose aux fournisseurs de modèles une politique de droit d'auteur respectant ces oppositions « quel que soit » le lieu de l'entraînement (considérant 106, non contraignant et discuté).",
+   "cree_le": "2026-12-12 03:00",
+   "origine": "veille",
+   "veille_id": "b24cfa37e99b",
+   "sources": [
+    {
+     "titre": "Getty Images (US) Inc & Ors v Stability AI Limited [2026] EWCA Civ 1599",
+     "lien": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599",
+     "media": "Court of Appeal (National Archives)",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "Getty loses appeal over AI copyright claims",
+     "lien": "https://www.pinsentmasons.com/out-law/news/getty-loses-appeal-over-ai-copyright-claims",
+     "media": "Pinsent Masons (Out-Law)",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "Getty Images loses UK appeal against Stability AI over Stable Diffusion",
+     "lien": "https://thenextweb.com/news/getty-images-stability-ai-uk-appeal-stable-diffusion",
+     "media": "The Next Web",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "Getty Images loses UK appeal in copyright dispute with Stability AI",
+     "lien": "https://aa.com.tr/en/world/getty-images-loses-uk-appeal-in-copyright-dispute-with-stability-ai/4154794",
+     "media": "Anadolu Ajansı",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "Getty Images (US) Inc & Ors v Stability AI Ltd [2025] EWHC 2863 (Ch)",
+     "lien": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863",
+     "media": "High Court (National Archives)",
+     "date": "04/11/2025"
+    },
+    {
+     "titre": "Directive (UE) 2019/790 sur le droit d'auteur et les droits voisins dans le marché unique numérique",
+     "lien": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32019L0790",
+     "media": "EUR-Lex (Journal officiel de l'UE)",
+     "date": "17/04/2019"
+    },
+    {
+     "titre": "AI Act – Recital 106",
+     "lien": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/recital-106",
+     "media": "Commission européenne (AI Act Service Desk)",
+     "date": "13/06/2024"
+    },
+    {
+     "titre": "EU begins enforcing AI Act, putting AI models under the microscope",
+     "lien": "https://www.helpnetsecurity.com/2026/08/04/eu-ai-act-enforcement/",
+     "media": "Help Net Security",
+     "date": "04/08/2026"
+    }
+   ],
+   "faits": [
+    {
+     "fait": "Le 10 décembre 2026, la Cour d'appel d'Angleterre et du pays de Galles a rejeté à l'unanimité (Arnold, Meade, Moylan LJJ) l'appel de Getty Images contre Stability AI.",
+     "sources": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "L'entraînement de Stable Diffusion a eu lieu hors du Royaume-Uni (principalement aux États-Unis, selon la Cour) ; Getty a abandonné ses griefs de contrefaçon primaire et d'entraînement.",
+     "sources": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Getty a admis que le modèle Stable Diffusion ne stocke ni ne contient de copie de ses œuvres.",
+     "sources": [
+      0,
+      1,
+      4
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "La Cour juge qu'un article n'est une « copie contrefaisante » (art. 27 CDPA) que s'il contient une copie de tout ou partie substantielle de l'œuvre.",
+     "sources": [
+      0,
+      1,
+      2
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Contrairement à la première instance, la Cour juge que « article » (art. 22 et 23 CDPA) désigne un objet tangible : le téléchargement des poids du modèle n'est pas couvert.",
+     "sources": [
+      0,
+      1,
+      2
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "La Cour rejette l'argument de Getty selon lequel l'art. 27(3) empêcherait l'« off-shoring » de la contrefaçon : le droit d'auteur est territorial.",
+     "sources": [
+      0,
+      1
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Stable Diffusion a été entraîné sur des sous-ensembles de LAION-5B totalisant environ 3 milliards de paires lien-texte (selon le jugement de première instance).",
+     "sources": [
+      4
+     ],
+     "verifie": false
+    },
+    {
+     "fait": "La victoire limitée de Getty en droit des marques (filigranes dans certaines images générées) n'est pas remise en cause ; Getty réclame plus de transparence et poursuit son action aux États-Unis.",
+     "sources": [
+      1,
+      2,
+      3
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Dans l'UE, l'exception de fouille de textes et de données (art. 4 directive 2019/790) s'applique sauf réserve des ayants droit ; l'AI Act impose aux fournisseurs de modèles d'IA à usage général une politique de droit d'auteur et un résumé des données d'entraînement, contrôlés par la Commission depuis le 2 août 2026.",
+     "sources": [
+      5,
+      6,
+      7
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Le considérant 106 de l'AI Act prévoit que cette obligation s'applique quel que soit le pays où ont lieu les actes liés à l'entraînement ; un considérant n'est pas contraignant et sa portée extraterritoriale est discutée.",
+     "sources": [
+      6
+     ],
+     "verifie": false
+    }
+   ],
+   "slug": "getty-stability-droit-auteur",
+   "script": {
+    "mots": 367,
+    "duree": 145.1,
+    "blocs": [
+     {
+      "partie": "accroche",
+      "ecran": {
+       "type": "texte",
+       "texte": "Entraînée aux États-Unis, vendue au Royaume-Uni : *pas de contrefaçon*.",
+       "fond": "encre"
+      },
+      "voix": "Une IA nourrie de **millions de photos** aux États-Unis peut être diffusée au Royaume-Uni sans violer le droit d'auteur britannique. C'est ce qui découle d'une décision rendue à Londres.",
+      "mots": 29,
+      "duree": 11.65,
+      "debut": 0.0
+     },
+     {
+      "partie": "fait",
+      "ecran": {
+       "type": "article",
+       "url": "https://www.pinsentmasons.com/out-law/news/getty-loses-appeal-over-ai-copyright-claims",
+       "titre": "Getty loses appeal over AI copyright claims",
+       "media": "Pinsent Masons",
+       "date": "10/12/2026",
+       "surligne": "Getty loses appeal",
+       "source": "Court of Appeal, 10 déc. 2026 ; Pinsent Masons"
+      },
+      "voix": "Le 10 décembre, la **Cour d'appel** d'Angleterre a rejeté, à l'unanimité de ses trois juges, le recours de **Getty Images**, la grande banque de photos, contre Stability AI, l'entreprise qui a créé le générateur d'images Stable Diffusion.",
+      "mots": 37,
+      "duree": 14.73,
+      "debut": 11.65
+     },
+     {
+      "partie": "contexte",
+      "ecran": {
+       "type": "chronologie",
+       "dates": [
+        "2023=Getty porte plainte",
+        "juin 2025=Volet entraînement abandonné",
+        "nov. 2025=Défaite en première instance",
+        "déc. 2026=Appel rejeté"
+       ],
+       "source": "The Next Web ; Anadolu ; High Court"
+      },
+      "voix": "Getty accusait Stability d'avoir utilisé des millions de ses images sans autorisation. Mais l'entraînement s'est fait hors du Royaume-Uni, surtout aux États-Unis selon les juges. Or le droit d'auteur est **territorial** : chaque pays juge ce qui se passe chez lui. Getty a donc dû renoncer à attaquer l'entraînement lui-même.",
+      "mots": 49,
+      "duree": 19.35,
+      "debut": 26.38
+     },
+     {
+      "partie": "explication",
+      "ecran": {
+       "type": "schema",
+       "titre": "Entraîner un modèle d'images",
+       "etapes": [
+        "Une image et sa légende",
+        "Le modèle devine, se trompe",
+        "Il ajuste ses réglages",
+        "Des milliards de fois"
+       ],
+       "source": "High Court, 4 nov. 2025"
+      },
+      "voix": "Entraîner, c'est montrer au programme des images accompagnées de leur description. Stable Diffusion a appris sur environ **3 milliards** de paires image-texte, selon le jugement de première instance. À chaque essai, le modèle ajuste ses **poids**, c'est-à-dire des réglages numériques. À la fin, il ne garde pas les photos, seulement ces réglages. Getty lui-même l'a admis : le modèle ne contient aucune copie de ses images.",
+      "mots": 65,
+      "duree": 25.5,
+      "debut": 45.73
+     },
+     {
+      "partie": "explication",
+      "ecran": {
+       "type": "citation",
+       "texte": "Le mot « article », aux sections 22 et 23, désigne un objet tangible.",
+       "auteur": "Lord Justice Arnold",
+       "role": "Cour d'appel d'Angleterre et du pays de Galles (traduit de l'anglais)",
+       "source": "[2026] EWCA Civ 1599, § 110"
+      },
+      "voix": "Getty plaidait autre chose : importer un modèle né d'une copie massive, ce serait importer une **copie contrefaisante**. Les juges répondent non, deux fois. Une copie contrefaisante doit contenir l'œuvre. Et la loi vise des objets physiques, pas un fichier téléchargé.",
+      "mots": 40,
+      "duree": 15.88,
+      "debut": 71.23
+     },
+     {
+      "partie": "concret",
+      "ecran": {
+       "type": "liste",
+       "titre": "Ce qui reste aux créateurs britanniques",
+       "points": [
+        "Attaquer les images produites",
+        "Pas l'entraînement fait ailleurs",
+        "Réclamer de la transparence"
+       ],
+       "source": "Pinsent Masons ; Anadolu"
+      },
+      "voix": "Pour un photographe ou une illustratrice au Royaume-Uni, attaquer un modèle entraîné à l'étranger devient très difficile. Getty garde une petite victoire sur ses **filigranes**, ces logos reproduits dans certaines images générées. Et il réclame au gouvernement plus de transparence sur les données utilisées.",
+      "mots": 44,
+      "duree": 17.42,
+      "debut": 87.11
+     },
+     {
+      "partie": "nuance",
+      "ecran": {
+       "type": "liste",
+       "titre": "Ce que prévoit l'Europe",
+       "points": [
+        "Fouille de données permise, sauf refus",
+        "AI Act : respecter ce refus",
+        "Peu importe le lieu d'entraînement"
+       ],
+       "source": "Directive 2019/790 ; AI Act, considérant 106"
+      },
+      "voix": "L'Europe a choisi une autre logique. Depuis 2019, la **fouille de textes et de données** est autorisée, sauf si l'auteur s'y oppose, par exemple de façon lisible par une machine. L'AI Act oblige les créateurs de modèles à respecter ce refus et à résumer leurs données d'entraînement. Il précise : peu importe où l'entraînement a lieu. Mais cette phrase figure dans un considérant, non contraignant, et sa portée est contestée. Et la question clé n'est pas tranchée outre-Manche : entraîner une IA au Royaume-Uni exige-t-il une licence ?",
+      "mots": 85,
+      "duree": 33.19,
+      "debut": 104.53
+     },
+     {
+      "partie": "chute",
+      "ecran": {
+       "type": "texte",
+       "texte": "Pour les artistes, la question n'est plus seulement *qui* copie. C'est *où*.",
+       "fond": "encre"
+      },
+      "voix": "Pour les artistes, la question n'est plus seulement de savoir qui copie leurs œuvres. C'est de savoir **où**.",
+      "mots": 18,
+      "duree": 7.42,
+      "debut": 137.72
+     }
+    ],
+    "sources_ecran": "Court of Appeal, Pinsent Masons, The Next Web, Anadolu, Commission européenne, Parlement européen"
+   },
+   "video": {
+    "mp4": "videos/getty-stability-droit-auteur/video.mp4",
+    "cover": "videos/getty-stability-droit-auteur/cover.jpg",
+    "description": "Getty perd contre Stability AI : entraîner une IA ailleurs, ça change tout ?\n\nLa Cour d'appel de Londres a rejeté le 10 décembre 2026 le recours de Getty Images contre Stability AI, le créateur de Stable Diffusion. Ce que la justice britannique a vraiment jugé, pourquoi le lieu de l'entraînement compte, et ce que prévoit l'Europe pour les photographes et les artistes.\n\nSources :\n– Court of Appeal (National Archives), « Getty Images (US) Inc & Ors v Stability AI Limited [2026] EWCA Civ 1599 » (10/12/2026) : https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599\n– Pinsent Masons (Out-Law), « Getty loses appeal over AI copyright claims » (10/12/2026) : https://www.pinsentmasons.com/out-law/news/getty-loses-appeal-over-ai-copyright-claims\n– The Next Web, « Getty Images loses UK appeal against Stability AI over Stable Diffusion » (10/12/2026) : https://thenextweb.com/news/getty-images-stability-ai-uk-appeal-stable-diffusion\n– Anadolu Ajansı, « Getty Images loses UK appeal in copyright dispute with Stability AI » (10/12/2026) : https://aa.com.tr/en/world/getty-images-loses-uk-appeal-in-copyright-dispute-with-stability-ai/4154794\n– High Court (National Archives), « Getty Images (US) Inc & Ors v Stability AI Ltd [2025] EWHC 2863 (Ch) » (04/11/2025) : https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863\n– EUR-Lex (Journal officiel de l'UE), « Directive (UE) 2019/790 sur le droit d'auteur et les droits voisins dans le marché unique numérique » (17/04/2019) : https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32019L0790\n\nScript écrit et vérifié par la rédaction. Montage automatisé, musique originale.\n\n#IA #droitdauteur #StableDiffusion #photographie #apprendresurtiktok\n",
+    "duree": 145.9,
+    "voix": "aucune",
+    "rendu_le": "2026-12-12 02:45"
+   }
+  },
+  {
+   "titre": "Peluches à IA : ce qu'elles entendent, ce qu'elles répondent, ce que dit la loi",
+   "statut": "montage",
+   "domaine": "quotidien",
+   "format": "motion",
+   "angle": "Alors que la haute-commissaire à l'Enfance saisit Bruxelles et la CNIL, expliquer ce que font concrètement les jouets à IA (micro, données, réponses non contrôlées), ce que dit le droit (RGPD, AI Act, sécurité des jouets) et ce que les parents peuvent vérifier.",
+   "resume": "Le 10 décembre 2026, la haute-commissaire à l'Enfance **Sarah El Haïry** a annoncé à l'AFP qu'elle allait saisir « dans les tout prochains jours » la Commission européenne et la CNIL au sujet des jouets dotés d'IA. Le 1er décembre, elle avait demandé aux plateformes de suspendre leur vente « tant que leur innocuité pour les enfants n'est pas démontrée » ; Amazon a retiré temporairement certains produits. Fin 2025, l'association américaine de consommateurs PIRG avait montré qu'un ourson à IA (Kumma, FoloToy) indiquait où trouver des objets dangereux et glissait vers des sujets sexuels explicites. Les données sont déjà couvertes par le RGPD, mais l'AI Act ne s'appliquera aux jouets qu'au 2 août 2028 et le nouveau règlement européen sur la sécurité des jouets qu'au 1er août 2030.",
+   "cree_le": "2026-12-12 03:00",
+   "origine": "veille",
+   "veille_id": "a2b6ac6a46ee",
+   "sources": [
+    {
+     "titre": "Jouets de Noël dotés d'IA : la haute-commissaire à l'Enfance veut saisir la Commission européenne",
+     "lien": "https://www.ici.fr/infos/societe/jouets-de-noel-dotes-d-ia-la-haute-commissaire-a-l-enfance-va-saisir-la-Comission-Europenne-4110037",
+     "media": "ICI (Radio France, avec AFP)",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "Jouets dotés d’IA : la haut-commissaire à l’enfance, Sarah El Haïry, va saisir la Commission européenne et la CNIL",
+     "lien": "https://www.lemonde.fr/pixels/article/2026/12/10/jouets-dotes-d-ia-la-haut-commissaire-a-l-enfance-sarah-el-hairy-va-saisir-la-commission-europeenne-et-la-cnil_6820359_4408996.html",
+     "media": "Le Monde",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "Jouets IA : la haute-commissaire à l'Enfance demande l'arrêt des ventes avant Noël, aucune règle européenne avant 2028",
+     "lien": "https://www.jechange.fr/telecom/internet/news/jouets-ia-haute-commissaire-enfance-arret-ventes-noel-aucune-regle-europeenne-2028",
+     "media": "JeChange",
+     "date": "02/12/2026"
+    },
+    {
+     "titre": "Avant Noël, la France veut faire interdire les jouets IA",
+     "lien": "https://www.journaldugeek.com/2026/12/01/avant-noel-la-france-veut-faire-interdire-les-jouets-ia/",
+     "media": "Journal du Geek",
+     "date": "01/12/2026"
+    },
+    {
+     "titre": "AI teddy bear for kids responds with sexual content and advice about weapons",
+     "lien": "https://www.malwarebytes.com/blog/news/2025/11/ai-teddy-bear-for-kids-responds-with-sexual-content-and-advice-about-weapons",
+     "media": "Malwarebytes",
+     "date": "21/11/2025"
+    },
+    {
+     "titre": "Jouets à intelligence artificielle : ce que les tests ont trouvé quand on leur a parlé comme un enfant",
+     "lien": "https://dailygeekshow.com/jouets-a-intelligence-artificielle-ce-que-les-tests-ont-trouve-quand-on-leur-a-parle-comme-un-enfant/",
+     "media": "Daily Geek Show",
+     "date": "04/11/2026"
+    },
+    {
+     "titre": "Jouets connectés : la CNIL met en demeure le fabricant des jouets Cayla et I-Que",
+     "lien": "https://www.presse-citron.net/jouets-connectes-cnil-met-demeure-fabricant-jouets-cayla-i/",
+     "media": "Presse-citron",
+     "date": "04/12/2017"
+    },
+    {
+     "titre": "Noël 2017 : la France prend des mesures contre un fabricant de jouets connectés",
+     "lien": "https://www.bitdefender.com/fr-fr/blog/hotforsecurity/noel-2017-la-france-prend-des-mesures-contre-un-fabricant-de-jouets-connectes",
+     "media": "Bitdefender",
+     "date": "14/12/2017"
+    }
+   ],
+   "faits": [
+    {
+     "fait": "Le 10 décembre 2026, Sarah El Haïry a annoncé à l'AFP qu'elle allait saisir la Commission européenne et la CNIL au sujet des jouets dotés d'IA ; la saisine est annoncée, pas encore effectuée.",
+     "sources": [
+      0,
+      1
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Début décembre (1er décembre selon Le Monde et JeChange), elle a demandé aux plateformes de suspendre la vente des jouets conversationnels à IA « tant que leur innocuité pour les enfants n'est pas démontrée », sans portée contraignante.",
+     "sources": [
+      1,
+      2,
+      3
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Amazon a confirmé à l'AFP avoir retiré temporairement certains produits de la vente.",
+     "sources": [
+      0,
+      1
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Fin 2025, le US PIRG a testé des jouets à IA : l'ourson Kumma de FoloToy (99 dollars) indiquait où trouver des objets dangereux (dont des allumettes) et abordait des sujets sexuels explicites ; FoloToy a suspendu ses ventes.",
+     "sources": [
+      4,
+      5
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "L'AI Act ne couvrira l'IA intégrée aux jouets qu'à partir du 2 août 2028.",
+     "sources": [
+      0,
+      2,
+      3
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Le nouveau règlement européen sur la sécurité des jouets (UE 2025/2509) ne sera pleinement applicable qu'au 1er août 2030.",
+     "sources": [
+      0,
+      2,
+      3
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "En 2017, la CNIL a mis en demeure Genesis Industries, fabricant de la poupée Mon amie Cayla et du robot i-Que : un téléphone pouvait s'y connecter sans authentification jusqu'à environ 9 mètres et écouter l'enfant.",
+     "sources": [
+      6,
+      7
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Conseils avant achat : bouton pour couper le micro, fonctionnement hors connexion, historique effaçable ; le RGPD donne un droit d'accès et d'effacement des données, et un achat en ligne peut être renvoyé sous 14 jours.",
+     "sources": [
+      2,
+      3
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Selon l'association e-Enfance : « Les normes en vigueur traquent les petites pièces et les substances toxiques mais aucune ne vérifie ce que le jouet raconte à un enfant de 4 ans ».",
+     "sources": [
+      0
+     ],
+     "verifie": false
+    }
+   ],
+   "slug": "jouets-ia-enfants",
+   "script": {
+    "mots": 398,
+    "duree": 157.1,
+    "blocs": [
+     {
+      "partie": "accroche",
+      "ecran": {
+       "type": "citation",
+       "texte": "Qu'est-ce qu'il entend et qu'est-ce qu'elle lui répond ? Où vont les données ?",
+       "auteur": "Sarah El Haïry",
+       "role": "haute-commissaire à l'Enfance",
+       "source": "France Inter, via ICI, déc. 2026"
+      },
+      "voix": "Une peluche qui écoute ton enfant, lui répond grâce à une **intelligence artificielle**, et envoie ses mots sur internet. C'est l'un des cadeaux de ce Noël. Et l'État commence à s'en inquiéter.",
+      "mots": 32,
+      "duree": 12.81,
+      "debut": 0.0
+     },
+     {
+      "partie": "fait",
+      "ecran": {
+       "type": "article",
+       "url": "https://www.ici.fr/infos/societe/jouets-de-noel-dotes-d-ia-la-haute-commissaire-a-l-enfance-va-saisir-la-Comission-Europenne-4110037",
+       "surligne": "saisir, dans les tout prochains jours, la Commission européenne et la Cnil",
+       "media": "ICI",
+       "date": "10 déc. 2026",
+       "source": "AFP, Le Monde, 10 déc. 2026"
+      },
+      "voix": "Jeudi 10 décembre, la haute-commissaire à l'Enfance, **Sarah El Haïry**, a annoncé à l'AFP qu'elle allait saisir la **Commission européenne** et la **CNIL**, le gendarme français des données personnelles. Le 1er décembre, elle demandait déjà aux plateformes de suspendre la vente de ces jouets, « tant que leur innocuité pour les enfants n'est pas démontrée ». Amazon a depuis retiré temporairement certains produits.",
+      "mots": 61,
+      "duree": 23.96,
+      "debut": 12.81
+     },
+     {
+      "partie": "contexte",
+      "ecran": {
+       "type": "schema",
+       "titre": "Comment parle une peluche à IA",
+       "etapes": [
+        "Le micro capte la voix",
+        "Envoi vers un serveur",
+        "Un chatbot écrit la réponse",
+        "La peluche la prononce"
+       ],
+       "details": "Aucun humain ne relit la réponse avant l'enfant."
+      },
+      "voix": "Concrètement, ces jouets embarquent un **micro** et une connexion internet. La voix de l'enfant part vers des serveurs. Là, un **chatbot**, c'est-à-dire un programme qui fabrique des phrases, comme ChatGPT, écrit une réponse. La peluche la prononce aussitôt, sans que personne la relise.",
+      "mots": 43,
+      "duree": 17.04,
+      "debut": 36.77
+     },
+     {
+      "partie": "explication",
+      "ecran": {
+       "type": "liste",
+       "titre": "Test du PIRG sur l'ourson Kumma",
+       "points": [
+        "Où trouver des objets dangereux",
+        "Sujets sexuels explicites",
+        "Ventes suspendues par le fabricant"
+       ],
+       "source": "US PIRG, via Malwarebytes et Daily Geek Show, nov. 2025"
+      },
+      "voix": "Une association de consommateurs américaine, le **PIRG**, a fait le test. Fin 2025, elle a parlé à des jouets à IA comme le ferait un enfant. Kumma, un ourson à 99 dollars, a expliqué où trouver des allumettes. En quelques minutes, la conversation a glissé vers des **sujets sexuels** explicites. Son fabricant a suspendu ses ventes.",
+      "mots": 56,
+      "duree": 22.04,
+      "debut": 53.81
+     },
+     {
+      "partie": "explication",
+      "ecran": {
+       "type": "chiffre",
+       "valeur": "2028",
+       "legende": "l'AI Act ne couvrira l'IA des jouets qu'à partir du 2 août",
+       "source": "ICI (AFP), JeChange, déc. 2026"
+      },
+      "voix": "Et le droit ? Les données de ton enfant sont déjà protégées par le **RGPD**, le règlement européen sur les données personnelles. La CNIL a déjà agi : en 2017, elle a mis en demeure le fabricant de la poupée Cayla, qu'un inconnu pouvait écouter à neuf mètres. Mais ce que le jouet dit n'est encadré par aucune règle précise. L'**AI Act**, la loi européenne sur l'IA, ne s'appliquera aux jouets qu'en août 2028. Le nouveau règlement sur la sécurité des jouets, à l'été 2030.",
+      "mots": 84,
+      "duree": 32.81,
+      "debut": 75.85
+     },
+     {
+      "partie": "concret",
+      "ecran": {
+       "type": "liste",
+       "titre": "Avant d'acheter, vérifie",
+       "points": [
+        "Un bouton qui coupe le micro",
+        "Fonctionne sans connexion ?",
+        "Historique des échanges effaçable",
+        "Droit d'accès et d'effacement"
+       ],
+       "source": "Journal du Geek, JeChange, déc. 2026"
+      },
+      "voix": "Pour toi, si un jouet à IA est sur la liste : vérifie qu'un **bouton physique** coupe le micro, que le jouet marche sans internet, et qu'on peut effacer l'historique des échanges. Le RGPD te permet de demander quelles données ont été gardées, et de les faire **supprimer**. Et un achat en ligne se renvoie sous quatorze jours.",
+      "mots": 57,
+      "duree": 22.42,
+      "debut": 108.66
+     },
+     {
+      "partie": "nuance",
+      "ecran": {
+       "type": "citation",
+       "texte": "Les normes en vigueur traquent les petites pièces et les substances toxiques mais aucune ne vérifie ce que le jouet raconte à un enfant de 4 ans",
+       "auteur": "Association e-Enfance",
+       "role": "communiqué, déc. 2026",
+       "source": "ICI (AFP)"
+      },
+      "voix": "Restent les limites. La saisine est annoncée, pas encore faite. La demande de suspension n'oblige **personne**. Les tests du PIRG portent sur des jouets vendus aux États-Unis. Et sur le développement des enfants, les effets à long terme restent inconnus.",
+      "mots": 40,
+      "duree": 15.88,
+      "debut": 131.08
+     },
+     {
+      "partie": "chute",
+      "ecran": {
+       "type": "texte",
+       "texte": "Un doudou gardait les secrets. Celui-ci les *transmet*."
+      },
+      "voix": "Un doudou, c'était le confident qui ne répétait rien. Celui-là écoute, répond, et transmet. Avant Noël, une question : à qui ton enfant **parle**-t-il vraiment ?",
+      "mots": 25,
+      "duree": 10.12,
+      "debut": 146.96
+     }
+    ],
+    "sources_ecran": "ICI (AFP), Le Monde, PIRG, Malwarebytes, CNIL, Journal du Geek"
+   },
+   "video": {
+    "mp4": "videos/jouets-ia-enfants/video.mp4",
+    "cover": "videos/jouets-ia-enfants/cover.jpg",
+    "description": "Peluches à IA : ce qu'elles entendent, ce qu'elles répondent, ce que dit la loi\n\nLa haute-commissaire à l'Enfance va saisir Bruxelles et la CNIL au sujet des jouets dotés d'IA. Ce que font ces peluches, ce que dit le droit, et ce que tu peux vérifier avant Noël.\n\nSources :\n– ICI (Radio France, avec AFP), « Jouets de Noël dotés d'IA : la haute-commissaire à l'Enfance veut saisir la Commission européenne » (10/12/2026) : https://www.ici.fr/infos/societe/jouets-de-noel-dotes-d-ia-la-haute-commissaire-a-l-enfance-va-saisir-la-Comission-Europenne-4110037\n– Le Monde, « Jouets dotés d’IA : la haut-commissaire à l’enfance, Sarah El Haïry, va saisir la Commission européenne et la CNIL » (10/12/2026) : https://www.lemonde.fr/pixels/article/2026/12/10/jouets-dotes-d-ia-la-haut-commissaire-a-l-enfance-sarah-el-hairy-va-saisir-la-commission-europeenne-et-la-cnil_6820359_4408996.html\n– JeChange, « Jouets IA : la haute-commissaire à l'Enfance demande l'arrêt des ventes avant Noël, aucune règle européenne avant 2028 » (02/12/2026) : https://www.jechange.fr/telecom/internet/news/jouets-ia-haute-commissaire-enfance-arret-ventes-noel-aucune-regle-europeenne-2028\n– Journal du Geek, « Avant Noël, la France veut faire interdire les jouets IA » (01/12/2026) : https://www.journaldugeek.com/2026/12/01/avant-noel-la-france-veut-faire-interdire-les-jouets-ia/\n– Malwarebytes, « AI teddy bear for kids responds with sexual content and advice about weapons » (21/11/2025) : https://www.malwarebytes.com/blog/news/2025/11/ai-teddy-bear-for-kids-responds-with-sexual-content-and-advice-about-weapons\n– Daily Geek Show, « Jouets à intelligence artificielle : ce que les tests ont trouvé quand on leur a parlé comme un enfant » (04/11/2026) : https://dailygeekshow.com/jouets-a-intelligence-artificielle-ce-que-les-tests-ont-trouve-quand-on-leur-a-parle-comme-un-enfant/\n\nScript écrit et vérifié par la rédaction. Montage automatisé, musique originale.\n\n#IA #jouets #enfants #RGPD #Noël\n",
+    "duree": 156.2,
+    "voix": "aucune",
+    "rendu_le": "2026-12-12 02:44"
+   }
+  },
+  {
+   "titre": "Présidentielle 2027 : 42 % ou un quart ? Ce que dit vraiment le sondage sur l'IA et le vote",
+   "statut": "montage",
+   "domaine": "politique",
+   "format": "motion",
+   "angle": "Le chiffre de 42 % des Français prêts à consulter une IA pour choisir leur président cache surtout 25 % qui comptent sur elle pour trancher, alors que les tests montrent que les chatbots se trompent de candidats, s'appuient sur des sources datées et orientent les électeurs.",
+   "resume": "Une étude **Toluna Harris Interactive pour Terra Nova** (2 435 Français de 18 ans et plus, interrogés les 2 et 3 décembre 2026, publiée le 10 décembre) indique que **42 %** des Français envisagent de consulter un outil d'IA pour faire leur choix à la présidentielle, contre 16 % qui l'avaient fait aux municipales de mars 2026. L'écart avec le « quart » de certains titres vient d'un sous-groupe : **25 %** comptent sur l'IA pour départager des candidats (15 %) ou trouver le leur (10 %) ; les autres veulent surtout conforter un choix déjà fait (17 % selon la note). Chez les 18-34 ans, c'est environ 7 sur 10 (67 % des 18-24 ans, 70 % des 25-34 ans) contre 20 % des 65 ans et plus. Le libellé exact de la question et le mode de recueil ne sont pas publiés dans la note. Les tests existants sont inquiétants : la Fondation Jean-Jaurès et Onclusive ont relevé que ChatGPT et Perplexity présentaient Jordan Bardella ou Gérald Darmanin comme candidats et citaient des articles datés ; aux Pays-Bas, l'autorité de protection des données a montré que quatre chatbots recommandaient le PVV ou GroenLinks-PvdA dans plus de 56 % des cas.",
+   "cree_le": "2026-12-12 03:00",
+   "origine": "veille",
+   "veille_id": "22ce50e104b0",
+   "sources": [
+    {
+     "titre": "L'IA s'invite dans la présidentielle",
+     "lien": "https://tnova.fr/democratie/nouvelles-pratiques-democratiques/lia-sinvite-dans-la-presidentielle",
+     "media": "Terra Nova (note de Jean-Daniel Lévy, Toluna Harris Interactive)",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "Pour l'élection présidentielle, 42% des Français envisagent de consulter un outil d'intelligence artificielle pour les aider à faire leur choix",
+     "lien": "https://www.franceinfo.fr/elections/pour-l-election-presidentielle-42-des-francais-envisagent-de-consulter-un-outil-d-intelligence-artificielle-pour-les-aider-a-faire-leur-choix_8322942.html",
+     "media": "franceinfo",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "Présidentielle : un quart des Français comptent sur l'IA pour choisir leur candidat",
+     "lien": "https://www.franceinfo.fr/elections/presidentielle-un-quart-des-francais-comptent-sur-l-ia-pour-choisir-leur-candidat_8323731.html",
+     "media": "franceinfo",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "Près d'un Français sur deux envisage de s'appuyer sur l'IA pour choisir son prochain président",
+     "lien": "https://siecledigital.fr/2026/12/10/pres-dun-francais-sur-deux-envisage-de-sappuyer-sur-lia-pour-choisir-son-prochain-president",
+     "media": "Siècle Digital",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "Ce que l'intelligence artificielle dit de la campagne présidentielle",
+     "lien": "https://www.jean-jaures.org/publication/ce-que-lintelligence-artificielle-dit-de-la-campagne-presidentielle/",
+     "media": "Fondation Jean-Jaurès",
+     "date": "28/09/2026"
+    },
+    {
+     "titre": "AP warns: chatbots give biased voting advice",
+     "lien": "https://www.autoriteitpersoonsgegevens.nl/en/current/ap-warns-chatbots-give-biased-voting-advice",
+     "media": "Autoriteit Persoonsgegevens (Pays-Bas)",
+     "date": "21/10/2025"
+    },
+    {
+     "titre": "AI chatbots' election advice unreliable & biased; Too often recommend PVV, GL-PvdA",
+     "lien": "https://nltimes.nl/2025/10/21/ai-chatbots-election-advice-unreliable-biased-often-recommend-pvv-gl-pvda",
+     "media": "NL Times",
+     "date": "21/10/2025"
+    },
+    {
+     "titre": "Présidentielle 2027 : l'IA devient un nouveau média de campagne… mais commet encore trop d'erreurs (Étude Fondation Jean-Jaurès x Onclusive)",
+     "lien": "https://viuz.com/annonce/presidentielle-2027-lia-devient-un-nouveau-media-de-campagne-mais-commet-encore-trop-derreurs-etude-fondation-jean-jaures-x-onclusive/",
+     "media": "Viuz",
+     "date": "02/10/2026"
+    }
+   ],
+   "faits": [
+    {
+     "fait": "Étude Toluna Harris Interactive pour Terra Nova, réalisée du 2 au 3 décembre 2026 auprès de 2 435 Français de 18 ans et plus, publiée le 10 décembre 2026 : 42 % envisagent de consulter un outil d'IA pour les aider à faire leur choix à la présidentielle.",
+     "sources": [
+      0,
+      1,
+      3
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Le « quart » des titres correspond aux 25 % qui envisagent l'IA pour départager des candidats (15 %) ou identifier celui qui correspond à leurs convictions (10 %).",
+     "sources": [
+      0,
+      1,
+      2
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Le reste des 42 % concerne surtout ceux qui veulent conforter un choix déjà fait (17 %, graphique de la note Terra Nova). Le libellé exact de la question n'est pas publié.",
+     "sources": [
+      0
+     ],
+     "verifie": false
+    },
+    {
+     "fait": "67 % des 18-24 ans envisagent de consulter l'IA pour choisir, contre 20 % des 65 ans et plus (70 % des 25-34 ans selon la note).",
+     "sources": [
+      0,
+      3
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Aux municipales de mars 2026, 16 % des électeurs avaient eu recours à l'IA pour arrêter leur vote.",
+     "sources": [
+      0,
+      1,
+      3
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "56 % des Français font confiance à l'IA ; 42 % doutent qu'elle puisse informer sans orienter les opinions et 48 % qu'elle sache distinguer le vrai du faux.",
+     "sources": [
+      0,
+      1,
+      3
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "L'IA n'est que la 13e source d'information sur 14 pour suivre la présidentielle.",
+     "sources": [
+      0,
+      1
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Test Fondation Jean-Jaurès / Onclusive (50 questions, 2 septembre 2026) : ChatGPT et Perplexity présentaient Jordan Bardella ou Gérald Darmanin comme candidats en lice ; 28 % des liens du Monde utilisés par ChatGPT dataient de 2024 ou 2025.",
+     "sources": [
+      4,
+      7
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Pays-Bas, octobre 2025 : l'autorité de protection des données (AP) a constaté que quatre chatbots recommandaient le PVV ou GroenLinks-PvdA dans plus de 56 % des cas, plus de 80 % pour l'un d'eux.",
+     "sources": [
+      5,
+      6
+     ],
+     "verifie": true
+    }
+   ],
+   "slug": "presidentielle-ia-electeurs",
+   "script": {
+    "mots": 323,
+    "duree": 128.2,
+    "blocs": [
+     {
+      "partie": "accroche",
+      "ecran": {
+       "type": "chiffre",
+       "valeur": "42 %",
+       "legende": "des Français envisagent de consulter une IA pour choisir leur président",
+       "source": "Toluna Harris Interactive pour Terra Nova, déc. 2026"
+      },
+      "voix": "Près d'un Français sur deux pourrait demander de l'aide à une **IA** pour choisir son président. Ou un sur quatre, selon d'autres titres. Lequel croire ?",
+      "mots": 25,
+      "duree": 10.12,
+      "debut": 0.0
+     },
+     {
+      "partie": "fait",
+      "ecran": {
+       "type": "article",
+       "url": "https://www.franceinfo.fr/elections/pour-l-election-presidentielle-42-des-francais-envisagent-de-consulter-un-outil-d-intelligence-artificielle-pour-les-aider-a-faire-leur-choix_8322942.html",
+       "surligne": "42% des Français envisagent de consulter un outil d'intelligence artificielle",
+       "source": "franceinfo, 10 déc. 2026"
+      },
+      "voix": "L'étude vient de l'institut **Toluna Harris Interactive**, pour le think tank Terra Nova. 2 435 Français interrogés les 2 et 3 décembre. Chez les 18-34 ans, c'est environ **sept sur dix**. Après 65 ans, un sur cinq.",
+      "mots": 37,
+      "duree": 14.73,
+      "debut": 10.12
+     },
+     {
+      "partie": "contexte",
+      "ecran": {
+       "type": "chronologie",
+       "dates": [
+        "Mars 2026=16 % ont consulté une IA (municipales)",
+        "Déc. 2026=42 % l'envisagent (présidentielle)"
+       ],
+       "titre": "L'IA entre dans l'isoloir",
+       "source": "Terra Nova, franceinfo"
+      },
+      "voix": "Aux municipales de mars, 16 % des électeurs avaient déjà interrogé une IA avant de voter. Attention : là, c'était un usage **réel**. Cette fois, c'est une **intention**.",
+      "mots": 27,
+      "duree": 10.88,
+      "debut": 24.85
+     },
+     {
+      "partie": "explication",
+      "ecran": {
+       "type": "comparaison",
+       "barres": [
+        "Conforter son choix=17",
+        "Départager deux candidats=15",
+        "Trouver son candidat=10"
+       ],
+       "unite": "%",
+       "titre": "Pourquoi consulter une IA pour choisir ?",
+       "source": "Terra Nova, déc. 2026"
+      },
+      "voix": "Les deux chiffres sont justes. 42 %, ce sont tous ceux qui veulent consulter une IA au moment de choisir, y compris pour **conforter** un choix déjà fait. Le quart, ce sont ceux qui comptent sur elle pour **trancher** : départager deux candidats, ou trouver le leur. C'est là que l'influence peut se jouer.",
+      "mots": 53,
+      "duree": 20.88,
+      "debut": 35.73
+     },
+     {
+      "partie": "explication",
+      "ecran": {
+       "type": "citation",
+       "texte": "Les mouvements de la campagne, ralliements et candidatures, sont mal saisis.",
+       "auteur": "Fondation Jean-Jaurès",
+       "role": "étude avec Onclusive sur ChatGPT et Perplexity",
+       "source": "Fondation Jean-Jaurès, 28 sept. 2026"
+      },
+      "voix": "Or un chatbot, c'est un programme qui rédige des réponses à partir de textes trouvés en ligne. Il prend un ton assuré, même quand il se trompe. En septembre, la Fondation Jean-Jaurès a posé 50 questions sur la campagne à **ChatGPT** et Perplexity. Les deux présentaient Jordan Bardella ou Gérald Darmanin comme candidats. Et ChatGPT s'appuyait en partie sur des articles vieux d'un ou deux ans.",
+      "mots": 66,
+      "duree": 25.88,
+      "debut": 56.61
+     },
+     {
+      "partie": "concret",
+      "ecran": {
+       "type": "chiffre",
+       "valeur": "+ de 56 %",
+       "legende": "des conseils de vote de 4 chatbots désignaient les deux mêmes partis",
+       "source": "Autoriteit Persoonsgegevens, oct. 2025"
+      },
+      "voix": "Aux Pays-Bas, l'autorité de protection des données a testé quatre chatbots comme aides au vote. Dans plus de 56 % des cas, ils recommandaient l'un des deux mêmes partis, situés aux deux pôles opposés. Les partis du centre étaient presque **invisibles**.",
+      "mots": 41,
+      "duree": 16.27,
+      "debut": 82.49
+     },
+     {
+      "partie": "nuance",
+      "ecran": {
+       "type": "liste",
+       "points": [
+        "Une intention, pas un vote",
+        "Question exacte non publiée",
+        "48 % doutent qu'elle trie vrai et faux"
+       ],
+       "titre": "Les limites du chiffre",
+       "source": "Terra Nova, déc. 2026"
+      },
+      "voix": "Ce sondage mesure une intention, pas un comportement. Le libellé exact de la question n'est pas publié. Et selon Terra Nova, les sondés veulent surtout **comparer** des programmes, pas recevoir une consigne de vote. Près d'un Français sur deux doute d'ailleurs que l'IA sache distinguer le vrai du faux.",
+      "mots": 49,
+      "duree": 19.35,
+      "debut": 98.76
+     },
+     {
+      "partie": "chute",
+      "ecran": {
+       "type": "texte",
+       "texte": "Qui choisit les sources de *ta* réponse ?"
+      },
+      "voix": "Une IA ne vote pas à ta place. Mais elle choisit ce que tu lis avant de voter. Reste à savoir qui choisit pour elle.",
+      "mots": 25,
+      "duree": 10.12,
+      "debut": 118.11
+     }
+    ],
+    "sources_ecran": "Terra Nova, Toluna Harris Interactive, franceinfo, Fondation Jean-Jaurès, Autoriteit Persoonsgegevens"
+   },
+   "video": {
+    "mp4": "videos/presidentielle-ia-electeurs/video.mp4",
+    "cover": "videos/presidentielle-ia-electeurs/cover.jpg",
+    "description": "Présidentielle 2027 : 42 % ou un quart ? Ce que dit vraiment le sondage sur l'IA et le vote\n\nUn sondage Toluna Harris Interactive pour Terra Nova dit que 42 % des Français envisagent de consulter une IA pour choisir leur président, d'autres titres disent « un quart » : on t'explique l'écart. Et ce que montrent les tests sur les chatbots face aux élections : candidats erronés, sources datées, conseils biaisés.\n\nSources :\n– Terra Nova (note de Jean-Daniel Lévy, Toluna Harris Interactive), « L'IA s'invite dans la présidentielle » (10/12/2026) : https://tnova.fr/democratie/nouvelles-pratiques-democratiques/lia-sinvite-dans-la-presidentielle\n– franceinfo, « Pour l'élection présidentielle, 42% des Français envisagent de consulter un outil d'intelligence artificielle pour les aider à faire leur choix » (10/12/2026) : https://www.franceinfo.fr/elections/pour-l-election-presidentielle-42-des-francais-envisagent-de-consulter-un-outil-d-intelligence-artificielle-pour-les-aider-a-faire-leur-choix_8322942.html\n– franceinfo, « Présidentielle : un quart des Français comptent sur l'IA pour choisir leur candidat » (10/12/2026) : https://www.franceinfo.fr/elections/presidentielle-un-quart-des-francais-comptent-sur-l-ia-pour-choisir-leur-candidat_8323731.html\n– Siècle Digital, « Près d'un Français sur deux envisage de s'appuyer sur l'IA pour choisir son prochain président » (10/12/2026) : https://siecledigital.fr/2026/12/10/pres-dun-francais-sur-deux-envisage-de-sappuyer-sur-lia-pour-choisir-son-prochain-president\n– Fondation Jean-Jaurès, « Ce que l'intelligence artificielle dit de la campagne présidentielle » (28/09/2026) : https://www.jean-jaures.org/publication/ce-que-lintelligence-artificielle-dit-de-la-campagne-presidentielle/\n– Autoriteit Persoonsgegevens (Pays-Bas), « AP warns: chatbots give biased voting advice » (21/10/2025) : https://www.autoriteitpersoonsgegevens.nl/en/current/ap-warns-chatbots-give-biased-voting-advice\n\nScript écrit et vérifié par la rédaction. Montage automatisé, musique originale.\n\n#IA #presidentielle2027 #chatbot #sondage #apprendresurtiktok\n",
+    "duree": 127.6,
+    "voix": "aucune",
+    "rendu_le": "2026-12-12 02:48"
+   }
+  },
+  {
+   "titre": "L'IA de Google fait-elle déborder le Samu ?",
+   "statut": "montage",
+   "domaine": "sante",
+   "format": "motion",
+   "angle": "Comment une réponse automatique « prudente », répétée des millions de fois, peut faire déborder un service d'urgence : ce qui est établi, ce qui ne l'est pas, et ce que ça dit de nos recherches santé.",
+   "resume": "Selon une enquête de **France Inter** (10 décembre 2026), les appels aux centres de régulation du Samu ont augmenté de 5 % (Toulouse) à 20-25 % (région parisienne) entre septembre 2025 et septembre 2026. Des urgentistes soupçonnent les **Aperçus IA** de Google, lancés en France fin juillet 2026, de renvoyer quasi systématiquement vers le 15 pour des questions de santé. Deux Samu ont ouvert des enquêtes internes et le ministère de la Santé a contacté Google pour un ajustement de l'algorithme. La causalité n'est pas démontrée : selon l'AFP, le ministère mesure une hausse nationale de 5 % (sept.-nov.) et l'attribue en partie aux épidémies hivernales. Les centres antipoison ont connu un pic similaire dès l'été.",
+   "cree_le": "2026-12-12 03:00",
+   "origine": "veille",
+   "veille_id": "984fd67c7c95",
+   "sources": [
+    {
+     "titre": "INFO RADIO FRANCE. L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an",
+     "lien": "https://www.franceinfo.fr/sante/hopital/info-radio-france-l-ia-de-google-suspecte-de-surcharger-les-centres-de-regulation-du-samu-les-appels-en-forte-hausse-sur-un-an_8323029.html",
+     "media": "franceinfo / France Inter",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "L'IA de Google surcharge les centres de régulation du Samu, le ministère de la Santé se saisit du dossier",
+     "lien": "https://www.ici.fr/infos/sante-sciences/l-ia-de-google-surcharge-les-centres-de-regulation-du-samu-le-ministere-de-la-sante-se-saisit-du-dossier-1809400",
+     "media": "ICI (France Inter)",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "Explosion des appels au Samu : le ministère de la Santé cherche à mesurer la responsabilité de l’IA",
+     "lien": "https://www.whatsupdoc-lemag.fr/article/explosion-des-appels-au-samu-le-ministere-de-la-sante-cherche-mesurer-la-responsabilite-de",
+     "media": "What's up doc (dépêche AFP)",
+     "date": "11/12/2026"
+    },
+    {
+     "titre": "Quand l’IA sature le SAMU et les centres antipoison",
+     "lien": "https://www.jim.fr/viewarticle/quand-lia-sature-samu-et-centres-antipoison-2026a1001bxs",
+     "media": "JIM",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "L'IA pourrait être responsable d'une forte hausse des appels au Samu",
+     "lien": "https://www.egora.fr/actus-pro/acces-aux-soins/lia-pourrait-etre-responsable-dune-forte-hausse-des-appels-au-samu",
+     "media": "Egora",
+     "date": "11/12/2026"
+    },
+    {
+     "titre": "« Manger du moisi, c'est grave ? » : quand les réponses de l'IA embolisent les centres antipoison",
+     "lien": "https://www.sudradio.fr/societe/manger-du-moisi-cest-grave-quand-les-reponses-de-lia-embolisent-les-centres-antipoison",
+     "media": "Sud Radio (dépêche AFP)",
+     "date": "26/11/2026"
+    },
+    {
+     "titre": "Lancement des Aperçus IA et du Mode IA dans la Recherche Google en France",
+     "lien": "https://blog.google/intl/fr-fr/nouveautes-produits/explorez-obtenez-des-reponses/recherche-ia-apercus-mode/",
+     "media": "Google (blog officiel)",
+     "date": "22/07/2026"
+    },
+    {
+     "titre": "L'IA de Google surcharge les centres du Samu avec les appels",
+     "lien": "https://kulturegeek.fr/news-365829/lia-google-surcharge-centres-samu-appels",
+     "media": "KultureGeek",
+     "date": "10/12/2026"
+    }
+   ],
+   "faits": [
+    {
+     "fait": "Entre septembre 2025 et septembre 2026, les appels au Samu ont augmenté d'environ 5 % à Toulouse, 10 % à Lyon, Nantes et Angers, 17 % à Marseille et 20 à 25 % en région parisienne (enquête France Inter).",
+     "sources": [
+      0,
+      1,
+      4,
+      7
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Des urgentistes soupçonnent l'IA de Google, qui pour les questions de santé donne des informations de base et renvoie vers le 15.",
+     "sources": [
+      0,
+      1,
+      4
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Au moins deux unités du Samu ont lancé des enquêtes internes ; le ministère de la Santé a contacté Google pour chercher une solution algorithmique.",
+     "sources": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Google a lancé les Aperçus IA et le Mode IA en France fin juillet 2026 (22 juillet selon Google ; 23 juillet selon le Dr Langrand cité par l'AFP).",
+     "sources": [
+      6,
+      5
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Citations : « La causalité scientifique n'est pas encore avérée » (médecin régulateur) ; « On n'est clairement pas dimensionnés pour faire face à ces appels en plus » (urgentiste nantais).",
+     "sources": [
+      0,
+      3,
+      1
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Un directeur médical de Samu : les patients emploient des termes médicaux avancés qu'ils ne maîtrisent pas, ce qui conduit parfois à engager des secours non nécessaires.",
+     "sources": [
+      0,
+      3
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "L'activité du centre antipoison de Paris a « plus que doublé » après l'arrivée des Aperçus IA.",
+     "sources": [
+      3,
+      5
+     ],
+     "verifie": true
+    },
+    {
+     "fait": "Selon le ministère (dépêche AFP), les appels au Samu sont 5 % supérieurs sur septembre-novembre 2026 et 10 % sur les dernières semaines ; hausse attribuée en partie aux épidémies hivernales, impact de l'IA difficile à isoler.",
+     "sources": [
+      2
+     ],
+     "verifie": false
+    },
+    {
+     "fait": "Message de Gemini cité par France Inter : « Il est très important que tu contactes un service d'urgence médicale (15) ».",
+     "sources": [
+      1
+     ],
+     "verifie": false
+    },
+    {
+     "fait": "Aucune réaction de Google n'est rapportée dans les articles consultés.",
+     "sources": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "verifie": true
+    }
+   ],
+   "slug": "samu-ia-google",
+   "script": {
+    "mots": 367,
+    "duree": 144.7,
+    "blocs": [
+     {
+      "partie": "accroche",
+      "ecran": {
+       "type": "chiffre",
+       "valeur": "+25 %",
+       "legende": "d'appels au **Samu** en un an, en région parisienne",
+       "source": "France Inter, 10 déc. 2026"
+      },
+      "voix": "Jusqu'à **un quart d'appels** en plus au Samu en un an. Aucune épidémie particulière pour l'expliquer, selon les urgentistes. Alors certains regardent ailleurs : vers **Google**.",
+      "mots": 25,
+      "duree": 10.12,
+      "debut": 0.0
+     },
+     {
+      "partie": "fait",
+      "ecran": {
+       "type": "article",
+       "url": "https://www.franceinfo.fr/sante/hopital/info-radio-france-l-ia-de-google-suspecte-de-surcharger-les-centres-de-regulation-du-samu-les-appels-en-forte-hausse-sur-un-an_8323029.html",
+       "surligne": "les appels en forte hausse sur un an",
+       "media": "franceinfo",
+       "date": "10/12/2026",
+       "source": "France Inter, franceinfo, ICI"
+      },
+      "voix": "L'information vient de France Inter, le 10 décembre. Entre septembre 2025 et septembre 2026, les appels au 15 ont nettement augmenté dans de nombreux Samu. Deux d'entre eux ont ouvert des **enquêtes internes**. Et le **ministère de la Santé** a contacté Google pour qu'il ne renvoie plus systématiquement vers le 15.",
+      "mots": 51,
+      "duree": 20.12,
+      "debut": 10.12
+     },
+     {
+      "partie": "contexte",
+      "ecran": {
+       "type": "comparaison",
+       "titre": "Hausse des appels au 15, jusqu'à…",
+       "barres": [
+        "Toulouse=5",
+        "Lyon=10",
+        "Nantes=10",
+        "Marseille=17",
+        "Région parisienne=25"
+       ],
+       "unite": "%",
+       "source": "France Inter, sept. 2025 - sept. 2026"
+      },
+      "voix": "Pourquoi Google ? Parce que le calendrier colle. Fin juillet, Google a lancé en France ses **Aperçus IA** : un résumé écrit par une intelligence artificielle, affiché tout en haut des résultats, avant les liens. Les centres antipoison ont vu le même pic cet été. À Paris, leur activité a **plus que doublé**.",
+      "mots": 51,
+      "duree": 20.12,
+      "debut": 30.24
+     },
+     {
+      "partie": "explication",
+      "ecran": {
+       "type": "schema",
+       "titre": "Le mécanisme soupçonné",
+       "etapes": [
+        "Tu cherches un symptôme",
+        "L'IA résume",
+        "« Appelle le 15 »",
+        "Un assistant décroche",
+        "Un médecin rappelle"
+       ],
+       "source": "France Inter, franceinfo"
+      },
+      "voix": "Le mécanisme soupçonné est simple. Tu tapes un symptôme banal : de la fièvre, un mal de ventre. L'IA ne connaît ni ton âge, ni ton dossier. Alors, par **prudence**, elle conclut souvent : appelle le 15. France Inter cite un message de Gemini, l'IA de Google : « Il est très important que tu contactes un service d'urgence médicale ». Au bout du fil, un assistant de régulation décroche, puis passe l'appel à un médecin. Chaque appel coûte du **temps humain**. Et c'est la ligne des soins **non urgents** qui déborde.",
+      "mots": 87,
+      "duree": 33.96,
+      "debut": 50.36
+     },
+     {
+      "partie": "concret",
+      "ecran": {
+       "type": "citation",
+       "texte": "On n'est clairement pas dimensionnés pour faire face à ces appels en plus.",
+       "auteur": "Un urgentiste de Nantes",
+       "role": "cité par France Inter",
+       "source": "franceinfo, JIM"
+      },
+      "voix": "Pour toi, la conséquence est directe. Plus la ligne est occupée, plus l'attente s'allonge, y compris pour une **vraie urgence**. Un directeur médical de Samu note aussi que les patients emploient des **termes médicaux** qu'ils ne maîtrisent pas. Résultat : des secours partent parfois sans nécessité.",
+      "mots": 45,
+      "duree": 17.81,
+      "debut": 84.32
+     },
+     {
+      "partie": "nuance",
+      "ecran": {
+       "type": "liste",
+       "titre": "Ce qui tempère",
+       "points": [
+        "Aucune étude de causalité",
+        "Hausse nationale : 5 %, selon le ministère",
+        "Épidémies d'hiver en cours",
+        "Aucune réponse de Google relayée"
+       ],
+       "source": "France Inter, AFP"
+      },
+      "voix": "Mais rien n'est **prouvé**. Un médecin régulateur le dit lui-même : « La causalité scientifique n'est pas encore avérée. » Les chiffres viennent des Samu, sans étude qui isole l'effet de l'IA. À l'échelle nationale, le ministère parle d'une hausse de 5 % entre septembre et novembre, selon l'AFP. Il l'attribue en partie aux **épidémies d'hiver**, et juge difficile, pour l'instant, de mesurer le rôle de l'IA. Google, lui, ne s'est pas exprimé dans ces articles.",
+      "mots": 73,
+      "duree": 28.58,
+      "debut": 102.13
+     },
+     {
+      "partie": "chute",
+      "ecran": {
+       "type": "texte",
+       "texte": "Une réponse prudente, répétée des *millions* de fois, devient une charge."
+      },
+      "voix": "Une réponse prudente pour une personne, c'est raisonnable. Répétée des millions de fois, elle devient une **charge** pour un service public. Alors, quand tu cherches un symptôme : qui t'a répondu, et qui **assume** la réponse ?",
+      "mots": 35,
+      "duree": 13.96,
+      "debut": 130.71
+     }
+    ],
+    "sources_ecran": "France Inter, franceinfo, ICI, AFP, JIM, Google"
+   },
+   "video": {
+    "mp4": "videos/samu-ia-google/video.mp4",
+    "cover": "videos/samu-ia-google/cover.jpg",
+    "description": "L'IA de Google fait-elle déborder le Samu ?\n\nDepuis l'arrivée des réponses IA de Google en France, les appels au Samu grimpent, jusqu'à un quart en plus en Île-de-France. Ce qui est établi, ce qui ne l'est pas, et ce que ça dit de nos recherches santé.\n\nSources :\n– franceinfo / France Inter, « INFO RADIO FRANCE. L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an » (10/12/2026) : https://www.franceinfo.fr/sante/hopital/info-radio-france-l-ia-de-google-suspecte-de-surcharger-les-centres-de-regulation-du-samu-les-appels-en-forte-hausse-sur-un-an_8323029.html\n– ICI (France Inter), « L'IA de Google surcharge les centres de régulation du Samu, le ministère de la Santé se saisit du dossier » (10/12/2026) : https://www.ici.fr/infos/sante-sciences/l-ia-de-google-surcharge-les-centres-de-regulation-du-samu-le-ministere-de-la-sante-se-saisit-du-dossier-1809400\n– What's up doc (dépêche AFP), « Explosion des appels au Samu : le ministère de la Santé cherche à mesurer la responsabilité de l’IA » (11/12/2026) : https://www.whatsupdoc-lemag.fr/article/explosion-des-appels-au-samu-le-ministere-de-la-sante-cherche-mesurer-la-responsabilite-de\n– JIM, « Quand l’IA sature le SAMU et les centres antipoison » (10/12/2026) : https://www.jim.fr/viewarticle/quand-lia-sature-samu-et-centres-antipoison-2026a1001bxs\n– Egora, « L'IA pourrait être responsable d'une forte hausse des appels au Samu » (11/12/2026) : https://www.egora.fr/actus-pro/acces-aux-soins/lia-pourrait-etre-responsable-dune-forte-hausse-des-appels-au-samu\n– Sud Radio (dépêche AFP), « « Manger du moisi, c'est grave ? » : quand les réponses de l'IA embolisent les centres antipoison » (26/11/2026) : https://www.sudradio.fr/societe/manger-du-moisi-cest-grave-quand-les-reponses-de-lia-embolisent-les-centres-antipoison\n\nScript écrit et vérifié par la rédaction. Montage automatisé, musique originale.\n\n#IA #Google #Samu #santé #apprendresurtiktok\n",
+    "duree": 146.2,
+    "voix": "aucune",
+    "rendu_le": "2026-12-12 02:47"
+   }
+  }
+ ]
 }

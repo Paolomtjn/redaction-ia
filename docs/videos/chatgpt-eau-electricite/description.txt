@@ -1,0 +1,15 @@
+ChatGPT, l'eau et l'électricité : ce que les chiffres d'OpenAI ne disent pas
+
+OpenAI publie enfin l'eau et l'électricité consommées par une requête ChatGPT. Médiane flatteuse, entraînement et puces exclus, total absent : on décortique.
+
+Sources :
+– OpenAI, « How much water and electricity does AI use? » (09/12/2026) : https://openai.com/index/how-much-water-and-electricity-does-ai-use/
+– franceinfo (avec AFP), « OpenAI dévoile des chiffres inédits sur la consommation d'eau et d'électricité de ChatGPT » (10/12/2026) : https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html
+– Le Monde, « IA : OpenAI livre des chiffres sur l’empreinte environnementale de ChatGPT » (10/12/2026) : https://www.lemonde.fr/pixels/article/2026/12/10/un-demi-litre-d-eau-utilise-pour-40-a-75-requetes-openai-devoile-l-empreinte-environnementale-de-chatgpt_6819982_4408996.html
+– Next, « 2,9 Wh et 1 ml par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI » (10/12/2026) : https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/
+– Business Today, « This is how much energy a single search query consumes on ChatGPT, reveals CEO Sam Altman » (11/06/2025) : https://www.businesstoday.in/technology/news/story/this-is-how-much-energy-a-single-search-query-consumes-on-chatgpt-479877-2025-06-11
+– Siècle Digital, « ChatGPT affole les compteurs : 2,5 milliards de messages envoyés chaque jour » (23/07/2025) : https://siecledigital.fr/2025/07/23/chatgpt-affole-les-compteurs-25-milliards-de-messages-envoyes-chaque-jour/
+
+Script écrit et vérifié par la rédaction. Montage automatisé, musique originale.
+
+#IA #ChatGPT #OpenAI #climat #eau #apprendresurtiktok

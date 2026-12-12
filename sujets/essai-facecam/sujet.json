@@ -1,0 +1,12 @@
+{
+  "titre": "Essai technique : le format facecam",
+  "statut": "montage",
+  "domaine": "culture",
+  "format": "facecam",
+  "angle": "Test de l'outil ./facecam.sh sur une interview libre de droits (CC BY 3.0), faute de rush de Paolo cette nuit. Ce n'est pas un sujet du média : à ne pas publier.",
+  "resume": "Rush de 75 s → 49 s après coupe automatique des blancs ; recadrage 9:16 qui suit le visage ; sous-titres mot par mot ; bandeau de titre ; zooms lents sur les mots forts ; musique sous la voix ; générique de fin.",
+  "cree_le": "2026-12-12 03:00",
+  "origine": "essai",
+  "sources": [{"titre": "Interview de Sarah Hanffou - Joueuse professionnelle de tennis de table", "lien": "https://commons.wikimedia.org/wiki/File:Interview_de_Sarah_Hanffou_-_Joueuse_professionnelle_de_tennis_de_table.webm", "media": "Cornilleau, CC BY 3.0, Wikimedia Commons", "date": ""}],
+  "faits": []
+}

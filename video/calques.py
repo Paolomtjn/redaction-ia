@@ -67,7 +67,8 @@ body.isole .calque.solo, body.isole .calque.solo * {{ visibility: visible; }}
 .carte-article .date {{ font: 500 26px/1 Schibsted; color: var(--gris); margin-left: auto; }}
 .carte-article .fav {{ width: 40px; height: 40px; border-radius: 8px; object-fit: cover; }}
 .carte-article .h {{ font-family: Fraunces; font-weight: 640; font-size: 54px; line-height: 1.06; letter-spacing: -0.018em; color: var(--encre); padding: 20px 30px 26px; font-variation-settings: "opsz" 72; text-wrap: balance; }}
-.carte-article .img {{ width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }}
+.carte-article .img {{ width: 100%; aspect-ratio: 2/1; object-fit: cover; display: block; }}
+.carte-article .chapo {{ font-family: Fraunces; font-weight: 400; font-size: 33px; line-height: 1.3; color: var(--encre2); padding: 0 30px 24px; font-variation-settings: "opsz" 24; border-top: 2px solid var(--filet); margin: 0 30px; padding: 20px 0 22px; }}
 .carte-article .url {{ font: 500 24px/1 Schibsted; color: var(--gris); padding: 0 30px 26px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }}
 mark {{ background: linear-gradient(transparent 58%, rgba(215,56,27,.35) 58%); color: inherit; }}
 .etape {{ display: flex; gap: 26px; align-items: flex-start; }}
@@ -91,6 +92,13 @@ mark {{ background: linear-gradient(transparent 58%, rgba(215,56,27,.35) 58%); c
 .sous-titre {{ font: 800 66px/1.16 Schibsted; letter-spacing: -0.018em; text-wrap: balance; }}
 .sous-titre span {{ display: inline; padding: 0 .06em; margin: 0 -.06em; border-radius: 4px; }}
 .sous-titre span.k {{ background: var(--rouge); color: #fff; box-decoration-break: clone; -webkit-box-decoration-break: clone; }}
+.sous-titre.ombre {{ color: #fff; text-shadow: 0 2px 4px rgba(0,0,0,.55), 0 4px 22px rgba(0,0,0,.45); }}
+.sous-titre.ombre span.k {{ text-shadow: none; }}
+.bandeau-fc {{ background: var(--papier); padding: 30px 34px 34px; border-radius: 6px; box-shadow: 0 24px 60px -20px rgba(0,0,0,.6); border-left: 12px solid var(--rouge); box-sizing: border-box; }}
+.titre-fc {{ font-family: Fraunces; font-weight: 650; font-size: 64px; line-height: 1.02; letter-spacing: -0.02em; color: var(--encre); font-variation-settings: "opsz" 96, "SOFT" 0, "WONK" 0; text-wrap: balance; margin-top: 10px; }}
+.carte-incruste {{ background: var(--papier); padding: 40px 40px 34px; border-radius: 8px; box-shadow: 0 30px 70px -20px rgba(0,0,0,.6); box-sizing: border-box; }}
+.carte-incruste > * {{ position: relative !important; left: 0 !important; top: 0 !important; width: auto !important; }}
+.marque.sur-video {{ text-shadow: 0 2px 12px rgba(0,0,0,.5); }}
 .marque {{ font: 650 44px/1 Fraunces; letter-spacing: -0.02em; font-variation-settings: "opsz" 72, "SOFT" 0, "WONK" 0; white-space: nowrap; }}
 .marque i {{ display: inline-block; width: .17em; height: .17em; background: var(--rouge); margin-left: .05em; }}
 .domaine {{ font: 700 30px/1 Schibsted; color: var(--rouge); white-space: nowrap; }}

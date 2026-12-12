@@ -1,0 +1,13 @@
+{
+  "commandes": [
+    {"titre": "Ouvrir le studio", "explication": "Ouvre la plateforme sur ton Mac avec tous les boutons qui marchent (préparer, monter, mettre en ligne). Laisse la fenêtre du Terminal ouverte pendant que tu travailles.", "commande": "cd ~/media-ia/redaction-ia\n./studio.sh"},
+    {"title": "", "titre": "Monter une vidéo (format 1)", "explication": "Prend le script d'un sujet et fabrique la vidéo, la cover et la description. Environ 1 minute.", "commande": "./video.sh sujets/nom-du-sujet/"},
+    {"titre": "Monter ma facecam (format 2)", "explication": "Prend ta vidéo filmée au téléphone, coupe les blancs, recadre, ajoute sous-titres, bandeau et nom du média.", "commande": "./facecam.sh rushes/ma-video.mp4 \"Titre de la vidéo\""},
+    {"titre": "Mettre une vidéo en ligne sur la plateforme", "explication": "Envoie la vidéo finie (vidéo, cover, description) sur la plateforme en ligne. Jamais ta voix brute.", "commande": "./publier.sh nom-du-sujet"},
+    {"titre": "Préparer ma voix", "explication": "Quand tu as mis des enregistrements de ta voix dans ~/media-ia/voix/ : nettoie l'audio et prépare le clonage.", "commande": "./voix.sh preparer"},
+    {"titre": "Récupérer les sujets proposés depuis mon téléphone", "explication": "Les sujets proposés en ligne (bouton « Proposer un sujet ») deviennent des fiches.", "commande": "../.venv/bin/python outils/recuperer_issues.py", "action": "recuperer"},
+    {"titre": "Relancer la veille maintenant", "explication": "Lit toutes les sources tout de suite (sinon c'est automatique toutes les 30 min).", "commande": "../.venv/bin/python veille/run.py", "action": "veille"},
+    {"titre": "Activer les robots GitHub (une seule fois)", "explication": "Pour que la veille tourne même quand ton Mac est éteint. GitHub te demande une autorisation dans le navigateur : accepte.", "commande": "./activer-robots.sh"},
+    {"titre": "Changer le nom du média", "explication": "Modifie le nom dans docs/data/media.json, puis régénère les logos. Les vidéos suivantes prendront le nouveau nom.", "commande": "../.venv/bin/python da/outils/logo.py"}
+  ]
+}

@@ -55,11 +55,11 @@ def date_fr(iso: str | None) -> str:
 
 def _meta(page: str, *noms: str) -> str | None:
     for n in noms:
-        for motif in (rf'<meta[^>]+(?:property|name)=["\']{re.escape(n)}["\'][^>]*content=["\']([^"\']+)["\']',
-                      rf'<meta[^>]+content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\']{re.escape(n)}["\']'):
+        for motif in (rf'<meta[^>]+(?:property|name)=["\']{re.escape(n)}["\'][^>]*content=(?:"([^"]*)"|\'([^\']*)\')',
+                      rf'<meta[^>]+content=(?:"([^"]*)"|\'([^\']*)\')[^>]*(?:property|name)=["\']{re.escape(n)}["\']'):
             m = re.search(motif, page, re.I)
             if m:
-                return html.unescape(m.group(1)).strip()
+                return html.unescape(m.group(1) if m.group(1) is not None else m.group(2)).strip()
     return None
 
 
@@ -102,6 +102,7 @@ def capturer(url: str, dossier: Path) -> dict:
         "titre": titre,
         "media": nom_media(url, _meta(page, "og:site_name")),
         "date": date_fr(_meta(page, "article:published_time", "og:published_time", "datePublished", "pubdate")),
+        "chapo": (_meta(page, "og:description", "description", "twitter:description") or "")[:260],
         "image": None,
     }
     img_url = _meta(page, "og:image", "twitter:image")

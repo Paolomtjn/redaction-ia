@@ -167,7 +167,25 @@ def mots_de(texte: str) -> list[dict]:
         out.append({"mot": propre, "cle": cle})
         if brut.endswith("**") or brut.endswith("**,") or brut.endswith("**.") or re.search(r"\*\*[,.;:!?»)]*$", brut):
             cle = False
-    return [m for m in out if m["mot"]]
+    out = [m for m in out if m["mot"]]
+    # la ponctuation isolée (« » : ; ? !) se colle au mot voisin, avec une espace insécable
+    fusion = []
+    attente = ""
+    for m in out:
+        if m["mot"] in ("«", "“", "(", "—", "–") and m is not out[-1]:
+            attente += m["mot"] + "\u00a0"
+            continue
+        if m["mot"] in ("»", "”", ":", ";", "?", "!", ")") and fusion:
+            fusion[-1]["mot"] += "\u00a0" + m["mot"]
+            continue
+        m["mot"] = attente + m["mot"]
+        attente = ""
+        fusion.append(m)
+    return fusion
+
+
+PETITS = {"à", "de", "d'", "la", "le", "les", "l'", "un", "une", "des", "du", "et", "en", "au", "aux", "ou", "par", "pour", "sur",
+          "dans", "avec", "que", "qui", "ne", "se", "ce", "sa", "son", "ses", "ta", "ton", "tes", "leur", "plus", "pas", "est", "c'est"}
 
 
 def morceaux(mots: list[dict], max_car=34, max_mots=6) -> list[list[int]]:
@@ -180,11 +198,15 @@ def morceaux(mots: list[dict], max_car=34, max_mots=6) -> list[list[int]]:
             cur, n = [], 0
         cur.append(i)
         n += l
-        if re.search(r"[.!?;:]$", m["mot"]) or (re.search(r",$", m["mot"]) and n > max_car * 0.55):
+        if re.search(r"[.!?;:][\s\u00a0»”)]*$", m["mot"]) or (re.search(r",$", m["mot"]) and n > max_car * 0.55):
             groupes.append(cur)
             cur, n = [], 0
     if cur:
         groupes.append(cur)
+    # un sous-titre ne finit pas sur un petit mot (« à », « de »…) : il passe au suivant
+    for k in range(len(groupes) - 1):
+        while len(groupes[k]) > 2 and mots[groupes[k][-1]]["mot"].lower() in PETITS:
+            groupes[k + 1].insert(0, groupes[k].pop())
     # évite un dernier mot tout seul
     if len(groupes) > 1 and len(groupes[-1]) == 1 and len(groupes[-2]) < max_mots:
         dernier = groupes.pop()
@@ -201,11 +223,11 @@ def caler_sans_voix(blocs: list[dict], t0: float) -> float:
         tm = t + 0.35
         for m in mots:
             m["t"] = tm
-            base = 0.30 + 0.018 * len(m["mot"])
+            base = 0.25 + 0.016 * len(m["mot"])
             if re.search(r"[.!?]$", m["mot"]):
-                base += 0.38
+                base += 0.32
             elif re.search(r"[,;:]$", m["mot"]):
-                base += 0.16
+                base += 0.12
             m["d"] = base
             tm += base
         fin = tm + 0.45
@@ -277,8 +299,9 @@ def html_element(e: dict, dossier: Path, sombre: bool) -> tuple[str, dict]:
     h = ""
     src = f'<div class="calque c source" data-id="src">{C.inline(e["source"])}</div>' if e.get("source") else ""
     if typ in ("titre", "accroche"):
+        pt = "" if e.get("texte", "").rstrip()[-1:] in "?!…" else '<span class="pt"></span>'
         kick = f'<div class="calque c kicker" data-id="k">{C.esc(e["surtitre"])}</div>' if e.get("surtitre") else ""
-        h = f'<div class="pile">{kick}<div class="calque c titre" data-id="t" style="margin-top:22px;position:relative;font-size:{e.get("taille", 104)}px">{C.inline(e.get("texte", ""))}<span class="pt"></span></div></div>'
+        h = f'<div class="pile">{kick}<div class="calque c titre" data-id="t" style="margin-top:22px;position:relative;font-size:{e.get("taille", 104)}px">{C.inline(e.get("texte", ""))}{pt}</div></div>'
         anim = {"k": ("monte", 0.0), "t": ("masque", 0.08)}
     elif typ == "chiffre":
         val = e.get("valeur", "")
@@ -289,7 +312,7 @@ def html_element(e: dict, dossier: Path, sombre: bool) -> tuple[str, dict]:
         anim = {"k": ("monte", 0.0), "v": ("masque", 0.05), "l": ("monte", 0.35)}
     elif typ == "citation":
         h = (f'<div class="pile"><div class="calque c guillemet" data-id="g" style="position:relative">«</div>'
-             f'<div class="calque c citation" data-id="q" style="position:relative;margin-top:10px">{C.inline(e.get("texte", ""))}</div>'
+             f'<div class="calque c citation" data-id="q" style="position:relative;margin-top:40px">{C.inline(e.get("texte", ""))}</div>'
              f'<div class="calque c auteur" data-id="a" style="position:relative;margin-top:36px">{C.esc(e.get("auteur", ""))}<span>{C.esc(e.get("role", ""))}</span></div></div>')
         anim = {"g": ("echelle", 0.0), "q": ("monte", 0.15), "a": ("monte", 0.45)}
     elif typ == "texte":
@@ -303,14 +326,18 @@ def html_element(e: dict, dossier: Path, sombre: bool) -> tuple[str, dict]:
         else:
             titre_html = C.esc(titre)
         img = ""
-        if info.get("image") and str(e.get("image", "oui")).lower() != "non":
+        if info.get("image") and str(e.get("image", "non")).lower() == "oui":  # photos de presse : jamais par défaut (droits)
             img = f'<img class="img" src="{C.image_data_uri(dossier / "medias" / info["image"])}">'
+        ch = e.get("chapo", info.get("chapo", ""))
+        if ch and len(ch) > 200:
+            ch = ch[:200].rsplit(" ", 1)[0] + "…"
+        chapo = f'<div class="chapo">{C.esc(ch)}</div>' if ch and str(e.get("chapo", "")).lower() != "non" else ""
         media = e.get("media") or info.get("media", "")
         date = e.get("date") or info.get("date", "")
         dom = re.sub(r"^https?://(www\.)?([^/]+).*", r"\2", info.get("url") or e.get("url", ""))
         h = (f'<div class="calque c carte-article" data-id="art" style="top:0;transform:rotate(-1.2deg)">'
              f'<div class="tete"><span class="media">{C.esc(media)}</span><span class="date">{C.esc(date)}</span></div>'
-             f'<div class="h">{titre_html}</div>{img}<div class="url" style="padding-top:{18 if img else 0}px">{C.esc(dom)}</div></div>')
+             f'<div class="h">{titre_html}</div>{chapo}{img}<div class="url" style="padding-top:{18 if img else 0}px">{C.esc(dom)}</div></div>')
         anim = {"art": ("monte", 0.0)}
     elif typ == "carte":
         zone = e.get("zone", "monde")
@@ -414,6 +441,16 @@ def construire_visuels(atelier: C.Atelier, bloc: dict, dossier: Path) -> list[Ca
         haut = min(r["y"] for r in corps_r)
         bas = max(r["y"] + r["h"] for r in corps_r)
         dispo_bas = ZONE_BAS - (70 if src_r else 0)
+        dispo = dispo_bas - ZONE_HAUT
+        if bas - haut > dispo:  # trop grand : on réduit tout le visuel pour qu'il tienne dans sa zone
+            f = dispo / (bas - haut)
+            for r in corps_r:
+                r["img"] = r["img"].resize((max(1, int(r["img"].width * f)), max(1, int(r["img"].height * f))), Image.LANCZOS)
+                r["x"] = C.X0 + (r["x"] - C.X0) * f + (C.LARGEUR * (1 - f)) / 2
+                r["y"] = haut + (r["y"] - haut) * f
+                r["h"] = r["img"].height
+                r["w"] = r["img"].width
+            bas = haut + (bas - haut) * f
         decal = (ZONE_HAUT + (dispo_bas - ZONE_HAUT - (bas - haut)) / 2) - haut
         if e.get("type") in ("titre", "accroche", "texte"):
             decal = (ZONE_HAUT + (dispo_bas - ZONE_HAUT - (bas - haut)) * 0.55) - haut
@@ -432,16 +469,17 @@ def construire_visuels(atelier: C.Atelier, bloc: dict, dossier: Path) -> list[Ca
     return out
 
 
-def construire_sous_titres(atelier: C.Atelier, bloc: dict) -> list[Calque]:
+def construire_sous_titres(atelier: C.Atelier, bloc: dict, sur_video: bool = False) -> list[Calque]:
     mots = bloc["mots"]
     if not mots:
         return []
     groupes = morceaux(mots)
     sombre = bloc["fond"] == "encre"
+    cl_ombre = " ombre" if sur_video else ""
     html = ""
     for g, idx in enumerate(groupes):
         spans = " ".join(f'<span data-i="{i}" class="{"k" if mots[i]["cle"] else ""}">{C.esc(mots[i]["mot"])}</span>' for i in idx)
-        html += f'<div class="calque c sous-titre" data-id="g{g}" style="top:{Y_SOUS_TITRES + g * 400}px">{spans}</div>'
+        html += f'<div class="calque c sous-titre{cl_ombre}" data-id="g{g}" style="top:{Y_SOUS_TITRES + g * 400}px">{spans}</div>'
     rendus = atelier.rendre(html, sombre=sombre, mesurer="span")
     out = []
     for g, (idx, r) in enumerate(zip(groupes, rendus)):
@@ -449,7 +487,8 @@ def construire_sous_titres(atelier: C.Atelier, bloc: dict) -> list[Calque]:
         y_base = Y_SOUS_TITRES
         for s in r["sous"]:
             i = s["i"]
-            box = (max(0, int(s["x"]) - 8), max(0, int(s["y"]) - 4), min(r["img"].width, int(s["x"] + s["w"]) + 8), min(r["img"].height, int(s["y"] + s["h"]) + 6))
+            m = 22 if sur_video else 0
+            box = (max(0, int(s["x"]) - 8 - m), max(0, int(s["y"]) - 4 - m), min(r["img"].width, int(s["x"] + s["w"]) + 8 + m), min(r["img"].height, int(s["y"] + s["h"]) + 6 + m))
             img = r["img"].crop(box)
             out.append(Calque(img, r["x"] + box[0], y_base + box[1], mots[i]["t"], fin_groupe, "revele" if s["k"] else "pop",
                               d_in=0.2 if s["k"] else 0.14, d_out=0.08))

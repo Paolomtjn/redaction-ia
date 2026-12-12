@@ -29,3 +29,4 @@ __pycache__/
 secrets*
 docs/videos/essai-*/
 video/.atelier.html
+!docs/videos/essai-facecam/
