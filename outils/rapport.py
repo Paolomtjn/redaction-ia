@@ -71,21 +71,23 @@ def main() -> None:
     page = f"""<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex"><title>{html.escape(titre)}</title>
 <style>
-@font-face {{ font-family: Fraunces; src: url("file://{fonts}/Fraunces.ttf"); font-weight: 100 900; }}
-@font-face {{ font-family: Schibsted; src: url("file://{fonts}/SchibstedGrotesk.ttf"); font-weight: 400 900; }}
-body {{ margin: 0; background: #F4EFE6; color: #16130F; font: 17px/1.6 Schibsted, -apple-system, Arial, sans-serif; }}
+@font-face {{ font-family: BigShoulders; src: url("file://{fonts}/BigShoulders-VF.ttf"); font-weight: 100 900; }}
+@font-face {{ font-family: Familjen; src: url("file://{fonts}/FamiljenGrotesk-VF.ttf"); font-weight: 400 700; }}
+@font-face {{ font-family: Martian; src: url("file://{fonts}/MartianMono-VF.ttf"); font-weight: 100 800; }}
+body {{ margin: 0; background: #10243F; color: #F2F1EC; font: 18px/1.6 Familjen, -apple-system, Arial, sans-serif; }}
 main {{ max-width: 760px; margin: 0 auto; padding: 48px 24px 96px; }}
-.sur {{ font-weight: 700; font-size: 14px; color: #D7381B; }}
-h1 {{ font: 650 48px/1.02 Fraunces, Georgia, serif; letter-spacing: -.02em; margin: 8px 0 18px; }}
-h2 {{ font: 650 28px/1.15 Fraunces, Georgia, serif; margin: 40px 0 10px; border-top: 2px solid #16130F; padding-top: 16px; }}
-h3 {{ font: 700 18px/1.3 Schibsted, Arial, sans-serif; margin: 22px 0 6px; }}
-blockquote {{ margin: 0 0 18px; font: italic 420 21px/1.45 Fraunces, Georgia, serif; color: #3B352D; }}
-code {{ background: #E2D9C8; padding: 1px 6px; border-radius: 4px; font-size: .9em; }}
-a {{ color: #16130F; text-decoration-color: #D7381B; text-decoration-thickness: 2px; }}
+.sur {{ font: 500 13px/1.4 Martian, monospace; letter-spacing: .06em; text-transform: uppercase; color: #8FA3BF; }}
+h1 {{ font: 850 56px/0.95 BigShoulders, Impact, sans-serif; text-transform: uppercase; margin: 10px 0 18px; }}
+h2 {{ font: 800 32px/1.05 BigShoulders, Impact, sans-serif; text-transform: uppercase; margin: 44px 0 10px; border-top: 2px solid #F2F1EC33; padding-top: 16px; }}
+h3 {{ font: 700 18px/1.3 Familjen, Arial, sans-serif; margin: 22px 0 6px; }}
+blockquote {{ margin: 0 0 18px; padding-left: 16px; border-left: 4px solid #EEFF41; font: 500 20px/1.5 Familjen, Arial, sans-serif; color: #C9D3E0; }}
+code {{ font-family: Martian, monospace; background: #0A1729; padding: 1px 6px; border-radius: 4px; font-size: .82em; }}
+a {{ color: #F2F1EC; text-decoration-color: #EEFF41; text-decoration-thickness: 2px; }}
+strong {{ color: #FFFFFF; }}
 li {{ margin: 4px 0; }}
 </style></head><body><main><div class="sur">Machinal · {html.escape(date)}</div>
 {md_html(t)}
-<p style="margin-top:48px;color:#7C7366;font-size:14px">Version en ligne : <a href="https://paolomtjn.github.io/redaction-ia/#/rapport">paolomtjn.github.io/redaction-ia/#/rapport</a></p>
+<p style="margin-top:48px;color:#8FA3BF;font-size:14px">Version en ligne : <a href="https://paolomtjn.github.io/redaction-ia/#/rapport">paolomtjn.github.io/redaction-ia/#/rapport</a></p>
 </main></body></html>"""
     import sys
     nom = "RAPPORT_DU_SOIR.html" if "--soir" in sys.argv else "RAPPORT_DU_MATIN.html"
