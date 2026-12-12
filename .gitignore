@@ -30,3 +30,6 @@ secrets*
 docs/videos/essai-*/
 video/.atelier.html
 !docs/videos/essai-facecam/
+sujets/*/medias/*.jpg
+sujets/*/medias/*.png
+sujets/*/medias/*.webp
