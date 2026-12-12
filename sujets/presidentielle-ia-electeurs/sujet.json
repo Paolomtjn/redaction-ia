@@ -1,0 +1,32 @@
+{
+  "titre": "Présidentielle 2027 : 42 % ou un quart ? Ce que dit vraiment le sondage sur l'IA et le vote",
+  "statut": "montage",
+  "domaine": "politique",
+  "format": "motion",
+  "angle": "Le chiffre de 42 % des Français prêts à consulter une IA pour choisir leur président cache surtout 25 % qui comptent sur elle pour trancher, alors que les tests montrent que les chatbots se trompent de candidats, s'appuient sur des sources datées et orientent les électeurs.",
+  "resume": "Une étude **Toluna Harris Interactive pour Terra Nova** (2 435 Français de 18 ans et plus, interrogés les 2 et 3 décembre 2026, publiée le 10 décembre) indique que **42 %** des Français envisagent de consulter un outil d'IA pour faire leur choix à la présidentielle, contre 16 % qui l'avaient fait aux municipales de mars 2026. L'écart avec le « quart » de certains titres vient d'un sous-groupe : **25 %** comptent sur l'IA pour départager des candidats (15 %) ou trouver le leur (10 %) ; les autres veulent surtout conforter un choix déjà fait (17 % selon la note). Chez les 18-34 ans, c'est environ 7 sur 10 (67 % des 18-24 ans, 70 % des 25-34 ans) contre 20 % des 65 ans et plus. Le libellé exact de la question et le mode de recueil ne sont pas publiés dans la note. Les tests existants sont inquiétants : la Fondation Jean-Jaurès et Onclusive ont relevé que ChatGPT et Perplexity présentaient Jordan Bardella ou Gérald Darmanin comme candidats et citaient des articles datés ; aux Pays-Bas, l'autorité de protection des données a montré que quatre chatbots recommandaient le PVV ou GroenLinks-PvdA dans plus de 56 % des cas.",
+  "cree_le": "2026-12-12 03:00",
+  "origine": "veille",
+  "veille_id": "22ce50e104b0",
+  "sources": [
+    {"titre": "L'IA s'invite dans la présidentielle", "lien": "https://tnova.fr/democratie/nouvelles-pratiques-democratiques/lia-sinvite-dans-la-presidentielle", "media": "Terra Nova (note de Jean-Daniel Lévy, Toluna Harris Interactive)", "date": "10/12/2026"},
+    {"titre": "Pour l'élection présidentielle, 42% des Français envisagent de consulter un outil d'intelligence artificielle pour les aider à faire leur choix", "lien": "https://www.franceinfo.fr/elections/pour-l-election-presidentielle-42-des-francais-envisagent-de-consulter-un-outil-d-intelligence-artificielle-pour-les-aider-a-faire-leur-choix_8322942.html", "media": "franceinfo", "date": "10/12/2026"},
+    {"titre": "Présidentielle : un quart des Français comptent sur l'IA pour choisir leur candidat", "lien": "https://www.franceinfo.fr/elections/presidentielle-un-quart-des-francais-comptent-sur-l-ia-pour-choisir-leur-candidat_8323731.html", "media": "franceinfo", "date": "10/12/2026"},
+    {"titre": "Près d'un Français sur deux envisage de s'appuyer sur l'IA pour choisir son prochain président", "lien": "https://siecledigital.fr/2026/12/10/pres-dun-francais-sur-deux-envisage-de-sappuyer-sur-lia-pour-choisir-son-prochain-president", "media": "Siècle Digital", "date": "10/12/2026"},
+    {"titre": "Ce que l'intelligence artificielle dit de la campagne présidentielle", "lien": "https://www.jean-jaures.org/publication/ce-que-lintelligence-artificielle-dit-de-la-campagne-presidentielle/", "media": "Fondation Jean-Jaurès", "date": "28/09/2026"},
+    {"titre": "AP warns: chatbots give biased voting advice", "lien": "https://www.autoriteitpersoonsgegevens.nl/en/current/ap-warns-chatbots-give-biased-voting-advice", "media": "Autoriteit Persoonsgegevens (Pays-Bas)", "date": "21/10/2025"},
+    {"titre": "AI chatbots' election advice unreliable, biased; Often recommend PVV, GL-PvdA", "lien": "https://nltimes.nl/2025/10/21/ai-chatbots-election-advice-unreliable-biased-often-recommend-pvv-gl-pvda", "media": "NL Times", "date": "21/10/2025"},
+    {"titre": "Présidentielle 2027 : l'IA devient un nouveau média de campagne… mais commet encore trop d'erreurs (Étude Fondation Jean-Jaurès x Onclusive)", "lien": "https://viuz.com/annonce/presidentielle-2027-lia-devient-un-nouveau-media-de-campagne-mais-commet-encore-trop-derreurs-etude-fondation-jean-jaures-x-onclusive/", "media": "Viuz", "date": "02/10/2026"}
+  ],
+  "faits": [
+    {"fait": "Étude Toluna Harris Interactive pour Terra Nova, réalisée du 2 au 3 décembre 2026 auprès de 2 435 Français de 18 ans et plus, publiée le 10 décembre 2026 : 42 % envisagent de consulter un outil d'IA pour les aider à faire leur choix à la présidentielle.", "sources": [0, 1, 3], "verifie": true},
+    {"fait": "Le « quart » des titres correspond aux 25 % qui envisagent l'IA pour départager des candidats (15 %) ou identifier celui qui correspond à leurs convictions (10 %).", "sources": [0, 1, 2], "verifie": true},
+    {"fait": "Le reste des 42 % concerne surtout ceux qui veulent conforter un choix déjà fait (17 %, graphique de la note Terra Nova). Le libellé exact de la question n'est pas publié.", "sources": [0], "verifie": false},
+    {"fait": "67 % des 18-24 ans envisagent de consulter l'IA pour choisir, contre 20 % des 65 ans et plus (70 % des 25-34 ans selon la note).", "sources": [0, 3], "verifie": true},
+    {"fait": "Aux municipales de mars 2026, 16 % des électeurs avaient eu recours à l'IA pour arrêter leur vote.", "sources": [0, 1, 3], "verifie": true},
+    {"fait": "56 % des Français font confiance à l'IA ; 42 % doutent qu'elle puisse informer sans orienter les opinions et 48 % qu'elle sache distinguer le vrai du faux.", "sources": [0, 1, 3], "verifie": true},
+    {"fait": "L'IA n'est que la 13e source d'information sur 14 pour suivre la présidentielle.", "sources": [0, 1], "verifie": true},
+    {"fait": "Test Fondation Jean-Jaurès / Onclusive (50 questions, 2 septembre 2026) : ChatGPT et Perplexity présentaient Jordan Bardella ou Gérald Darmanin comme candidats en lice ; 28 % des liens du Monde utilisés par ChatGPT dataient de 2024 ou 2025.", "sources": [4, 7], "verifie": true},
+    {"fait": "Pays-Bas, octobre 2025 : l'autorité de protection des données (AP) a constaté que quatre chatbots recommandaient le PVV ou GroenLinks-PvdA dans plus de 56 % des cas, plus de 80 % pour l'un d'eux.", "sources": [5, 6], "verifie": true}
+  ]
+}

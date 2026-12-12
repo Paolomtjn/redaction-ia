@@ -27,3 +27,5 @@ __pycache__/
 *.key
 *.pem
 secrets*
+docs/videos/essai-*/
+video/.atelier.html
