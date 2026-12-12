@@ -469,6 +469,15 @@ def construire_visuels(atelier: C.Atelier, bloc: dict, dossier: Path) -> list[Ca
     return out
 
 
+def mot_html(m: dict) -> str:
+    """Un mot de sous-titre ; pour un mot-clé, seul le mot est surligné, pas la ponctuation qui l'entoure."""
+    if not m["cle"]:
+        return C.esc(m["mot"])
+    g = re.match(r"^([«“(—–\u00a0]*)(.*?)([\u00a0]?[»”:;?!),.]*)$", m["mot"])
+    avant, coeur, apres = (g.group(1), g.group(2), g.group(3)) if g else ("", m["mot"], "")
+    return f'{C.esc(avant)}<span class="kk">{C.esc(coeur)}</span>{C.esc(apres)}'
+
+
 def construire_sous_titres(atelier: C.Atelier, bloc: dict, sur_video: bool = False) -> list[Calque]:
     mots = bloc["mots"]
     if not mots:
@@ -478,9 +487,9 @@ def construire_sous_titres(atelier: C.Atelier, bloc: dict, sur_video: bool = Fal
     cl_ombre = " ombre" if sur_video else ""
     html = ""
     for g, idx in enumerate(groupes):
-        spans = " ".join(f'<span data-i="{i}" class="{"k" if mots[i]["cle"] else ""}">{C.esc(mots[i]["mot"])}</span>' for i in idx)
+        spans = " ".join(f'<span data-i="{i}" class="{"k" if mots[i]["cle"] else ""}">{mot_html(mots[i])}</span>' for i in idx)
         html += f'<div class="calque c sous-titre{cl_ombre}" data-id="g{g}" style="top:{Y_SOUS_TITRES + g * 400}px">{spans}</div>'
-    rendus = atelier.rendre(html, sombre=sombre, mesurer="span")
+    rendus = atelier.rendre(html, sombre=sombre, mesurer="span[data-i]")
     out = []
     for g, (idx, r) in enumerate(zip(groupes, rendus)):
         fin_groupe = mots[groupes[g + 1][0]]["t"] - 0.04 if g + 1 < len(groupes) else bloc["t1"] - 0.05

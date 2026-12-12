@@ -91,9 +91,9 @@ mark {{ background: linear-gradient(transparent 58%, rgba(215,56,27,.35) 58%); c
 .date-chrono .ev {{ font-family: Fraunces; font-weight: 500; font-size: 46px; line-height: 1.1; font-variation-settings: "opsz" 36; }}
 .sous-titre {{ font: 800 66px/1.16 Schibsted; letter-spacing: -0.018em; text-wrap: balance; }}
 .sous-titre span {{ display: inline; padding: 0 .06em; margin: 0 -.06em; border-radius: 4px; }}
-.sous-titre span.k {{ background: var(--rouge); color: #fff; box-decoration-break: clone; -webkit-box-decoration-break: clone; }}
+.sous-titre span.k .kk {{ background: var(--rouge); color: #fff; padding: 0 .06em; margin: 0 -.06em; border-radius: 4px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }}
 .sous-titre.ombre {{ color: #fff; text-shadow: 0 2px 4px rgba(0,0,0,.55), 0 4px 22px rgba(0,0,0,.45); }}
-.sous-titre.ombre span.k {{ text-shadow: none; }}
+.sous-titre.ombre span.k .kk {{ text-shadow: none; }}
 .bandeau-fc {{ background: var(--papier); padding: 30px 34px 34px; border-radius: 6px; box-shadow: 0 24px 60px -20px rgba(0,0,0,.6); border-left: 12px solid var(--rouge); box-sizing: border-box; }}
 .titre-fc {{ font-family: Fraunces; font-weight: 650; font-size: 64px; line-height: 1.02; letter-spacing: -0.02em; color: var(--encre); font-variation-settings: "opsz" 96, "SOFT" 0, "WONK" 0; text-wrap: balance; margin-top: 10px; }}
 .carte-incruste {{ background: var(--papier); padding: 40px 40px 34px; border-radius: 8px; box-shadow: 0 30px 70px -20px rgba(0,0,0,.6); box-sizing: border-box; }}

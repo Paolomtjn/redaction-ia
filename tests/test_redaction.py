@@ -1,0 +1,170 @@
+"""
+Tests automatiques de la Rédaction. Rapides (quelques secondes), sans réseau, sans Chrome.
+
+    ../.venv/bin/python -m unittest discover tests -v      (depuis redaction-ia/)
+    ou : ./tests.sh
+
+Ce qu'ils vérifient : la sécurité du dépôt (aucune voix, aucun rush, aucune clé), la validité des
+données de la plateforme, les règles éditoriales (2 sources par fait, durée des scripts), et les
+petites fonctions délicates (sous-titres, traduction, classement par domaine).
+"""
+from __future__ import annotations
+
+import json
+import re
+import subprocess
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+for d in ("outils", "video", "veille"):
+    sys.path.insert(0, str(ROOT / d))
+
+
+class Securite(unittest.TestCase):
+    """Ce qui ne doit JAMAIS être dans le dépôt public."""
+
+    def fichiers_suivis(self) -> list[str]:
+        out = subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+        return out.splitlines()
+
+    def test_aucune_voix_ni_rush(self):
+        interdits = re.compile(r"(\.wav|\.m4a|\.flac|\.aac|voix-vraie|voix_|^voix/|rushes/|\.pt$|\.safetensors$|\.onnx$)", re.I)
+        fautifs = [f for f in self.fichiers_suivis() if interdits.search(f)]
+        self.assertEqual(fautifs, [], f"Fichiers de voix/rush/modèle suivis par git : {fautifs}")
+
+    def test_aucun_secret(self):
+        motif = re.compile(r"(ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN (RSA|OPENSSH) PRIVATE KEY)")
+        for f in self.fichiers_suivis():
+            p = ROOT / f
+            if p.suffix in (".mp4", ".jpg", ".png", ".mp3", ".zip", ".ttf", ".pdf") or not p.is_file():
+                continue
+            try:
+                texte = p.read_text(encoding="utf-8", errors="ignore")
+            except OSError:
+                continue
+            self.assertIsNone(motif.search(texte), f"Ce qui ressemble à une clé secrète dans {f}")
+
+    def test_gitignore_protege_les_voix(self):
+        gi = (ROOT / ".gitignore").read_text(encoding="utf-8")
+        for motif in ("*.wav", "*.m4a", "rushes/", "voix"):
+            self.assertIn(motif, gi)
+
+    def test_pages_non_indexees(self):
+        for page in list((ROOT / "docs").glob("*.html")) + list((ROOT / "docs" / "da").glob("*.html")):
+            self.assertIn('name="robots"', page.read_text(encoding="utf-8"), f"{page.name} sans noindex")
+
+
+class Donnees(unittest.TestCase):
+    def test_json_valides(self):
+        for f in (ROOT / "docs" / "data").glob("*.json"):
+            with self.subTest(fichier=f.name):
+                json.loads(f.read_text(encoding="utf-8"))
+
+    def test_videos_existent(self):
+        sujets = json.loads((ROOT / "docs" / "data" / "sujets.json").read_text(encoding="utf-8"))["sujets"]
+        for s in sujets:
+            v = s.get("video")
+            if not v:
+                continue
+            with self.subTest(sujet=s["slug"]):
+                self.assertTrue((ROOT / "docs" / v["mp4"]).exists())
+                self.assertTrue((ROOT / "docs" / v["cover"]).exists())
+                for c in v.get("carrousel", []):
+                    self.assertTrue((ROOT / "docs" / c).exists())
+
+
+class Editorial(unittest.TestCase):
+    """Les règles du média, vérifiées sur chaque sujet."""
+
+    def sujets(self):
+        for d in sorted((ROOT / "sujets").iterdir()):
+            if (d / "sujet.json").exists():
+                yield d, json.loads((d / "sujet.json").read_text(encoding="utf-8"))
+
+    def test_faits_verifies_ont_deux_sources(self):
+        for d, s in self.sujets():
+            for fa in s.get("faits", []):
+                if fa.get("verifie"):
+                    with self.subTest(sujet=d.name, fait=fa["fait"][:60]):
+                        self.assertGreaterEqual(len(set(fa.get("sources", []))), 2)
+
+    def test_au_moins_deux_medias(self):
+        for d, s in self.sujets():
+            if s.get("origine") in ("essai", "facecam") or s.get("statut") == "idee":
+                continue
+            with self.subTest(sujet=d.name):
+                self.assertGreaterEqual(len({x.get("media") for x in s.get("sources", [])}), 2)
+
+    def test_durees_des_scripts(self):
+        import script_md
+        for d, s in self.sujets():
+            sc = d / "script.md"
+            if not sc.exists():
+                continue
+            p = script_md.lire(sc)
+            with self.subTest(sujet=d.name):
+                if p["meta"].get("format") == "breaking":
+                    self.assertLessEqual(p["mots"], 60)
+                else:
+                    self.assertTrue(200 <= p["mots"] <= 420, f"{p['mots']} mots")
+                for b in p["blocs"]:
+                    self.assertTrue(b["voix"], f"bloc {b['partie']} sans texte")
+                    self.assertNotIn("À ÉCRIRE", b["voix"])
+
+
+class SousTitres(unittest.TestCase):
+    def test_ponctuation_collee(self):
+        import monter
+        mots = [m["mot"] for m in monter.mots_de("Il a dit « bonjour » : **vraiment** ?")]
+        self.assertIn("« bonjour » :", mots)
+        self.assertEqual(mots[-1], "vraiment ?")
+
+    def test_mot_cle_sans_ponctuation(self):
+        import monter
+        m = monter.mots_de("rien n'est **prouvé** :")[-1]
+        self.assertTrue(m["cle"])
+        self.assertIn('<span class="kk">prouvé</span>', monter.mot_html(m))
+        self.assertNotIn(":</span>", monter.mot_html(m))
+
+    def test_morceaux_courts_et_sans_petit_mot_final(self):
+        import monter
+        texte = ("Entre septembre 2025 et septembre 2026, les appels au 15 ont nettement augmenté dans de nombreux Samu. "
+                 "Deux d'entre eux ont ouvert des enquêtes internes. Et le ministère de la Santé a contacté Google pour qu'il ne renvoie plus vers le 15.")
+        mots = monter.mots_de(texte)
+        for g in monter.morceaux(mots):
+            ligne = " ".join(mots[i]["mot"] for i in g)
+            self.assertLessEqual(len(ligne), 40, ligne)
+            if len(g) > 1:
+                self.assertNotIn(mots[g[-1]]["mot"].lower(), monter.PETITS, ligne)
+
+
+class Veille(unittest.TestCase):
+    def test_detection_anglais(self):
+        from traduction import est_anglais
+        self.assertTrue(est_anglais("OpenAI releases a new model for schools"))
+        self.assertFalse(est_anglais("L'IA arrive à l'école"))
+
+    def test_casse_des_titres(self):
+        from traduction import phrase_normale
+        r = phrase_normale("Teachers Struggle As Students Use AI").split()
+        self.assertEqual((r[0], r[2], r[4], r[5]), ("Teachers", "as", "use", "AI"))  # mots courants en minuscules, sigles intacts
+
+    def test_classement(self):
+        import run
+        def dom(titre, resume=""):
+            return run.classify({"titre": titre, "resume": resume, "type": "presse"})[0]
+        self.assertEqual(dom("AI tutors arrive in French schools", "Teachers and students use chatbots in class"), "ecole")
+        self.assertEqual(dom("Data centers drain water and electricity", "The carbon emissions of AI"), "planete")
+        self.assertNotEqual(dom("L'émission de télévision parle d'IA"), "planete")
+
+
+class Outils(unittest.TestCase):
+    def test_slug(self):
+        from nouveau_sujet import slugifier
+        self.assertEqual(slugifier("L'IA de Google fait-elle déborder le Samu ?"), "ia-google-fait-elle-deborder-samu")
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
