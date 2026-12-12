@@ -172,12 +172,13 @@ def lire_consignes(rush: Path) -> dict:
 
 def monter_facecam(rush: Path, titre: str = "", domaine: str = "", sortie_nom: str = "") -> Path:
     t_debut = time.time()
+    nom_rush = rush.stem
     rush = rush.resolve()
     info = sonde(rush)
     cons = lire_consignes(rush)
     titre = titre or cons.get("titre", "")
     domaine = domaine or cons.get("domaine", "tech")
-    nom = sortie_nom or re.sub(r"[^a-z0-9]+", "-", rush.stem.lower()).strip("-")
+    nom = sortie_nom or re.sub(r"[^a-z0-9]+", "-", nom_rush.lower()).strip("-")
     travail = ROOT.parent / "travail" / "facecam" / nom
     travail.mkdir(parents=True, exist_ok=True)
 
@@ -387,6 +388,13 @@ def monter_facecam(rush: Path, titre: str = "", domaine: str = "", sortie_nom: s
     (sortie / "transcription.txt").write_text(texte + "\n", encoding="utf-8")
     (sortie / "meta.json").write_text(json.dumps({"duree": round(duree, 1), "voix": "vraie", "format": "facecam", "rendu_le": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
                                                   "temps_de_rendu_s": round(time.time() - t_debut), "duree_rush": round(info["duree"], 1)}, ensure_ascii=False), encoding="utf-8")
+    # fiche du sujet (pour la plateforme), créée si elle n'existe pas encore
+    fiche = ROOT / "sujets" / nom / "sujet.json"
+    if not fiche.exists():
+        fiche.parent.mkdir(parents=True, exist_ok=True)
+        fiche.write_text(json.dumps({"titre": titre or nom, "statut": "montage", "domaine": domaine, "format": "facecam", "origine": "facecam",
+                                     "angle": "", "resume": "", "cree_le": dt.datetime.now().strftime("%Y-%m-%d %H:%M"), "sources": [], "faits": []},
+                                    ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"✓ Facecam prête : {mp4.relative_to(ROOT)} ({duree:.0f} s, rendu en {time.time() - t_debut:.0f} s)")
     return mp4
 

@@ -82,6 +82,10 @@ class Gestion(http.server.SimpleHTTPRequestHandler):
         chemin = self.path.split("?")[0]
         if chemin == "/api/etat":
             return self._json(200, {"studio": True})
+        if chemin == "/api/rushes":
+            d = ROOT.parent / "rushes"
+            L = sorted(p.name for p in d.iterdir() if p.suffix.lower() in (".mp4", ".mov", ".m4v", ".webm")) if d.exists() else []
+            return self._json(200, {"rushes": L})
         if chemin.startswith("/api/job/"):
             j = JOBS.get(chemin.rsplit("/", 1)[1])
             return self._json(200 if j else 404, j or {"erreur": "inconnu"})
@@ -114,8 +118,11 @@ class Gestion(http.server.SimpleHTTPRequestHandler):
                 if "/" in slug or ".." in slug:
                     return self._json(400, {"erreur": "sujet invalide"})
                 cmd = [c.replace("{slug}", slug) for c in ACTIONS[a]]
-                if a == "facecam" and corps.get("rush"):
-                    cmd.append(corps["rush"])
+                if a == "facecam":
+                    rush = Path(corps.get("rush", "")).name   # uniquement un fichier du dossier rushes/
+                    if not rush or not (ROOT.parent / "rushes" / rush).exists():
+                        return self._json(400, {"erreur": "rush introuvable dans ~/media-ia/rushes/"})
+                    cmd += [str(ROOT.parent / "rushes" / rush), corps.get("titre", ""), corps.get("domaine", "")]
                 return self._json(200, {"job": lancer_job(cmd)})
         except Exception as e:
             return self._json(500, {"erreur": str(e)})

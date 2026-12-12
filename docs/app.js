@@ -510,10 +510,27 @@ function carteVideo(s) {
       ${v.voix === "aucune" ? '<p class="petit muet" style="margin:0">Sans voix (texte à l\'écran + musique) : en attente de la voix de Paolo.</p>' : v.voix === "clone" ? '<p class="petit muet" style="margin:0">Voix reconstruite par IA : coche l\'étiquette « contenu IA » sur TikTok.</p>' : ""}
     </div></article>`;
 }
+const ANGLES_DOM = { travail: "Travail", ecole: "École", sante: "Santé", culture: "Culture", info: "Info & médias", politique: "Politique", justice: "Justice & libertés", planete: "Planète", guerre: "Guerre & sécurité", economie: "Économie", quotidien: "Vie quotidienne", sport: "Sport", tech: "Tech" };
+async function remplirRushes() {
+  const sel = $("#fc-rush"); if (!sel || !ETAT.studio) return;
+  try {
+    const d = await fetch("api/rushes", { cache: "no-store" }).then((r) => r.json());
+    sel.innerHTML = d.rushes.length ? d.rushes.map((r) => `<option>${esc(r)}</option>`).join("") : '<option value="">Aucun rush dans ~/media-ia/rushes/</option>';
+  } catch (e) { sel.innerHTML = '<option value="">Studio injoignable</option>'; }
+}
 async function pageVideos() {
+  setTimeout(remplirRushes, 50);
   const L = ETAT.sujets.filter((s) => s.video);
   return `<div class="entete"><div><h1>Vidéos</h1><p class="chapo">Les vidéos finies, prêtes à publier : lecteur, cover, description à copier (sources et mentions comprises), téléchargement.</p></div></div>
   ${L.length ? `<div class="videos">${L.map(carteVideo).join("")}</div>` : '<div class="vide">Aucune vidéo finie pour l\'instant.</div>'}
+  <div class="panneau studio-seul" style="margin-top:26px"><h3>Monter ma facecam</h3>
+  <p class="petit">Dépose ta vidéo dans <code>~/media-ia/rushes/</code> (elle ne part jamais en ligne), puis choisis-la ici. Coupe des blancs, recadrage sur ton visage, sous-titres, bandeau, musique : tout est automatique.</p>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+    <select id="fc-rush" class="champ"><option value="">Chargement des rushes…</option></select>
+    <input id="fc-titre" class="champ" placeholder="Titre affiché au début" style="flex:1;min-width:220px">
+    <select id="fc-dom" class="champ">${Object.keys(ANGLES_DOM).map((k) => `<option value="${k}">${ANGLES_DOM[k]}</option>`).join("")}</select>
+    <button class="btn rouge" onclick="lancer('facecam',{rush:$('#fc-rush').value,titre:$('#fc-titre').value,domaine:$('#fc-dom').value},'#jfc')">Monter ma facecam</button>
+  </div><pre class="journal-studio" id="jfc"></pre></div>
   <div class="panneau" style="margin-top:26px"><h3>Avant de publier</h3><ul class="petit" style="margin:0;padding-left:18px">
   <li>Sur TikTok : active l'étiquette <b>« Contenu généré par IA »</b> si la voix est reconstruite par IA.</li>
   <li>Colle la description : les sources y sont déjà.</li>

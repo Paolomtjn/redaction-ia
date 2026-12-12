@@ -313,3 +313,4 @@ dl.infos dd { margin: 0; }
 }
 h2.rubrique { flex-wrap: wrap; row-gap: 2px; }
 @media (max-width: 760px) { .une-carte h3 { font-size: 17px; } .une { grid-template-columns: 1fr; } }
+.champ { border: 1px solid var(--filet); background: var(--blanc); border-radius: var(--rayon); padding: 8px 10px; }

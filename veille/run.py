@@ -52,59 +52,179 @@ NOW = time.time()
 # ------------------------------------------------------------------
 # Domaines de la société touchés par l'IA
 # (mots-clés cherchés dans le titre + le résumé, sans accents, FR + EN)
+# Chaque motif commence par une frontière de mot (\b) : « union » ne doit pas
+# trouver « réunion », « dependan » ne doit pas trouver « indépendant », etc.
+# Les mots ambigus sont précisés par leur contexte (« taux directeur »,
+# « carbon emissions »…) plutôt que cherchés seuls.
 # ------------------------------------------------------------------
 THEMES = {
     "travail": {
         "label": "Travail & emploi",
-        "motifs": r"\bemplois?\b|\bjobs?\b|\btravail|travailleu|\bworkers?\b|workforce|workplace|salari|licenci|layoffs?|chomage|unemploy|recrut|hiring|\bmetiers?\b|professions?\b|automatis|syndicat|\bunions?\b|freelance|productivit|cadres?\b|employ",
+        "motifs": (
+            r"\bemplois?\b|\bjobs?\b|\btravail(le|leur|leurs|leuse|leuses|lent|ler)?s?\b|\bworkers?\b|\bworkforce\b"
+            r"|\bworkplaces?\b|\bsalari(e|es|ee|ees|al|ale|aux)\b|\blicenci(e|es|ee|ees|er|ement|ements)\b"
+            r"|\blayoffs?\b|\blaid off\b|\bchomage\b|\bunemploy\w*|\brecrut\w*|\bembauch\w*|\bhiring\b|\bmetiers?\b"
+            r"|\bprofessions?\b|\bautomatis\w*|\bsyndica\w*|\b(trade|labou?r) unions?\b|\bfreelance\w*"
+            r"|\bproductivit\w*|\bcadres\b|\bemploy(e|es|ee|ees|er|ers|eur|eurs|ment|abilite|ability)\b"
+            r"|\bgig (economy|workers?)\b|\bmanagement algorithmique\b|\bmarche du travail\b|\blabou?r market\b"
+        ),
     },
     "ecole": {
         "label": "École & éducation",
-        "motifs": r"\becoles?\b|\beleves?\b|enseignant|professeur|\bprofs?\b|education|\bstudents?\b|etudiant|universit|lycee|college|\bschools?\b|teachers?|classroom|triche|cheating|devoirs|homework|\bbac\b|examen|\bexams?\b|apprentissage|learning",
+        "motifs": (
+            r"\becoles?\b|\beleves?\b|\benseign(ant|ants|ante|antes|ement|ements)\b|\bprofesseurs?\b|\bprofs?\b"
+            r"|\beducati\w*|\bstudents?\b|\betudiant\w*|\buniversit\w*|\blycee\w*|\bcollegiens?\b"
+            r"|\bcolleges?\b(?! (football|sports?|basketball))|\bschools?\b|\bteachers?\b|\bteaching\b"
+            r"|\bclassrooms?\b|\bsalles? de classe\b|\btriche\b|\bcheating\b|\bdevoirs\b|\bhomework\b|\bbac\b"
+            r"|\bbaccalaureat\b|\bexamens?\b|\bexams?\b|\bpedagog\w*|\bparcoursup\b"
+            # « apprentissage » / « learning » seuls : pas l'apprentissage automatique (machine learning)
+            r"|\bapprentissage\b(?! (automatique|profond|par renforcement|supervise))"
+            r"|(?<!machine )(?<!deep )(?<!reinforcement )(?<!self-)(?<!self )(?<!transfer )\blearning\b(?! (models?|rate))"
+        ),
     },
     "sante": {
         "label": "Santé & médecine",
-        "motifs": r"\bsante\b|health|medic|medecin|doctors?|hopita|hospital|patients?|cancer|diagnos|\bsoins?\b|therap|psychiatr|pharma|drug discovery|medicament|clinique|clinical|maladie|disease|alphafold",
+        "motifs": (
+            r"\bsante\b|\bhealth\w*|\bmedic\w*|\bmedecin\w*|\bdoctors?\b|\bhopita\w*|\bhospital\w*|\bpatients?\b"
+            r"|\bcancers?\b|\bdiagnosti\w*|\bdiagnosis\b|\btumeurs?\b|\btumou?rs?\b|\bsoins\b|\btherap\w*"
+            r"|\bpsychiatr\w*|\bpharma\w*|\bdrug discovery\b|\bcliniques?\b|\bclinical\b|\bclinicians?\b"
+            r"|\bmaladies?\b|\btraitements?\b|\btreatments?\b|\bdiseases?\b|\balphafold\b|\bvaccin\w*|\bbiotech\w*|\bradiolog\w*|\binfirmi\w*|\bnurses?\b"
+        ),
     },
     "culture": {
         "label": "Culture & création",
-        "motifs": r"artistes?\b|\bartists?\b|musique|\bmusic|cinema|\bfilms?\b|hollywood|acteurs?\b|actors?\b|ecrivain|writers?|\blivres?\b|\bbooks?\b|editeur|publishers?|droit d.auteur|copyright|createur|creators?|illustrat|doublage|dubbing|jeux? video|video games?|\bart\b|photograph|chanteu|singer|spotify|netflix",
+        "motifs": (
+            r"\bartistes?\b|\bartists?\b|\bmusi(que|ques|cal|cale|cien|ciens|cienne|ciennes|cians?|c)\b|\bcinema\w*"
+            r"|\bfilms?\b|\bhollywood\b|\bacteurs?\b|\bactrices?\b|\bactors?\b|\bactress(es)?\b|\becrivain\w*"
+            r"|\bwriters?\b|\blivres?\b|\bbooks?\b|\bediteurs?\b|\bpublishers?\b|\bdroits? d auteurs?\b"
+            r"|\bcopyright\w*|\bcreat(eur|eurs|rice|rices|ors?)\b|\billustrat\w*|\bdoublage\b|\bdubbing\b"
+            r"|\bjeux? video\w*|\bvideo ?games?\b|\bgaming\b|(?<!state of the )\bart\b(?! (de la guerre|of the deal|of war))"
+            r"|\bphotograph\w*|\bchanteu\w*|\bsingers?\b|\bspotify\b|\bnetflix\b|\bdisney\b|\bmusees?\b|\bmuseums?\b"
+            r"|\bsongs?\b|\bchansons?\b|\balbums?\b|\bconcerts?\b"
+        ),
     },
     "info": {
         "label": "Info & médias",
-        "motifs": r"journalis|\bpresse\b|\bmedias?\b|\bnews(rooms?|papers?)?\b|deepfake|desinformation|disinformation|misinformation|fake news|infox|fact.?check|propagand|reseaux sociaux|social media|tiktok|youtube|\bmeta\b|facebook|instagram|moteur de recherche|google search|wikipedia|slop",
+        "motifs": (
+            # « news » seul est trop vague (noms de sites, « AI News », liens Hacker News) : seulement en contexte
+            r"\bjournalis\w*|\bpresse\b|\bmedias?\b|\bnewsrooms?\b|\bnewspapers?\b"
+            r"|\bnews (outlets?|organi[sz]ations?|media|publishers?|industry|sites?)\b|\bdeepfakes?\b|\bhypertrucag\w*"
+            r"|\bdesinformation\b|\bdisinformation\b|\bmisinformation\b|\bfake news\b|\binfox\b|\bfact.?check\w*"
+            r"|\bpropagand\w*|\breseaux sociaux\b|\bsocial (media|networks?)\b|\btiktok\b|\byoutube\w*|\bmeta\b"
+            r"|\bfacebook\b|\binstagram\b|\bwhatsapp\b|\btwitter\b|\bmoteurs? de recherche\b|\bsearch engines?\b"
+            r"|\bgoogle search\b|\bwikipedia\b|\bslop\b|\bsynthid\b|\bwatermark\w*|\bfiligran\w*|\bc2pa\b"
+            r"|\bcontent credentials\b"
+        ),
     },
     "politique": {
         "label": "Politique & démocratie",
-        "motifs": r"regulat|reglement|ai act|\bloi\b|\blaws?\b|legislat|congress|senat|parlement|parliament|gouvernement|government|white house|maison.blanche|trump|macron|commission europ|bruxelles|brussels|election|\bvotes?\b|democra|souverain|sovereign|geopoli|\bchin|beijing|pekin|etats.unis|export|sanction|ministre|minister|\beu\b|\bue\b|europe|policy|politi",
+        "motifs": (
+            # « EU » / « UE » en majuscules sont réécrits en « union europeenne » avant la recherche (cf. classify)
+            r"\bregulat\w*|\bregul(er|e|ent|ation|ations)\b|\breglement\w*|\bai act\b|\bloi\b|\blois\b|\blaws?\b"
+            r"|\blegislat\w*|\bcongress\w*|\bsenat\w*|\bparlement\w*|\bparliament\w*|\bdeput(e|es|ee|ees)\b"
+            r"|\bgouvernement\w*|\bgovernment\w*|\bwhite house\b|\bmaison blanche\b|\btrump\b|\bmacron\b"
+            r"|\bcommission europ\w*|\beuropean (union|commission|parliament)\b|\bunion europeenne\b"
+            r"|\bbruxelles\b|\bbrussels\b|\belection\w*|\belectora\w*|\belecteurs?\b|\bpresidenti\w*|\bscrutin\w*"
+            r"|\bvot(e|es|er|ers|ing|ent|ant)\b|\bdemocra\w*|\bsouverain\w*|\bsovereign\w*|\bgeopoli\w*"
+            r"|\bchin(a|e|ese|ois|oise|oises)\b|\bbeijing\b|\bpekin\b|\bexport(ations?|s|controls?)?\b"
+            r"|\bsanction\w*|\bminist(re|res|ere|eres|er|ers|ry|ries)\b|\bpolicymakers?\b"
+            r"|(?<!usage )(?<!privacy )(?<!content )\bpolic(y|ies)\b|\bpoliti\w*|\blobby\w*|\bbureaucra\w*"
+            r"|\bfonction publique\b|\bservices? publics?\b|\bpublic sector\b"
+            r"|\b(la|extreme|de) (gauche|droite)\b|\bfar.(right|left)\b"
+        ),
     },
     "justice": {
         "label": "Justice & libertés",
-        "motifs": r"lawsuit|\bproces\b|tribunal|\bcourts?\b|\bjuges?\b|\bjudges?\b|plainte|\bsues?\b|\bsued\b|condamn|police|surveillance|reconnaissance faciale|facial recognition|vie privee|privacy|donnees personnelles|personal data|rgpd|gdpr|\bcnil\b|discrimin|\bbiais\b|\bbias|human rights|droits de l.homme|libertes?\b|civil liberties|avocat|lawyer",
+        "motifs": (
+            r"\blawsuits?\b|\bproces\b|\btribunal\w*|\bcourts?\b(?! (terme|metrage|circuit))|\bjuges?\b|\bjudges?\b"
+            r"|\bjudiciai\w*|\bjudicial\b|\bjustice\b|\bplaintes?\b|\bsues?\b|\bsued\b|\bsuing\b|\bcondamn\w*"
+            r"|\bpolic(e|es|ier|iers|iere|ieres)\b|\bsurveillance\b|\breconnaissance faciale\b|\bfacial recognition\b"
+            r"|\bvie privee\b|\bprivacy\b|\bdonnees personnelles\b|\bpersonal data\b|\b(your|user|users|customer|customers) data\b"
+            r"|\bvos donnees\b|\bdonnees (des )?(utilisateurs|clients)\b|\brgpd\b|\bgdpr\b|\bcnil\b|\bdiscrimin\w*"
+            r"|\bbiais\b|\bbias(es|ed)?\b|\bhuman rights\b|\bdroits (de l homme|humains|fondamentaux)\b|\blibertes?\b"
+            r"|\bcivil liberties\b|\bavocats?\b|\blawyers?\b|\battorneys?\b|\bfraud\w*|\bscams?\b|\barnaque\w*"
+            r"|\bescroquer\w*|\bcrim(e|es|inal|inals|inel|inels|inelle|inalite)\b|\binculp\w*|\bindict\w*"
+        ),
     },
     "planete": {
         "label": "Planète & énergie",
-        "motifs": r"climat|climate|energie|energy|electricit|electric|nucleaire|nuclear|\beau\b|\bwater\b|data ?cent|datacenter|centres? de donnees|emissions?\b|carbone|carbon|environnement|environment|ecolog|sobriete|consommation",
+        "motifs": (
+            # « émission » seul = aussi l'émission de télé : seulement en contexte (CO2, carbone…)
+            r"\bclimat\w*|\bclimate\b|\benergi\w*|\benergy\b|\belectricit\w*|\bnucleaire\w*|\bnuclear\b|\beau\b"
+            r"|\bwater\b|\bdata ?cent(er|re)s?\b|\bdatacent\w*|\bcentres? de donnees\b|\bco2\b|\bcarbone\b|\bcarbon\b"
+            r"|\bgreenhouse\b|\bgaz a effet de serre\b|\bemissions? (de co2|de carbone|de gaz|polluantes?)\b"
+            r"|\benvironnement\w*\b(?! (de travail|de developpement|de test|numerique))|\benvironmental\w*|\bthe environment\b"
+            r"|\becolog\w*|\bsobriete\b|\bconsommation\b|\bconsomme(nt)?\b|\bconsumption\b|\bbiodiversit\w*|\boceans?\b|\bwildfires?\b|\bincendies?\b|\bfeux de foret\b"
+            r"|\bpoissons?\b|\bfaune\b|\bwildlife\b|\bespeces?\b|\bspecies\b|\bsecheresse\b|\bdrought\b|\bpollution\b"
+            r"|\brenouvelable\w*|\brenewable\w*|\bsolaire\b|\bsolar\b|\beolien\w*|\bgigawatts?\b|\bmegawatts?\b"
+            r"|\breseau electrique\b|\bpower grid\b|\bdecarbon\w*"
+        ),
     },
     "guerre": {
         "label": "Guerre & sécurité",
-        "motifs": r"\barmees?\b|\barmy\b|militai|military|defense|pentagon|guerre|\bwars?\b|warfare|\bdrones?\b|\barmes?\b|weapon|cyber|hack|attaque|attack|ukraine|israel|gaza|\botan\b|\bnato\b|renseignement|espionn|terror|bioweapon|securite nationale|national security",
+        "motifs": (
+            r"\barmees?\b|\barmy\b|\bmilitai\w*|\bmilitary\b|\bdefen[cs]e\b|\bpentagon\w*|\bguerres?\b|\bwars?\b"
+            r"|\bwarfare\b|\bdrones?\b|\barmes?\b|\barmement\w*|\bweapon\w*|\bcyber\w*|\bhack(?!athon)\w*"
+            # « attaque » : le nom, pas le verbe « s'attaquer à » / « X attaque Y en justice »
+            r"|\b(une|les|l|des|d|cette|ces) attaques?\b|\battaques? (de|du|des|contre|par|informatiques?|aeriennes?|terroristes?)\b"
+            r"|\battacks?\b|\battacked\b|\battackers?\b|\bukrain\w*|\bkyiv\b|\bkiev\b|\bisrael\w*|\bgaza\b|\botan\b"
+            r"|\bnato\b|\brenseignement\w*|\bespion\w*|\bspy\b|\bspies\b|\bspying\b|\bterror\w*|\bbioweapon\w*"
+            r"|\bvulnerabilit\w*|\bpentest\w*|\bpenetration test\w*|\bransomware\w*|\brancongiciel\w*|\bmalware\w*|\bsecurite nationale\b|\bnational security\b|\bmissiles?\b|\bsoldats?\b|\bsoldiers?\b"
+        ),
     },
     "economie": {
         "label": "Économie & argent",
-        "motifs": r"\bbulle\b|bubble|investi|milliards?|billions?|valorisation|valuation|bourse|stocks?\b|\bmarches?\b|\bmarkets?\b|levee de fonds|funding|\braises?\b|\bipo\b|inegalit|inequalit|\bpib\b|\bgdp\b|croissance|economi|revenue|chiffre d.affaires|rentab|profit",
+        "motifs": (
+            r"\bbulles?\b|\bbubbles?\b|\binvesti(r|s|t|e|es|ssement|ssements|sseurs?)\b|\binvest(s|ed|ing|ment|ments|ors?)?\b"
+            r"|\bmilliards?\b|\bbillions?\b|\bvalorisation\w*|\bvaluations?\b|\bbourses?\b|\bstocks?\b"
+            r"|\bmarches? (financiers?|boursiers?|actions|obligataires?)\b|\bparts? de marche\b|\bmarkets?\b"
+            r"|\bcapitalisation\w*|\blevees? de fonds\b|\bfunding\b|\bfundraising\b|\braises? (\$|€|£|[a-z]{1,2}\$|\d)"
+            r"|\bipo\b|\bintroduction en bourse\b|\binegalit\w*|\binequalit\w*|\bpib\b|\bgdp\b|\bcroissance\b"
+            r"|\beconom\w*|\brevenues?\b|\bchiffres? d affaires\b|\brentab\w*|\bprofits?\b|\bprofitab\w*"
+            r"|\bbenefices?\b|\bearnings\b|\btaux (directeur|d interet)s?\b|\binterest rates?\b"
+            r"|\bbanques? centrales?\b|\bcentral banks?\b|\binflation\b|\brecession\b|\bwall street\b|\bnasdaq\b"
+            r"|\bdow jones\b|\bcac 40\b|\b(ouvre|termine|cloture|finit) en (baisse|hausse)\b|\bbitcoin\b"
+            r"|\bcryptos?\b|\bcryptomonnaie\w*|\bcryptocurrenc\w*|\brachat\w*|\brachete\w*|\bacquisitions?\b"
+            r"|\bacquires?\b|\bacquired\b|\bfinanc\w*|\bdepenses?\b|\bspending\b"
+            r"|\bbillionaires?\b|\bmilliardaires?\b"
+        ),
     },
     "quotidien": {
         "label": "Vie quotidienne & relations",
-        "motifs": r"compagnon|companion|relation|\bcouples?\b|\bamour|\blove\b|solitude|lonel|\bados?\b|adolescen|\bteens?\b|teenager|\benfants?\b|children|\bkids\b|\bparents?\b|sante mentale|mental health|suicide|addiction|dependan|famille|family|vie quotidienne|daily life|assistant vocal|amitie|friendship|girlfriend|boyfriend|seniors?\b|personnes agees|elderly",
+        "motifs": (
+            r"\bcompagn(on|ons|e|es)\b|\bcompanions?\b|\brelations? (amoureuses?|toxiques?|humaines?)\b|\brelationships?\b"
+            r"|\bcouples?\b|\bamour\w*|\bin love\b|\blove (letter|life)\b|\bsolitude\b|\blonel\w*|\bados?\b"
+            r"|\badolescen\w*|\bteens?\b|\bteenager\w*|\benfants?\b|\bchildren\b|\bchild\b|\bkids?\b|\bparents?\b"
+            r"|\bparentale?s?\b|\bsante mentale\b|\bmental health\b|\bsuicid\w*|\baddict\w*|\bdependance\b"
+            r"|\bfamill\w*|\bfamil(y|ies)\b(?! of models)|\bvie quotidienne\b|\bdaily life\b|\bassistants? vocaux?\b"
+            r"|\bassistant vocal\b|\bvoice assistants?\b|\bamitie\w*|\bfriendship\w*|\bgirlfriends?\b|\bboyfriends?\b"
+            r"|\bseniors\b|\bpersonnes agees\b|\belderly\b|\bhoroscope\w*|\bconsommateurs?\b|\bconsumers?\b"
+            r"|\bmaison connectee\b|\bsmart home\b|\bdating\b"
+        ),
     },
     "sport": {
         "label": "Sport",
-        "motifs": r"\bsports?\b|football|\bfoot\b|soccer|\bligue\b|\bfifa\b|\buefa\b|athlet|arbitr|referee|\bvar\b|\bclubs?\b|entraineur|\bcoachs?\b|olymp|\bnba\b|\bnfl\b|tennis|cyclisme|\bf1\b|formula 1|rugby",
+        "motifs": (
+            r"\bsports?\b|\bsporti(f|fs|ve|ves)\b|\bfootball\w*|\bfoot\b|\bsoccer\b|\bligue (1|2|des champions)\b"
+            r"|\bchampions league\b|\bpremier league\b|\bfifa\b|\buefa\b|\bathlet\w*|\barbitres?\b|\barbitrage video\b"
+            r"|\breferees?\b|\bentraineurs?\b|\bolympi(c|cs|que|ques)\b|\bjeux olympiques\b|\bnba\b|\bnfl\b|\bnhl\b"
+            r"|\bmlb\b|\btennis\b|\bcyclisme\b|\bf1\b|\bformula (1|one)\b|\bformule 1\b|\brugby\b|\bbasket\w*"
+            r"|\bgolf\b|\bstades?\b|\bstadiums?\b|\bchampionnats?\b|\bchampionships?\b"
+        ),
     },
     "tech": {
         "label": "Modèles & tech",
-        "motifs": r"chatgpt|\bgpt|openai|\bclaude\b|anthropic|gemini|\bllama|mistral|deepseek|\bqwen|\bgrok\b|\bxai\b|\bllms?\b|language model|modele de langage|\bmodeles?\b|\bmodels?\b|chatbot|copilot|perplexity|\bagents?\b|robot|humano|nvidia|\bpuces?\b|\bchips?\b|\bgpus?\b|semiconduct|tsmc|\bsora\b|midjourney|benchmark|reasoning|raisonnement",
+        "motifs": (
+            r"\bchatgpt\b|\bgpt\w*|\bopenai\b|\bclaude\b|\banthropic\b|\bgemini\b|\bllama\w*|\bmistral\b|\bdeepseek\b"
+            r"|\bqwen\w*|\bgrok\b|\bxai\b|\bllms?\b|\blanguage models?\b|\bmodeles? de langage\b|\bmodeles?\b"
+            r"|(?<!business )(?<!role )\bmodels?\b|\bchatbots?\b|\bcopilot\b|\bperplexity\b|\bagents?\b"
+            r"|\bagenti(c|que|ques)\b|\brobot\w*|\bhumano\w*|\bnvidia\b|\bpuces?\b|\bchips?\b|\bgpus?\b"
+            r"|\bsemiconduct\w*|\btsmc\b|\bsora\b|\bveo\b|\bnano banana\b|\bmidjourney\b|\bbenchmarks?\b"
+            r"|\breasoning\b|\braisonnement\b|\bia generatives?\b|\bgenerative ai\b|\bgenai\b|\bdeepmind\b"
+            r"|\bcoding\b|\bcod(eurs?|age)\b|\bcode\b(?! (du travail|penal|civil|de la route|de conduite))"
+            r"|\bprogramm(eurs?|ers?|ing|ation)\b|\bdevelop(peurs?|ers?)\b|\bsoftware\b|\blogiciels?\b"
+            r"|\balgorithm\w*|\bopen.?source\b|\bopen weights?\b|\bsuperintelligen\w*|\bagi\b|\bmicrosoft\b|\bgoogle\b"
+        ),
     },
 }
 THEME_ORDER = ["travail", "ecole", "sante", "culture", "info", "politique", "justice", "planete", "guerre", "economie", "quotidien", "sport", "tech"]
@@ -115,7 +235,10 @@ THEME_RE = {k: re.compile(v["motifs"]) for k, v in THEMES.items()}
 AI_FILTER_RE = re.compile(
     r"\bia\b|intelligence artificielle|artificial intelligence|chatgpt|openai|anthropic|\bclaude\b|gemini|\bllms?\b|mistral ai|deepseek|robot|humano|nvidia|machine learning|deep learning|neural|neurone|copilot|\bgrok\b|\bllama|agent ia|ai agent|data ?cent|centre de donnees|generati|\bgpt"
 )
-AI_UPPER_RE = re.compile(r"\bAI\b|\bIA\b")
+AI_UPPER_RE = re.compile(r"\bAI\b|\bIA\b|\bA\.I\.")
+# Recherches Google News « AI + domaine » où Google confond « AI » avec autre chose
+# (« Class A-I » au football américain) : on y exige une vraie mention de l'IA.
+DOMAINES_FILTRE_IA = {"sport"}
 
 # Mots qui signalent une annonce / un lancement
 LAUNCH_RE = re.compile(
@@ -245,7 +368,7 @@ def fetch_source(src: dict) -> tuple[dict, list[dict]]:
             if len(title.split()) < 4 or re.search(r"\w \+ \w", title):
                 continue
             summary = ""  # le résumé Google News ne fait que répéter le titre
-        if src.get("filtre_ia"):
+        if src.get("filtre_ia") or (src.get("agregateur") and src.get("domaine") in DOMAINES_FILTRE_IA):
             blob = title + " " + summary[:600]
             if not (AI_FILTER_RE.search(norm(blob)) or AI_UPPER_RE.search(blob)):
                 continue
@@ -271,9 +394,16 @@ def fetch_source(src: dict) -> tuple[dict, list[dict]]:
 # ------------------------------------------------------------------
 # Tri par thème
 # ------------------------------------------------------------------
+URL_RE = re.compile(r"https?://\S+|\bwww\.\S+")
+EU_RE = re.compile(r"\b(EU|UE)\b")  # en minuscules, « eu » est aussi le participe de « avoir »
+
+
 def classify(item: dict) -> list[str]:
-    blob_title = norm(item["titre"])
-    blob_all = blob_title + " " + norm(item.get("resume", ""))[:400]
+    def prep(t: str) -> str:
+        return norm(EU_RE.sub(" union europeenne ", URL_RE.sub(" ", t or "")))
+
+    blob_title = prep(item["titre"])
+    blob_all = blob_title + " " + prep(item.get("resume", ""))[:400]
     scores = {}
     for k, rx in THEME_RE.items():
         n = 2 * len(rx.findall(blob_title)) + len(rx.findall(blob_all))
