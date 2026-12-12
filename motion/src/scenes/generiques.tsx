@@ -32,12 +32,49 @@ const decouperNombre = (v: string) => {
   return {avant: m[1], n, dec, apres: m[3]};
 };
 
+// Mur de « photos » (cadres vides, illustration) qui se remplit derrière le texte : l'idée de millions d'images
+const MurPhotos: React.FC = () => {
+  const t = useTheme();
+  const f = useCurrentFrame();
+  const cols = 9, rows = 16;
+  return (
+    <AbsoluteFill style={{opacity: 0.22}}>
+      {Array.from({length: cols * rows}).map((_, i) => {
+        const c = i % cols, r = Math.floor(i / cols);
+        const a = prog(f, 2 + rnd(i) * 50, 12, E.sortie);
+        if (a <= 0) return null;
+        return <div key={i} style={{position: 'absolute', left: c * 122 - 10, top: r * 124 + 10, width: 104, height: 104, background: t.papier, padding: 7, transform: `rotate(${(rnd(i + 5) - 0.5) * 8}deg) scale(${0.6 + 0.4 * a})`, opacity: a}}>
+          <div style={{width: '100%', height: '78%', background: rnd(i + 9) > 0.5 ? t.attenue : t.fondProfond}} />
+        </div>;
+      })}
+    </AbsoluteFill>
+  );
+};
+
+// Champ de points qui se remplit de plus en plus vite (« des millions de fois »)
+const ChampPoints: React.FC<{duree: number}> = ({duree}) => {
+  const t = useTheme();
+  const f = useCurrentFrame();
+  const N = 24 * 40;
+  return (
+    <svg width={1080} height={1920} style={{position: 'absolute', inset: 0, opacity: 0.5}}>
+      {Array.from({length: N}).map((_, i) => {
+        const cx = 22 + (i % 24) * 45, cy = 30 + Math.floor(i / 24) * 48;
+        const ordre = rnd(i * 3 + 1);
+        const a = prog(f, 10 + Math.pow(ordre, 0.5) * duree * 0.7, 8, E.sortie);
+        if (a <= 0) return null;
+        return <circle key={i} cx={cx} cy={cy} r={5 * a} fill={i % 7 ? t.attenue : t.accent} />;
+      })}
+    </svg>
+  );
+};
+
 export const GTexte: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   const t = useTheme();
   const f = useCurrentFrame();
   const txt = (p.texte || '').replace(/\*/g, '');
-  const taille = txt.length > 70 ? 112 : txt.length > 40 ? 132 : 160;
-  const parLigne = 940 / (taille * 0.47);
+  const taille = txt.length > 70 ? 104 : txt.length > 40 ? 124 : 150;
+  const parLigne = 900 / (taille * 0.5);
   const lignes = Math.ceil(txt.length / parLigne) + 1;
   const haut = Math.max(300, 760 - (lignes * taille * 0.9) / 2);
   const finTexte = 4 + txt.split(/\s+/).length * 4 + 14;
@@ -45,6 +82,8 @@ export const GTexte: React.FC<SceneProps> = ({duree, mots, g, p}) => {
     <AbsoluteFill>
       <Fond />
       <Camera duree={duree} poussee={0.06} graine={g}>
+        {p.motif === 'photos' && <MurPhotos />}
+        {p.motif === 'points' && <ChampPoints duree={duree} />}
         {p.source && <Source texte={p.source} />}
         <div style={{position: 'absolute', left: 68, right: 70, top: haut}}>
           <Titre texte={md(p.texte)} debut={4} ecart={4} taille={taille} />

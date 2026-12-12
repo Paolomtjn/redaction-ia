@@ -121,7 +121,8 @@
   "s1": {
    "ecran": "texte",
    "texte": "Pour la justice britannique, ce modèle n'est *pas une copie*.",
-   "fond": "encre"
+   "fond": "encre",
+   "motif": "photos"
   },
   "s2": {
    "ecran": "article",

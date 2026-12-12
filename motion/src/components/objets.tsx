@@ -32,12 +32,14 @@ export const Scotch: React.FC<{x: number; y: number; rot?: number; w?: number}> 
 
 // Son ponctuel, avec variante choisie selon une graine (jamais 2 fois le même son à la suite)
 export const NB_VARIANTES: Record<string, number> = {whoosh: 5, clic: 6, feutre: 4, papier: 4, riser: 3, impact: 3, machine: 3, compteur: 2, tampon: 2};
+// Gain global des effets : -12 dB (les effets se sentent sous la voix, ils ne s'entendent pas) ; ±2 dB de variation aléatoire
+export const GAIN_SONS = 0.25;
 export const Son: React.FC<{nom: string; a: number; graine?: number; volume?: number; duree?: number}> = ({nom, a, graine = 0, volume = 0.5, duree}) => {
   const n = NB_VARIANTES[nom] || 1;
   const v = 1 + Math.floor(rnd(graine * 31 + a) * n);
   return (
     <Sequence from={Math.max(0, Math.round(a))} durationInFrames={duree} layout="none">
-      <Audio src={staticFile(`sons/${nom}-${v}.wav`)} volume={volume} />
+      <Audio src={staticFile(`sons/${nom}-${v}.wav`)} volume={volume * GAIN_SONS * Math.pow(10, ((rnd(graine * 17 + a) - 0.5) * 4) / 20)} />
     </Sequence>
   );
 };

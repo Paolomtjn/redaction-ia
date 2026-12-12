@@ -70,7 +70,8 @@
   },
   "s7": {
    "ecran": "texte",
-   "texte": "Une réponse prudente, répétée des *millions* de fois, devient une charge."
+   "texte": "Une réponse prudente, répétée des *millions* de fois, devient une charge.",
+   "motif": "points"
   }
  },
  "silences": [

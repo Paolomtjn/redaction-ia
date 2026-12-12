@@ -30,6 +30,8 @@ if (avecVoix) {
 const musiques = fs.existsSync(path.join(racine, 'public/musique/musique.json')) ? JSON.parse(fs.readFileSync(path.join(racine, 'public/musique/musique.json'), 'utf8')) : [];
 const mus = musiques.find((m) => m.fichier.includes(arg('--musique', reglages.musique || ''))) || musiques[0];
 const beats = mus?.beats || [];
+// chaque musique ramenée à -25 LUFS avant le mixage (le piano est très doux, « Stay the Course » plus fort)
+const gainMus = mus?.lufs ? Math.min(2.5, Math.pow(10, (-25 - mus.lufs) / 20)) : 1;
 const debutMusique = reglages.musiqueDebut || 0;
 // Plan : chaque scène = sa voix + une respiration ; la scène suivante démarre sur un temps de la musique (si proche)
 const respiration = reglages.respiration ?? 0.5;
@@ -59,7 +61,7 @@ const props = {
   scenesDe: reglages.scenesDe,
   segments: segments.map((s) => (avecVoix ? s : {...s, fichier: undefined, mots: []})),
   plan, total, finDuree,
-  musique: mus ? {fichier: 'musique/' + mus.fichier, volume: avecVoix ? reglages.musiqueVolume ?? 0.26 : 0.5, sousVoix: reglages.musiqueSousVoix ?? 0.075, debut: Math.round(debutMusique * FPS)} : undefined,
+  musique: mus ? {fichier: 'musique/' + mus.fichier, volume: gainMus * (avecVoix ? reglages.musiqueVolume ?? 0.26 : 0.5), sousVoix: gainMus * (reglages.musiqueSousVoix ?? 0.07), debut: Math.round(debutMusique * FPS)} : undefined,
   motsCles: reglages.motsCles || [],
   silences,
   sources: reglages.sources,

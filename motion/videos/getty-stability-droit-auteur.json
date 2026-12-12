@@ -31,7 +31,8 @@
   "s1": {
    "ecran": "texte",
    "texte": "Pour la justice britannique, ce modèle n'est *pas une copie*.",
-   "fond": "encre"
+   "fond": "encre",
+   "motif": "photos"
   },
   "s2": {
    "ecran": "article",
@@ -45,7 +46,8 @@
   "s3": {
    "ecran": "chronologie",
    "dates": "2023=Getty porte plainte | juin 2025=Volet entraînement abandonné | nov. 2025=Défaite en première instance | déc. 2026=Appel rejeté",
-   "source": "The Next Web ; Anadolu ; High Court"
+   "source": "The Next Web ; Anadolu ; High Court",
+   "titre": "Près de quatre ans de *procédure*"
   },
   "s4": {
    "ecran": "schema",
@@ -75,7 +77,14 @@
   "s8": {
    "ecran": "texte",
    "texte": "Pour les artistes, la question n'est plus seulement *qui* copie. C'est *où*.",
-   "fond": "encre"
+   "fond": "encre",
+   "motif": "photos"
   }
- }
+ },
+ "silences": [
+  [
+   "s5",
+   "les"
+  ]
+ ]
 }

@@ -525,7 +525,8 @@
    426.876,
    427.688
   ],
-  "humeur": "électro minimaliste, mystérieuse, pulsation discrète et régulière (synthés, percussions légères) : fil rouge des explications, enquête, « on comprend peu à peu »"
+  "humeur": "électro minimaliste, mystérieuse, pulsation discrète et régulière (synthés, percussions légères) : fil rouge des explications, enquête, « on comprend peu à peu »",
+  "lufs": -25.0
  },
  {
   "fichier": "cap-tenu.mp3",
@@ -789,7 +790,8 @@
    248.059,
    249.057
   ],
-  "humeur": "tension sourde, grondement grave qui marque les secondes, nappes sombres : enjeux, risques, chiffres inquiétants"
+  "humeur": "tension sourde, grondement grave qui marque les secondes, nappes sombres : enjeux, risques, chiffres inquiétants",
+  "lufs": -21.3
  },
  {
   "fichier": "piano-brady.mp3",
@@ -1172,6 +1174,7 @@
    370.173
   ],
   "humeur": "piano seul, calme et réfléchi, beaucoup d'espace (tempo souple, rubato) : sujets humains, conclusion, respiration",
-  "note_tempo": "Catalogue incompetech : 55 BPM ; mesuré : 60 BPM. Piano en tempo libre : les temps sont indicatifs, ne pas caler de coupe stricte dessus."
+  "note_tempo": "Catalogue incompetech : 55 BPM ; mesuré : 60 BPM. Piano en tempo libre : les temps sont indicatifs, ne pas caler de coupe stricte dessus.",
+  "lufs": -30.3
  }
 ]

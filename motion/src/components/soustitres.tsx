@@ -7,34 +7,56 @@ import {ZONE} from '../theme';
 export type MotT = {mot: string; debut: number; fin: number};
 type Page = {lignes: MotT[][]; debut: number; fin: number};
 
-// Découpe : 1 à 2 lignes, 3 à 7 mots par ligne, coupe sur la ponctuation, jamais un mot isolé
-export const paginer = (mots: MotT[], maxCar = 26): Page[] => {
-  const pages: Page[] = [];
-  let lignes: MotT[][] = [], ligne: MotT[] = [];
-  const fermerPage = () => {
-    if (ligne.length) lignes.push(ligne);
-    if (lignes.length) pages.push({lignes, debut: lignes[0][0].debut, fin: lignes[lignes.length - 1].slice(-1)[0].fin});
-    lignes = []; ligne = [];
-  };
-  mots.forEach((m, i) => {
-    const long = ligne.map((x) => x.mot).join(' ').length + m.mot.length + 1;
-    if (ligne.length >= 3 && (long > maxCar || ligne.length >= 7)) {
-      lignes.push(ligne); ligne = [];
-      if (lignes.length >= 2) { const l = lignes; lignes = []; pages.push({lignes: l, debut: l[0][0].debut, fin: l[1].slice(-1)[0].fin}); }
-    }
-    ligne.push(m);
-    const fort = /[.!?»:]$/.test(m.mot);
-    const reste = mots.length - i - 1;
-    const pause = i + 1 < mots.length && mots[i + 1].debut - m.fin > 0.35;
-    if ((fort || pause) && ligne.length >= 2 && reste !== 1) fermerPage();
-  });
-  fermerPage();
-  // fusion des pages d'un seul mot avec la précédente
-  for (let i = pages.length - 1; i > 0; i--) {
-    const n = pages[i].lignes.flat().length;
-    if (n === 1) { const p = pages[i - 1]; p.lignes[p.lignes.length - 1].push(...pages[i].lignes[0]); p.fin = pages[i].fin; pages.splice(i, 1); }
+// Découpe : 1 à 2 lignes, 3 à 7 mots par ligne. On coupe d'abord aux fins de phrase et aux virgules,
+// puis on équilibre les deux lignes (jamais un mot isolé, jamais « de / questions »).
+const len = (ws: MotT[]) => ws.map((w) => w.mot).join(' ').length;
+const PETITS = /^(de|du|des|à|au|aux|la|le|les|l'|d'|un|une|et|en|par|pour|sur|ce|ces|sa|son|ses|qui|que|ne|n'|a)$/i;
+const deuxLignes = (ws: MotT[], maxCar: number): MotT[][] => {
+  if ((len(ws) <= maxCar + 3 && ws.length <= 7) || ws.length < 4) return [ws];
+  let best = 1, score = 1e9;
+  for (let i = 2; i <= ws.length - 2; i++) {
+    const a = len(ws.slice(0, i)), b = len(ws.slice(i));
+    let sc = Math.abs(a - b) + (Math.max(a, b) > maxCar + 4 ? 40 : 0);
+    if (/[,;:]$/.test(ws[i - 1].mot)) sc -= 10;
+    if (PETITS.test(ws[i - 1].mot)) sc += 25; // ne pas finir une ligne sur un petit mot
+    if (sc < score) { score = sc; best = i; }
   }
-  return pages;
+  return [ws.slice(0, best), ws.slice(best)];
+};
+export const paginer = (mots: MotT[], maxCar = 24): Page[] => {
+  // 1. groupes de sens
+  const groupes: MotT[][] = [];
+  let g: MotT[] = [];
+  mots.forEach((m, i) => {
+    g.push(m);
+    const pause = i + 1 < mots.length && mots[i + 1].debut - m.fin > 0.3;
+    if (/[.!?:;,»]$/.test(m.mot) || pause) { groupes.push(g); g = []; }
+  });
+  if (g.length) groupes.push(g);
+  // 2. pages : on réunit les petits groupes, on coupe les trop longs
+  const pages: MotT[][] = [];
+  let cur: MotT[] = [];
+  const max = maxCar * 2;
+  for (const gr of groupes) {
+    if (len(gr) > max || gr.length > 12) {
+      if (cur.length) { pages.push(cur); cur = []; }
+      const couper = (ws: MotT[]) => {
+        if (len(ws) <= max && ws.length <= 11) { pages.push(ws); return; }
+        const [a, b] = deuxLignes(ws, Math.ceil(len(ws) / 2));
+        if (!b) { pages.push(a); return; }
+        couper(a); couper(b);
+      };
+      couper(gr);
+      continue;
+    }
+    const finPhrase = cur.length && /[.!?]$/.test(cur[cur.length - 1].mot);
+    if (cur.length && (len(cur) + len(gr) + 1 > max || cur.length + gr.length > 11 || (finPhrase && len(cur) + len(gr) > 30))) { pages.push(cur); cur = []; }
+    cur = cur.concat(gr);
+  }
+  if (cur.length) pages.push(cur);
+  // 3. pas de page d'un ou deux mots : on la colle à sa voisine
+  for (let i = pages.length - 1; i > 0; i--) if (pages[i].length <= 2 && len(pages[i - 1]) + len(pages[i]) <= max + 6) { pages[i - 1] = pages[i - 1].concat(pages[i]); pages.splice(i, 1); }
+  return pages.map((ws) => ({lignes: deuxLignes(ws, maxCar), debut: ws[0].debut, fin: ws[ws.length - 1].fin}));
 };
 
 const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]/g, '');

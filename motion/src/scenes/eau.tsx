@@ -155,10 +155,9 @@ export const S3Mediane: React.FC<SceneProps> = ({duree, mots, g}) => {
         </div>
       </Camera>
       <Son nom="clic" a={tZero} graine={g} volume={0.4} />
-      <Son nom="riser" a={Math.max(0, tMoy - 40)} graine={g} volume={0.22} />
       <Son nom="compteur" a={tMoy} graine={g + 1} volume={0.3} />
       <Son nom="feutre" a={tNeuf - 2} graine={g + 2} volume={0.45} />
-      <Son nom="impact" a={tNeuf + 6} graine={g} volume={0.4} />
+      <Son nom="clic" a={tNeuf + 6} graine={g + 4} volume={0.5} />
     </AbsoluteFill>
   );
 };

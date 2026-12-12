@@ -54,3 +54,16 @@ https://creativecommons.org/licenses/by/4.0/
 ```
 
 Content ID : Kevin MacLeod pré-enregistre sa musique pour bloquer les fausses revendications (https://incompetech.com/music/royalty-free/youtube-contentid.html). En cas de réclamation, vérifier que le crédit est bien dans la description, puis contester ; recours : help@incompetech.com.
+
+## Moteur vidéo et voix (session du 12 décembre 2026)
+
+| Élément | Auteur / origine | Licence |
+|---|---|---|
+| **Remotion** 4.0 (moteur de motion design, `motion/`) | Remotion AG | Remotion License : gratuite pour un particulier et pour les entreprises de 3 personnes au plus (https://www.remotion.dev/license). Au-delà, une licence entreprise payante est nécessaire. |
+| React, @remotion/paths, @remotion/noise, @remotion/fonts | Meta, Remotion AG | MIT / Remotion License |
+| **Chatterbox Multilingual** (voix reconstruite) | Resemble AI | MIT. Filigrane inaudible (PerTh) conservé dans chaque voix générée. Mention « voix reconstruite par IA » sur le carton de fin et en description. |
+| num2words (nombres en toutes lettres pour la voix) | Virgil Dupras et contributeurs | LGPL 2.1 (bibliothèque importée, non modifiée) |
+| faster-whisper + modèles Whisper small / large-v3 (horodatage des mots) | SYSTRAN, OpenAI | MIT |
+| Carte de France et pays voisins (scène « carte ») | Natural Earth, 1:50m Admin 0 Countries, projetée par `motion/src/data/france.json` | Domaine public |
+| Textures (grain, papier, trame d'impression) | Fabriquées par code (`motion/outils/textures.py`) | Création originale |
+| Pictogrammes (douche, gouttes, flèches, entourages, tampons) | Dessinés par code dans le moteur | Création originale |

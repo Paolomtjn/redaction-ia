@@ -57,7 +57,7 @@ export const Titre: React.FC<{texte: string; debut?: number; ecart?: number; tai
         const p = prog(f, d, 14, E.sortie);
         const y = (1 - p) * 105 + so * -105;
         return (
-          <span key={i} style={{display: 'inline-block', overflow: 'hidden', verticalAlign: 'top', padding: '0.24em 0.04em 0.04em', margin: '-0.24em 0.22em -0.04em 0'}}>
+          <span key={i} style={{display: 'inline-block', overflow: 'hidden', verticalAlign: 'top', padding: '0.42em 0.06em 0.06em', margin: '-0.42em 0.2em -0.06em -0.02em'}}>
             <span style={{display: 'inline-block', transform: `translateY(${y}%) rotate(${(1 - p) * 4}deg)`, position: 'relative', zIndex: 0, color: m.surligne && f > d + 10 ? t.encre : m.accent ? t.accent : undefined, textDecoration: 'none'}}>
               {m.surligne && <SurligneurBloc debut={d + 8} seed={i + 2} couleur={couleurSurligne} />}
               {m.t}

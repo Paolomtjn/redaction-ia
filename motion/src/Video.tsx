@@ -162,7 +162,7 @@ export const MachinalVideo: React.FC<VideoProps> = (p) => {
         <Son nom="whoosh" a={finDebut - T - 4} graine={99} volume={0.3} />
         <Son nom="feutre" a={finDebut + 12} graine={98} volume={0.4} />
         {p.musique && <Audio src={staticFile(p.musique.fichier)} startFrom={p.musique.debut || 0} volume={volMusique} />}
-        <Audio src={staticFile('sons/room-tone.wav')} volume={0.05} loop />
+        <Audio src={staticFile('sons/room-tone.wav')} volume={(fr) => 0.5 * interpolate(fr, [0, 15, p.total - 15, p.total], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} loop />
       </AbsoluteFill>
     </ThemeCtx.Provider>
   );
