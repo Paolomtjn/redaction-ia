@@ -601,7 +601,7 @@ async function pageOutils() {
 }
 async function pageModeEmploi() {
   const t = await json("data/mode-emploi.md", "");
-  return `<div class="entete"><div><h1>Mode d'emploi</h1><p class="chapo">Faire une vidéo de A à Z, sans jamais avoir codé.</p></div></div><div class="texte">${md(t || "Bientôt.")}</div>`;
+  return `<div class="entete"><div><h1>Mode d'emploi</h1><p class="chapo">Faire une vidéo de A à Z, sans jamais avoir codé.</p></div></div><div class="texte">${md((t || "Bientôt.").replace(/^# .*\n/, ""))}</div>`;
 }
 async function pageRapport() {
   const r = await json("data/rapport.json", null);

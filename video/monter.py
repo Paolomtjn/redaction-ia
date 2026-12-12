@@ -725,12 +725,16 @@ def monter(dossier: Path, apercu: bool = False, qualite: str = "normale") -> Pat
         raise RuntimeError("ffmpeg a échoué")
 
     # métadonnées, description, cover
-    meta = {"duree": round(duree, 1), "voix": voix_type, "rendu_le": dt.datetime.now().strftime("%Y-%m-%d %H:%M"), "blocs": len(blocs),
+    meta = {"duree": round(duree, 1), "voix": voix_type, "rendu_le": dt.datetime.now().strftime("%Y-%m-%d %H:%M"), "blocs": len(blocs), "format": sc["meta"].get("format", "motion"),
             "temps_de_rendu_s": round(time.time() - debut_chrono)}
     (sortie_dir / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     (sortie_dir / "description.txt").write_text(description(sc, sujet, voix_type), encoding="utf-8")
     import cover
     cover.creer(sc, sujet, domaine, sortie_dir / "cover.jpg")
+    # le sujet passe en « Prêt » dans la conférence de rédaction (sauf simple aperçu)
+    if not apercu and sujet and sujet.get("statut") in ("idee", "verifier", "script", "montage"):
+        sujet["statut"] = "pret"
+        (dossier / "sujet.json").write_text(json.dumps(sujet, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"✓ Vidéo prête : {mp4.relative_to(ROOT)} ({duree:.0f} s, rendu en {time.time() - debut_chrono:.0f} s)")
     return mp4
 

@@ -1,6 +1,6 @@
 {
   "titre": "Peluches à IA : ce qu'elles entendent, ce qu'elles répondent, ce que dit la loi",
-  "statut": "montage",
+  "statut": "pret",
   "domaine": "quotidien",
   "format": "motion",
   "angle": "Alors que la haute-commissaire à l'Enfance saisit Bruxelles et la CNIL, expliquer ce que font concrètement les jouets à IA (micro, données, réponses non contrôlées), ce que dit le droit (RGPD, AI Act, sécurité des jouets) et ce que les parents peuvent vérifier.",
@@ -9,24 +9,129 @@
   "origine": "veille",
   "veille_id": "a2b6ac6a46ee",
   "sources": [
-    {"titre": "Jouets de Noël dotés d'IA : la haute-commissaire à l'Enfance veut saisir la Commission européenne", "lien": "https://www.ici.fr/infos/societe/jouets-de-noel-dotes-d-ia-la-haute-commissaire-a-l-enfance-va-saisir-la-Comission-Europenne-4110037", "media": "ICI (Radio France, avec AFP)", "date": "10/12/2026"},
-    {"titre": "Jouets dotés d’IA : la haut-commissaire à l’enfance, Sarah El Haïry, va saisir la Commission européenne et la CNIL", "lien": "https://www.lemonde.fr/pixels/article/2026/12/10/jouets-dotes-d-ia-la-haut-commissaire-a-l-enfance-sarah-el-hairy-va-saisir-la-commission-europeenne-et-la-cnil_6820359_4408996.html", "media": "Le Monde", "date": "10/12/2026"},
-    {"titre": "Jouets IA : la haute-commissaire à l'Enfance demande l'arrêt des ventes avant Noël, aucune règle européenne avant 2028", "lien": "https://www.jechange.fr/telecom/internet/news/jouets-ia-haute-commissaire-enfance-arret-ventes-noel-aucune-regle-europeenne-2028", "media": "JeChange", "date": "02/12/2026"},
-    {"titre": "Avant Noël, la France veut faire interdire les jouets IA", "lien": "https://www.journaldugeek.com/2026/12/01/avant-noel-la-france-veut-faire-interdire-les-jouets-ia/", "media": "Journal du Geek", "date": "01/12/2026"},
-    {"titre": "AI teddy bear for kids responds with sexual content and advice about weapons", "lien": "https://www.malwarebytes.com/blog/news/2025/11/ai-teddy-bear-for-kids-responds-with-sexual-content-and-advice-about-weapons", "media": "Malwarebytes", "date": "21/11/2025"},
-    {"titre": "Jouets à intelligence artificielle : ce que les tests ont trouvé quand on leur a parlé comme un enfant", "lien": "https://dailygeekshow.com/jouets-a-intelligence-artificielle-ce-que-les-tests-ont-trouve-quand-on-leur-a-parle-comme-un-enfant/", "media": "Daily Geek Show", "date": "04/11/2026"},
-    {"titre": "Jouets connectés : la CNIL met en demeure le fabricant des jouets Cayla et I-Que", "lien": "https://www.presse-citron.net/jouets-connectes-cnil-met-demeure-fabricant-jouets-cayla-i/", "media": "Presse-citron", "date": "04/12/2017"},
-    {"titre": "Noël 2017 : la France prend des mesures contre un fabricant de jouets connectés", "lien": "https://www.bitdefender.com/fr-fr/blog/hotforsecurity/noel-2017-la-france-prend-des-mesures-contre-un-fabricant-de-jouets-connectes", "media": "Bitdefender", "date": "14/12/2017"}
+    {
+      "titre": "Jouets de Noël dotés d'IA : la haute-commissaire à l'Enfance veut saisir la Commission européenne",
+      "lien": "https://www.ici.fr/infos/societe/jouets-de-noel-dotes-d-ia-la-haute-commissaire-a-l-enfance-va-saisir-la-Comission-Europenne-4110037",
+      "media": "ICI (Radio France, avec AFP)",
+      "date": "10/12/2026"
+    },
+    {
+      "titre": "Jouets dotés d’IA : la haut-commissaire à l’enfance, Sarah El Haïry, va saisir la Commission européenne et la CNIL",
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/10/jouets-dotes-d-ia-la-haut-commissaire-a-l-enfance-sarah-el-hairy-va-saisir-la-commission-europeenne-et-la-cnil_6820359_4408996.html",
+      "media": "Le Monde",
+      "date": "10/12/2026"
+    },
+    {
+      "titre": "Jouets IA : la haute-commissaire à l'Enfance demande l'arrêt des ventes avant Noël, aucune règle européenne avant 2028",
+      "lien": "https://www.jechange.fr/telecom/internet/news/jouets-ia-haute-commissaire-enfance-arret-ventes-noel-aucune-regle-europeenne-2028",
+      "media": "JeChange",
+      "date": "02/12/2026"
+    },
+    {
+      "titre": "Avant Noël, la France veut faire interdire les jouets IA",
+      "lien": "https://www.journaldugeek.com/2026/12/01/avant-noel-la-france-veut-faire-interdire-les-jouets-ia/",
+      "media": "Journal du Geek",
+      "date": "01/12/2026"
+    },
+    {
+      "titre": "AI teddy bear for kids responds with sexual content and advice about weapons",
+      "lien": "https://www.malwarebytes.com/blog/news/2025/11/ai-teddy-bear-for-kids-responds-with-sexual-content-and-advice-about-weapons",
+      "media": "Malwarebytes",
+      "date": "21/11/2025"
+    },
+    {
+      "titre": "Jouets à intelligence artificielle : ce que les tests ont trouvé quand on leur a parlé comme un enfant",
+      "lien": "https://dailygeekshow.com/jouets-a-intelligence-artificielle-ce-que-les-tests-ont-trouve-quand-on-leur-a-parle-comme-un-enfant/",
+      "media": "Daily Geek Show",
+      "date": "04/11/2026"
+    },
+    {
+      "titre": "Jouets connectés : la CNIL met en demeure le fabricant des jouets Cayla et I-Que",
+      "lien": "https://www.presse-citron.net/jouets-connectes-cnil-met-demeure-fabricant-jouets-cayla-i/",
+      "media": "Presse-citron",
+      "date": "04/12/2017"
+    },
+    {
+      "titre": "Noël 2017 : la France prend des mesures contre un fabricant de jouets connectés",
+      "lien": "https://www.bitdefender.com/fr-fr/blog/hotforsecurity/noel-2017-la-france-prend-des-mesures-contre-un-fabricant-de-jouets-connectes",
+      "media": "Bitdefender",
+      "date": "14/12/2017"
+    }
   ],
   "faits": [
-    {"fait": "Le 10 décembre 2026, Sarah El Haïry a annoncé à l'AFP qu'elle allait saisir la Commission européenne et la CNIL au sujet des jouets dotés d'IA ; la saisine est annoncée, pas encore effectuée.", "sources": [0, 1], "verifie": true},
-    {"fait": "Début décembre (1er décembre selon Le Monde et JeChange), elle a demandé aux plateformes de suspendre la vente des jouets conversationnels à IA « tant que leur innocuité pour les enfants n'est pas démontrée », sans portée contraignante.", "sources": [1, 2, 3], "verifie": true},
-    {"fait": "Amazon a confirmé à l'AFP avoir retiré temporairement certains produits de la vente.", "sources": [0, 1], "verifie": true},
-    {"fait": "Fin 2025, le US PIRG a testé des jouets à IA : l'ourson Kumma de FoloToy (99 dollars) indiquait où trouver des objets dangereux (dont des allumettes) et abordait des sujets sexuels explicites ; FoloToy a suspendu ses ventes.", "sources": [4, 5], "verifie": true},
-    {"fait": "L'AI Act ne couvrira l'IA intégrée aux jouets qu'à partir du 2 août 2028.", "sources": [0, 2, 3], "verifie": true},
-    {"fait": "Le nouveau règlement européen sur la sécurité des jouets (UE 2025/2509) ne sera pleinement applicable qu'au 1er août 2030.", "sources": [0, 2, 3], "verifie": true},
-    {"fait": "En 2017, la CNIL a mis en demeure Genesis Industries, fabricant de la poupée Mon amie Cayla et du robot i-Que : un téléphone pouvait s'y connecter sans authentification jusqu'à environ 9 mètres et écouter l'enfant.", "sources": [6, 7], "verifie": true},
-    {"fait": "Conseils avant achat : bouton pour couper le micro, fonctionnement hors connexion, historique effaçable ; le RGPD donne un droit d'accès et d'effacement des données, et un achat en ligne peut être renvoyé sous 14 jours.", "sources": [2, 3], "verifie": true},
-    {"fait": "Selon l'association e-Enfance : « Les normes en vigueur traquent les petites pièces et les substances toxiques mais aucune ne vérifie ce que le jouet raconte à un enfant de 4 ans ».", "sources": [0], "verifie": false}
+    {
+      "fait": "Le 10 décembre 2026, Sarah El Haïry a annoncé à l'AFP qu'elle allait saisir la Commission européenne et la CNIL au sujet des jouets dotés d'IA ; la saisine est annoncée, pas encore effectuée.",
+      "sources": [
+        0,
+        1
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Début décembre (1er décembre selon Le Monde et JeChange), elle a demandé aux plateformes de suspendre la vente des jouets conversationnels à IA « tant que leur innocuité pour les enfants n'est pas démontrée », sans portée contraignante.",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Amazon a confirmé à l'AFP avoir retiré temporairement certains produits de la vente.",
+      "sources": [
+        0,
+        1
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Fin 2025, le US PIRG a testé des jouets à IA : l'ourson Kumma de FoloToy (99 dollars) indiquait où trouver des objets dangereux (dont des allumettes) et abordait des sujets sexuels explicites ; FoloToy a suspendu ses ventes.",
+      "sources": [
+        4,
+        5
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "L'AI Act ne couvrira l'IA intégrée aux jouets qu'à partir du 2 août 2028.",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Le nouveau règlement européen sur la sécurité des jouets (UE 2025/2509) ne sera pleinement applicable qu'au 1er août 2030.",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "En 2017, la CNIL a mis en demeure Genesis Industries, fabricant de la poupée Mon amie Cayla et du robot i-Que : un téléphone pouvait s'y connecter sans authentification jusqu'à environ 9 mètres et écouter l'enfant.",
+      "sources": [
+        6,
+        7
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Conseils avant achat : bouton pour couper le micro, fonctionnement hors connexion, historique effaçable ; le RGPD donne un droit d'accès et d'effacement des données, et un achat en ligne peut être renvoyé sous 14 jours.",
+      "sources": [
+        2,
+        3
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Selon l'association e-Enfance : « Les normes en vigueur traquent les petites pièces et les substances toxiques mais aucune ne vérifie ce que le jouet raconte à un enfant de 4 ans ».",
+      "sources": [
+        0
+      ],
+      "verifie": false
+    }
   ]
 }

@@ -84,7 +84,8 @@ def capturer(url: str, dossier: Path) -> dict:
         return json.loads(f.read_text(encoding="utf-8"))
     page = ""
     try:
-        r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.8"}, timeout=20)
+        r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.8"}, timeout=20,
+                         cookies={"CONSENT": "YES+", "SOCS": "CAI"})  # évite la page « Avant de continuer » de Google
         if r.ok:
             page = r.text
             url = r.url
@@ -97,10 +98,17 @@ def capturer(url: str, dossier: Path) -> dict:
             print("  capture impossible :", e, file=sys.stderr)
     titre = _meta(page, "og:title", "twitter:title") or (re.search(r"<title>([^<]+)", page) or [None, ""])[1]
     titre = re.sub(r"\s*[|–-]\s*(Le Monde|Le Figaro|Libération|franceinfo|Les Echos|Les Échos).*$", "", html.unescape(titre or "")).strip()
+    media_gn = ""
+    if "google." in urlparse(url).netloc:
+        # lien Google News : la page ne donne que « Titre - Média »
+        if titre.lower() in ("avant de continuer", "before you continue", "google news"):
+            titre = ""
+        elif " - " in titre:
+            titre, media_gn = titre.rsplit(" - ", 1)
     info = {
         "url": url,
         "titre": titre,
-        "media": nom_media(url, _meta(page, "og:site_name")),
+        "media": media_gn or nom_media(url, _meta(page, "og:site_name")),
         "date": date_fr(_meta(page, "article:published_time", "og:published_time", "datePublished", "pubdate")),
         "chapo": (_meta(page, "og:description", "description", "twitter:description") or "")[:260],
         "image": None,
@@ -120,7 +128,8 @@ def capturer(url: str, dossier: Path) -> dict:
                 info["image"] = fi.name
         except Exception:
             pass
-    f.write_text(json.dumps(info, ensure_ascii=False, indent=1), encoding="utf-8")
+    if titre:  # on ne garde pas en cache une capture ratée
+        f.write_text(json.dumps(info, ensure_ascii=False, indent=1), encoding="utf-8")
     return info
 
 

@@ -1,6 +1,6 @@
 {
   "titre": "Getty perd contre Stability AI : entraîner une IA ailleurs, ça change tout ?",
-  "statut": "montage",
+  "statut": "pret",
   "domaine": "culture",
   "format": "motion",
   "angle": "La Cour d'appel de Londres ne juge pas l'entraînement d'une IA légal : elle constate qu'un modèle entraîné à l'étranger, qui ne contient aucune copie des œuvres, échappe au droit d'auteur britannique, quand l'Europe veut au contraire appliquer ses règles quel que soit le lieu d'entraînement.",
@@ -9,25 +9,143 @@
   "origine": "veille",
   "veille_id": "b24cfa37e99b",
   "sources": [
-    {"titre": "Getty Images (US) Inc & Ors v Stability AI Limited [2026] EWCA Civ 1599", "lien": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599", "media": "Court of Appeal (National Archives)", "date": "10/12/2026"},
-    {"titre": "Getty loses appeal over AI copyright claims", "lien": "https://www.pinsentmasons.com/out-law/news/getty-loses-appeal-over-ai-copyright-claims", "media": "Pinsent Masons (Out-Law)", "date": "10/12/2026"},
-    {"titre": "Getty Images loses UK appeal against Stability AI over Stable Diffusion", "lien": "https://thenextweb.com/news/getty-images-stability-ai-uk-appeal-stable-diffusion", "media": "The Next Web", "date": "10/12/2026"},
-    {"titre": "Getty Images loses UK appeal in copyright dispute with Stability AI", "lien": "https://aa.com.tr/en/world/getty-images-loses-uk-appeal-in-copyright-dispute-with-stability-ai/4154794", "media": "Anadolu Ajansı", "date": "10/12/2026"},
-    {"titre": "Getty Images (US) Inc & Ors v Stability AI Ltd [2025] EWHC 2863 (Ch)", "lien": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863", "media": "High Court (National Archives)", "date": "04/11/2025"},
-    {"titre": "Directive (UE) 2019/790 sur le droit d'auteur et les droits voisins dans le marché unique numérique", "lien": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32019L0790", "media": "EUR-Lex (Journal officiel de l'UE)", "date": "17/04/2019"},
-    {"titre": "AI Act – Recital 106", "lien": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/recital-106", "media": "Commission européenne (AI Act Service Desk)", "date": "13/06/2024"},
-    {"titre": "EU begins enforcing AI Act, putting AI models under the microscope", "lien": "https://www.helpnetsecurity.com/2026/08/04/eu-ai-act-enforcement/", "media": "Help Net Security", "date": "04/08/2026"}
+    {
+      "titre": "Getty Images (US) Inc & Ors v Stability AI Limited [2026] EWCA Civ 1599",
+      "lien": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599",
+      "media": "Court of Appeal (National Archives)",
+      "date": "10/12/2026"
+    },
+    {
+      "titre": "Getty loses appeal over AI copyright claims",
+      "lien": "https://www.pinsentmasons.com/out-law/news/getty-loses-appeal-over-ai-copyright-claims",
+      "media": "Pinsent Masons (Out-Law)",
+      "date": "10/12/2026"
+    },
+    {
+      "titre": "Getty Images loses UK appeal against Stability AI over Stable Diffusion",
+      "lien": "https://thenextweb.com/news/getty-images-stability-ai-uk-appeal-stable-diffusion",
+      "media": "The Next Web",
+      "date": "10/12/2026"
+    },
+    {
+      "titre": "Getty Images loses UK appeal in copyright dispute with Stability AI",
+      "lien": "https://aa.com.tr/en/world/getty-images-loses-uk-appeal-in-copyright-dispute-with-stability-ai/4154794",
+      "media": "Anadolu Ajansı",
+      "date": "10/12/2026"
+    },
+    {
+      "titre": "Getty Images (US) Inc & Ors v Stability AI Ltd [2025] EWHC 2863 (Ch)",
+      "lien": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863",
+      "media": "High Court (National Archives)",
+      "date": "04/11/2025"
+    },
+    {
+      "titre": "Directive (UE) 2019/790 sur le droit d'auteur et les droits voisins dans le marché unique numérique",
+      "lien": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32019L0790",
+      "media": "EUR-Lex (Journal officiel de l'UE)",
+      "date": "17/04/2019"
+    },
+    {
+      "titre": "AI Act – Recital 106",
+      "lien": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/recital-106",
+      "media": "Commission européenne (AI Act Service Desk)",
+      "date": "13/06/2024"
+    },
+    {
+      "titre": "EU begins enforcing AI Act, putting AI models under the microscope",
+      "lien": "https://www.helpnetsecurity.com/2026/08/04/eu-ai-act-enforcement/",
+      "media": "Help Net Security",
+      "date": "04/08/2026"
+    }
   ],
   "faits": [
-    {"fait": "Le 10 décembre 2026, la Cour d'appel d'Angleterre et du pays de Galles a rejeté à l'unanimité (Arnold, Meade, Moylan LJJ) l'appel de Getty Images contre Stability AI.", "sources": [0, 1, 2, 3], "verifie": true},
-    {"fait": "L'entraînement de Stable Diffusion a eu lieu hors du Royaume-Uni (principalement aux États-Unis, selon la Cour) ; Getty a abandonné ses griefs de contrefaçon primaire et d'entraînement.", "sources": [0, 1, 2, 3, 4], "verifie": true},
-    {"fait": "Getty a admis que le modèle Stable Diffusion ne stocke ni ne contient de copie de ses œuvres.", "sources": [0, 1, 4], "verifie": true},
-    {"fait": "La Cour juge qu'un article n'est une « copie contrefaisante » (art. 27 CDPA) que s'il contient une copie de tout ou partie substantielle de l'œuvre.", "sources": [0, 1, 2], "verifie": true},
-    {"fait": "Contrairement à la première instance, la Cour juge que « article » (art. 22 et 23 CDPA) désigne un objet tangible : le téléchargement des poids du modèle n'est pas couvert.", "sources": [0, 1, 2], "verifie": true},
-    {"fait": "La Cour rejette l'argument de Getty selon lequel l'art. 27(3) empêcherait l'« off-shoring » de la contrefaçon : le droit d'auteur est territorial.", "sources": [0, 1], "verifie": true},
-    {"fait": "Stable Diffusion a été entraîné sur des sous-ensembles de LAION-5B totalisant environ 3 milliards de paires lien-texte (selon le jugement de première instance).", "sources": [4], "verifie": false},
-    {"fait": "La victoire limitée de Getty en droit des marques (filigranes dans certaines images générées) n'est pas remise en cause ; Getty réclame plus de transparence et poursuit son action aux États-Unis.", "sources": [1, 2, 3], "verifie": true},
-    {"fait": "Dans l'UE, l'exception de fouille de textes et de données (art. 4 directive 2019/790) s'applique sauf réserve des ayants droit ; l'AI Act impose aux fournisseurs de modèles d'IA à usage général une politique de droit d'auteur et un résumé des données d'entraînement, contrôlés par la Commission depuis le 2 août 2026.", "sources": [5, 6, 7], "verifie": true},
-    {"fait": "Le considérant 106 de l'AI Act prévoit que cette obligation s'applique quel que soit le pays où ont lieu les actes liés à l'entraînement ; un considérant n'est pas contraignant et sa portée extraterritoriale est discutée.", "sources": [6], "verifie": false}
+    {
+      "fait": "Le 10 décembre 2026, la Cour d'appel d'Angleterre et du pays de Galles a rejeté à l'unanimité (Arnold, Meade, Moylan LJJ) l'appel de Getty Images contre Stability AI.",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "L'entraînement de Stable Diffusion a eu lieu hors du Royaume-Uni (principalement aux États-Unis, selon la Cour) ; Getty a abandonné ses griefs de contrefaçon primaire et d'entraînement.",
+      "sources": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Getty a admis que le modèle Stable Diffusion ne stocke ni ne contient de copie de ses œuvres.",
+      "sources": [
+        0,
+        1,
+        4
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "La Cour juge qu'un article n'est une « copie contrefaisante » (art. 27 CDPA) que s'il contient une copie de tout ou partie substantielle de l'œuvre.",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Contrairement à la première instance, la Cour juge que « article » (art. 22 et 23 CDPA) désigne un objet tangible : le téléchargement des poids du modèle n'est pas couvert.",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "La Cour rejette l'argument de Getty selon lequel l'art. 27(3) empêcherait l'« off-shoring » de la contrefaçon : le droit d'auteur est territorial.",
+      "sources": [
+        0,
+        1
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Stable Diffusion a été entraîné sur des sous-ensembles de LAION-5B totalisant environ 3 milliards de paires lien-texte (selon le jugement de première instance).",
+      "sources": [
+        4
+      ],
+      "verifie": false
+    },
+    {
+      "fait": "La victoire limitée de Getty en droit des marques (filigranes dans certaines images générées) n'est pas remise en cause ; Getty réclame plus de transparence et poursuit son action aux États-Unis.",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Dans l'UE, l'exception de fouille de textes et de données (art. 4 directive 2019/790) s'applique sauf réserve des ayants droit ; l'AI Act impose aux fournisseurs de modèles d'IA à usage général une politique de droit d'auteur et un résumé des données d'entraînement, contrôlés par la Commission depuis le 2 août 2026.",
+      "sources": [
+        5,
+        6,
+        7
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Le considérant 106 de l'AI Act prévoit que cette obligation s'applique quel que soit le pays où ont lieu les actes liés à l'entraînement ; un considérant n'est pas contraignant et sa portée extraterritoriale est discutée.",
+      "sources": [
+        6
+      ],
+      "verifie": false
+    }
   ]
 }

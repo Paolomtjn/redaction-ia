@@ -104,6 +104,8 @@ class Gestion(http.server.SimpleHTTPRequestHandler):
                 construire.construire()
                 return self._json(200, {"slug": slug})
             if chemin == "/api/statut":
+                if "/" in corps.get("slug", "/") or ".." in corps.get("slug", ""):
+                    return self._json(400, {"erreur": "sujet invalide"})
                 f = ROOT / "sujets" / corps["slug"] / "sujet.json"
                 s = json.loads(f.read_text(encoding="utf-8"))
                 s["statut"] = corps["statut"]

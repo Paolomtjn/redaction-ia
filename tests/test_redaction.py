@@ -151,6 +151,10 @@ class Veille(unittest.TestCase):
         r = phrase_normale("Teachers Struggle As Students Use AI").split()
         self.assertEqual((r[0], r[2], r[4], r[5]), ("Teachers", "as", "use", "AI"))  # mots courants en minuscules, sigles intacts
 
+    def test_noms_de_marque(self):
+        from traduction import corriger
+        self.assertEqual(corriger("Getty perd contre Stabilité IA ; Caractère.IA et Anthropique"), "Getty perd contre Stability AI ; Character.AI et Anthropic")
+
     def test_classement(self):
         import run
         def dom(titre, resume=""):

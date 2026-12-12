@@ -61,7 +61,10 @@ def preparer(dossier: Path) -> int:
                 continue
             try:
                 a = article.capturer(x["lien"], dossier / "medias")
-                print(f"   ✓ {a.get('media', '?')} — {a.get('titre', '')[:80]}")
+                if a.get("titre"):
+                    print(f"   ✓ {a.get('media', '?')} — {a.get('titre', '')[:80]}")
+                else:
+                    print(f"   · {x.get('media', '')} : page illisible automatiquement (lien Google News ou site fermé) — ouvre le lien à la main")
             except Exception as e:  # un site qui bloque ne doit pas tout arrêter
                 print(f"   · {x.get('media', '')} : illisible ({type(e).__name__}), on garde la fiche telle quelle")
     except ImportError as e:

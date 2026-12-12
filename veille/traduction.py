@@ -105,9 +105,22 @@ CORRECTIONS_FR = [
     (re.compile(r"\bl'AI\b"), "l'IA"),
     (re.compile(r"\bAI\b"), "IA"),
     (re.compile(r"\bl'IV\b"), "l'IA"),
+    # noms de marque abîmés par la traduction
+    (re.compile(r"\b(Caractère|Character)\.IA\b"), "Character.AI"),
+    (re.compile(r"\b(Stabilité|Stability) IA\b"), "Stability AI"),
+    (re.compile(r"\bAnthropique\b"), "Anthropic"),
+    (re.compile(r"\bVisage étreignant\b", re.I), "Hugging Face"),
+    (re.compile(r"\bPerplexité IA\b"), "Perplexity AI"),
     (re.compile(r"\s+([,.])"), r"\1"),
     (re.compile(r"\s{2,}"), " "),
 ]
+
+
+def corriger(fr: str) -> str:
+    """Corrections appliquées aussi aux traductions déjà en mémoire (quand on ajoute une règle)."""
+    for rx, rep in CORRECTIONS_FR[:-2]:
+        fr = rx.sub(rep, fr)
+    return fr
 
 
 class Traducteur:
@@ -167,7 +180,7 @@ class Traducteur:
                 self.memoire[_cle(t)] = fr
                 self.nouvelles += 1
             print(f"Traduction : {len(a_faire)} textes en {time.time() - debut:.0f} s")
-        return {t: self.memoire[_cle(t)] for t in textes if t and _cle(t) in self.memoire}
+        return {t: corriger(self.memoire[_cle(t)]) for t in textes if t and _cle(t) in self.memoire}
 
     def enregistrer(self, garder: set[str] | None = None) -> None:
         mem = self.memoire

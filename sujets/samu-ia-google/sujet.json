@@ -1,6 +1,6 @@
 {
   "titre": "L'IA de Google fait-elle déborder le Samu ?",
-  "statut": "montage",
+  "statut": "pret",
   "domaine": "sante",
   "format": "motion",
   "angle": "Comment une réponse automatique « prudente », répétée des millions de fois, peut faire déborder un service d'urgence : ce qui est établi, ce qui ne l'est pas, et ce que ça dit de nos recherches santé.",
@@ -9,25 +9,141 @@
   "origine": "veille",
   "veille_id": "984fd67c7c95",
   "sources": [
-    {"titre": "INFO RADIO FRANCE. L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an", "lien": "https://www.franceinfo.fr/sante/hopital/info-radio-france-l-ia-de-google-suspecte-de-surcharger-les-centres-de-regulation-du-samu-les-appels-en-forte-hausse-sur-un-an_8323029.html", "media": "franceinfo / France Inter", "date": "10/12/2026"},
-    {"titre": "L'IA de Google surcharge les centres de régulation du Samu, le ministère de la Santé se saisit du dossier", "lien": "https://www.ici.fr/infos/sante-sciences/l-ia-de-google-surcharge-les-centres-de-regulation-du-samu-le-ministere-de-la-sante-se-saisit-du-dossier-1809400", "media": "ICI (France Inter)", "date": "10/12/2026"},
-    {"titre": "Explosion des appels au Samu : le ministère de la Santé cherche à mesurer la responsabilité de l’IA", "lien": "https://www.whatsupdoc-lemag.fr/article/explosion-des-appels-au-samu-le-ministere-de-la-sante-cherche-mesurer-la-responsabilite-de", "media": "What's up doc (dépêche AFP)", "date": "11/12/2026"},
-    {"titre": "Quand l’IA sature le SAMU et les centres antipoison", "lien": "https://www.jim.fr/viewarticle/quand-lia-sature-samu-et-centres-antipoison-2026a1001bxs", "media": "JIM", "date": "10/12/2026"},
-    {"titre": "L'IA pourrait être responsable d'une forte hausse des appels au Samu", "lien": "https://www.egora.fr/actus-pro/acces-aux-soins/lia-pourrait-etre-responsable-dune-forte-hausse-des-appels-au-samu", "media": "Egora", "date": "11/12/2026"},
-    {"titre": "« Manger du moisi, c'est grave ? » : quand les réponses de l'IA embolisent les centres antipoison", "lien": "https://www.sudradio.fr/societe/manger-du-moisi-cest-grave-quand-les-reponses-de-lia-embolisent-les-centres-antipoison", "media": "Sud Radio (dépêche AFP)", "date": "26/11/2026"},
-    {"titre": "Lancement des Aperçus IA et du Mode IA dans la Recherche Google en France", "lien": "https://blog.google/intl/fr-fr/nouveautes-produits/explorez-obtenez-des-reponses/recherche-ia-apercus-mode/", "media": "Google (blog officiel)", "date": "22/07/2026"},
-    {"titre": "L'IA de Google surcharge les centres du Samu avec les appels", "lien": "https://kulturegeek.fr/news-365829/lia-google-surcharge-centres-samu-appels", "media": "KultureGeek", "date": "10/12/2026"}
+    {
+      "titre": "INFO RADIO FRANCE. L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an",
+      "lien": "https://www.franceinfo.fr/sante/hopital/info-radio-france-l-ia-de-google-suspecte-de-surcharger-les-centres-de-regulation-du-samu-les-appels-en-forte-hausse-sur-un-an_8323029.html",
+      "media": "franceinfo / France Inter",
+      "date": "10/12/2026"
+    },
+    {
+      "titre": "L'IA de Google surcharge les centres de régulation du Samu, le ministère de la Santé se saisit du dossier",
+      "lien": "https://www.ici.fr/infos/sante-sciences/l-ia-de-google-surcharge-les-centres-de-regulation-du-samu-le-ministere-de-la-sante-se-saisit-du-dossier-1809400",
+      "media": "ICI (France Inter)",
+      "date": "10/12/2026"
+    },
+    {
+      "titre": "Explosion des appels au Samu : le ministère de la Santé cherche à mesurer la responsabilité de l’IA",
+      "lien": "https://www.whatsupdoc-lemag.fr/article/explosion-des-appels-au-samu-le-ministere-de-la-sante-cherche-mesurer-la-responsabilite-de",
+      "media": "What's up doc (dépêche AFP)",
+      "date": "11/12/2026"
+    },
+    {
+      "titre": "Quand l’IA sature le SAMU et les centres antipoison",
+      "lien": "https://www.jim.fr/viewarticle/quand-lia-sature-samu-et-centres-antipoison-2026a1001bxs",
+      "media": "JIM",
+      "date": "10/12/2026"
+    },
+    {
+      "titre": "L'IA pourrait être responsable d'une forte hausse des appels au Samu",
+      "lien": "https://www.egora.fr/actus-pro/acces-aux-soins/lia-pourrait-etre-responsable-dune-forte-hausse-des-appels-au-samu",
+      "media": "Egora",
+      "date": "11/12/2026"
+    },
+    {
+      "titre": "« Manger du moisi, c'est grave ? » : quand les réponses de l'IA embolisent les centres antipoison",
+      "lien": "https://www.sudradio.fr/societe/manger-du-moisi-cest-grave-quand-les-reponses-de-lia-embolisent-les-centres-antipoison",
+      "media": "Sud Radio (dépêche AFP)",
+      "date": "26/11/2026"
+    },
+    {
+      "titre": "Lancement des Aperçus IA et du Mode IA dans la Recherche Google en France",
+      "lien": "https://blog.google/intl/fr-fr/nouveautes-produits/explorez-obtenez-des-reponses/recherche-ia-apercus-mode/",
+      "media": "Google (blog officiel)",
+      "date": "22/07/2026"
+    },
+    {
+      "titre": "L'IA de Google surcharge les centres du Samu avec les appels",
+      "lien": "https://kulturegeek.fr/news-365829/lia-google-surcharge-centres-samu-appels",
+      "media": "KultureGeek",
+      "date": "10/12/2026"
+    }
   ],
   "faits": [
-    {"fait": "Entre septembre 2025 et septembre 2026, les appels au Samu ont augmenté d'environ 5 % à Toulouse, 10 % à Lyon, Nantes et Angers, 17 % à Marseille et 20 à 25 % en région parisienne (enquête France Inter).", "sources": [0, 1, 4, 7], "verifie": true},
-    {"fait": "Des urgentistes soupçonnent l'IA de Google, qui pour les questions de santé donne des informations de base et renvoie vers le 15.", "sources": [0, 1, 4], "verifie": true},
-    {"fait": "Au moins deux unités du Samu ont lancé des enquêtes internes ; le ministère de la Santé a contacté Google pour chercher une solution algorithmique.", "sources": [0, 1, 3, 4], "verifie": true},
-    {"fait": "Google a lancé les Aperçus IA et le Mode IA en France fin juillet 2026 (22 juillet selon Google ; 23 juillet selon le Dr Langrand cité par l'AFP).", "sources": [6, 5], "verifie": true},
-    {"fait": "Citations : « La causalité scientifique n'est pas encore avérée » (médecin régulateur) ; « On n'est clairement pas dimensionnés pour faire face à ces appels en plus » (urgentiste nantais).", "sources": [0, 3, 1], "verifie": true},
-    {"fait": "Un directeur médical de Samu : les patients emploient des termes médicaux avancés qu'ils ne maîtrisent pas, ce qui conduit parfois à engager des secours non nécessaires.", "sources": [0, 3], "verifie": true},
-    {"fait": "L'activité du centre antipoison de Paris a « plus que doublé » après l'arrivée des Aperçus IA.", "sources": [3, 5], "verifie": true},
-    {"fait": "Selon le ministère (dépêche AFP), les appels au Samu sont 5 % supérieurs sur septembre-novembre 2026 et 10 % sur les dernières semaines ; hausse attribuée en partie aux épidémies hivernales, impact de l'IA difficile à isoler.", "sources": [2], "verifie": false},
-    {"fait": "Message de Gemini cité par France Inter : « Il est très important que tu contactes un service d'urgence médicale (15) ».", "sources": [1], "verifie": false},
-    {"fait": "Aucune réaction de Google n'est rapportée dans les articles consultés.", "sources": [0, 1, 2, 3], "verifie": true}
+    {
+      "fait": "Entre septembre 2025 et septembre 2026, les appels au Samu ont augmenté d'environ 5 % à Toulouse, 10 % à Lyon, Nantes et Angers, 17 % à Marseille et 20 à 25 % en région parisienne (enquête France Inter).",
+      "sources": [
+        0,
+        1,
+        4,
+        7
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Des urgentistes soupçonnent l'IA de Google, qui pour les questions de santé donne des informations de base et renvoie vers le 15.",
+      "sources": [
+        0,
+        1,
+        4
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Au moins deux unités du Samu ont lancé des enquêtes internes ; le ministère de la Santé a contacté Google pour chercher une solution algorithmique.",
+      "sources": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Google a lancé les Aperçus IA et le Mode IA en France fin juillet 2026 (22 juillet selon Google ; 23 juillet selon le Dr Langrand cité par l'AFP).",
+      "sources": [
+        6,
+        5
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Citations : « La causalité scientifique n'est pas encore avérée » (médecin régulateur) ; « On n'est clairement pas dimensionnés pour faire face à ces appels en plus » (urgentiste nantais).",
+      "sources": [
+        0,
+        3,
+        1
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Un directeur médical de Samu : les patients emploient des termes médicaux avancés qu'ils ne maîtrisent pas, ce qui conduit parfois à engager des secours non nécessaires.",
+      "sources": [
+        0,
+        3
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "L'activité du centre antipoison de Paris a « plus que doublé » après l'arrivée des Aperçus IA.",
+      "sources": [
+        3,
+        5
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Selon le ministère (dépêche AFP), les appels au Samu sont 5 % supérieurs sur septembre-novembre 2026 et 10 % sur les dernières semaines ; hausse attribuée en partie aux épidémies hivernales, impact de l'IA difficile à isoler.",
+      "sources": [
+        2
+      ],
+      "verifie": false
+    },
+    {
+      "fait": "Message de Gemini cité par France Inter : « Il est très important que tu contactes un service d'urgence médicale (15) ».",
+      "sources": [
+        1
+      ],
+      "verifie": false
+    },
+    {
+      "fait": "Aucune réaction de Google n'est rapportée dans les articles consultés.",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "verifie": true
+    }
   ]
 }
