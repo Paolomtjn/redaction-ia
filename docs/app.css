@@ -51,7 +51,7 @@ img, video { max-width: 100%; display: block; }
 }
 .marque { text-decoration: none; display: block; padding: 0 10px 22px; }
 .marque-nom { font: 700 26px/1 var(--serif); letter-spacing: -.02em; font-variation-settings: "opsz" 72, "SOFT" 0, "WONK" 0; }
-.marque-point { font: 800 26px/1 var(--serif); color: var(--rouge); }
+.marque-point { font-size: 26px; display: inline-block; width: .17em; height: .17em; background: var(--rouge); margin-left: .05em; }
 .marque-sous { display: block; margin-top: 6px; font: 500 13px/1 var(--sans); color: #A89F90; }
 .nav-liens { display: flex; flex-direction: column; gap: 1px; }
 .nav-liens a {

@@ -300,7 +300,7 @@ def monter_facecam(rush: Path, titre: str = "", domaine: str = "", sortie_nom: s
             if tz - 0.1 <= t <= tz + 2.2:
                 p = M.ease((t - tz + 0.1) / 0.5)
                 q = M.ease((tz + 2.2 - t) / 0.6)
-                z = max(z, 1 + 0.07 * min(p, q))
+                z = max(z, 1 + 0.08 * min(p, q))
         return z
 
     # 4) audio : voix + musique très basse + générique
