@@ -87,7 +87,7 @@ export const SousTitres: React.FC<{mots: MotT[]; motsCles?: string[]; masque?: [
     <div style={{position: 'absolute', left: ZONE.gauche + 10, right: ZONE.droite, bottom: ZONE.sousTitresBas, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4,
       transform: `translateY(${(1 - entree) * 18}px)`, opacity: entree}}>
       {page.lignes.map((l, li) => (
-        <div key={li} style={{display: 'flex', gap: '0 14px', flexWrap: 'wrap', justifyContent: 'center', fontFamily: t.texte, fontWeight: 700, fontSize: 54, lineHeight: 1.18, letterSpacing: '-0.005em'}}>
+        <div key={li} style={{display: 'flex', gap: '0 12px', flexWrap: 'wrap', justifyContent: 'center', background: 'rgba(10,23,41,0.55)', borderRadius: 10, padding: '2px 10px', fontFamily: t.texte, fontWeight: 700, fontSize: 54, lineHeight: 1.18, letterSpacing: '-0.005em'}}>
           {l.map((m, i) => {
             const actif = m === actifMot;
             const dit = s >= m.debut - 0.05;

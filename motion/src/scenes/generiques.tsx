@@ -11,10 +11,10 @@ import {SceneProps} from './communs';
 import {evolvePath} from '@remotion/paths';
 import FRANCE from '../data/france.json';
 
-const md = (s = '') => s.replace(/\*([^*]+)\*/g, '*$1*');
+const md = (s = '') => s.replace(/\*\*([^*]+)\*\*/g, '*$1*');
 // Moment où un élément doit apparaître : sur son premier mot s'il est prononcé, sinon réparti sur la scène
 const moment = (mots: any, texte: string, i: number, n: number, duree: number) => {
-  const premier = (texte || '').replace(/[«»"':,.]/g, ' ').split(/\s+/).find((w) => w.length > 4);
+  const premier = (texte || '').replace(/[«»"':,.]/g, ' ').split(/\s+/).filter((w) => w.length > 4).sort((a, b) => b.length - a.length)[0];
   const defaut = ((0.12 + (0.7 * i) / Math.max(1, n)) * duree) / 30;
   if (!premier || !mots) return Math.round(defaut * 30);
   const f = quand(mots, premier, -1);
@@ -29,7 +29,7 @@ const decouperNombre = (v: string) => {
   const dec = brut.includes(',') ? brut.split(',')[1].length : 0;
   const n = parseFloat(brut.replace(/\s/g, '').replace(',', '.'));
   if (isNaN(n)) return null;
-  return {avant: m[1], n, dec, apres: m[3]};
+  return {avant: m[1], n, dec, apres: (/\s$/.test(m[2]) && m[3] && !/^\s/.test(m[3]) ? '\u00a0' : '') + m[3]};
 };
 
 // Mur de « photos » (cadres vides, illustration) qui se remplit derrière le texte : l'idée de millions d'images
@@ -135,7 +135,7 @@ export const GArticle: React.FC<SceneProps> = ({duree, mots, g, p}) => {
       <Fond />
       <Camera duree={duree} poussee={0.02} graine={g} cadres={[{f: 4, y: 760}, {f: tSurl - 8, y: 580, z: 1.18}, {f: Math.max(tSurl + 50, duree * 0.6), y: 780, z: 1.0}]}>
         {p.source && <Source texte={p.source} />}
-        <Papier x={90} y={290} w={900} h={920} rot={-1.8 + rnd(g) * 3} debut={0} depuis={g % 2 ? 'droite' : 'bas'}>
+        <Papier x={90} y={290} w={900} h={840} rot={-1.8 + rnd(g) * 3} debut={0} depuis={g % 2 ? 'droite' : 'bas'}>
           <div style={{padding: '56px 64px'}}>
             <div style={{fontFamily: t.texte, fontWeight: 800, fontSize: 30, letterSpacing: '0.02em', color: '#14181F'}}>{p.media}</div>
             <div style={{height: 2, background: '#1112', margin: '22px 0 30px'}} />

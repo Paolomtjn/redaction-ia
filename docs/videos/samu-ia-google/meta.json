@@ -1,8 +1,9 @@
 {
- "duree": 146.2,
- "voix": "aucune",
- "rendu_le": "2026-12-12 03:22",
+ "duree": 105.6,
+ "voix": "reconstruite",
+ "rendu_le": "2026-12-12 22:03",
  "blocs": 7,
- "format": "motion",
- "temps_de_rendu_s": 65
+ "format": "motion-remotion",
+ "temps_de_rendu_s": 65,
+ "mp4_url": "https://github.com/Paolomtjn/redaction-ia/releases/download/videos-machinal/samu-ia-google.mp4"
 }

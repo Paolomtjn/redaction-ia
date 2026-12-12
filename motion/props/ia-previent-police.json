@@ -1,0 +1,173 @@
+{
+ "piste": "rotative",
+ "scenesDe": "generique",
+ "segments": [
+  {
+   "id": "s1",
+   "duree": 9.583333333333334,
+   "mots": []
+  },
+  {
+   "id": "s2",
+   "duree": 21.25,
+   "mots": []
+  },
+  {
+   "id": "s3",
+   "duree": 10.416666666666668,
+   "mots": []
+  },
+  {
+   "id": "s4",
+   "duree": 12.5,
+   "mots": []
+  },
+  {
+   "id": "s5",
+   "duree": 15,
+   "mots": []
+  },
+  {
+   "id": "s6",
+   "duree": 13.333333333333334,
+   "mots": []
+  },
+  {
+   "id": "s7",
+   "duree": 16.666666666666668,
+   "mots": []
+  },
+  {
+   "id": "s8",
+   "duree": 8.75,
+   "mots": []
+  }
+ ],
+ "plan": [
+  {
+   "id": "s1",
+   "debut": 8,
+   "duree": 301,
+   "transition": "coupe"
+  },
+  {
+   "id": "s2",
+   "debut": 309,
+   "duree": 653,
+   "transition": "poussee"
+  },
+  {
+   "id": "s3",
+   "debut": 962,
+   "duree": 330,
+   "transition": "page"
+  },
+  {
+   "id": "s4",
+   "debut": 1292,
+   "duree": 390,
+   "transition": "balayage"
+  },
+  {
+   "id": "s5",
+   "debut": 1682,
+   "duree": 464,
+   "transition": "zoom"
+  },
+  {
+   "id": "s6",
+   "debut": 2146,
+   "duree": 413,
+   "transition": "poussee"
+  },
+  {
+   "id": "s7",
+   "debut": 2559,
+   "duree": 514,
+   "transition": "page"
+  },
+  {
+   "id": "s8",
+   "debut": 3073,
+   "duree": 276,
+   "transition": "zoom"
+  }
+ ],
+ "total": 3433,
+ "finDuree": 84,
+ "musique": {
+  "fichier": "musique/cap-tenu.mp3",
+  "volume": 0.3265652763237362,
+  "sousVoix": 0.045719138685323076,
+  "debut": 0
+ },
+ "motsCles": [
+  "signalée",
+  "menace",
+  "police",
+  "effacer",
+  "supprimer",
+  "imminente",
+  "bonne",
+  "foi",
+  "journal",
+  "intime",
+  "juge",
+  "cinq"
+ ],
+ "silences": [],
+ "sources": "Ynet, Jerusalem Post, Gulf News, SF Standard, Anthropic, OpenAI, Palm Beach Post",
+ "mentionVoix": false,
+ "donnees": {
+  "s1": {
+   "ecran": "citation",
+   "texte": "Efface toute la conversation.",
+   "auteur": "Le prévenu",
+   "role": "message à Claude, selon l'acte d'accusation (traduit)",
+   "source": "Ynet, Jerusalem Post, Gulf News"
+  },
+  "s2": {
+   "ecran": "article",
+   "url": "https://www.ynetnews.com/article/bkptp2q17x",
+   "surligne": "inadvertently exposes plot",
+   "media": "Ynet",
+   "source": "Ynet, Jerusalem Post, Gulf News, Times of Israel",
+   "titre": "'I won't let her go unpunished': man asks AI chatbot how to kill his wife, inadvertently exposes plot"
+  },
+  "s3": {
+   "ecran": "chronologie",
+   "titre": "Quand l'IA alerte la police",
+   "dates": "Mai 2026=OpenAI alerte le FBI (Floride) | Août 2026=Plaider-coupable en Floride | 29 nov.=Inculpation en Israël | 8 déc.=Enquête du SF Standard",
+   "source": "Palm Beach Post, MediaNama, Jerusalem Post, SF Standard"
+  },
+  "s4": {
+   "ecran": "schema",
+   "titre": "Le circuit décrit par OpenAI",
+   "etapes": "Tu écris | Un logiciel repère | Une équipe relit | Menace imminente ? | La police",
+   "source": "OpenAI, août 2025"
+  },
+  "s5": {
+   "ecran": "liste",
+   "titre": "Les règles d'Anthropic",
+   "points": "Sans urgence : une procédure légale | Urgence : danger de mort imminent | Et la « bonne foi » de l'entreprise",
+   "source": "Anthropic, SF Standard"
+  },
+  "s6": {
+   "ecran": "chiffre",
+   "valeur": "2 ans",
+   "legende": "de conservation possible pour une conversation **signalée**, même effacée",
+   "source": "Anthropic, centre d'aide confidentialité"
+  },
+  "s7": {
+   "ecran": "comparaison",
+   "titre": "Anthropic et la police de San Francisco, en 2026",
+   "barres": "Menaces signalées=9 | Données d'utilisateurs transmises=5",
+   "unite": "cas",
+   "source": "SF Standard (repris par Gizmodo), 8 déc. 2026"
+  },
+  "s8": {
+   "ecran": "texte",
+   "texte": "Qui décide qu'une phrase devient une *menace* ?"
+  }
+ }
+}

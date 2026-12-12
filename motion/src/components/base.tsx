@@ -78,7 +78,7 @@ export const Source: React.FC<{texte: string; debut?: number}> = ({texte, debut 
   const p = prog(f, debut, 16);
   const n = Math.floor(texte.length * prog(f, debut, 22, E.doux));
   return (
-    <div style={{position: 'absolute', left: 72, top: 178, fontFamily: t.doc, fontSize: 25, letterSpacing: '0.04em', color: t.attenue, opacity: p, textTransform: 'uppercase'}}>
+    <div style={{position: 'absolute', left: 72, right: 140, top: 178, lineHeight: 1.3, fontFamily: t.doc, fontSize: 25, letterSpacing: '0.04em', color: t.attenue, opacity: p, textTransform: 'uppercase'}}>
       ▸ {texte.slice(0, n)}
     </div>
   );

@@ -1,0 +1,83 @@
+{
+ "scenesDe": "generique",
+ "piste": "rotative",
+ "musique": "cap-tenu",
+ "sources": "Ynet, Jerusalem Post, Gulf News, SF Standard, Anthropic, OpenAI, Palm Beach Post",
+ "transitions": {
+  "s2": "poussee",
+  "s3": "page",
+  "s4": "balayage",
+  "s5": "zoom",
+  "s6": "poussee",
+  "s7": "page",
+  "s8": "zoom"
+ },
+ "motsCles": [
+  "signalée",
+  "menace",
+  "police",
+  "effacer",
+  "supprimer",
+  "imminente",
+  "bonne",
+  "foi",
+  "journal",
+  "intime",
+  "juge",
+  "cinq"
+ ],
+ "respiration": 0.45,
+ "finDuree": 2.8,
+ "donnees": {
+  "s1": {
+   "ecran": "citation",
+   "texte": "Efface toute la conversation.",
+   "auteur": "Le prévenu",
+   "role": "message à Claude, selon l'acte d'accusation (traduit)",
+   "source": "Ynet, Jerusalem Post, Gulf News"
+  },
+  "s2": {
+   "ecran": "article",
+   "url": "https://www.ynetnews.com/article/bkptp2q17x",
+   "surligne": "inadvertently exposes plot",
+   "media": "Ynet",
+   "source": "Ynet, Jerusalem Post, Gulf News, Times of Israel",
+   "titre": "'I won't let her go unpunished': man asks AI chatbot how to kill his wife, inadvertently exposes plot"
+  },
+  "s3": {
+   "ecran": "chronologie",
+   "titre": "Quand l'IA alerte la police",
+   "dates": "Mai 2026=OpenAI alerte le FBI (Floride) | Août 2026=Plaider-coupable en Floride | 29 nov.=Inculpation en Israël | 8 déc.=Enquête du SF Standard",
+   "source": "Palm Beach Post, MediaNama, Jerusalem Post, SF Standard"
+  },
+  "s4": {
+   "ecran": "schema",
+   "titre": "Le circuit décrit par OpenAI",
+   "etapes": "Tu écris | Un logiciel repère | Une équipe relit | Menace imminente ? | La police",
+   "source": "OpenAI, août 2025"
+  },
+  "s5": {
+   "ecran": "liste",
+   "titre": "Les règles d'Anthropic",
+   "points": "Sans urgence : une procédure légale | Urgence : danger de mort imminent | Et la « bonne foi » de l'entreprise",
+   "source": "Anthropic, SF Standard"
+  },
+  "s6": {
+   "ecran": "chiffre",
+   "valeur": "2 ans",
+   "legende": "de conservation possible pour une conversation **signalée**, même effacée",
+   "source": "Anthropic, centre d'aide confidentialité"
+  },
+  "s7": {
+   "ecran": "comparaison",
+   "titre": "Anthropic et la police de San Francisco, en 2026",
+   "barres": "Menaces signalées=9 | Données d'utilisateurs transmises=5",
+   "unite": "cas",
+   "source": "SF Standard (repris par Gizmodo), 8 déc. 2026"
+  },
+  "s8": {
+   "ecran": "texte",
+   "texte": "Qui décide qu'une phrase devient une *menace* ?"
+  }
+ }
+}

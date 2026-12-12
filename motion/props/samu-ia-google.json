@@ -4,90 +4,1354 @@
  "segments": [
   {
    "id": "s1",
-   "duree": 10.833333333333334,
-   "mots": []
+   "fichier": "voix/samu-ia-google/s1.wav",
+   "duree": 10.38,
+   "mots": [
+    {
+     "mot": "Jusqu'à",
+     "debut": 0,
+     "fin": 0.34
+    },
+    {
+     "mot": "un",
+     "debut": 0.34,
+     "fin": 0.44
+    },
+    {
+     "mot": "quart",
+     "debut": 0.44,
+     "fin": 0.62
+    },
+    {
+     "mot": "d'appels",
+     "debut": 0.62,
+     "fin": 1.04
+    },
+    {
+     "mot": "en",
+     "debut": 1.04,
+     "fin": 1.2
+    },
+    {
+     "mot": "plus",
+     "debut": 1.2,
+     "fin": 1.48
+    },
+    {
+     "mot": "au",
+     "debut": 1.48,
+     "fin": 1.9
+    },
+    {
+     "mot": "Samu,",
+     "debut": 1.9,
+     "fin": 2.34
+    },
+    {
+     "mot": "en",
+     "debut": 2.34,
+     "fin": 2.84
+    },
+    {
+     "mot": "un",
+     "debut": 2.84,
+     "fin": 3.02
+    },
+    {
+     "mot": "an.",
+     "debut": 3.02,
+     "fin": 3.18
+    },
+    {
+     "mot": "Pas",
+     "debut": 3.54,
+     "fin": 3.66
+    },
+    {
+     "mot": "d'épidémie",
+     "debut": 3.66,
+     "fin": 4.14
+    },
+    {
+     "mot": "particulière",
+     "debut": 4.14,
+     "fin": 4.84
+    },
+    {
+     "mot": "pour",
+     "debut": 4.84,
+     "fin": 5
+    },
+    {
+     "mot": "l'expliquer,",
+     "debut": 5,
+     "fin": 5.56
+    },
+    {
+     "mot": "selon",
+     "debut": 5.56,
+     "fin": 6.2
+    },
+    {
+     "mot": "des",
+     "debut": 6.2,
+     "fin": 6.42
+    },
+    {
+     "mot": "urgentistes.",
+     "debut": 6.42,
+     "fin": 7.04
+    },
+    {
+     "mot": "Alors",
+     "debut": 7.26,
+     "fin": 7.46
+    },
+    {
+     "mot": "certains",
+     "debut": 7.46,
+     "fin": 8.32
+    },
+    {
+     "mot": "regardent",
+     "debut": 8.32,
+     "fin": 8.9
+    },
+    {
+     "mot": "ailleurs :",
+     "debut": 8.9,
+     "fin": 9.3
+    },
+    {
+     "mot": "vers",
+     "debut": 9.3,
+     "fin": 9.88
+    },
+    {
+     "mot": "Google.",
+     "debut": 9.88,
+     "fin": 10.14
+    }
+   ],
+   "fidelite": 1,
+   "mots_par_seconde": 2.5,
+   "texte": "Jusqu'à un quart d'appels en plus au Samu, en un an. Pas d'épidémie particulière pour l'expliquer, selon des urgentistes. Alors certains regardent ailleurs : vers Google.",
+   "texte_prononce": "Jusqu'à un quart d'appels en plus au Samu, en un an. Pas d'épidémie particulière pour l'expliquer, selon des urgentistes. Alors certains regardent ailleurs : vers Google.",
+   "transcription": "jusqu 'à un quart d 'appel en plus au SAMU en un an. Pas d 'épidémie particulière pour l 'expliquer selon des urgentistes. Alors certains regardent ailleurs vers Google."
   },
   {
    "id": "s2",
-   "duree": 15.833333333333334,
-   "mots": []
+   "fichier": "voix/samu-ia-google/s2.wav",
+   "duree": 14.11,
+   "mots": [
+    {
+     "mot": "Selon",
+     "debut": 0,
+     "fin": 0.36
+    },
+    {
+     "mot": "France",
+     "debut": 0.36,
+     "fin": 0.64
+    },
+    {
+     "mot": "Inter,",
+     "debut": 0.64,
+     "fin": 1
+    },
+    {
+     "mot": "entre",
+     "debut": 1.62,
+     "fin": 1.8
+    },
+    {
+     "mot": "septembre",
+     "debut": 1.8,
+     "fin": 2.36
+    },
+    {
+     "mot": "deux",
+     "debut": 2.36,
+     "fin": 2.484
+    },
+    {
+     "mot": "mille",
+     "debut": 2.484,
+     "fin": 2.689
+    },
+    {
+     "mot": "vingt-cinq",
+     "debut": 2.689,
+     "fin": 3.06
+    },
+    {
+     "mot": "et",
+     "debut": 3.06,
+     "fin": 3.78
+    },
+    {
+     "mot": "septembre",
+     "debut": 3.78,
+     "fin": 4.3
+    },
+    {
+     "mot": "deux",
+     "debut": 4.3,
+     "fin": 4.465
+    },
+    {
+     "mot": "mille",
+     "debut": 4.465,
+     "fin": 4.74
+    },
+    {
+     "mot": "vingt-six,",
+     "debut": 4.74,
+     "fin": 5.18
+    },
+    {
+     "mot": "les",
+     "debut": 5.9,
+     "fin": 5.98
+    },
+    {
+     "mot": "appels",
+     "debut": 5.98,
+     "fin": 6.32
+    },
+    {
+     "mot": "au",
+     "debut": 6.32,
+     "fin": 6.4
+    },
+    {
+     "mot": "quinze",
+     "debut": 6.4,
+     "fin": 6.64
+    },
+    {
+     "mot": "ont",
+     "debut": 6.64,
+     "fin": 6.96
+    },
+    {
+     "mot": "bondi :",
+     "debut": 6.96,
+     "fin": 7.38
+    },
+    {
+     "mot": "plus",
+     "debut": 7.38,
+     "fin": 7.92
+    },
+    {
+     "mot": "dix-sept",
+     "debut": 7.92,
+     "fin": 8.36
+    },
+    {
+     "mot": "pour",
+     "debut": 8.36,
+     "fin": 8.46
+    },
+    {
+     "mot": "cent",
+     "debut": 8.46,
+     "fin": 8.56
+    },
+    {
+     "mot": "à",
+     "debut": 8.56,
+     "fin": 8.84
+    },
+    {
+     "mot": "Marseille,",
+     "debut": 8.84,
+     "fin": 9.28
+    },
+    {
+     "mot": "jusqu'à",
+     "debut": 9.28,
+     "fin": 9.72
+    },
+    {
+     "mot": "vingt-cinq",
+     "debut": 9.72,
+     "fin": 10.06
+    },
+    {
+     "mot": "en",
+     "debut": 10.06,
+     "fin": 10.34
+    },
+    {
+     "mot": "région",
+     "debut": 10.34,
+     "fin": 10.52
+    },
+    {
+     "mot": "parisienne.",
+     "debut": 10.52,
+     "fin": 11.04
+    },
+    {
+     "mot": "Deux",
+     "debut": 11.44,
+     "fin": 11.76
+    },
+    {
+     "mot": "Samu",
+     "debut": 11.76,
+     "fin": 12.18
+    },
+    {
+     "mot": "ont",
+     "debut": 12.18,
+     "fin": 12.48
+    },
+    {
+     "mot": "ouvert",
+     "debut": 12.48,
+     "fin": 12.76
+    },
+    {
+     "mot": "des",
+     "debut": 12.76,
+     "fin": 13
+    },
+    {
+     "mot": "enquêtes",
+     "debut": 13,
+     "fin": 13.48
+    },
+    {
+     "mot": "internes.",
+     "debut": 13.48,
+     "fin": 14.08
+    }
+   ],
+   "fidelite": 1,
+   "mots_par_seconde": 2.69,
+   "texte": "Selon France Inter, entre septembre deux mille vingt-cinq et septembre deux mille vingt-six, les appels au quinze ont bondi : plus dix-sept pour cent à Marseille, jusqu'à vingt-cinq en région parisienne. Deux Samu ont ouvert des enquêtes internes.",
+   "texte_prononce": "Selon France Inter, entre septembre deux mille vingt-cinq et septembre deux mille vingt-six, les appels au quinze ont bondi : plus dix-sept pour cent à Marseille, jusqu'à vingt-cinq en région parisienne. Deux Samu ont ouvert des enquêtes internes.",
+   "transcription": "Selon France Inter, entre septembre deux mille vingt-cinq et septembre deux mille vingt-six, les appels au quinze ont bondi plus dix-sept pour cent à Marseille jusqu 'à vingt-cinq en région parisienne. Deux SAMU ont ouvert des enquêtes internes."
   },
   {
    "id": "s3",
-   "duree": 16.25,
-   "mots": []
+   "fichier": "voix/samu-ia-google/s3.wav",
+   "duree": 16.87,
+   "mots": [
+    {
+     "mot": "Pourquoi",
+     "debut": 0,
+     "fin": 0.32
+    },
+    {
+     "mot": "Google ?",
+     "debut": 0.32,
+     "fin": 0.78
+    },
+    {
+     "mot": "Parce",
+     "debut": 1.32,
+     "fin": 1.38
+    },
+    {
+     "mot": "que",
+     "debut": 1.38,
+     "fin": 1.54
+    },
+    {
+     "mot": "le",
+     "debut": 1.54,
+     "fin": 1.66
+    },
+    {
+     "mot": "calendrier",
+     "debut": 1.66,
+     "fin": 2.16
+    },
+    {
+     "mot": "colle.",
+     "debut": 2.16,
+     "fin": 2.58
+    },
+    {
+     "mot": "Fin",
+     "debut": 3.36,
+     "fin": 4.22
+    },
+    {
+     "mot": "juillet,",
+     "debut": 4.22,
+     "fin": 4.74
+    },
+    {
+     "mot": "Google",
+     "debut": 5.02,
+     "fin": 5.26
+    },
+    {
+     "mot": "lance",
+     "debut": 5.26,
+     "fin": 5.52
+    },
+    {
+     "mot": "en",
+     "debut": 5.52,
+     "fin": 5.68
+    },
+    {
+     "mot": "France",
+     "debut": 5.68,
+     "fin": 6
+    },
+    {
+     "mot": "ses",
+     "debut": 6,
+     "fin": 6.26
+    },
+    {
+     "mot": "Aperçus",
+     "debut": 6.26,
+     "fin": 6.84
+    },
+    {
+     "mot": "IA :",
+     "debut": 6.84,
+     "fin": 7.68
+    },
+    {
+     "mot": "un",
+     "debut": 7.68,
+     "fin": 8.12
+    },
+    {
+     "mot": "résumé",
+     "debut": 8.12,
+     "fin": 8.54
+    },
+    {
+     "mot": "écrit",
+     "debut": 8.54,
+     "fin": 8.84
+    },
+    {
+     "mot": "par",
+     "debut": 8.84,
+     "fin": 9.08
+    },
+    {
+     "mot": "une",
+     "debut": 9.08,
+     "fin": 9.18
+    },
+    {
+     "mot": "intelligence",
+     "debut": 9.18,
+     "fin": 9.56
+    },
+    {
+     "mot": "artificielle,",
+     "debut": 9.56,
+     "fin": 10.36
+    },
+    {
+     "mot": "tout",
+     "debut": 10.36,
+     "fin": 10.68
+    },
+    {
+     "mot": "en",
+     "debut": 10.68,
+     "fin": 10.82
+    },
+    {
+     "mot": "haut",
+     "debut": 10.82,
+     "fin": 10.94
+    },
+    {
+     "mot": "des",
+     "debut": 10.94,
+     "fin": 11.06
+    },
+    {
+     "mot": "résultats.",
+     "debut": 11.06,
+     "fin": 11.82
+    },
+    {
+     "mot": "Et",
+     "debut": 12.22,
+     "fin": 12.28
+    },
+    {
+     "mot": "le",
+     "debut": 12.28,
+     "fin": 12.38
+    },
+    {
+     "mot": "ministère",
+     "debut": 12.38,
+     "fin": 12.9
+    },
+    {
+     "mot": "de",
+     "debut": 12.9,
+     "fin": 13.02
+    },
+    {
+     "mot": "la",
+     "debut": 13.02,
+     "fin": 13.12
+    },
+    {
+     "mot": "Santé",
+     "debut": 13.12,
+     "fin": 13.82
+    },
+    {
+     "mot": "a",
+     "debut": 13.82,
+     "fin": 14
+    },
+    {
+     "mot": "contacté",
+     "debut": 14,
+     "fin": 14.56
+    },
+    {
+     "mot": "l'entreprise.",
+     "debut": 14.56,
+     "fin": 15.14
+    }
+   ],
+   "fidelite": 0.974,
+   "mots_par_seconde": 2.31,
+   "texte": "Pourquoi Google ? Parce que le calendrier colle. Fin juillet, Google lance en France ses Aperçus IA : un résumé écrit par une intelligence artificielle, tout en haut des résultats. Et le ministère de la Santé a contacté l'entreprise.",
+   "texte_prononce": "Pourquoi Google ? Parce que le calendrier colle. Fin juillet, Google lance en France ses Aperçus i-a : un résumé écrit par une intelligence artificielle, tout en haut des résultats. Et le ministère de la Santé a contacté l'entreprise.",
+   "transcription": "Pourquoi Google ? Parce que le calendrier colle, fin juillet, Google lance en France ses aperçus, il y a un résumé écrit par une intelligence artificielle tout en haut des résultats. Et le ministère de la Santé a contacté l 'entreprise."
   },
   {
    "id": "s4",
-   "duree": 18.75,
-   "mots": []
+   "fichier": "voix/samu-ia-google/s4.wav",
+   "duree": 17.63,
+   "mots": [
+    {
+     "mot": "Le",
+     "debut": 0,
+     "fin": 0.16
+    },
+    {
+     "mot": "mécanisme",
+     "debut": 0.16,
+     "fin": 0.94
+    },
+    {
+     "mot": "soupçonné",
+     "debut": 0.94,
+     "fin": 1.6
+    },
+    {
+     "mot": "est",
+     "debut": 1.6,
+     "fin": 1.94
+    },
+    {
+     "mot": "simple.",
+     "debut": 1.94,
+     "fin": 2.24
+    },
+    {
+     "mot": "Tu",
+     "debut": 2.56,
+     "fin": 2.56
+    },
+    {
+     "mot": "cherches",
+     "debut": 2.56,
+     "fin": 2.94
+    },
+    {
+     "mot": "un",
+     "debut": 2.94,
+     "fin": 3.06
+    },
+    {
+     "mot": "symptôme",
+     "debut": 3.06,
+     "fin": 3.5
+    },
+    {
+     "mot": "banal.",
+     "debut": 3.5,
+     "fin": 3.94
+    },
+    {
+     "mot": "L'IA",
+     "debut": 3.94,
+     "fin": 4.3
+    },
+    {
+     "mot": "ne",
+     "debut": 4.3,
+     "fin": 4.54
+    },
+    {
+     "mot": "connaît",
+     "debut": 4.54,
+     "fin": 4.92
+    },
+    {
+     "mot": "ni",
+     "debut": 4.92,
+     "fin": 5.06
+    },
+    {
+     "mot": "ton",
+     "debut": 5.06,
+     "fin": 5.24
+    },
+    {
+     "mot": "âge,",
+     "debut": 5.24,
+     "fin": 5.74
+    },
+    {
+     "mot": "ni",
+     "debut": 6.06,
+     "fin": 6.14
+    },
+    {
+     "mot": "ton",
+     "debut": 6.14,
+     "fin": 6.3
+    },
+    {
+     "mot": "dossier.",
+     "debut": 6.3,
+     "fin": 6.72
+    },
+    {
+     "mot": "Alors,",
+     "debut": 6.92,
+     "fin": 7.14
+    },
+    {
+     "mot": "par",
+     "debut": 7.56,
+     "fin": 7.82
+    },
+    {
+     "mot": "prudence,",
+     "debut": 7.82,
+     "fin": 8.42
+    },
+    {
+     "mot": "elle",
+     "debut": 8.66,
+     "fin": 8.76
+    },
+    {
+     "mot": "conclut :",
+     "debut": 8.76,
+     "fin": 9.4
+    },
+    {
+     "mot": "appelle",
+     "debut": 9.5,
+     "fin": 9.78
+    },
+    {
+     "mot": "le",
+     "debut": 9.78,
+     "fin": 10.04
+    },
+    {
+     "mot": "quinze.",
+     "debut": 10.04,
+     "fin": 10.28
+    },
+    {
+     "mot": "Au",
+     "debut": 10.68,
+     "fin": 10.76
+    },
+    {
+     "mot": "bout",
+     "debut": 10.76,
+     "fin": 10.9
+    },
+    {
+     "mot": "du",
+     "debut": 10.9,
+     "fin": 11.04
+    },
+    {
+     "mot": "fil,",
+     "debut": 11.04,
+     "fin": 11.36
+    },
+    {
+     "mot": "un",
+     "debut": 11.96,
+     "fin": 12.12
+    },
+    {
+     "mot": "assistant",
+     "debut": 12.12,
+     "fin": 12.46
+    },
+    {
+     "mot": "décroche,",
+     "debut": 12.46,
+     "fin": 13.12
+    },
+    {
+     "mot": "puis",
+     "debut": 13.42,
+     "fin": 13.58
+    },
+    {
+     "mot": "un",
+     "debut": 13.58,
+     "fin": 13.74
+    },
+    {
+     "mot": "médecin",
+     "debut": 13.74,
+     "fin": 14.02
+    },
+    {
+     "mot": "rappelle.",
+     "debut": 14.02,
+     "fin": 14.72
+    },
+    {
+     "mot": "Chaque",
+     "debut": 14.72,
+     "fin": 15.04
+    },
+    {
+     "mot": "appel",
+     "debut": 15.04,
+     "fin": 15.38
+    },
+    {
+     "mot": "coûte",
+     "debut": 15.38,
+     "fin": 15.98
+    },
+    {
+     "mot": "du",
+     "debut": 15.98,
+     "fin": 16.12
+    },
+    {
+     "mot": "temps",
+     "debut": 16.12,
+     "fin": 16.3
+    },
+    {
+     "mot": "humain.",
+     "debut": 16.3,
+     "fin": 16.62
+    }
+   ],
+   "fidelite": 0.911,
+   "mots_par_seconde": 2.55,
+   "texte": "Le mécanisme soupçonné est simple. Tu cherches un symptôme banal. L'IA ne connaît ni ton âge, ni ton dossier. Alors, par prudence, elle conclut : appelle le quinze. Au bout du fil, un assistant décroche, puis un médecin rappelle. Chaque appel coûte du temps humain.",
+   "texte_prononce": "Le mécanisme soupçonné est simple. Tu cherches un symptôme banal. L'i-a ne connaît ni ton âge, ni ton dossier. Alors, par prudence, elle conclut : appelle le quinze. Au bout du fil, un assistant décroche, puis un médecin rappelle. Chaque appel coûte du temps humain.",
+   "transcription": "Le mécanisme soupçonné est simple. Tu cherches un symptôme banal. Yann connaît ni ton âge, ni ton dossier. Alors, par prudence, elle conclut, appelle le quinze. Au bout du fil, un assistant décroche, puis un médecin rappel. Chaque appel coûte du temps humain."
   },
   {
    "id": "s5",
-   "duree": 14.166666666666668,
-   "mots": []
+   "fichier": "voix/samu-ia-google/s5.wav",
+   "duree": 11.38,
+   "mots": [
+    {
+     "mot": "On",
+     "debut": 0,
+     "fin": 0.16
+    },
+    {
+     "mot": "n'est",
+     "debut": 0.16,
+     "fin": 0.3
+    },
+    {
+     "mot": "clairement",
+     "debut": 0.3,
+     "fin": 0.56
+    },
+    {
+     "mot": "pas",
+     "debut": 0.56,
+     "fin": 0.86
+    },
+    {
+     "mot": "dimensionnés",
+     "debut": 0.86,
+     "fin": 1.54
+    },
+    {
+     "mot": "pour",
+     "debut": 1.54,
+     "fin": 2.04
+    },
+    {
+     "mot": "faire",
+     "debut": 2.04,
+     "fin": 2.24
+    },
+    {
+     "mot": "face",
+     "debut": 2.24,
+     "fin": 2.62
+    },
+    {
+     "mot": "à",
+     "debut": 2.62,
+     "fin": 2.84
+    },
+    {
+     "mot": "ces",
+     "debut": 2.84,
+     "fin": 2.94
+    },
+    {
+     "mot": "appels",
+     "debut": 2.94,
+     "fin": 3.28
+    },
+    {
+     "mot": "en",
+     "debut": 3.28,
+     "fin": 3.38
+    },
+    {
+     "mot": "plus»,",
+     "debut": 3.38,
+     "fin": 3.72
+    },
+    {
+     "mot": "confie",
+     "debut": 4.36,
+     "fin": 4.84
+    },
+    {
+     "mot": "un",
+     "debut": 4.84,
+     "fin": 5.02
+    },
+    {
+     "mot": "urgentiste",
+     "debut": 5.02,
+     "fin": 5.58
+    },
+    {
+     "mot": "de",
+     "debut": 5.58,
+     "fin": 5.8
+    },
+    {
+     "mot": "Nantes.",
+     "debut": 5.8,
+     "fin": 6.16
+    },
+    {
+     "mot": "Plus",
+     "debut": 7.1,
+     "fin": 7.26
+    },
+    {
+     "mot": "la",
+     "debut": 7.26,
+     "fin": 7.4
+    },
+    {
+     "mot": "ligne",
+     "debut": 7.4,
+     "fin": 7.56
+    },
+    {
+     "mot": "est",
+     "debut": 7.56,
+     "fin": 7.66
+    },
+    {
+     "mot": "occupée,",
+     "debut": 7.66,
+     "fin": 8.08
+    },
+    {
+     "mot": "plus",
+     "debut": 8.54,
+     "fin": 8.62
+    },
+    {
+     "mot": "l'attente",
+     "debut": 8.62,
+     "fin": 8.98
+    },
+    {
+     "mot": "s'allonge.",
+     "debut": 8.98,
+     "fin": 9.54
+    },
+    {
+     "mot": "Y",
+     "debut": 9.78,
+     "fin": 9.8
+    },
+    {
+     "mot": "compris",
+     "debut": 9.8,
+     "fin": 10.12
+    },
+    {
+     "mot": "pour",
+     "debut": 10.12,
+     "fin": 10.4
+    },
+    {
+     "mot": "une",
+     "debut": 10.4,
+     "fin": 10.54
+    },
+    {
+     "mot": "vraie",
+     "debut": 10.54,
+     "fin": 10.78
+    },
+    {
+     "mot": "urgence.",
+     "debut": 10.78,
+     "fin": 11.2
+    }
+   ],
+   "fidelite": 0.943,
+   "mots_par_seconde": 2.99,
+   "texte": "« On n'est clairement pas dimensionnés pour faire face à ces appels en plus », confie un urgentiste de Nantes. Plus la ligne est occupée, plus l'attente s'allonge. Y compris pour une vraie urgence.",
+   "texte_prononce": "On n'est clairement pas dimensionnés pour faire face à ces appels en plus», confie un urgentiste de Nantes. Plus la ligne est occupée, plus l'attente s'allonge. Y compris pour une vraie urgence.",
+   "transcription": "on n 'est clairement pas dimensionné pour faire face à ses appels en plus, confie un nuageantiste de Nantes, plus la ligne est occupée, plus l 'attente s 'allonge, y compris pour une vraie urgence."
   },
   {
    "id": "s6",
-   "duree": 15.416666666666668,
-   "mots": []
+   "fichier": "voix/samu-ia-google/s6.wav",
+   "duree": 16.57,
+   "mots": [
+    {
+     "mot": "Mais",
+     "debut": 0,
+     "fin": 0.28
+    },
+    {
+     "mot": "rien",
+     "debut": 0.28,
+     "fin": 0.68
+    },
+    {
+     "mot": "n'est",
+     "debut": 0.68,
+     "fin": 0.8
+    },
+    {
+     "mot": "prouvé.",
+     "debut": 0.8,
+     "fin": 1.2
+    },
+    {
+     "mot": "Aucune",
+     "debut": 3.34,
+     "fin": 3.88
+    },
+    {
+     "mot": "étude",
+     "debut": 3.88,
+     "fin": 4.28
+    },
+    {
+     "mot": "n'isole",
+     "debut": 4.28,
+     "fin": 4.72
+    },
+    {
+     "mot": "l'effet",
+     "debut": 4.72,
+     "fin": 5.18
+    },
+    {
+     "mot": "de",
+     "debut": 5.18,
+     "fin": 5.46
+    },
+    {
+     "mot": "l'IA.",
+     "debut": 5.46,
+     "fin": 6.04
+    },
+    {
+     "mot": "À",
+     "debut": 6.28,
+     "fin": 6.42
+    },
+    {
+     "mot": "l'échelle",
+     "debut": 6.42,
+     "fin": 6.76
+    },
+    {
+     "mot": "nationale,",
+     "debut": 6.76,
+     "fin": 7.56
+    },
+    {
+     "mot": "le",
+     "debut": 7.74,
+     "fin": 7.78
+    },
+    {
+     "mot": "ministère",
+     "debut": 7.78,
+     "fin": 8.28
+    },
+    {
+     "mot": "parle",
+     "debut": 8.28,
+     "fin": 8.56
+    },
+    {
+     "mot": "d'une",
+     "debut": 8.56,
+     "fin": 8.86
+    },
+    {
+     "mot": "hausse",
+     "debut": 8.86,
+     "fin": 9.18
+    },
+    {
+     "mot": "de",
+     "debut": 9.18,
+     "fin": 9.28
+    },
+    {
+     "mot": "cinq",
+     "debut": 9.28,
+     "fin": 9.58
+    },
+    {
+     "mot": "pour",
+     "debut": 9.58,
+     "fin": 9.8
+    },
+    {
+     "mot": "cent,",
+     "debut": 9.8,
+     "fin": 10.02
+    },
+    {
+     "mot": "en",
+     "debut": 10.02,
+     "fin": 10.46
+    },
+    {
+     "mot": "partie",
+     "debut": 10.46,
+     "fin": 10.7
+    },
+    {
+     "mot": "due",
+     "debut": 10.7,
+     "fin": 10.9
+    },
+    {
+     "mot": "aux",
+     "debut": 10.9,
+     "fin": 11.06
+    },
+    {
+     "mot": "épidémies",
+     "debut": 11.06,
+     "fin": 11.5
+    },
+    {
+     "mot": "d'hiver.",
+     "debut": 11.5,
+     "fin": 11.76
+    },
+    {
+     "mot": "Et",
+     "debut": 12.42,
+     "fin": 12.7
+    },
+    {
+     "mot": "Google",
+     "debut": 12.7,
+     "fin": 12.98
+    },
+    {
+     "mot": "ne",
+     "debut": 12.98,
+     "fin": 13.58
+    },
+    {
+     "mot": "s'est",
+     "debut": 13.58,
+     "fin": 13.76
+    },
+    {
+     "mot": "pas",
+     "debut": 13.76,
+     "fin": 13.9
+    },
+    {
+     "mot": "exprimé",
+     "debut": 13.9,
+     "fin": 14.5
+    },
+    {
+     "mot": "dans",
+     "debut": 14.5,
+     "fin": 14.62
+    },
+    {
+     "mot": "ces",
+     "debut": 14.62,
+     "fin": 14.78
+    },
+    {
+     "mot": "articles.",
+     "debut": 14.78,
+     "fin": 15.2
+    }
+   ],
+   "fidelite": 0.933,
+   "mots_par_seconde": 2.23,
+   "texte": "Mais rien n'est prouvé. Aucune étude n'isole l'effet de l'IA. À l'échelle nationale, le ministère parle d'une hausse de cinq pour cent, en partie due aux épidémies d'hiver. Et Google ne s'est pas exprimé dans ces articles.",
+   "texte_prononce": "Mais rien n'est prouvé. Aucune étude n'isole l'effet de l'i-a. À l'échelle nationale, le ministère parle d'une hausse de cinq pour cent, en partie due aux épidémies d'hiver. Et Google ne s'est pas exprimé dans ces articles.",
+   "transcription": "mais rien n 'est prouvé. Aucune étude n 'isole l 'effet de l 'IA. A les chaînes nationales, le ministère parle d 'une hausse de cinq pour cent en partie due aux épidémies d 'hiver. Et Google ne s 'est pas exprimé dans ses articles."
   },
   {
    "id": "s7",
-   "duree": 13.75,
-   "mots": []
+   "fichier": "voix/samu-ia-google/s7.wav",
+   "duree": 11.94,
+   "mots": [
+    {
+     "mot": "Une",
+     "debut": 0,
+     "fin": 0.26
+    },
+    {
+     "mot": "réponse",
+     "debut": 0.26,
+     "fin": 0.66
+    },
+    {
+     "mot": "prudente,",
+     "debut": 0.66,
+     "fin": 1.22
+    },
+    {
+     "mot": "pour",
+     "debut": 1.22,
+     "fin": 1.5
+    },
+    {
+     "mot": "une",
+     "debut": 1.5,
+     "fin": 1.62
+    },
+    {
+     "mot": "personne,",
+     "debut": 1.62,
+     "fin": 2.08
+    },
+    {
+     "mot": "c'est",
+     "debut": 2.38,
+     "fin": 2.66
+    },
+    {
+     "mot": "raisonnable.",
+     "debut": 2.66,
+     "fin": 3.18
+    },
+    {
+     "mot": "Répétée",
+     "debut": 3.18,
+     "fin": 5.1
+    },
+    {
+     "mot": "des",
+     "debut": 5.1,
+     "fin": 5.2
+    },
+    {
+     "mot": "millions",
+     "debut": 5.2,
+     "fin": 5.44
+    },
+    {
+     "mot": "de",
+     "debut": 5.44,
+     "fin": 5.62
+    },
+    {
+     "mot": "fois,",
+     "debut": 5.62,
+     "fin": 5.92
+    },
+    {
+     "mot": "elle",
+     "debut": 6.24,
+     "fin": 6.56
+    },
+    {
+     "mot": "devient",
+     "debut": 6.56,
+     "fin": 6.82
+    },
+    {
+     "mot": "une",
+     "debut": 6.82,
+     "fin": 7.04
+    },
+    {
+     "mot": "charge",
+     "debut": 7.04,
+     "fin": 7.34
+    },
+    {
+     "mot": "pour",
+     "debut": 7.34,
+     "fin": 7.56
+    },
+    {
+     "mot": "un",
+     "debut": 7.56,
+     "fin": 7.68
+    },
+    {
+     "mot": "service",
+     "debut": 7.68,
+     "fin": 7.92
+    },
+    {
+     "mot": "public.",
+     "debut": 7.92,
+     "fin": 8.34
+    },
+    {
+     "mot": "Alors,",
+     "debut": 8.64,
+     "fin": 8.94
+    },
+    {
+     "mot": "quand",
+     "debut": 9.38,
+     "fin": 9.56
+    },
+    {
+     "mot": "tu",
+     "debut": 9.56,
+     "fin": 9.72
+    },
+    {
+     "mot": "cherches",
+     "debut": 9.72,
+     "fin": 10.02
+    },
+    {
+     "mot": "un",
+     "debut": 10.02,
+     "fin": 10.08
+    },
+    {
+     "mot": "symptôme :",
+     "debut": 10.08,
+     "fin": 10.68
+    },
+    {
+     "mot": "qui",
+     "debut": 10.68,
+     "fin": 10.96
+    },
+    {
+     "mot": "assume",
+     "debut": 10.96,
+     "fin": 11.24
+    },
+    {
+     "mot": "la",
+     "debut": 11.24,
+     "fin": 11.4
+    },
+    {
+     "mot": "réponse ?",
+     "debut": 11.4,
+     "fin": 11.68
+    }
+   ],
+   "fidelite": 0.969,
+   "mots_par_seconde": 2.76,
+   "texte": "Une réponse prudente, pour une personne, c'est raisonnable. Répétée des millions de fois, elle devient une charge pour un service public. Alors, quand tu cherches un symptôme : qui assume la réponse ?",
+   "texte_prononce": "Une réponse prudente, pour une personne, c'est raisonnable. Répétée des millions de fois, elle devient une charge pour un service public. Alors, quand tu cherches un symptôme : qui assume la réponse ?",
+   "transcription": "Une réponse prudente pour une personne, c 'est raisonnable. Répéter des millions de fois, elle devient une charge pour un service public. Alors, quand tu cherches un symptôme qui assume la réponse."
   }
  ],
  "plan": [
   {
    "id": "s1",
    "debut": 8,
-   "duree": 338,
+   "duree": 324,
    "transition": "coupe"
   },
   {
    "id": "s2",
-   "debut": 346,
-   "duree": 496,
+   "debut": 332,
+   "duree": 450,
    "transition": "poussee"
   },
   {
    "id": "s3",
-   "debut": 842,
-   "duree": 510,
+   "debut": 782,
+   "duree": 519,
    "transition": "page"
   },
   {
    "id": "s4",
-   "debut": 1352,
-   "duree": 576,
+   "debut": 1301,
+   "duree": 543,
    "transition": "balayage"
   },
   {
    "id": "s5",
-   "debut": 1928,
-   "duree": 444,
+   "debut": 1844,
+   "duree": 354,
    "transition": "zoom"
   },
   {
    "id": "s6",
-   "debut": 2372,
-   "duree": 480,
+   "debut": 2198,
+   "duree": 511,
    "transition": "poussee"
   },
   {
    "id": "s7",
-   "debut": 2852,
-   "duree": 426,
+   "debut": 2709,
+   "duree": 372,
    "transition": "page"
   }
  ],
- "total": 3362,
+ "total": 3165,
  "finDuree": 84,
  "musique": {
   "fichier": "musique/cap-tenu.mp3",
-  "volume": 0.5,
-  "sousVoix": 0.075,
+  "volume": 0.16981394368834285,
+  "sousVoix": 0.045719138685323076,
   "debut": 0
  },
  "motsCles": [
@@ -104,10 +1368,10 @@
   "Aperçus"
  ],
  "silences": [
-  2372
+  2198
  ],
  "sources": "France Inter, franceinfo, ICI, AFP, JIM, Google",
- "mentionVoix": false,
+ "mentionVoix": true,
  "donnees": {
   "s1": {
    "ecran": "chiffre",
@@ -152,7 +1416,8 @@
   },
   "s7": {
    "ecran": "texte",
-   "texte": "Une réponse prudente, répétée des *millions* de fois, devient une charge."
+   "texte": "Une réponse prudente, répétée des *millions* de fois, devient une charge.",
+   "motif": "points"
   }
  }
 }

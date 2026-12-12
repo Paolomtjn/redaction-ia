@@ -1,0 +1,34 @@
+[
+  {
+    "id": "s1",
+    "texte": "« Efface toute la conversation. » Voilà ce qu'un homme a demandé à Claude, l'assistant d'Anthropic. Trop tard : elle était déjà signalée."
+  },
+  {
+    "id": "s2",
+    "texte": "Israël, novembre. Un homme de quarante et un ans, en plein divorce, écrit à l'IA qu'il pourrait charger son arme et tuer sa femme. Les systèmes de sécurité d'Anthropic repèrent la menace. L'alerte arrive à la police israélienne. Il est arrêté, puis inculpé pour menaces. Il n'a pas encore été jugé."
+  },
+  {
+    "id": "s3",
+    "texte": "Ce n'est pas un cas isolé. En Floride, OpenAI, l'entreprise de ChatGPT, a alerté le FBI après des menaces de mort. L'homme a plaidé coupable."
+  },
+  {
+    "id": "s4",
+    "texte": "Comment ça marche ? Un logiciel repère les conversations inquiétantes. Chez OpenAI, une petite équipe humaine les relit. Si la menace semble grave et imminente, la police peut être prévenue."
+  },
+  {
+    "id": "s5",
+    "texte": "Chez Anthropic, il faut en principe une procédure légale. Sauf urgence, en cas de danger de mort imminent. Mais sa politique autorise aussi un partage quand l'entreprise l'estime nécessaire, de bonne foi. C'est elle qui juge."
+  },
+  {
+    "id": "s6",
+    "texte": "Pour toi, retiens ceci : effacer n'est pas supprimer. Une conversation effacée quitte les serveurs d'Anthropic sous trente jours. Mais si elle a été signalée, elle peut être gardée jusqu'à deux ans."
+  },
+  {
+    "id": "s7",
+    "texte": "Ici, la menace était explicite. Beaucoup y verront une protection. Mais selon le San Francisco Standard, Anthropic a transmis les données de cinq utilisateurs à la police, même quand elle doutait de la menace. L'entreprise assure avoir respecté sa politique."
+  },
+  {
+    "id": "s8",
+    "texte": "Une IA à qui tu confies tout n'est pas un journal intime. Alors, qui décide qu'une phrase devient une menace ?"
+  }
+]

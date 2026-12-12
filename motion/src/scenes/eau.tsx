@@ -80,7 +80,7 @@ export const S2Document: React.FC<SceneProps> = ({duree, mots, g}) => {
       <Fond />
       <Camera duree={duree} poussee={0.02} graine={g} cadres={[{f: 4, x: 540, y: 780, z: 1.0}, {f: tEau - 6, x: 520, y: 600, z: 1.22}, {f: tMois - 10, x: 560, y: 840, z: 0.98}]}>
         <Source texte="franceinfo · AFP · 10 déc. 2026" debut={4} />
-        <Papier x={90} y={290} w={900} h={940} rot={-2.2} debut={0} depuis="bas">
+        <Papier x={90} y={290} w={900} h={860} rot={-2.2} debut={0} depuis="bas">
           <div style={{padding: '56px 64px'}}>
             <div style={{fontFamily: t.texte, fontWeight: 800, fontSize: 30, letterSpacing: '0.02em', color: '#1F5FD1'}}>franceinfo<span style={{color: '#888', fontWeight: 500}}> · avec AFP</span></div>
             <div style={{height: 2, background: '#1112', margin: '22px 0 30px'}} />
