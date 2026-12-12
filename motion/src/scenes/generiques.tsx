@@ -108,13 +108,13 @@ export const GChiffre: React.FC<SceneProps> = ({duree, mots, g, p}) => {
       <Fond />
       <Camera duree={duree} poussee={0.05} graine={g} cadres={[{f: fin + 10, y: 860, z: 1.03}]}>
         {p.source && <Source texte={p.source} />}
-        <div style={{position: 'absolute', left: 64, right: 60, top: 420, fontFamily: t.titre, fontWeight: t.titreGraisse, fontSize: taille, lineHeight: 0.9, color: t.accent, textTransform: 'uppercase', whiteSpace: long > 12 ? 'normal' : 'nowrap'}}>
+        <div style={{position: 'absolute', left: 104, right: 60, top: 420, fontFamily: t.titre, fontWeight: t.titreGraisse, fontSize: taille, lineHeight: 0.9, color: t.accent, textTransform: 'uppercase', whiteSpace: long > 12 ? 'normal' : 'nowrap'}}>
           {nb ? <>{nb.avant}<Compteur a={nb.n} de={nb.n >= 1900 && nb.n <= 2100 && !nb.dec ? nb.n - 30 : 0} annee={nb.n >= 1900 && nb.n <= 2100 && !nb.dec} decimales={nb.dec} debut={2} duree={fin} />{nb.apres}</> : p.valeur}
         </div>
         <div style={{position: 'absolute', left: 68, right: 80, top: 420 + taille * (long > 12 ? 2 : 1) + 60}}>
           <Titre texte={md(p.legende || '')} debut={fin - 6} ecart={2} taille={56} police="texte" graisse={600} />
         </div>
-        <Entourage w={Math.min(980, long * taille * 0.48 + 80)} h={taille * 1.25} x={20} y={420 - taille * 0.18} debut={fin + 14} seed={g} />
+        <Entourage w={Math.min(940, long * taille * 0.48 + 80)} h={taille * 1.25} x={62} y={420 - taille * 0.18} debut={fin + 14} seed={g} />
       </Camera>
       <Son nom="compteur" a={2} graine={g} volume={0.3} />
       <Son nom="impact" a={fin + 2} graine={g} volume={0.45} />
