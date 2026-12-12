@@ -1,0 +1,50 @@
+name: Nouveau sujet (depuis une issue)
+
+# Quand tu proposes un sujet depuis la plateforme (bouton « Proposer un sujet »
+# ou « En faire une vidéo »), GitHub ouvre une issue pré-remplie. Ce robot la
+# transforme en fiche de sujet (colonne « Idée ») puis ferme l'issue.
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: depot
+  cancel-in-progress: false
+
+jobs:
+  sujet:
+    if: startsWith(github.event.issue.title, '[Sujet]') && github.event.issue.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Créer la fiche
+        id: fiche
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          slug=$(python outils/nouveau_sujet.py --issue)
+          echo "slug=$slug" >> "$GITHUB_OUTPUT"
+          python outils/construire.py
+      - name: Enregistrer
+        run: |
+          git config user.name "redaction-bot"
+          git config user.email "redaction-bot@users.noreply.github.com"
+          git add sujets/ docs/data/
+          git commit -m "sujet : ${{ steps.fiche.outputs.slug }} (issue #${{ github.event.issue.number }})" -q
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+      - name: Répondre et fermer l'issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue close ${{ github.event.issue.number }} --repo ${{ github.repository }} --comment "Fiche créée ✓ : https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/#/sujet/${{ steps.fiche.outputs.slug }} (elle apparaît dans la colonne « Idée » d'ici une minute)."

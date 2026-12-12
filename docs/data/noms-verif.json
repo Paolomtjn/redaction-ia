@@ -1,0 +1,486 @@
+[
+  {
+    "nom": "Contrecoup",
+    "pseudo": "contrecoup",
+    "com": "pris",
+    "fr": "pris",
+    "tiktok": "pris",
+    "instagram": "pris",
+    "variantes": {
+      "contrecoup.media": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      },
+      "contrecoupmedia": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      },
+      "lecontrecoup": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      }
+    },
+    "deja_utilise_par": "Pas de média notable trouvé (tag « Contre-coups » chez VL Média, sans plus).",
+    "methode_fiable": true
+  },
+  {
+    "nom": "Contrechamp",
+    "pseudo": "contrechamp",
+    "com": "pris",
+    "fr": "pris",
+    "tiktok": "pris",
+    "instagram": "pris",
+    "variantes": {
+      "contrechamp.media": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      },
+      "contrechampmedia": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      },
+      "lecontrechamp": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      }
+    },
+    "deja_utilise_par": "« Contrechamps », publication de l'observatoire AlloCiné ; nom très utilisé en cinéma ; variantes .media/media déjà prises.",
+    "methode_fiable": true
+  },
+  {
+    "nom": "Hors-champ",
+    "pseudo": "horschamp",
+    "com": "pris",
+    "fr": "pris",
+    "tiktok": "pris",
+    "instagram": "pris",
+    "variantes": {
+      "horschamp.media": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      },
+      "horschampmedia": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      },
+      "lehorschamp": {
+        "tiktok": "libre",
+        "instagram": "pris"
+      }
+    },
+    "deja_utilise_par": "Revue de cinéma Hors champ (Montréal) et plusieurs podcasts « Hors Champ » (critique ciné) ; nom saturé.",
+    "methode_fiable": true
+  },
+  {
+    "nom": "Machinal",
+    "pseudo": "machinal",
+    "com": "pris",
+    "fr": "pris",
+    "tiktok": "pris",
+    "instagram": "pris",
+    "variantes": {
+      "machinal.media": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      },
+      "machinalmedia": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      },
+      "lemachinal": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      }
+    },
+    "deja_utilise_par": "",
+    "methode_fiable": true
+  },
+  {
+    "nom": "Biais",
+    "pseudo": "biais",
+    "com": "pris",
+    "fr": "pris",
+    "tiktok": "pris",
+    "instagram": "libre",
+    "variantes": {
+      "biais.media": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      },
+      "biaismedia": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      },
+      "lebiais": {
+        "tiktok": "libre",
+        "instagram": "pris"
+      }
+    },
+    "deja_utilise_par": "Chronique France Culture « Le Biais de… » (proche, pas identique).",
+    "methode_fiable": true
+  },
+  {
+    "nom": "Sillage",
+    "pseudo": "sillage",
+    "com": "pris",
+    "fr": "pris",
+    "tiktok": "pris",
+    "instagram": "pris",
+    "variantes": {
+      "sillage.media": {
+        "tiktok": "libre",
+        "instagram": "pris"
+      },
+      "sillagemedia": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      },
+      "lesillage": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      }
+    },
+    "deja_utilise_par": "« Sillage », émission TV de Laurence Boccolini (2025) ; podcast « Sillages ».",
+    "methode_fiable": true
+  },
+  {
+    "nom": "Revers",
+    "pseudo": "revers",
+    "com": "pris",
+    "fr": "pris",
+    "tiktok": "pris",
+    "instagram": "libre",
+    "variantes": {
+      "revers.media": {
+        "tiktok": "libre",
+        "instagram": "pris"
+      },
+      "reversmedia": {
+        "tiktok": "libre",
+        "instagram": "pris"
+      },
+      "lerevers": {
+        "tiktok": "pris",
+        "instagram": "libre"
+      }
+    },
+    "deja_utilise_par": "Podcast sport « Le Revers de ma médaille » (proche, pas identique).",
+    "methode_fiable": true
+  },
+  {
+    "nom": "Ricochet",
+    "pseudo": "ricochet",
+    "com": "pris",
+    "fr": "pris",
+    "tiktok": "pris",
+    "instagram": "pris",
+    "variantes": {
+      "ricochet.media": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      },
+      "ricochetmedia": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      },
+      "lericochet": {
+        "tiktok": "pris",
+        "instagram": "libre"
+      }
+    },
+    "deja_utilise_par": "Ricochet Media (média de journalisme bilingue québécois, ricochet.media) + « Ricochets », média libre drômois : conflit direct.",
+    "methode_fiable": true
+  },
+  {
+    "nom": "Contre-jour",
+    "pseudo": "contrejour",
+    "com": "pris",
+    "fr": "pris",
+    "tiktok": "pris",
+    "instagram": "libre",
+    "variantes": {
+      "contrejour.media": {
+        "tiktok": "pris",
+        "instagram": "libre"
+      },
+      "contrejourmedia": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      },
+      "lecontrejour": {
+        "tiktok": "libre",
+        "instagram": "pris"
+      }
+    },
+    "deja_utilise_par": "Revue « Contre-Jour » (collectif La Friche), magazine photo RCF, podcast « À contre-jour ».",
+    "methode_fiable": true
+  },
+  {
+    "nom": "Retombées",
+    "pseudo": "retombees",
+    "com": "libre",
+    "fr": "libre",
+    "tiktok": "libre",
+    "instagram": "pris",
+    "variantes": {
+      "retombees.media": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      },
+      "retombeesmedia": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      },
+      "lesretombees": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      }
+    },
+    "deja_utilise_par": "Aucun média trouvé ; terme courant en RP (« retombées médiatiques »).",
+    "methode_fiable": true
+  },
+  {
+    "nom": "L'Envers",
+    "pseudo": "lenvers",
+    "com": "pris",
+    "fr": "pris",
+    "tiktok": "pris",
+    "instagram": "pris",
+    "variantes": {
+      "lenvers.media": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      },
+      "lenversmedia": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      },
+      "envers.media": {
+        "tiktok": "pris",
+        "instagram": "libre"
+      },
+      "enversmedia": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      }
+    },
+    "deja_utilise_par": "Podcast « L'envers du récit » (La Croix) ; variantes lenvers.media/lenversmedia déjà prises.",
+    "methode_fiable": true
+  },
+  {
+    "nom": "Calque",
+    "pseudo": "calque",
+    "com": "pris",
+    "fr": "pris",
+    "tiktok": "pris",
+    "instagram": "pris",
+    "variantes": {
+      "calque.media": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      },
+      "calquemedia": {
+        "tiktok": "pris",
+        "instagram": "libre"
+      },
+      "lecalque": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      }
+    },
+    "deja_utilise_par": "",
+    "methode_fiable": true
+  },
+  {
+    "nom": "Garde-fou",
+    "pseudo": "gardefou",
+    "com": "pris",
+    "fr": "pris",
+    "tiktok": "pris",
+    "instagram": "pris",
+    "variantes": {
+      "gardefou.media": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      },
+      "gardefoumedia": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      },
+      "legardefou": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      }
+    },
+    "deja_utilise_par": "",
+    "methode_fiable": true
+  },
+  {
+    "nom": "Pas de côté",
+    "pseudo": "pasdecote",
+    "com": "pris",
+    "fr": "pris",
+    "tiktok": "pris",
+    "instagram": "pris",
+    "variantes": {
+      "pasdecote.media": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      },
+      "pasdecotemedia": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      },
+      "lepasdecote": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      }
+    },
+    "deja_utilise_par": "Nombreux podcasts « (Un/Mon/Le) Pas de côté » (RCF Nièvre, etc.) ; expression très répandue.",
+    "methode_fiable": true
+  },
+  {
+    "nom": "Faux-semblant",
+    "pseudo": "fauxsemblant",
+    "com": "libre",
+    "fr": "pris",
+    "tiktok": "pris",
+    "instagram": "pris",
+    "variantes": {
+      "fauxsemblant.media": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      },
+      "fauxsemblantmedia": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      },
+      "lefauxsemblant": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      }
+    },
+    "deja_utilise_par": "Pas de média notable (épisode Transfert/Slate « Déceler les faux-semblants », newsletter Substack).",
+    "methode_fiable": true
+  },
+  {
+    "nom": "Le Grain",
+    "pseudo": "legrain",
+    "com": "pris",
+    "fr": "pris",
+    "tiktok": "pris",
+    "instagram": "pris",
+    "variantes": {
+      "grain.media": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      },
+      "grainmedia": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      },
+      "legrain": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      }
+    },
+    "deja_utilise_par": "Podcast « Le Grain » (vulgarisation/débunk, 2025-26), « Le Grain des choses » (média sonore belge), « Du grain à moudre » (France Culture).",
+    "methode_fiable": true
+  },
+  {
+    "nom": "Aparté",
+    "pseudo": "aparte",
+    "com": "pris",
+    "fr": "pris",
+    "tiktok": "pris",
+    "instagram": "pris",
+    "variantes": {
+      "aparte.media": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      },
+      "apartemedia": {
+        "tiktok": "libre",
+        "instagram": "pris"
+      },
+      "leaparte": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      }
+    },
+    "deja_utilise_par": "Rien de notable trouvé côté média, mais aparte.com pris et toutes les variantes Instagram prises sauf leaparte.",
+    "methode_fiable": true
+  },
+  {
+    "nom": "Onde de choc",
+    "pseudo": "ondedechoc",
+    "com": "pris",
+    "fr": "libre",
+    "tiktok": "pris",
+    "instagram": "pris",
+    "variantes": {
+      "ondedechoc.media": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      },
+      "ondedechocmedia": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      },
+      "leondedechoc": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      }
+    },
+    "deja_utilise_par": "Aucun média notable trouvé ; expression très courante.",
+    "methode_fiable": true
+  },
+  {
+    "nom": "Mécanique",
+    "pseudo": "mecanique",
+    "com": "pris",
+    "fr": "pris",
+    "tiktok": "pris",
+    "instagram": "pris",
+    "variantes": {
+      "mecanique.media": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      },
+      "mecaniquemedia": {
+        "tiktok": "libre",
+        "instagram": "libre"
+      },
+      "lemecanique": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      }
+    },
+    "deja_utilise_par": "Terme générique dominé par l'automobile (référencement difficile).",
+    "methode_fiable": true
+  },
+  {
+    "nom": "Écho",
+    "pseudo": "echo",
+    "com": "pris",
+    "fr": "pris",
+    "tiktok": "?",
+    "instagram": "libre",
+    "variantes": {
+      "echo.media": {
+        "tiktok": "pris",
+        "instagram": "libre"
+      },
+      "echomedia": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      },
+      "leecho": {
+        "tiktok": "pris",
+        "instagram": "pris"
+      }
+    },
+    "deja_utilise_par": "Les Échos (quotidien économique) + Amazon Echo : conflit majeur. TikTok @echo renvoie un statut 10223 (compte restreint/réservé, non disponible). Instagram @echo sans profil public (probablement désactivé/réservé, pas forcément enregistrable).",
+    "methode_fiable": false
+  }
+]

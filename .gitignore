@@ -1,0 +1,29 @@
+# ===== Ne JAMAIS publier (dépôt public) =====
+# Voix : enregistrements, modèles clonés, extraits de voix reconstruite
+voix/
+**/voix/
+*.wav
+*.m4a
+*.aiff
+*.flac
+voix_*.mp3
+# Rushes facecam et fichiers de travail lourds
+rushes/
+travail/
+studio/rendu/tmp/
+**/tmp/
+modeles/
+*.pt
+*.safetensors
+*.onnx
+# Outils
+node_modules/
+.venv/
+__pycache__/
+.cache/
+.DS_Store
+# Secrets
+.env
+*.key
+*.pem
+secrets*

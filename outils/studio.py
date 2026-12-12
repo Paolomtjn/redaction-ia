@@ -1,0 +1,134 @@
+"""
+Le studio : la plateforme en local sur le Mac, avec les boutons qui lancent les outils.
+Lancement : ./studio.sh   (ouvre http://localhost:8765)
+"""
+
+from __future__ import annotations
+
+import http.server
+import json
+import subprocess
+import sys
+import threading
+import time
+import uuid
+from pathlib import Path
+
+ICI = Path(__file__).resolve().parent
+ROOT = ICI.parent
+DOCS = ROOT / "docs"
+PY = sys.executable
+sys.path.insert(0, str(ICI))
+import construire  # noqa: E402
+import nouveau_sujet  # noqa: E402
+
+JOBS: dict[str, dict] = {}
+ACTIONS = {
+    # action : commande (liste) ; {slug} remplacé par le sujet
+    "preparer": [PY, str(ICI / "preparer.py"), "sujets/{slug}"],
+    "voix": [PY, str(ICI / "voix.py"), "sujets/{slug}"],
+    "monter": ["bash", str(ROOT / "video.sh"), "sujets/{slug}"],
+    "facecam": ["bash", str(ROOT / "facecam.sh")],
+    "publier": ["bash", str(ROOT / "publier.sh"), "{slug}"],
+    "veille": [PY, str(ROOT / "veille" / "run.py")],
+    "construire": [PY, str(ICI / "construire.py")],
+    "recuperer": ["bash", "-c", "git pull --rebase --autostash && " + PY + " outils/construire.py"],
+}
+
+
+def lancer_job(cmd: list[str]) -> str:
+    jid = uuid.uuid4().hex[:8]
+    job = {"journal": "$ " + " ".join(Path(c).name if "/" in c and i == 1 else c for i, c in enumerate(cmd)) + "\n", "fini": False, "ok": False}
+    JOBS[jid] = job
+
+    def run() -> None:
+        try:
+            p = subprocess.Popen(cmd, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)
+            for ligne in p.stdout:  # type: ignore[union-attr]
+                job["journal"] += ligne
+                job["journal"] = job["journal"][-20000:]
+            p.wait()
+            job["ok"] = p.returncode == 0
+            construire.construire()
+        except Exception as e:
+            job["journal"] += f"\nErreur : {e}\n"
+        job["journal"] += "\n✓ Terminé\n" if job["ok"] else "\n✗ Échec\n"
+        job["fini"] = True
+
+    threading.Thread(target=run, daemon=True).start()
+    return jid
+
+
+class Gestion(http.server.SimpleHTTPRequestHandler):
+    def __init__(self, *a, **k):
+        super().__init__(*a, directory=str(DOCS), **k)
+
+    def log_message(self, fmt, *args):  # silencieux
+        pass
+
+    def _json(self, code: int, data: dict) -> None:
+        b = json.dumps(data, ensure_ascii=False).encode()
+        self.send_response(code)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(b)))
+        self.end_headers()
+        self.wfile.write(b)
+
+    def end_headers(self):
+        self.send_header("Cache-Control", "no-store")
+        super().end_headers()
+
+    def do_GET(self):
+        chemin = self.path.split("?")[0]
+        if chemin == "/api/etat":
+            return self._json(200, {"studio": True})
+        if chemin.startswith("/api/job/"):
+            j = JOBS.get(chemin.rsplit("/", 1)[1])
+            return self._json(200 if j else 404, j or {"erreur": "inconnu"})
+        return super().do_GET()
+
+    def do_POST(self):
+        n = int(self.headers.get("Content-Length") or 0)
+        try:
+            corps = json.loads(self.rfile.read(n) or b"{}")
+        except Exception:
+            corps = {}
+        chemin = self.path.split("?")[0]
+        try:
+            if chemin == "/api/sujet":
+                slug = nouveau_sujet.creer(titre=corps.get("titre", ""), lien=corps.get("lien", ""), veille_id=corps.get("veille_id", ""))
+                construire.construire()
+                return self._json(200, {"slug": slug})
+            if chemin == "/api/statut":
+                f = ROOT / "sujets" / corps["slug"] / "sujet.json"
+                s = json.loads(f.read_text(encoding="utf-8"))
+                s["statut"] = corps["statut"]
+                f.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
+                construire.construire()
+                return self._json(200, {"ok": True})
+            if chemin == "/api/action":
+                a = corps.get("action")
+                if a not in ACTIONS:
+                    return self._json(400, {"erreur": "action inconnue"})
+                slug = corps.get("slug", "")
+                if "/" in slug or ".." in slug:
+                    return self._json(400, {"erreur": "sujet invalide"})
+                cmd = [c.replace("{slug}", slug) for c in ACTIONS[a]]
+                if a == "facecam" and corps.get("rush"):
+                    cmd.append(corps["rush"])
+                return self._json(200, {"job": lancer_job(cmd)})
+        except Exception as e:
+            return self._json(500, {"erreur": str(e)})
+        return self._json(404, {"erreur": "inconnu"})
+
+
+def main() -> None:
+    port = int(sys.argv[1]) if len(sys.argv) > 1 else 8765
+    construire.construire()
+    srv = http.server.ThreadingHTTPServer(("127.0.0.1", port), Gestion)
+    print(f"Studio ouvert : http://localhost:{port}   (ctrl + C pour fermer)")
+    srv.serve_forever()
+
+
+if __name__ == "__main__":
+    main()

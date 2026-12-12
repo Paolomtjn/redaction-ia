@@ -1,0 +1,423 @@
+# ============================================================
+#  SOURCES DE LA VEILLE IA / TECH
+# ============================================================
+#  Pour ajouter une source : copie un bloc et change les infos.
+#
+#  nom       : le nom affiché sur le site
+#  url       : l'adresse du flux RSS
+#  type      : labo | presse | communaute | politique
+#  fiabilite : 1 = officiel / très fiable
+#              2 = presse sérieuse
+#              3 = communauté, buzz (à vérifier)
+#  filtre_ia : true = on ne garde que les articles qui parlent
+#              d'IA / robotique / puces (utile pour la presse
+#              tech généraliste qui parle aussi de smartphones…)
+#  domaine   : (facultatif) le domaine de la société que ce flux
+#              couvre : travail, ecole, sante, culture, info,
+#              politique, justice, planete, guerre, economie,
+#              quotidien, sport, tech
+#  agregateur: true = flux Google News (le vrai média est
+#              repris automatiquement)
+# ============================================================
+
+sources:
+
+  # ---------- LABOS ET ENTREPRISES (sources officielles) ----------
+  - nom: OpenAI
+    url: https://openai.com/news/rss.xml
+    type: labo
+    fiabilite: 1
+  - nom: Anthropic
+    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml
+    type: labo
+    fiabilite: 1
+  - nom: Claude (blog)
+    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_claude.xml
+    type: labo
+    fiabilite: 1
+  - nom: Google DeepMind
+    url: https://deepmind.google/blog/rss.xml
+    type: labo
+    fiabilite: 1
+  - nom: Google (IA)
+    url: https://blog.google/technology/ai/rss/
+    type: labo
+    fiabilite: 1
+  - nom: Meta AI
+    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_meta_ai.xml
+    type: labo
+    fiabilite: 1
+  - nom: Mistral AI
+    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml
+    type: labo
+    fiabilite: 1
+  - nom: xAI
+    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_xainews.xml
+    type: labo
+    fiabilite: 1
+  - nom: Perplexity
+    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_perplexity_hub.xml
+    type: labo
+    fiabilite: 1
+  - nom: Microsoft (IA)
+    url: https://blogs.microsoft.com/feed/
+    filtre_ia: true
+    type: labo
+    fiabilite: 1
+  - nom: Nvidia
+    url: https://blogs.nvidia.com/feed/
+    type: labo
+    fiabilite: 1
+  - nom: Hugging Face
+    url: https://huggingface.co/blog/feed.xml
+    type: labo
+    fiabilite: 1
+
+  # ---------- PRESSE GÉNÉRALE : L'IA DANS LA SOCIÉTÉ ----------
+  - nom: The Guardian
+    url: https://news.google.com/rss/search?q=site:theguardian.com+%22artificial+intelligence%22+when:3d&hl=en-GB&gl=GB&ceid=GB:en
+    agregateur: true
+    type: presse
+    fiabilite: 2
+  - nom: BBC
+    url: https://feeds.bbci.co.uk/news/technology/rss.xml
+    type: presse
+    fiabilite: 2
+    filtre_ia: true
+  - nom: 404 Media
+    url: https://www.404media.co/rss/
+    type: presse
+    fiabilite: 2
+    filtre_ia: true
+  - nom: The Conversation (FR)
+    url: https://theconversation.com/fr/articles.atom
+    type: presse
+    fiabilite: 2
+    filtre_ia: true
+
+  # ---------- PRESSE TECH (anglais) ----------
+  - nom: TechCrunch
+    url: https://techcrunch.com/category/artificial-intelligence/feed/
+    type: presse
+    fiabilite: 2
+  - nom: The Verge
+    url: https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+    type: presse
+    fiabilite: 2
+  - nom: Wired
+    url: https://www.wired.com/feed/tag/ai/latest/rss
+    type: presse
+    fiabilite: 2
+  - nom: Ars Technica
+    url: https://feeds.arstechnica.com/arstechnica/technology-lab
+    type: presse
+    fiabilite: 2
+    filtre_ia: true
+  - nom: MIT Technology Review
+    url: https://www.technologyreview.com/topic/artificial-intelligence/feed
+    type: presse
+    fiabilite: 2
+  - nom: Simon Willison
+    url: https://simonwillison.net/atom/everything/
+    type: presse
+    fiabilite: 2
+    filtre_ia: true
+  - nom: IEEE Spectrum (robotique)
+    url: https://spectrum.ieee.org/feeds/topic/robotics.rss
+    type: presse
+    fiabilite: 2
+  - nom: Rest of World
+    url: https://restofworld.org/feed/latest/
+    type: presse
+    fiabilite: 2
+    filtre_ia: true
+
+  # ---------- PRESSE TECH (français) ----------
+  - nom: Numerama
+    url: https://www.numerama.com/feed/
+    type: presse
+    fiabilite: 2
+    filtre_ia: true
+  - nom: 01net
+    url: https://www.01net.com/feed/
+    type: presse
+    fiabilite: 2
+    filtre_ia: true
+  - nom: Le Monde Pixels
+    url: https://www.lemonde.fr/pixels/rss_full.xml
+    type: presse
+    fiabilite: 2
+    filtre_ia: true
+
+  # ---------- RÉSEAUX ET COMMUNAUTÉ (ça buzze ici en premier) ----------
+  # ---------- RUBRIQUES DE RÉFÉRENCE EN FRANÇAIS (nos modèles) ----------
+  - nom: Le Monde (IA)
+    url: https://www.lemonde.fr/intelligence-artificielle/rss_full.xml
+    type: presse
+    fiabilite: 1
+  - nom: Le Figaro (Tech & Web)
+    url: https://www.lefigaro.fr/rss/figaro_secteur_high-tech.xml
+    type: presse
+    fiabilite: 2
+    filtre_ia: true
+  - nom: Le Figaro (Médias)
+    url: https://www.lefigaro.fr/rss/figaro_medias.xml
+    type: presse
+    fiabilite: 2
+    filtre_ia: true
+    domaine: info
+  - nom: Libération
+    url: https://www.liberation.fr/arc/outboundfeeds/rss/?outputType=xml
+    type: presse
+    fiabilite: 2
+    filtre_ia: true
+  - nom: Les Échos
+    url: https://news.google.com/rss/search?q=site:lesechos.fr+%22intelligence+artificielle%22+when:3d&hl=fr&gl=FR&ceid=FR:fr
+    type: presse
+    fiabilite: 2
+    agregateur: true
+  - nom: France Info (IA)
+    url: https://www.francetvinfo.fr/internet/intelligence-artificielle.rss
+    type: presse
+    fiabilite: 2
+  - nom: France Info (Internet)
+    url: https://www.francetvinfo.fr/internet.rss
+    type: presse
+    fiabilite: 2
+    filtre_ia: true
+  - nom: Arte
+    url: https://news.google.com/rss/search?q=site:arte.tv+%22intelligence+artificielle%22&hl=fr&gl=FR&ceid=FR:fr
+    type: presse
+    fiabilite: 1
+    agregateur: true
+  - nom: Next
+    url: https://next.ink/feed/
+    type: presse
+    fiabilite: 2
+    filtre_ia: true
+  - nom: Usbek & Rica
+    url: https://usbeketrica.com/fr/rss
+    type: presse
+    fiabilite: 2
+    filtre_ia: true
+  - nom: Le Grand Continent
+    url: https://legrandcontinent.eu/fr/feed/
+    type: presse
+    fiabilite: 1
+    filtre_ia: true
+  - nom: Alternatives économiques
+    url: https://www.alternatives-economiques.fr/rss.xml
+    type: presse
+    fiabilite: 2
+    filtre_ia: true
+    domaine: economie
+
+  # ---------- COMMUNAUTÉ (remplace Reddit, qui bloque les robots) ----------
+  - nom: Lobsters (IA)
+    url: https://lobste.rs/t/ai.rss
+    type: communaute
+    fiabilite: 3
+
+  - nom: Hacker News
+    url: https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+OpenAI+OR+Anthropic+OR+Claude+OR+Gemini+OR+robot&points=80
+    type: communaute
+    fiabilite: 3
+  # Bluesky : chaque compte a un flux RSS, sur le modèle
+  #   https://bsky.app/profile/NOM_DU_COMPTE/rss
+  # Ajoute ici les comptes que tu suis, exemple :
+  # - nom: Bluesky – nom du compte
+  #   url: https://bsky.app/profile/exemple.bsky.social/rss
+  #   type: communaute
+  #   fiabilite: 3
+
+  # ---------- POLITIQUE ET RÉGULATION ----------
+  - nom: Politico Europe (tech)
+    url: https://www.politico.eu/section/technology/feed/
+    type: politique
+    fiabilite: 2
+  - nom: CNIL
+    url: https://www.cnil.fr/fr/rss.xml
+    type: politique
+    fiabilite: 1
+  - nom: AI Security Institute (UK)
+    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_aisi.xml
+    type: politique
+    fiabilite: 1
+  - nom: EU AI Act Newsletter
+    url: https://artificialintelligenceact.substack.com/feed
+    type: politique
+    fiabilite: 2
+  - nom: Import AI (Jack Clark)
+    url: https://importai.substack.com/feed
+    type: politique
+    fiabilite: 2
+
+  # ---------- GOOGLE NEWS PAR DOMAINE (ratisse tous les médias) ----------
+  # Une recherche en français et une en anglais pour chaque domaine.
+  - nom: Google News – Travail (FR)
+    url: https://news.google.com/rss/search?q=%22intelligence+artificielle%22+%28emploi+OR+travail+OR+licenciements+OR+salari%C3%A9s%29+when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: travail
+  - nom: Google News – Travail (EN)
+    url: https://news.google.com/rss/search?q=AI+%28jobs+OR+layoffs+OR+workers+OR+employment%29+when%3A2d&hl=en-US&gl=US&ceid=US:en
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: travail
+  - nom: Google News – École (FR)
+    url: https://news.google.com/rss/search?q=%22intelligence+artificielle%22+%28%C3%A9cole+OR+%C3%A9l%C3%A8ves+OR+enseignants+OR+%C3%A9tudiants+OR+universit%C3%A9%29+when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: ecole
+  - nom: Google News – École (EN)
+    url: https://news.google.com/rss/search?q=AI+%28schools+OR+students+OR+teachers+OR+education%29+when%3A2d&hl=en-US&gl=US&ceid=US:en
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: ecole
+  - nom: Google News – Santé (FR)
+    url: https://news.google.com/rss/search?q=%22intelligence+artificielle%22+%28sant%C3%A9+OR+m%C3%A9decin+OR+h%C3%B4pital+OR+patients%29+when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: sante
+  - nom: Google News – Santé (EN)
+    url: https://news.google.com/rss/search?q=AI+%28health+OR+doctors+OR+hospitals+OR+medicine%29+when%3A2d&hl=en-US&gl=US&ceid=US:en
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: sante
+  - nom: Google News – Culture (FR)
+    url: https://news.google.com/rss/search?q=%22intelligence+artificielle%22+%28artistes+OR+musique+OR+cin%C3%A9ma+OR+%22droit+d%27auteur%22%29+when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: culture
+  - nom: Google News – Culture (EN)
+    url: https://news.google.com/rss/search?q=AI+%28artists+OR+music+OR+Hollywood+OR+copyright%29+when%3A2d&hl=en-US&gl=US&ceid=US:en
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: culture
+  - nom: Google News – Info (FR)
+    url: https://news.google.com/rss/search?q=%28deepfake+OR+d%C3%A9sinformation+OR+journalisme%29+IA+when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: info
+  - nom: Google News – Info (EN)
+    url: https://news.google.com/rss/search?q=%28deepfake+OR+%22AI-generated%22+OR+%22AI+slop%22%29+%28misinformation+OR+news+OR+journalism%29+when%3A2d&hl=en-US&gl=US&ceid=US:en
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: info
+  - nom: Google News – Politique (FR)
+    url: https://news.google.com/rss/search?q=%28%22AI+Act%22+OR+%22r%C3%A9gulation+de+l%27IA%22+OR+%22loi+IA%22+OR+%22intelligence+artificielle%22+gouvernement%29+when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+    type: politique
+    fiabilite: 2
+    agregateur: true
+    domaine: politique
+  - nom: Google News – Politique (EN)
+    url: https://news.google.com/rss/search?q=%28%22AI+Act%22+OR+%22AI+regulation%22+OR+%22AI+law%22+OR+%22AI+policy%22%29+when%3A2d&hl=en-US&gl=US&ceid=US:en
+    type: politique
+    fiabilite: 2
+    agregateur: true
+    domaine: politique
+  - nom: Google News – Justice (FR)
+    url: https://news.google.com/rss/search?q=%22intelligence+artificielle%22+%28proc%C3%A8s+OR+tribunal+OR+%22vie+priv%C3%A9e%22+OR+surveillance+OR+CNIL%29+when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: justice
+  - nom: Google News – Justice (EN)
+    url: https://news.google.com/rss/search?q=AI+%28lawsuit+OR+court+OR+privacy+OR+surveillance%29+when%3A2d&hl=en-US&gl=US&ceid=US:en
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: justice
+  - nom: Google News – Planète (FR)
+    url: https://news.google.com/rss/search?q=%28%22data+center%22+OR+%22centre+de+donn%C3%A9es%22%29+%28eau+OR+%C3%A9lectricit%C3%A9+OR+%C3%A9nergie+OR+climat%29+when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: planete
+  - nom: Google News – Planète (EN)
+    url: https://news.google.com/rss/search?q=%22data+center%22+%28water+OR+electricity+OR+energy+OR+climate%29+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: planete
+  - nom: Google News – Guerre (FR)
+    url: https://news.google.com/rss/search?q=%22intelligence+artificielle%22+%28arm%C3%A9e+OR+d%C3%A9fense+OR+guerre+OR+cyberattaque%29+when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: guerre
+  - nom: Google News – Guerre (EN)
+    url: https://news.google.com/rss/search?q=AI+%28military+OR+Pentagon+OR+warfare+OR+drones%29+when%3A2d&hl=en-US&gl=US&ceid=US:en
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: guerre
+  - nom: Google News – Économie (FR)
+    url: https://news.google.com/rss/search?q=%22intelligence+artificielle%22+%28bulle+OR+investissements+OR+milliards%29+when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: economie
+  - nom: Google News – Économie (EN)
+    url: https://news.google.com/rss/search?q=%28%22AI+bubble%22+OR+%22AI+investment%22+OR+%22AI+spending%22%29+when%3A2d&hl=en-US&gl=US&ceid=US:en
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: economie
+  - nom: Google News – Vie quotidienne (FR)
+    url: https://news.google.com/rss/search?q=%28IA+OR+chatbot%29+%28adolescents+OR+solitude+OR+%22sant%C3%A9+mentale%22+OR+couple+OR+enfants%29+when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: quotidien
+  - nom: Google News – Vie quotidienne (EN)
+    url: https://news.google.com/rss/search?q=%28%22AI+companion%22+OR+chatbot%29+%28teens+OR+loneliness+OR+%22mental+health%22+OR+relationships%29+when%3A2d&hl=en-US&gl=US&ceid=US:en
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: quotidien
+  - nom: Google News – Sport (FR)
+    url: https://news.google.com/rss/search?q=%22intelligence+artificielle%22+%28sport+OR+football+OR+arbitrage%29+when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: sport
+  - nom: Google News – Sport (EN)
+    url: https://news.google.com/rss/search?q=AI+%28sports+OR+football+OR+soccer+OR+referees%29+when%3A2d&hl=en-US&gl=US&ceid=US:en
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: sport
+  - nom: Google News – Nouveaux modèles (FR)
+    url: https://news.google.com/rss/search?q=%28OpenAI+OR+Anthropic+OR+Gemini+OR+Mistral+OR+DeepSeek%29+%28lance+OR+d%C3%A9voile+OR+%22nouveau+mod%C3%A8le%22%29+when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: tech
+  - nom: Google News – Nouveaux modèles (EN)
+    url: https://news.google.com/rss/search?q=%28OpenAI+OR+Anthropic+OR+Gemini+OR+Mistral+OR+DeepSeek+OR+xAI%29+%28launch+OR+release+OR+unveils+OR+%22new+model%22%29+when%3A2d&hl=en-US&gl=US&ceid=US:en
+    type: presse
+    fiabilite: 2
+    agregateur: true
+    domaine: tech
+  # Études et sondages sur l'IA (souvent des sujets en or)
+  - nom: Google News – Études (FR)
+    url: https://news.google.com/rss/search?q=%28%22%C3%A9tude%22+OR+%22sondage%22+OR+%22rapport%22%29+%22intelligence+artificielle%22+when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+    type: presse
+    fiabilite: 2
+    agregateur: true
+  - nom: Google News – Études (EN)
+    url: https://news.google.com/rss/search?q=AI+%28study+OR+survey+OR+poll+OR+report%29+%28Pew+OR+researchers+OR+finds%29+when%3A2d&hl=en-US&gl=US&ceid=US:en
+    type: presse
+    fiabilite: 2
+    agregateur: true
