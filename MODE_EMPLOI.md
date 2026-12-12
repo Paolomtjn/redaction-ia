@@ -86,3 +86,15 @@ Modifie `docs/data/media.json` (nom, pseudo, devise), puis `python da/outils/log
 - Une vidéo a un défaut : corrige `script.md` et remonte (le montage est entièrement automatique, on peut le refaire autant de fois qu'on veut).
 - Un article ne s'affiche pas dans la vidéo (site qui bloque) : la carte se fait quand même avec le titre que tu indiques (`titre:` sous `ecran: article`).
 - Le disque est plein : supprime `~/media-ia/travail/` (fichiers de travail, tout se recrée).
+
+## Enregistrer une facecam
+
+1. Lance `./studio.sh`, puis *Vidéos* → « Filmer une facecam avec le prompteur » (ou directement http://localhost:8765/enregistrer.html). Safari ou Chrome.
+2. « Activer la caméra et le micro » : la Brio et le NT-USB Mini sont choisis tout seuls (sinon, choisis-les dans les listes). Vérifie la ligne « Caméra : 1920 × 1080 ».
+3. Image : si la webcam est tournée à 90°, choisis « À gauche » ou « À droite » (si l'image reste à l'envers, l'autre). Sinon, « Recadrer en 9:16 » donne directement du vertical. « Miroir » s'applique à l'aperçu et à la vidéo.
+4. Texte : charge un sujet (le texte de la voix s'affiche) ou colle le tien. Le prompteur défile en haut, juste sous l'objectif : la ligne à lire reste au niveau de la flèche jaune. Règle la vitesse, la taille et la largeur à droite.
+5. Parle quelques secondes : le vumètre doit rester dans le vert (pics vers −12 dB). S'il sature, baisse la molette du micro.
+6. **R** pour enregistrer (3-2-1, puis le texte défile), **R** pour arrêter. **Espace** : pause du prompteur ; **↑ ↓** : vitesse ; **Début** : retour au début.
+7. À l'arrêt, la prise est rangée dans `~/media-ia/rushes/` (nom horodaté). Elle apparaît ensuite dans « Monter ma facecam ».
+
+Regarde l'objectif, pas l'aperçu. Hors studio (page en ligne), la prise est seulement téléchargée : range-la toi-même dans `~/media-ia/rushes/`.

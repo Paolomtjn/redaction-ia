@@ -8,6 +8,8 @@ import {Titre, Frappe, Compteur} from '../components/texte';
 import {Entourage, Souligne, Fleche, Tampon} from '../components/main';
 import {Papier, Son} from '../components/objets';
 import {SceneProps} from './communs';
+import {evolvePath} from '@remotion/paths';
+import FRANCE from '../data/france.json';
 
 const md = (s = '') => s.replace(/\*([^*]+)\*/g, '*$1*');
 // Moment où un élément doit apparaître : sur son premier mot s'il est prononcé, sinon réparti sur la scène
@@ -33,18 +35,23 @@ const decouperNombre = (v: string) => {
 export const GTexte: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   const t = useTheme();
   const f = useCurrentFrame();
-  const taille = (p.texte || '').length > 60 ? 104 : 132;
+  const txt = (p.texte || '').replace(/\*/g, '');
+  const taille = txt.length > 70 ? 112 : txt.length > 40 ? 132 : 160;
+  const parLigne = 940 / (taille * 0.47);
+  const lignes = Math.ceil(txt.length / parLigne) + 1;
+  const haut = Math.max(300, 760 - (lignes * taille * 0.9) / 2);
+  const finTexte = 4 + txt.split(/\s+/).length * 4 + 14;
   return (
     <AbsoluteFill>
       <Fond />
       <Camera duree={duree} poussee={0.06} graine={g}>
         {p.source && <Source texte={p.source} />}
-        <div style={{position: 'absolute', left: 68, right: 70, top: 380}}>
+        <div style={{position: 'absolute', left: 68, right: 70, top: haut}}>
           <Titre texte={md(p.texte)} debut={4} ecart={4} taille={taille} />
+          <div style={{position: 'relative', height: 60}}><Souligne w={420} x={4} y={30} debut={Math.min(duree - 30, finTexte)} seed={g} epaisseur={11} /></div>
         </div>
-        <Souligne w={420} x={72} y={1150} debut={Math.min(duree - 30, 40)} seed={g} epaisseur={10} />
       </Camera>
-      <Son nom="feutre" a={Math.min(duree - 30, 40)} graine={g} volume={0.35} />
+      <Son nom="feutre" a={Math.min(duree - 30, finTexte)} graine={g} volume={0.35} />
     </AbsoluteFill>
   );
 };
@@ -248,7 +255,61 @@ export const GCitation: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   );
 };
 
+
+// Carte animée : la France se dessine, la caméra s'approche, les villes s'allument avec leur valeur
+export const GCarte: React.FC<SceneProps> = ({duree, mots, g, p}) => {
+  const t = useTheme();
+  const f = useCurrentFrame();
+  const F: any = FRANCE;
+  const pts: [string, number, string][] = (p.barres || '').split('|').map((x: string) => {
+    const [a, b] = x.split('=').map((y) => y.trim());
+    return [a, parseFloat((b || '0').replace(',', '.')), b];
+  });
+  const max = Math.max(...pts.map((x) => x[1])) || 1;
+  const X = 90, Y = 380;
+  const trace = prog(f, 2, 40, E.feutre);
+  const ev = evolvePath(trace, F.pays.FRA);
+  const n = pts.length;
+  return (
+    <AbsoluteFill>
+      <Fond />
+      <Camera duree={duree} poussee={0.0} graine={g} cadres={[{f: 0, z: 0.94, y: 780}, {f: 30, z: 1.04, y: 800, d: 60} as any]}>
+        {p.source && <Source texte={p.source} />}
+        <div style={{position: 'absolute', left: 68, right: 70, top: 250}}>
+          <Titre texte={md(p.titre || '')} taille={84} debut={0} />
+        </div>
+        <svg width={F.w} height={F.h} style={{position: 'absolute', left: X, top: Y, overflow: 'visible'}}>
+          {Object.entries(F.pays).filter(([k]) => k !== 'FRA').map(([k, d]: any) => (
+            <path key={k} d={d} fill="none" stroke={t.texteFond} strokeOpacity={0.18 * prog(f, 0, 20)} strokeWidth={2} />
+          ))}
+          <path d={F.pays.FRA} fill={t.texteFond} fillOpacity={0.07 * prog(f, 30, 20)} stroke={t.texteFond} strokeWidth={3.5} strokeLinejoin="round" strokeDasharray={ev.strokeDasharray} strokeDashoffset={ev.strokeDashoffset} />
+          {pts.map(([nom, v, brut], i) => {
+            const c = F.villes[nom];
+            if (!c) return null;
+            const a = Math.max(36 + i * 10, moment(mots, nom, i, n, duree));
+            const pp = prog(f, a, 16, E.ressort);
+            const r = 14 + 46 * Math.sqrt(v / max);
+            const der = v === max;
+            const onde = prog(f, a, 40, E.sortie);
+            const gauche = c[0] > 560;
+            return (
+              <g key={i} opacity={pp > 0 ? 1 : 0}>
+                <circle cx={c[0]} cy={c[1]} r={r * (1 + onde * 1.6)} fill="none" stroke={der ? t.accent : t.papier} strokeWidth={3} opacity={1 - onde} />
+                <circle cx={c[0]} cy={c[1]} r={r * pp} fill={der ? t.accent : t.papier} opacity={0.92} />
+                <text x={c[0] + (gauche ? -r - 14 : r + 14)} y={c[1] + 4} textAnchor={gauche ? 'end' : 'start'} style={{fontFamily: t.titre, fontWeight: t.titreGraisse, fontSize: der ? 84 : 64, fill: der ? t.accent : t.texteFond}} opacity={pp}>+{brut} %</text>
+                <text x={c[0] + (gauche ? -r - 14 : r + 14)} y={c[1] + 40} textAnchor={gauche ? 'end' : 'start'} style={{fontFamily: t.doc, fontSize: 24, fill: t.attenue, textTransform: 'uppercase'}} opacity={pp}>{nom}</text>
+              </g>
+            );
+          })}
+        </svg>
+      </Camera>
+      <Son nom="feutre" a={2} graine={g} volume={0.35} />
+      {pts.map(([nom], i) => <Son key={i} nom="clic" a={Math.max(36 + i * 10, moment(mots, nom, i, n, duree))} graine={g + i} volume={0.42} />)}
+    </AbsoluteFill>
+  );
+};
+
 export const SCENES_GENERIQUES: Record<string, React.FC<SceneProps>> = {
   texte: GTexte, titre: GTexte, chiffre: GChiffre, article: GArticle, chronologie: GChronologie,
-  comparaison: GComparaison, liste: GListe, etapes: GListe, schema: GListe, citation: GCitation,
+  comparaison: GComparaison, carte: GCarte, liste: GListe, etapes: GListe, schema: GListe, citation: GCitation,
 };

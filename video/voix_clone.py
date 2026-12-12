@@ -115,6 +115,9 @@ def normaliser_whisper(mots: list[dict]) -> list[dict]:
             out.append(dict(w))
     for w in out:
         w["mot"] = nombres_en_lettres(re.sub(r"(\d)\.(\d)", r"\1,\2", w["mot"]))
+        nu = re.sub(r"[^\w%€$]", "", w["mot"])
+        if nu in UNITES:  # unité isolée : « Wh » → « wattheures »
+            w["mot"] = UNITES[nu]
     return out
 
 
@@ -141,7 +144,8 @@ def unites(texte: str) -> list[str]:
     """Unités de comparaison : minuscules, sans accents, découpées sur tout ce qui n'est pas lettre/chiffre."""
     t = unicodedata.normalize("NFD", texte.lower())
     t = "".join(c for c in t if unicodedata.category(c) != "Mn")
-    return re.findall(r"[a-z0-9]+", t)
+    # le pluriel ne s'entend pas : « wattheure » = « wattheures »
+    return [re.sub(r"(?<=\w\w\w)[sx]$", "", u) for u in re.findall(r"[a-z0-9]+", t)]
 
 
 def phrases(texte: str, max_car: int = 220) -> list[str]:
@@ -335,10 +339,12 @@ def aligner(origine: list[str], parle: list[str], whisper: list[dict], duree: fl
         i = j
     mots = []
     for k in range(n):
-        d = max(0.0, debut[k])
+        d = min(max(0.0, debut[k]), max(0.0, duree - 0.05))
         f = max(d + 0.05, fin[k])
         if mots and d < mots[-1]["debut"]:
             d = mots[-1]["debut"]
+        if mots and mots[-1]["fin"] > d:  # pas de chevauchement entre deux mots
+            mots[-1]["fin"] = round(max(mots[-1]["debut"], d), 3)
         mots.append({"mot": origine[k], "debut": round(d, 3), "fin": round(min(f, duree), 3)})
     return mots, fidelite
 

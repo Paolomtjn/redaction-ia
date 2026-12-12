@@ -371,7 +371,7 @@
        "texte": "Une requête, c'est une goutte. Combien de *gouttes* ?"
       },
       "voix": "Une requête, c'est une goutte. La vraie question, c'est le **nombre** de gouttes. Et ce chiffre-là, OpenAI ne le donne pas.",
-      "mots": 23,
+      "mots": 21,
       "duree": 8.58,
       "debut": 148.1
      }
@@ -1576,8 +1576,8 @@
    "faits": [],
    "slug": "presentation-contrecoup",
    "script": {
-    "mots": 133,
-    "duree": 53.6,
+    "mots": 135,
+    "duree": 54.4,
     "blocs": [
      {
       "partie": "accroche",
@@ -1644,7 +1644,7 @@
       },
       "voix": "Machinal : parce que l'IA change aussi ce qu'on fait **sans y penser**. Abonne-toi, et dis-moi en commentaire quel sujet tu veux qu'on creuse.",
       "mots": 23,
-      "duree": 8.58,
+      "duree": 9.35,
       "debut": 45.07
      }
     ],

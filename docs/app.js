@@ -526,7 +526,7 @@ async function pageVideos() {
   return `<div class="entete"><div><h1>Vidéos</h1><p class="chapo">Les vidéos finies, prêtes à publier : lecteur, cover, description à copier (sources et mentions comprises), téléchargement.</p></div></div>
   ${L.length ? `<div class="videos">${L.map(carteVideo).join("")}</div>` : '<div class="vide">Aucune vidéo finie pour l\'instant.</div>'}
   <div class="panneau studio-seul" style="margin-top:26px"><h3>Monter ma facecam</h3>
-  <p class="petit">Dépose ta vidéo dans <code>~/media-ia/rushes/</code> (elle ne part jamais en ligne), puis choisis-la ici. Coupe des blancs, recadrage sur ton visage, sous-titres, bandeau, musique : tout est automatique.</p>
+  <p class="petit"><a href="enregistrer.html"><b>Filmer une facecam avec le prompteur</b></a> (elle arrive toute seule dans <code>~/media-ia/rushes/</code>), ou dépose ta vidéo dans <code>~/media-ia/rushes/</code> (elle ne part jamais en ligne), puis choisis-la ici. Coupe des blancs, recadrage sur ton visage, sous-titres, bandeau, musique : tout est automatique.</p>
   <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
     <select id="fc-rush" class="champ"><option value="">Chargement des rushes…</option></select>
     <input id="fc-titre" class="champ" placeholder="Titre affiché au début" style="flex:1;min-width:220px">

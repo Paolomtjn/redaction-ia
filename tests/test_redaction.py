@@ -31,7 +31,8 @@ class Securite(unittest.TestCase):
 
     def test_aucune_voix_ni_rush(self):
         interdits = re.compile(r"(\.wav|\.m4a|\.flac|\.aac|voix-vraie|voix_|^voix/|rushes/|\.pt$|\.safetensors$|\.onnx$)", re.I)
-        fautifs = [f for f in self.fichiers_suivis() if interdits.search(f)]
+        # exceptions : les effets sonores synthétisés (aucune voix) et le code des outils
+        fautifs = [f for f in self.fichiers_suivis() if interdits.search(f) and not f.startswith("motion/public/sons/") and not f.endswith(".py")]
         self.assertEqual(fautifs, [], f"Fichiers de voix/rush/modèle suivis par git : {fautifs}")
 
     def test_aucun_secret(self):
