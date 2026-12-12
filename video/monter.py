@@ -495,8 +495,8 @@ def construire_sous_titres(atelier: C.Atelier, bloc: dict, sur_video: bool = Fal
     return out
 
 
-def construire_bandeau(atelier: C.Atelier, domaine: str) -> dict:
-    lab = THEMES.get(domaine, "")
+def construire_bandeau(atelier: C.Atelier, domaine: str, breaking: bool = False) -> dict:
+    lab = "● Dernière minute" if breaking else THEMES.get(domaine, "")
     corps = (f'<div class="calque marque" data-id="m" style="position:absolute;left:72px;top:190px">{C.esc(MEDIA["nom"])}<i></i></div>'
              f'<div class="calque domaine" data-id="d" style="position:absolute;right:72px;top:200px">{C.esc(lab)}</div>')
     clair = {r["id"]: r for r in atelier.rendre(corps)}
@@ -595,9 +595,10 @@ def monter(dossier: Path, apercu: bool = False, qualite: str = "normale") -> Pat
     sujet = json.loads((dossier / "sujet.json").read_text(encoding="utf-8")) if (dossier / "sujet.json").exists() else {}
     domaine = sc["meta"].get("domaine") or sujet.get("domaine", "tech")
     blocs = sc["blocs"]
+    breaking = sc["meta"].get("format", "") == "breaking"   # format court (15-20 s), tout sur encre, bandeau « Dernière minute »
     for i, b in enumerate(blocs):
         b["mots"] = mots_de(b["voix"])
-        b["fond"] = b["ecran"].get("fond") or ("encre" if b["partie"] in ("accroche", "chute") else "papier")
+        b["fond"] = b["ecran"].get("fond") or ("encre" if b["partie"] in ("accroche", "chute") or breaking else "papier")
 
     # La voix : vraie voix (voix-vraie.wav) ou reconstruite (voix.wav) ; sinon pas de voix.
     voix_wav, voix_type = None, "aucune"
@@ -622,7 +623,7 @@ def monter(dossier: Path, apercu: bool = False, qualite: str = "normale") -> Pat
         for b in blocs:
             calques += construire_visuels(atelier, b, dossier)
             calques += construire_sous_titres(atelier, b)
-        bandeau = construire_bandeau(atelier, domaine)
+        bandeau = construire_bandeau(atelier, domaine, breaking)
         sources_noms = []
         for s in sujet.get("sources", []):
             if s.get("media") and s["media"] not in sources_noms:

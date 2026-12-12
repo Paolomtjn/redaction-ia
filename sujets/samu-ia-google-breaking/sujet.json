@@ -1,0 +1,60 @@
+{
+  "titre": "Dernière minute : le Samu débordé, l'IA de Google soupçonnée",
+  "statut": "montage",
+  "domaine": "sante",
+  "format": "breaking",
+  "angle": "Version courte (20 s) du sujet « L'IA de Google fait-elle déborder le Samu ? » : ce qu'on sait, ce qu'on ne sait pas.",
+  "resume": "Format breaking : 3 plans, sur encre, bandeau « Dernière minute ». Mêmes faits vérifiés que le sujet long.",
+  "cree_le": "2026-12-12 03:10",
+  "origine": "veille",
+  "sources": [
+    {
+      "titre": "INFO RADIO FRANCE. L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an",
+      "lien": "https://www.franceinfo.fr/sante/hopital/info-radio-france-l-ia-de-google-suspecte-de-surcharger-les-centres-de-regulation-du-samu-les-appels-en-forte-hausse-sur-un-an_8323029.html",
+      "media": "franceinfo / France Inter",
+      "date": "10/12/2026"
+    },
+    {
+      "titre": "L'IA de Google surcharge les centres de régulation du Samu, le ministère de la Santé se saisit du dossier",
+      "lien": "https://www.ici.fr/infos/sante-sciences/l-ia-de-google-surcharge-les-centres-de-regulation-du-samu-le-ministere-de-la-sante-se-saisit-du-dossier-1809400",
+      "media": "ICI (France Inter)",
+      "date": "10/12/2026"
+    },
+    {
+      "titre": "Explosion des appels au Samu : le ministère de la Santé cherche à mesurer la responsabilité de l’IA",
+      "lien": "https://www.whatsupdoc-lemag.fr/article/explosion-des-appels-au-samu-le-ministere-de-la-sante-cherche-mesurer-la-responsabilite-de",
+      "media": "What's up doc (dépêche AFP)",
+      "date": "11/12/2026"
+    }
+  ],
+  "faits": [
+    {
+      "fait": "Entre septembre 2025 et septembre 2026, les appels au Samu ont augmenté d'environ 5 % à Toulouse, 10 % à Lyon, Nantes et Angers, 17 % à Marseille et 20 à 25 % en région parisienne (enquête France Inter).",
+      "sources": [
+        0,
+        1,
+        4,
+        7
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "Au moins deux unités du Samu ont lancé des enquêtes internes ; le ministère de la Santé a contacté Google pour chercher une solution algorithmique.",
+      "sources": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "verifie": true
+    },
+    {
+      "fait": "La causalité n'est pas démontrée ; le ministère évoque aussi les épidémies hivernales.",
+      "sources": [
+        0,
+        2
+      ],
+      "verifie": true
+    }
+  ]
+}

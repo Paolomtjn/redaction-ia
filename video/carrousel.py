@@ -79,6 +79,9 @@ def creer(dossier: Path) -> Path:
     sc = script_md.lire(dossier / "script.md")
     sujet = json.loads((dossier / "sujet.json").read_text(encoding="utf-8")) if (dossier / "sujet.json").exists() else {}
     meta = sc["meta"]
+    if meta.get("format") == "breaking":
+        print("· Format breaking : pas de carrousel.")
+        return ROOT / "docs" / "videos" / slug
     domaine = meta.get("domaine") or sujet.get("domaine", "tech")
     blocs = [b for b in sc["blocs"] if b["voix"]]
     total = len(blocs) + 2

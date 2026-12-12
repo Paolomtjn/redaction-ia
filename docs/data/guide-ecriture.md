@@ -72,3 +72,16 @@ Texte…
 | `image` | `fichier`, `credit` | Une image libre de droits (dans le dossier du sujet) |
 
 Toutes acceptent `source:` (affichée en petit sous le visuel), `fond: encre` ou `fond: papier` (par défaut : encre pour l'accroche et la chute, papier pour le reste), et `duree:` (durée minimale du bloc en secondes).
+
+## Le format « breaking » (15 à 20 s)
+
+Pour une info chaude, le jour même. Ajoute `format: breaking` dans l'en-tête du script : toute la vidéo passe sur fond encre, le bandeau affiche « ● Dernière minute », et il n'y a pas de carrousel.
+
+- **3 blocs, 45 mots maximum** : `accroche` (le fait en un chiffre ou une phrase), `fait` (la source, en carte d'article), `chute` (ce qu'on ne sait pas encore).
+- Les mêmes règles que pour une vidéo longue : deux sources, pas de conditionnel qui fait peur, et toujours **ce qui n'est pas encore établi**.
+- Renvoie vers la version longue si elle existe (« le décryptage complet est sur le compte »), en description plutôt qu'à l'oral.
+- Exemple : `sujets/samu-ia-google-breaking/script.md`.
+
+## Le carrousel Instagram
+
+Il est fabriqué tout seul à chaque montage (`./video.sh`), à partir du même script : une image de titre, une image par bloc (le visuel + le texte), une image de sources. Format 4:5 (1080 × 1350). À la main : `python video/carrousel.py sujets/<nom>`. Conseil : un carrousel se lit, la vidéo s'écoute ; si un bloc est très long, coupe-le en deux blocs.
