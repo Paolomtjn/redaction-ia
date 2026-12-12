@@ -62,7 +62,7 @@ export const Titre: React.FC<{texte: string; debut?: number; ecart?: number; tai
         return (
           <span key={i} style={{display: 'inline-block', verticalAlign: 'top', margin: '0 0.2em 0 -0.02em'}}>
             <span style={{display: 'inline-block', transform: `translateY(${y}%)`, opacity: op, filter: p < 0.98 ? `blur(${(1 - p) * 6}px)` : undefined, position: 'relative', zIndex: 0, color: m.surligne && f > d + 10 ? t.encre : undefined, textDecoration: 'none'}}>
-              {m.accent && <svg viewBox="0 0 100 10" preserveAspectRatio="none" style={{position: 'absolute', left: '-2%', bottom: '-0.06em', width: '104%', height: '0.13em', overflow: 'visible', zIndex: -1}}>
+              {m.accent && <svg viewBox="0 0 100 10" preserveAspectRatio="none" style={{position: 'absolute', left: '-2%', bottom: '0.03em', width: '104%', height: '0.1em', overflow: 'visible', zIndex: -1}}>
                 <path d="M1 6 C 30 3.6, 62 7.6, 99 4.6" stroke={t.accent} strokeWidth={7} strokeLinecap="round" fill="none" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - trait} />
               </svg>}
               {m.surligne && <SurligneurBloc debut={d + 8} seed={i + 2} couleur={couleurSurligne} />}

@@ -28,7 +28,7 @@ export const PISTES: Record<string, Piste> = {
     fond: '#10243F', fondProfond: '#0A1729', papier: '#F2F1EC', encre: '#14181F', texteFond: '#F2F1EC',
     accent: '#EEFF41', accent2: '#FF5B3A', attenue: '#8FA3BF',
     titre: 'Machinal Titre A', texte: 'Machinal Texte A', doc: 'Machinal Doc A',
-    titreCasse: 'upper', titreInterlettre: 0.005, titreInterligne: 0.86, titreGraisse: 850,
+    titreCasse: 'upper', titreInterlettre: 0.005, titreInterligne: 1.0, titreGraisse: 850,
     signature: 'surligneur', surligneurMelange: 'multiply',
   },
   archive: {
