@@ -24,7 +24,7 @@ J'ai préféré soigner 5 vidéos plutôt que de les faire toutes. La voix de «
 
 ## Ce que tu dois faire
 
-1. **Écouter ta voix** sur les 5 vidéos. Un passage reste fragile : dans Samu, « L'IA » peut s'entendre « Yann » (scène 4). Dis-moi si le timbre te va. Sinon, enregistre 1 à 2 minutes de plus dans le Studio.
+1. **Écouter ta voix** sur les 5 vidéos. J'ai corrigé les accidents de voix que j'ai repérés : « L'IA » entendu « Yann » dans Samu, « requête » et « AFP » dans l'eau, une répétition parasite dans la vidéo police. Dis-moi si le timbre te va. Sinon, enregistre 1 à 2 minutes de plus dans le Studio.
 2. **Réserver le domaine machinal.media** et le pseudo TikTok **machinal.media**. Je n'ai pas pu vérifier Instagram : fais-le à la main.
 3. **Rechercher la marque** « Machinal » à l'INPI (data.inpi.fr) et à l'EUIPO avant de créer les comptes.
 4. **Activer les robots** : lance `./activer-robots.sh` (ton jeton GitHub n'a pas le droit `workflow`).
@@ -40,6 +40,12 @@ J'ai préféré soigner 5 vidéos plutôt que de les faire toutes. La voix de «
 - **Les retours de Claude** (4 passages ce soir) sont appliqués. Sous-titres sans boîtes, avec un trait de feutre sous le mot dit. Jaune rationné, un seul élément jaune par plan. Titres plus aérés, texte des cartes agrandi, aucun élément dans la bande des sous-titres. Les gouttes de la douche tombent sur la feuille de l'AFP (raccord), et des bulles de messages montrent l'échelle des « 2,5 milliards ».
 - **Le disque** : j'ai supprimé MusicGen (18,5 Go, licence non commerciale), comme Claude l'avait conseillé. Whisper et Chatterbox sont gardés.
 - **Toutes les sources** (polices, sons, musique, cartes Natural Earth, moteur, voix) sont dans `CREDITS.md`.
+
+## Pour la prochaine session
+
+- **Présidentielle et IA** : la voix se génère encore à minuit ; la vidéo sera montée en premier.
+- Resserrer l'accroche des 10 premières secondes (conseil de Claude) et remplir le bas de l'écran sur les plans « chiffre ».
+- Les fichiers des anciennes polices (Fraunces, Schibsted) sont encore dans `docs/assets/fonts/`, mais plus rien ne les utilise. Je ne les ai pas supprimés : à toi de dire si je peux le faire.
 
 ## Les liens
 
