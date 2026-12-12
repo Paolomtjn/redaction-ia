@@ -922,316 +922,316 @@
   {
    "id": "s7",
    "fichier": "voix/chatgpt-eau-electricite/s7.wav",
-   "duree": 12.96,
+   "duree": 15.22,
    "mots": [
     {
      "mot": "Surtout,",
      "debut": 0,
-     "fin": 0.42
+     "fin": 0.46
     },
     {
      "mot": "l'eau",
-     "debut": 0.46,
-     "fin": 1
-    },
-    {
-     "mot": "ne",
-     "debut": 1,
+     "debut": 0.98,
      "fin": 1.08
     },
     {
-     "mot": "manque",
+     "mot": "ne",
      "debut": 1.08,
-     "fin": 1.3
+     "fin": 1.24
+    },
+    {
+     "mot": "manque",
+     "debut": 1.24,
+     "fin": 1.4
     },
     {
      "mot": "pas",
-     "debut": 1.3,
-     "fin": 1.46
+     "debut": 1.4,
+     "fin": 1.64
     },
     {
      "mot": "en",
-     "debut": 1.46,
-     "fin": 1.56
+     "debut": 1.64,
+     "fin": 1.78
     },
     {
      "mot": "moyenne.",
-     "debut": 1.56,
-     "fin": 1.92
+     "debut": 1.78,
+     "fin": 2.2
     },
     {
      "mot": "Elle",
-     "debut": 2.66,
-     "fin": 3.1
+     "debut": 3.18,
+     "fin": 3.66
     },
     {
      "mot": "manque",
-     "debut": 3.1,
-     "fin": 3.32
+     "debut": 3.66,
+     "fin": 3.94
     },
     {
      "mot": "quelque",
-     "debut": 3.32,
-     "fin": 3.56
+     "debut": 3.94,
+     "fin": 4.14
     },
     {
-     "mot": "part.«",
-     "debut": 3.56,
-     "fin": 3.9
+     "mot": "part.",
+     "debut": 4.14,
+     "fin": 4.54
     },
     {
-     "mot": "L'eau",
-     "debut": 4.06,
-     "fin": 4.62
+     "mot": "« L'eau",
+     "debut": 5.08,
+     "fin": 5.34
     },
     {
      "mot": "est",
-     "debut": 4.62,
-     "fin": 4.84
+     "debut": 5.34,
+     "fin": 5.54
     },
     {
      "mot": "par",
-     "debut": 4.84,
-     "fin": 5
+     "debut": 5.54,
+     "fin": 5.66
     },
     {
      "mot": "nature",
-     "debut": 5,
-     "fin": 5.32
-    },
-    {
-     "mot": "une",
-     "debut": 5.32,
-     "fin": 5.66
-    },
-    {
-     "mot": "ressource",
-     "debut": 5.66,
-     "fin": 6.06
-    },
-    {
-     "mot": "locale",
-     "debut": 6.06,
-     "fin": 6.52
-    },
-    {
-     "mot": "et",
-     "debut": 6.52,
-     "fin": 6.62
-    },
-    {
-     "mot": "saisonnière»,",
-     "debut": 6.62,
-     "fin": 7.22
-    },
-    {
-     "mot": "rappelle",
-     "debut": 7.24,
-     "fin": 7.72
-    },
-    {
-     "mot": "le",
-     "debut": 7.72,
-     "fin": 7.9
-    },
-    {
-     "mot": "chercheur",
-     "debut": 7.9,
-     "fin": 8.28
-    },
-    {
-     "mot": "Shaolei",
-     "debut": 8.28,
-     "fin": 8.658
-    },
-    {
-     "mot": "Ren.",
-     "debut": 8.658,
-     "fin": 8.82
-    },
-    {
-     "mot": "Et",
-     "debut": 8.82,
-     "fin": 9.08
-    },
-    {
-     "mot": "selon",
-     "debut": 9.08,
-     "fin": 9.32
-    },
-    {
-     "mot": "l'AFP,",
-     "debut": 9.32,
-     "fin": 9.48
-    },
-    {
-     "mot": "ces",
-     "debut": 9.8,
-     "fin": 10.22
-    },
-    {
-     "mot": "chiffres",
-     "debut": 10.22,
-     "fin": 10.68
-    },
-    {
-     "mot": "n'ont",
-     "debut": 10.68,
-     "fin": 10.96
-    },
-    {
-     "mot": "pas",
-     "debut": 10.96,
-     "fin": 11.08
-    },
-    {
-     "mot": "été",
-     "debut": 11.08,
-     "fin": 11.28
-    },
-    {
-     "mot": "vérifiés",
-     "debut": 11.28,
-     "fin": 11.84
-    },
-    {
-     "mot": "de",
-     "debut": 11.84,
-     "fin": 11.9
-    },
-    {
-     "mot": "façon",
-     "debut": 11.9,
-     "fin": 12.12
-    },
-    {
-     "mot": "indépendante.",
-     "debut": 12.12,
-     "fin": 12.82
-    }
-   ],
-   "fidelite": 0.927,
-   "mots_par_seconde": 3.01,
-   "texte": "Surtout, l'eau ne manque pas en moyenne. Elle manque quelque part. « L'eau est par nature une ressource locale et saisonnière », rappelle le chercheur Shaolei Ren. Et selon l'AFP, ces chiffres n'ont pas été vérifiés de façon indépendante.",
-   "texte_prononce": "Surtout, l'eau ne manque pas en moyenne. Elle manque quelque part.« L'eau est par nature une ressource locale et saisonnière», rappelle le chercheur Shaolei Ren. Et selon l'AFP, ces chiffres n'ont pas été vérifiés de façon indépendante.",
-   "transcription": "Surtout, l 'eau ne manque pas en moyenne. Elle manque quelque part. L 'eau est par nature une ressource locale et saisonnière, rappelle le chercheur Shao Leran. Et selon l 'AF, ces chiffres n 'ont pas été vérifiés de façon indépendante."
-  },
-  {
-   "id": "s8",
-   "fichier": "voix/chatgpt-eau-electricite/s8.wav",
-   "duree": 11.83,
-   "mots": [
-    {
-     "mot": "Une",
-     "debut": 0,
-     "fin": 0.14
-    },
-    {
-     "mot": "requête,",
-     "debut": 0.14,
-     "fin": 0.6
-    },
-    {
-     "mot": "c'est",
-     "debut": 0.6,
-     "fin": 1.06
-    },
-    {
-     "mot": "une",
-     "debut": 1.06,
-     "fin": 1.18
-    },
-    {
-     "mot": "goutte.",
-     "debut": 1.18,
-     "fin": 1.54
-    },
-    {
-     "mot": "La",
-     "debut": 3.16,
-     "fin": 3.56
-    },
-    {
-     "mot": "vraie",
-     "debut": 3.56,
-     "fin": 3.92
-    },
-    {
-     "mot": "question,",
-     "debut": 3.92,
-     "fin": 4.26
-    },
-    {
-     "mot": "c'est",
-     "debut": 4.36,
-     "fin": 5.02
-    },
-    {
-     "mot": "le",
-     "debut": 5.02,
-     "fin": 5.08
-    },
-    {
-     "mot": "nombre",
-     "debut": 5.08,
-     "fin": 5.38
-    },
-    {
-     "mot": "de",
-     "debut": 5.38,
-     "fin": 5.66
-    },
-    {
-     "mot": "gouttes.",
      "debut": 5.66,
      "fin": 6.04
     },
     {
-     "mot": "Et",
-     "debut": 7.78,
-     "fin": 8.18
+     "mot": "une",
+     "debut": 6.04,
+     "fin": 6.38
     },
     {
-     "mot": "ce",
-     "debut": 8.18,
-     "fin": 8.3
+     "mot": "ressource",
+     "debut": 6.38,
+     "fin": 6.76
     },
     {
-     "mot": "chiffre-là,",
-     "debut": 8.3,
-     "fin": 8.9
+     "mot": "locale",
+     "debut": 6.76,
+     "fin": 7.3
     },
     {
-     "mot": "OpenAI",
-     "debut": 9,
-     "fin": 9.76
+     "mot": "et",
+     "debut": 7.3,
+     "fin": 7.42
     },
     {
-     "mot": "ne",
-     "debut": 9.76,
-     "fin": 10.14
+     "mot": "saisonnière»,",
+     "debut": 7.42,
+     "fin": 7.98
+    },
+    {
+     "mot": "rappelle",
+     "debut": 8.22,
+     "fin": 8.54
     },
     {
      "mot": "le",
-     "debut": 10.14,
-     "fin": 10.26
+     "debut": 8.54,
+     "fin": 8.76
+    },
+    {
+     "mot": "chercheur",
+     "debut": 8.76,
+     "fin": 9.2
+    },
+    {
+     "mot": "Shaolei",
+     "debut": 9.2,
+     "fin": 9.564
+    },
+    {
+     "mot": "Ren.",
+     "debut": 9.564,
+     "fin": 9.72
+    },
+    {
+     "mot": "Et",
+     "debut": 9.72,
+     "fin": 10
+    },
+    {
+     "mot": "selon",
+     "debut": 10,
+     "fin": 10.24
+    },
+    {
+     "mot": "l'AFP,",
+     "debut": 10.24,
+     "fin": 10.84
+    },
+    {
+     "mot": "ces",
+     "debut": 11.3,
+     "fin": 11.38
+    },
+    {
+     "mot": "chiffres",
+     "debut": 11.38,
+     "fin": 11.72
+    },
+    {
+     "mot": "n'ont",
+     "debut": 11.72,
+     "fin": 11.86
+    },
+    {
+     "mot": "pas",
+     "debut": 11.86,
+     "fin": 12.08
+    },
+    {
+     "mot": "été",
+     "debut": 12.08,
+     "fin": 12.24
+    },
+    {
+     "mot": "vérifiés",
+     "debut": 12.24,
+     "fin": 12.88
+    },
+    {
+     "mot": "de",
+     "debut": 12.88,
+     "fin": 13.04
+    },
+    {
+     "mot": "façon",
+     "debut": 13.04,
+     "fin": 13.34
+    },
+    {
+     "mot": "indépendante.",
+     "debut": 13.34,
+     "fin": 14.18
+    }
+   ],
+   "fidelite": 0.951,
+   "mots_par_seconde": 2.56,
+   "texte": "Surtout, l'eau ne manque pas en moyenne. Elle manque quelque part. « L'eau est par nature une ressource locale et saisonnière », rappelle le chercheur Shaolei Ren. Et selon l'AFP, ces chiffres n'ont pas été vérifiés de façon indépendante.",
+   "texte_prononce": "Surtout, l'eau ne manque pas en moyenne. Elle manque quelque part.« L'eau est par nature une ressource locale et saisonnière», rappelle le chercheur Shaolei Ren. Et selon l'a-èf-pé, ces chiffres n'ont pas été vérifiés de façon indépendante.",
+   "transcription": "Surtout, l 'eau ne manque pas en moyenne. Elle manque quelque part. L 'eau est par nature une ressource locale et saisonnière, rappelle le chercheur Chao -les -Ran et selon l 'AFP, ces chiffres n 'ont pas été vérifiés de façon indépendante."
+  },
+  {
+   "id": "s8",
+   "fichier": "voix/chatgpt-eau-electricite/s8.wav",
+   "duree": 9.48,
+   "mots": [
+    {
+     "mot": "Une",
+     "debut": 0,
+     "fin": 0.16
+    },
+    {
+     "mot": "requête,",
+     "debut": 0.16,
+     "fin": 0.64
+    },
+    {
+     "mot": "c'est",
+     "debut": 0.9,
+     "fin": 1.22
+    },
+    {
+     "mot": "une",
+     "debut": 1.22,
+     "fin": 1.36
+    },
+    {
+     "mot": "goutte.",
+     "debut": 1.36,
+     "fin": 1.86
+    },
+    {
+     "mot": "La",
+     "debut": 2.78,
+     "fin": 3.18
+    },
+    {
+     "mot": "vraie",
+     "debut": 3.18,
+     "fin": 3.4
+    },
+    {
+     "mot": "question,",
+     "debut": 3.4,
+     "fin": 3.78
+    },
+    {
+     "mot": "c'est",
+     "debut": 4.28,
+     "fin": 4.58
+    },
+    {
+     "mot": "le",
+     "debut": 4.58,
+     "fin": 4.7
+    },
+    {
+     "mot": "nombre",
+     "debut": 4.7,
+     "fin": 5
+    },
+    {
+     "mot": "de",
+     "debut": 5,
+     "fin": 5.26
+    },
+    {
+     "mot": "gouttes.",
+     "debut": 5.26,
+     "fin": 5.68
+    },
+    {
+     "mot": "Et",
+     "debut": 5.84,
+     "fin": 5.94
+    },
+    {
+     "mot": "ce",
+     "debut": 5.94,
+     "fin": 6.08
+    },
+    {
+     "mot": "chiffre-là,",
+     "debut": 6.08,
+     "fin": 6.62
+    },
+    {
+     "mot": "OpenAI",
+     "debut": 6.62,
+     "fin": 7.62
+    },
+    {
+     "mot": "ne",
+     "debut": 7.62,
+     "fin": 7.76
+    },
+    {
+     "mot": "le",
+     "debut": 7.76,
+     "fin": 7.84
     },
     {
      "mot": "donne",
-     "debut": 10.26,
-     "fin": 10.46
+     "debut": 7.84,
+     "fin": 7.98
     },
     {
      "mot": "pas.",
-     "debut": 10.46,
-     "fin": 10.66
+     "debut": 7.98,
+     "fin": 8.22
     }
    ],
    "fidelite": 0.958,
-   "mots_par_seconde": 1.78,
+   "mots_par_seconde": 2.22,
    "texte": "Une requête, c'est une goutte. La vraie question, c'est le nombre de gouttes. Et ce chiffre-là, OpenAI ne le donne pas.",
-   "texte_prononce": "Une requête, c'est une goutte. La vraie question, c'est le nombre de gouttes. Et ce chiffre-là, Opène-aï ne le donne pas.",
-   "transcription": "Une roquette, c 'est une goutte. La vraie question, c 'est le nombre de gouttes. Et ce chiffre -là, OpenAI ne le donne pas."
+   "texte_prononce": "Une re-quête, c'est une goutte. La vraie question, c'est le nombre de gouttes. Et ce chiffre-là, Opène-aï ne le donne pas.",
+   "transcription": "une requête, c 'est une goutte. La vraie question, c 'est le nombre de gouttes. Et ce chiffre -là, au Penaï ne le donne pas."
   }
  ],
  "plan": [
@@ -1274,17 +1274,17 @@
   {
    "id": "s7",
    "debut": 2190,
-   "duree": 402,
+   "duree": 470,
    "transition": "poussee"
   },
   {
    "id": "s8",
-   "debut": 2592,
-   "duree": 369,
+   "debut": 2660,
+   "duree": 298,
    "transition": "page"
   }
  ],
- "total": 3045,
+ "total": 3042,
  "finDuree": 84,
  "musique": {
   "fichier": "musique/demi-mystere.mp3",
