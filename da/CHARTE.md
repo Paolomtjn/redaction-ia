@@ -82,7 +82,9 @@ Espaces : ces polices n'ont pas toutes l'espace fine insécable (U+202F) ; dans 
 - **Zones de sécurité TikTok** : rien d'important dans les **170 px du haut** (onglets), les **430 px du bas** (légende, compte, musique : rien sous y = 1 490) ni les **130 px de droite** (boutons : rien à droite de x = 950).
 - **Marge gauche** fixe de 64 à 70 px ; tout s'aligne dessus.
 - **Ligne de source** en Martian Mono juste sous la zone haute.
-- **Sous-titres** : Familjen Grotesk 650, 64-72 px, **1 à 2 lignes**, posés juste au-dessus de la zone basse (au-dessus de l'interface) ; le mot clé surligné en jaune ; jamais une ligne qui finit sur « de » ou « la ».
+- **Sous-titres** : Familjen Grotesk 600, 56 px, **1 à 2 lignes**, posés juste au-dessus de la zone basse (au-dessus de l'interface), **sans boîtes** : ombre portée et halo sombre diffus pour la lisibilité. Le mot en cours est souligné par un trait de feutre jaune qui se trace pendant qu'il est dit ; les mots-clés sont en jaune (avec un trait orange quand ils sont dits). Jamais une ligne qui finit sur « de » ou « la ».
+- **Le jaune est rationné** : un seul élément jaune par plan (le chiffre clé **ou** le mot souligné). Les titres restent blanc cassé ; les mots forts d'un titre reçoivent un trait jaune dessous, pas une couleur.
+- **Révélation des titres** : mot à mot, petite montée, fondu et flou qui se dissipe. Pas de masque en bandes.
 - **Covers** : bleu de Prusse, source en Martian Mono, un chiffre ou un titre court en Big Shoulders, un seul trait jaune ; l'essentiel dans la zone 3:4 du centre (grille du profil).
 
 ## L'identité sonore

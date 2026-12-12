@@ -80,8 +80,21 @@ export const S2Document: React.FC<SceneProps> = ({duree, mots, g}) => {
       <Fond />
       <Camera duree={duree} poussee={0.02} graine={g} cadres={[{f: 4, x: 540, y: 780, z: 1.0}, {f: tEau - 6, x: 520, y: 600, z: 1.22}, {f: tMois - 10, x: 560, y: 840, z: 0.98}]}>
         <Source texte="franceinfo · AFP · 10 déc. 2026" debut={4} />
-        <Papier x={90} y={290} w={900} h={860} rot={-2.2} debut={0} depuis="bas">
+        {/* raccord avec l'accroche : les dernières gouttes de la douche tombent sur la feuille qui entre */}
+        {[0, 1, 2, 3, 4, 5, 6].map((i) => {
+          const d0 = i * 2.4, ff = f - d0;
+          if (ff < 0 || ff > 13) return null;
+          const x = 260 + rnd(i + 40) * 560, y = -40 + ff * ff * 2.6 + ff * 8;
+          return <div key={'g' + i} style={{position: 'absolute', left: x, top: y, width: 8, height: 30, borderRadius: 6, background: t.accent, opacity: 0.85}} />;
+        })}
+        <Papier x={90} y={280} w={900} h={770} rot={-2.2} debut={0} depuis="bas">
           <div style={{padding: '56px 64px'}}>
+          {[0, 1, 2, 3, 4, 5, 6].map((i) => {
+            const a = prog(f, i * 2.4 + 12, 8, E.sortie);
+            if (a <= 0) return null;
+            const r = 14 + rnd(i + 50) * 14;
+            return <div key={'t' + i} style={{position: 'absolute', left: 170 + rnd(i + 40) * 560 - r, top: 60 + rnd(i + 60) * 300, width: r * 2 * a, height: r * 1.7 * a, borderRadius: '50%', background: 'rgba(60,80,110,0.13)', boxShadow: 'inset 0 0 6px rgba(40,55,80,0.25)', pointerEvents: 'none'}} />;
+          })}
             <div style={{fontFamily: t.texte, fontWeight: 800, fontSize: 30, letterSpacing: '0.02em', color: '#1F5FD1'}}>franceinfo<span style={{color: '#888', fontWeight: 500}}> · avec AFP</span></div>
             <div style={{height: 2, background: '#1112', margin: '22px 0 30px'}} />
             <div style={{fontFamily: t.texte, fontWeight: 700, fontSize: 56, lineHeight: 1.12, color: t.encre}}>
