@@ -1,25 +1,111 @@
 {
-  "rythme_resume": "Rythme proposé, tenable pour un étudiant : 3 vidéos par semaine sur TikTok (mardi, jeudi, dimanche), reprises le lendemain en Reels et Shorts. Un « breaking » seulement quand un gros sujet tombe.",
-  "rythme": {
-    "lun": "Conférence de rédaction (20 min) : choisir 3 sujets dans la veille",
-    "mar": "Publication · 18 h 30 · TikTok",
-    "mer": "Reprise Reels + Shorts · 12 h 30",
-    "jeu": "Publication · 18 h 30 · TikTok",
-    "ven": "Reprise Reels + Shorts · 12 h 30",
-    "sam": "Écrire / vérifier les scripts de la semaine suivante",
-    "dim": "Publication · 11 h · TikTok · le rendez-vous « Ce que l'IA a changé cette semaine »"
+ "rythme_resume": "Rythme proposé, tenable pour un étudiant : 3 vidéos par semaine sur TikTok (mardi, jeudi, dimanche), reprises le lendemain en Reels et Shorts. Un « breaking » seulement quand un gros sujet tombe.",
+ "rythme": {
+  "lun": "Conférence de rédaction (20 min) : choisir 3 sujets dans la veille",
+  "mar": "Publication · 18 h 30 · TikTok",
+  "mer": "Reprise Reels + Shorts · 12 h 30",
+  "jeu": "Publication · 18 h 30 · TikTok",
+  "ven": "Reprise Reels + Shorts · 12 h 30",
+  "sam": "Écrire / vérifier les scripts de la semaine suivante",
+  "dim": "Publication · 11 h · TikTok · le rendez-vous « Ce que l'IA a changé cette semaine »"
+ },
+ "creneaux": [
+  {
+   "date": "2026-12-13",
+   "heure": "10 h",
+   "reseaux": [
+    "TikTok",
+    "Instagram"
+   ],
+   "sujet": "presentation-contrecoup",
+   "note": "À publier en premier et à épingler en haut du profil, une fois le texte validé. Puis la première vraie vidéo une heure après."
   },
-  "creneaux": [
-    {"date": "2026-12-13", "heure": "11 h", "reseaux": ["TikTok"], "sujet": "jouets-ia-enfants", "note": "Avant les achats de Noël : le bon moment."},
-    {"date": "2026-12-14", "heure": "12 h 30", "reseaux": ["Reels", "Shorts"], "sujet": "jouets-ia-enfants"},
-    {"date": "2026-12-15", "heure": "18 h 30", "reseaux": ["TikTok"], "sujet": "samu-ia-google"},
-    {"date": "2026-12-16", "heure": "12 h 30", "reseaux": ["Reels", "Shorts"], "sujet": "samu-ia-google"},
-    {"date": "2026-12-17", "heure": "18 h 30", "reseaux": ["TikTok"], "sujet": "chatgpt-eau-electricite"},
-    {"date": "2026-12-18", "heure": "12 h 30", "reseaux": ["Reels", "Shorts"], "sujet": "chatgpt-eau-electricite"},
-    {"date": "2026-12-20", "heure": "11 h", "reseaux": ["TikTok"], "sujet": "presidentielle-ia-electeurs"},
-    {"date": "2026-12-21", "heure": "12 h 30", "reseaux": ["Reels", "Shorts"], "sujet": "presidentielle-ia-electeurs"},
-    {"date": "2026-12-22", "heure": "18 h 30", "reseaux": ["TikTok"], "sujet": "getty-stability-droit-auteur"},
-    {"date": "2026-12-23", "heure": "12 h 30", "reseaux": ["Reels", "Shorts"], "sujet": "getty-stability-droit-auteur"}
-  ],
-  "explication": "## Pourquoi ce rythme\n- **3 vidéos par semaine** : assez pour que l'algorithme t'identifie, et tenable avec les cours (environ 3 h par vidéo : choisir, vérifier, relire, publier ; le montage est automatique).\n- **18 h 30 en semaine, 11 h le dimanche** : la sortie des cours et le dimanche matin, les créneaux où un public étudiant scrolle le plus. À ajuster après 3 semaines avec les statistiques de TikTok.\n- **Reprise le lendemain** en Reels et Shorts : même vidéo, sans le filigrane TikTok (télécharge le fichier depuis la plateforme, pas depuis TikTok).\n- **Les sujets « actu chaude »** (jouets avant Noël, Samu) passent en premier ; les sujets de fond (droit d'auteur) peuvent attendre.\n- **Le dimanche** : un rendez-vous fixe, « Ce que l'IA a changé cette semaine », pour fidéliser.\n\n_Rien n'est publié automatiquement : tu valides et tu publies toi-même._"
+  {
+   "date": "2026-12-13",
+   "heure": "11 h",
+   "reseaux": [
+    "TikTok"
+   ],
+   "sujet": "jouets-ia-enfants",
+   "note": "Avant les achats de Noël : le bon moment."
+  },
+  {
+   "date": "2026-12-14",
+   "heure": "12 h 30",
+   "reseaux": [
+    "Reels",
+    "Shorts"
+   ],
+   "sujet": "jouets-ia-enfants"
+  },
+  {
+   "date": "2026-12-15",
+   "heure": "18 h 30",
+   "reseaux": [
+    "TikTok"
+   ],
+   "sujet": "samu-ia-google"
+  },
+  {
+   "date": "2026-12-16",
+   "heure": "12 h 30",
+   "reseaux": [
+    "Reels",
+    "Shorts"
+   ],
+   "sujet": "samu-ia-google"
+  },
+  {
+   "date": "2026-12-17",
+   "heure": "18 h 30",
+   "reseaux": [
+    "TikTok"
+   ],
+   "sujet": "chatgpt-eau-electricite"
+  },
+  {
+   "date": "2026-12-18",
+   "heure": "12 h 30",
+   "reseaux": [
+    "Reels",
+    "Shorts"
+   ],
+   "sujet": "chatgpt-eau-electricite"
+  },
+  {
+   "date": "2026-12-20",
+   "heure": "11 h",
+   "reseaux": [
+    "TikTok"
+   ],
+   "sujet": "presidentielle-ia-electeurs"
+  },
+  {
+   "date": "2026-12-21",
+   "heure": "12 h 30",
+   "reseaux": [
+    "Reels",
+    "Shorts"
+   ],
+   "sujet": "presidentielle-ia-electeurs"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "18 h 30",
+   "reseaux": [
+    "TikTok"
+   ],
+   "sujet": "getty-stability-droit-auteur"
+  },
+  {
+   "date": "2026-12-23",
+   "heure": "12 h 30",
+   "reseaux": [
+    "Reels",
+    "Shorts"
+   ],
+   "sujet": "getty-stability-droit-auteur"
+  }
+ ],
+ "explication": "## Pourquoi ce rythme\n- **3 vidéos par semaine** : assez pour que l'algorithme t'identifie, et tenable avec les cours (environ 3 h par vidéo : choisir, vérifier, relire, publier ; le montage est automatique).\n- **18 h 30 en semaine, 11 h le dimanche** : la sortie des cours et le dimanche matin, les créneaux où un public étudiant scrolle le plus. À ajuster après 3 semaines avec les statistiques de TikTok.\n- **Reprise le lendemain** en Reels et Shorts : même vidéo, sans le filigrane TikTok (télécharge le fichier depuis la plateforme, pas depuis TikTok).\n- **Les sujets « actu chaude »** (jouets avant Noël, Samu) passent en premier ; les sujets de fond (droit d'auteur) peuvent attendre.\n- **Le dimanche** : un rendez-vous fixe, « Ce que l'IA a changé cette semaine », pour fidéliser.\n\n_Rien n'est publié automatiquement : tu valides et tu publies toi-même._"
 }
