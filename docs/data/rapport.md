@@ -1,13 +1,13 @@
 # La Rédaction est en ligne, avec 5 vidéos prêtes à relire
 
-> Plateforme en ligne, veille traduite en français (74 sources), nom proposé (Contrecoup), charte complète, 5 vidéos de 2 à 2 min 30 sur 5 sujets vérifiés, un format court « breaking », des carrousels Instagram, et le format facecam testé. Pas de voix : le dossier voix/ était vide.
+> Plateforme en ligne, veille traduite en français (74 sources), nom proposé (Contrecoup), charte complète, 5 vidéos d'environ 2 min à 2 min 40 sur 5 sujets vérifiés, un format court « breaking », des carrousels Instagram, et le format facecam testé. Pas de voix : le dossier voix/ était vide.
 
 ## En 5 lignes
 
 1. **La plateforme** est en ligne : [paolomtjn.github.io/redaction-ia](https://paolomtjn.github.io/redaction-ia/). Sur ton Mac, `./studio.sh` ouvre la même interface avec les boutons qui fabriquent les vidéos.
-2. **La veille** lit 74 sources (dont Le Monde, Le Figaro, Libé, Les Échos, franceinfo, Arte), traduit tout en français et classe par domaine. Elle se met à jour toutes les 30 min depuis ton Mac jusqu'à midi ; pour qu'elle tourne toute seule en ligne, lance `./activer-robots.sh` (voir plus bas).
+2. **La veille** lit 74 sources (dont Le Monde, Le Figaro, Libé, Les Échos, franceinfo, Arte), traduit tout en français et classe par domaine. Elle s'est mise à jour toute la nuit depuis ton Mac (dernier passage à 8h20 : 2 530 articles, 64 gros sujets) et continue jusqu'à midi ; pour qu'elle tourne toute seule en ligne, lance `./activer-robots.sh` (voir plus bas).
 3. **Nom proposé : Contrecoup** (« ce que l'IA fait à la société »). Charte complète : [la charte](https://paolomtjn.github.io/redaction-ia/da/charte.html).
-4. **5 vidéos finies**, une par domaine (santé, planète, vie quotidienne, politique, culture), sans voix, faits vérifiés sur au moins 2 sources : onglet [Vidéos](https://paolomtjn.github.io/redaction-ia/#/videos). Plus une version « breaking » de 20 s et un carrousel Instagram par sujet.
+4. **5 vidéos finies**, une par domaine (santé, planète, vie quotidienne, politique, culture), sans voix, faits vérifiés sur au moins 2 sources : onglet [Vidéos](https://paolomtjn.github.io/redaction-ia/#/videos). Plus une version « breaking » de 22 s (Samu), un carrousel Instagram par sujet, et une proposition de vidéo épinglée de présentation.
 5. **Le format facecam** est prêt (`./facecam.sh`) et testé sur une interview libre de droits, faute de rush de toi.
 
 ## Les liens
@@ -62,6 +62,18 @@ Après l'écriture, une relecture indépendante a revérifié chaque chiffre, da
 6. **Filmer un vrai rush** facecam et le déposer dans `~/media-ia/rushes/`.
 7. Si tu veux le clonage : libérer de la place sur le disque.
 
+## Les vidéos, une par une
+
+- **L'IA de Google fait-elle déborder le Samu ?** (santé, 2 min 26) + version breaking (22 s)
+- **ChatGPT, l'eau et l'électricité : ce que les chiffres d'OpenAI ne disent pas** (planète, 2 min 36)
+- **Peluches à IA : ce qu'elles entendent, ce qu'elles répondent, ce que dit la loi** (vie quotidienne, 2 min 38)
+- **Présidentielle 2027 : 42 % ou un quart ? Ce que dit vraiment le sondage** (politique, 2 min 08)
+- **Getty perd contre Stability AI : entraîner une IA ailleurs, ça change tout ?** (culture, 2 min 28)
+- **Contrecoup, c'est quoi ?** (vidéo épinglée, 57 s, à valider)
+- **Essai facecam** (53 s) : test technique sur une interview libre de droits, pas à publier.
+
+Toutes sans voix, son réglé au niveau des réseaux, sources en description.
+
 ## Problèmes rencontrés
 
 - **Les robots GitHub** (veille automatique en ligne) n'ont pas pu être installés : ta connexion GitHub n'a pas le droit « workflow ». Je n'ai pas contourné cette protection. En attendant, la veille tourne depuis ton Mac.
@@ -69,6 +81,8 @@ Après l'écriture, une relecture indépendante a revérifié chaque chiffre, da
 - **Pas de voix ni de rush** : vidéos sans voix ; facecam testé sur une interview libre de droits (Cornilleau, CC BY 3.0).
 - **Photos de presse** retirées des cartes d'articles (droits d'auteur) : titre et chapô à la place.
 - Petits pièges techniques réglés au passage (ffmpeg 8, OpenCV 5, découpage des mots par Whisper) : détails dans le journal (`~/media-ia/JOURNAL.md`).
+
+- **Taille du dépôt** : chaque remontage des vidéos alourdit l'historique (environ 200 Mo aujourd'hui, la limite pratique est 1 Go). À surveiller ; je pourrai faire le ménage si besoin.
 
 ## La suite
 
