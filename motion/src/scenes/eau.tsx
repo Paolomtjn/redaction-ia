@@ -315,6 +315,20 @@ export const S6Echelle: React.FC<SceneProps> = ({duree, mots, g}) => {
             <Titre texte="de messages par jour" debut={tDeux + 14} taille={56} police="texte" graisse={600} couleur={t.attenue} />
           </div>
         </div>
+        {/* bulles de messages qui s'empilent à droite : l'échelle avant le champ de gouttes */}
+        {Array.from({length: 9}).map((_, i) => {
+          const d = tDeux + 8 + i * 3;
+          const a = prog(f, d, 9, E.sortie);
+          const out = prog(f, tMult - 6, 10, E.entree);
+          if (a <= 0 || out >= 1) return null;
+          const droite = i % 2 === 0;
+          const w = 150 + rnd(i + 11) * 120;
+          return <div key={'b' + i} style={{position: 'absolute', top: 330 + i * 62, left: droite ? 1010 - w : 700, width: w, height: 44, borderRadius: 22,
+            borderBottomRightRadius: droite ? 6 : 22, borderBottomLeftRadius: droite ? 22 : 6, background: droite ? t.papier : 'rgba(242,241,236,0.18)',
+            opacity: a * (1 - out), transform: `scale(${0.6 + 0.4 * a}) translateY(${(1 - a) * 20}px)`, transformOrigin: droite ? 'right bottom' : 'left bottom'}}>
+            <div style={{margin: '17px 18px', height: 10, width: '62%', borderRadius: 5, background: droite ? '#14181F' : t.papier, opacity: 0.25}} />
+          </div>;
+        })}
         <Goutte x={540} y={1060} w={120} debut={tGoutte - 4} />
       </Camera>
       <Son nom="compteur" a={tDeux - 4} graine={g} volume={0.3} />

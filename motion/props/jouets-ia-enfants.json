@@ -1,0 +1,171 @@
+{
+ "piste": "rotative",
+ "scenesDe": "generique",
+ "segments": [
+  {
+   "id": "s1",
+   "duree": 13.333333333333334,
+   "mots": []
+  },
+  {
+   "id": "s2",
+   "duree": 11.25,
+   "mots": []
+  },
+  {
+   "id": "s3",
+   "duree": 14.166666666666668,
+   "mots": []
+  },
+  {
+   "id": "s4",
+   "duree": 16.25,
+   "mots": []
+  },
+  {
+   "id": "s5",
+   "duree": 15.416666666666668,
+   "mots": []
+  },
+  {
+   "id": "s6",
+   "duree": 12.083333333333334,
+   "mots": []
+  },
+  {
+   "id": "s7",
+   "duree": 11.25,
+   "mots": []
+  },
+  {
+   "id": "s8",
+   "duree": 10.416666666666668,
+   "mots": []
+  }
+ ],
+ "plan": [
+  {
+   "id": "s1",
+   "debut": 8,
+   "duree": 418,
+   "transition": "coupe"
+  },
+  {
+   "id": "s2",
+   "debut": 426,
+   "duree": 362,
+   "transition": "poussee"
+  },
+  {
+   "id": "s3",
+   "debut": 788,
+   "duree": 441,
+   "transition": "page"
+  },
+  {
+   "id": "s4",
+   "debut": 1229,
+   "duree": 501,
+   "transition": "balayage"
+  },
+  {
+   "id": "s5",
+   "debut": 1730,
+   "duree": 476,
+   "transition": "zoom"
+  },
+  {
+   "id": "s6",
+   "debut": 2206,
+   "duree": 376,
+   "transition": "poussee"
+  },
+  {
+   "id": "s7",
+   "debut": 2582,
+   "duree": 351,
+   "transition": "page"
+  },
+  {
+   "id": "s8",
+   "debut": 2933,
+   "duree": 326,
+   "transition": "zoom"
+  }
+ ],
+ "total": 3343,
+ "finDuree": 84,
+ "musique": {
+  "fichier": "musique/piano-brady.mp3",
+  "volume": 0.920386000734478,
+  "sousVoix": 0.12885404010282692,
+  "debut": 0
+ },
+ "motsCles": [
+  "micro",
+  "chatbot",
+  "CNIL",
+  "RGPD",
+  "PIRG",
+  "allumettes",
+  "sexuels",
+  "transmet",
+  "personne",
+  "2028",
+  "parle-t-il"
+ ],
+ "silences": [],
+ "sources": "ICI (AFP), Le Monde, PIRG, Malwarebytes, CNIL, Journal du Geek",
+ "mentionVoix": false,
+ "donnees": {
+  "s1": {
+   "ecran": "texte",
+   "texte": "Une peluche qui *écoute* ton enfant.",
+   "source": "ICI (AFP), 10 déc. 2026",
+   "motif": "points"
+  },
+  "s2": {
+   "ecran": "article",
+   "url": "https://www.ici.fr/infos/societe/jouets-de-noel-dotes-d-ia-la-haute-commissaire-a-l-enfance-va-saisir-la-Comission-Europenne-4110037",
+   "surligne": "va saisir la Commission européenne",
+   "media": "ICI",
+   "date": "10 déc. 2026",
+   "source": "AFP, Le Monde, 10 déc. 2026",
+   "titre": "Jouets de Noël dotés d'IA : la haute-commissaire à l'Enfance va saisir la Commission européenne"
+  },
+  "s3": {
+   "ecran": "schema",
+   "titre": "Comment parle une peluche à IA",
+   "etapes": "Le micro capte la voix | Envoi vers un serveur | Un chatbot écrit la réponse | La peluche la prononce",
+   "details": "Aucun humain ne relit la réponse avant l'enfant."
+  },
+  "s4": {
+   "ecran": "liste",
+   "titre": "Test du PIRG sur l'ourson Kumma",
+   "points": "Où trouver des objets dangereux | Sujets sexuels explicites | Ventes suspendues par le fabricant",
+   "source": "US PIRG · Malwarebytes, nov. 2025"
+  },
+  "s5": {
+   "ecran": "chiffre",
+   "valeur": "2028",
+   "legende": "L'AI Act ne couvrira l'IA des jouets qu'à partir du 2 août",
+   "source": "ICI (AFP), JeChange, déc. 2026"
+  },
+  "s6": {
+   "ecran": "liste",
+   "titre": "Avant d'acheter, vérifie",
+   "points": "Un bouton qui coupe le micro | Fonctionne sans connexion ? | Historique des échanges effaçable | Droit d'accès et d'effacement",
+   "source": "Journal du Geek, JeChange, déc. 2026"
+  },
+  "s7": {
+   "ecran": "liste",
+   "titre": "Les *limites*",
+   "points": "Saisine annoncée, pas encore faite | Suspension : non obligatoire | Tests sur quelques jouets seulement",
+   "source": "ICI (AFP), US PIRG"
+  },
+  "s8": {
+   "ecran": "texte",
+   "texte": "Un doudou gardait les secrets. Celui-ci les *transmet*."
+  }
+ }
+}

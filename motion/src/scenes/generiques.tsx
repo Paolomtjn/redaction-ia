@@ -38,7 +38,7 @@ const MurPhotos: React.FC = () => {
   const f = useCurrentFrame();
   const cols = 9, rows = 16;
   return (
-    <AbsoluteFill style={{opacity: 0.22}}>
+    <AbsoluteFill style={{opacity: 0.13}}>
       {Array.from({length: cols * rows}).map((_, i) => {
         const c = i % cols, r = Math.floor(i / cols);
         const a = prog(f, 2 + rnd(i) * 50, 12, E.sortie);
@@ -83,11 +83,12 @@ export const GTexte: React.FC<SceneProps> = ({duree, mots, g, p}) => {
       <Fond />
       <Camera duree={duree} poussee={0.06} graine={g}>
         {p.motif === 'photos' && <MurPhotos />}
+        {p.motif && <AbsoluteFill style={{background: 'radial-gradient(ellipse 75% 45% at 40% 45%, rgba(8,18,34,0.85) 0%, rgba(8,18,34,0.45) 60%, rgba(8,18,34,0) 100%)'}} />}
         {p.motif === 'points' && <ChampPoints duree={duree} />}
         {p.source && <Source texte={p.source} />}
         <div style={{position: 'absolute', left: 68, right: 70, top: haut}}>
           <Titre texte={md(p.texte)} debut={4} ecart={4} taille={taille} />
-          <div style={{position: 'relative', height: 60}}><Souligne w={420} x={4} y={30} debut={Math.min(duree - 30, finTexte)} seed={g} epaisseur={11} /></div>
+          {!/\*/.test(md(p.texte)) && <div style={{position: 'relative', height: 60}}><Souligne w={420} x={4} y={30} debut={Math.min(duree - 30, finTexte)} seed={g} epaisseur={11} /></div>}
         </div>
       </Camera>
       <Son nom="feutre" a={Math.min(duree - 30, finTexte)} graine={g} volume={0.35} />
@@ -237,7 +238,7 @@ export const GListe: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   const f = useCurrentFrame();
   const pts: string[] = (p.points || p.etapes || '').split('|').map((x: string) => x.trim()).filter(Boolean);
   const n = pts.length;
-  const pas = Math.min(160, 660 / n);
+  const pas = Math.min(200, 740 / n);
   const etapes = !!p.etapes;
   return (
     <AbsoluteFill>
@@ -249,13 +250,13 @@ export const GListe: React.FC<SceneProps> = ({duree, mots, g, p}) => {
         </div>
         {pts.map((txt, i) => {
           const a = moment(mots, txt, i, n, duree);
-          const y = 540 + i * pas;
+          const y = 550 + i * pas;
           return (
             <React.Fragment key={i}>
               <Papier x={80 + (i % 2) * 30} y={y} w={860} h={pas - 30} rot={[-1.2, 0.9, -0.5, 1.4, -0.8][i % 5]} debut={a} depuis={i % 2 ? 'droite' : 'gauche'} scotch={false}>
                 <div style={{display: 'flex', alignItems: 'center', height: '100%', padding: '0 34px', gap: 24}}>
                   <div style={{fontFamily: t.titre, fontWeight: t.titreGraisse, fontSize: 64, color: t.encre, minWidth: 40}}>{etapes ? i + 1 : '·'}</div>
-                  <div style={{fontFamily: t.texte, fontWeight: 700, fontSize: txt.length > 34 ? 36 : 44, lineHeight: 1.1}}>{txt}</div>
+                  <div style={{fontFamily: t.texte, fontWeight: 700, fontSize: txt.length > 34 ? 40 : n <= 3 ? 52 : 46, lineHeight: 1.1}}>{txt}</div>
                 </div>
               </Papier>
               {etapes && i < n - 1 && <Fleche x1={150} y1={y + pas - 36} x2={170} y2={y + pas + 4} debut={a + 14} duree={8} seed={g + i} epaisseur={5} />}
