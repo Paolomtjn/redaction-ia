@@ -377,9 +377,7 @@ def monter_facecam(rush: Path, titre: str = "", domaine: str = "", sortie_nom: s
     dec.wait()
 
     # cover + description + méta
-    sc = {"meta": {"titre": titre, "cover": titre}}
-    import cover
-    cover.creer(sc, {}, domaine, sortie / "cover.jpg")
+    cover_facecam(coupe, titre, domaine, sortie / "cover.jpg", t=min(2.0, duree_parole / 3))
     texte = " ".join(m["mot"] for m in mots_c)
     credit = cons.get("credit", "")
     desc = f"{titre}\n\n" + (cons.get("description", "") + "\n\n" if cons.get("description") else "") + (f"Images : {credit}\n\n" if credit else "") + \
@@ -397,6 +395,29 @@ def monter_facecam(rush: Path, titre: str = "", domaine: str = "", sortie_nom: s
                                     ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"✓ Facecam prête : {mp4.relative_to(ROOT)} ({duree:.0f} s, rendu en {time.time() - t_debut:.0f} s)")
     return mp4
+
+
+def cover_facecam(video: Path, titre: str, domaine: str, sortie: Path, t: float = 2.0) -> None:
+    """Cover d'une facecam : une image de la vidéo, voile encre en bas, domaine + titre en Fraunces, nom du média."""
+    brut = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(video), "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                          capture_output=True, check=True).stdout
+    img = Image.frombytes("RGB", (W, H), brut[: W * H * 3]).convert("RGBA")
+    a = np.clip((np.arange(H) - 900) / 700, 0, 1) ** 1.3 * 0.88
+    voile = Image.new("RGBA", (W, H), (22, 19, 15, 0))
+    voile.putalpha(Image.fromarray((np.repeat(a[:, None], W, axis=1) * 255).astype(np.uint8)))
+    img.alpha_composite(voile)
+    atelier = C.Atelier()
+    try:
+        rs = atelier.rendre(
+            f'<div class="calque marque sur-video" data-id="m" style="position:absolute;left:72px;top:190px;color:var(--papier)">{C.esc(M.MEDIA["nom"])}<i></i></div>'
+            f'<div class="calque c bandeau-fc" data-id="t" style="top:1040px"><div class="kicker">{C.esc(M.THEMES.get(domaine, ""))}</div>'
+            f'<div class="titre-fc" style="font-size:80px">{C.inline(titre)}</div></div>', sombre=True)
+    finally:
+        atelier.fermer()
+    for r in rs:
+        y = r["y"] if r["id"] == "m" else min(r["y"], 1440 - r["h"])
+        img.alpha_composite(r["img"], (int(r["x"]), int(y)))
+    img.convert("RGB").save(sortie, quality=90)
 
 
 def _voile() -> Image.Image:
