@@ -4,101 +4,1437 @@
  "segments": [
   {
    "id": "s1",
-   "duree": 11.25,
-   "mots": []
+   "fichier": "voix/getty-stability-droit-auteur/s1.wav",
+   "duree": 9.84,
+   "mots": [
+    {
+     "mot": "Une",
+     "debut": 0,
+     "fin": 0.28
+    },
+    {
+     "mot": "IA",
+     "debut": 0.28,
+     "fin": 0.66
+    },
+    {
+     "mot": "entraînée",
+     "debut": 0.66,
+     "fin": 1.22
+    },
+    {
+     "mot": "sur",
+     "debut": 1.22,
+     "fin": 1.44
+    },
+    {
+     "mot": "des",
+     "debut": 1.44,
+     "fin": 1.62
+    },
+    {
+     "mot": "millions",
+     "debut": 1.62,
+     "fin": 1.88
+    },
+    {
+     "mot": "de",
+     "debut": 1.88,
+     "fin": 2.04
+    },
+    {
+     "mot": "photos",
+     "debut": 2.04,
+     "fin": 2.36
+    },
+    {
+     "mot": "aux",
+     "debut": 2.36,
+     "fin": 2.64
+    },
+    {
+     "mot": "États-Unis,",
+     "debut": 2.64,
+     "fin": 3.14
+    },
+    {
+     "mot": "puis",
+     "debut": 3.52,
+     "fin": 3.88
+    },
+    {
+     "mot": "diffusée",
+     "debut": 3.88,
+     "fin": 4.86
+    },
+    {
+     "mot": "au",
+     "debut": 4.86,
+     "fin": 5.04
+    },
+    {
+     "mot": "Royaume-Uni.",
+     "debut": 5.04,
+     "fin": 5.62
+    },
+    {
+     "mot": "Pour",
+     "debut": 5.8,
+     "fin": 5.9
+    },
+    {
+     "mot": "la",
+     "debut": 5.9,
+     "fin": 6.04
+    },
+    {
+     "mot": "justice",
+     "debut": 6.04,
+     "fin": 6.28
+    },
+    {
+     "mot": "britannique,",
+     "debut": 6.28,
+     "fin": 7.14
+    },
+    {
+     "mot": "dans",
+     "debut": 7.4,
+     "fin": 7.58
+    },
+    {
+     "mot": "ce",
+     "debut": 7.58,
+     "fin": 7.74
+    },
+    {
+     "mot": "dossier",
+     "debut": 7.74,
+     "fin": 8.04
+    },
+    {
+     "mot": "précis,",
+     "debut": 8.04,
+     "fin": 8.44
+    },
+    {
+     "mot": "ce",
+     "debut": 8.86,
+     "fin": 8.96
+    },
+    {
+     "mot": "n'est",
+     "debut": 8.96,
+     "fin": 9.08
+    },
+    {
+     "mot": "pas",
+     "debut": 9.08,
+     "fin": 9.22
+    },
+    {
+     "mot": "une",
+     "debut": 9.22,
+     "fin": 9.38
+    },
+    {
+     "mot": "copie.",
+     "debut": 9.38,
+     "fin": 9.74
+    }
+   ],
+   "fidelite": 1,
+   "mots_par_seconde": 2.74,
+   "texte": "Une IA entraînée sur des millions de photos aux États-Unis, puis diffusée au Royaume-Uni. Pour la justice britannique, dans ce dossier précis, ce n'est pas une copie.",
+   "texte_prononce": "Une i-a entraînée sur des millions de photos aux États-Unis, puis diffusée au Royaume-Uni. Pour la justice britannique, dans ce dossier précis, ce n'est pas une copie.",
+   "transcription": "une IA entraînée sur des millions de photos aux États -Unis, puis diffusée au Royaume -Uni. Pour la justice britannique, dans ce dossier précis, ce n 'est pas une copie."
   },
   {
    "id": "s2",
-   "duree": 12.916666666666668,
-   "mots": []
+   "fichier": "voix/getty-stability-droit-auteur/s2.wav",
+   "duree": 11.82,
+   "mots": [
+    {
+     "mot": "Le",
+     "debut": 0,
+     "fin": 0.14
+    },
+    {
+     "mot": "dix",
+     "debut": 0.14,
+     "fin": 0.3
+    },
+    {
+     "mot": "décembre,",
+     "debut": 0.3,
+     "fin": 0.82
+    },
+    {
+     "mot": "la",
+     "debut": 1.22,
+     "fin": 1.3
+    },
+    {
+     "mot": "Cour",
+     "debut": 1.3,
+     "fin": 1.48
+    },
+    {
+     "mot": "d'appel",
+     "debut": 1.48,
+     "fin": 1.78
+    },
+    {
+     "mot": "d'Angleterre",
+     "debut": 1.78,
+     "fin": 2.38
+    },
+    {
+     "mot": "a",
+     "debut": 2.38,
+     "fin": 2.46
+    },
+    {
+     "mot": "rejeté,",
+     "debut": 2.46,
+     "fin": 3.02
+    },
+    {
+     "mot": "à",
+     "debut": 3.02,
+     "fin": 3.18
+    },
+    {
+     "mot": "l'unanimité,",
+     "debut": 3.18,
+     "fin": 3.86
+    },
+    {
+     "mot": "le",
+     "debut": 3.86,
+     "fin": 4.32
+    },
+    {
+     "mot": "recours",
+     "debut": 4.32,
+     "fin": 4.64
+    },
+    {
+     "mot": "de",
+     "debut": 4.64,
+     "fin": 4.74
+    },
+    {
+     "mot": "Getty",
+     "debut": 4.74,
+     "fin": 5.06
+    },
+    {
+     "mot": "Images,",
+     "debut": 5.06,
+     "fin": 5.4
+    },
+    {
+     "mot": "la",
+     "debut": 5.82,
+     "fin": 5.94
+    },
+    {
+     "mot": "grande",
+     "debut": 5.94,
+     "fin": 6.16
+    },
+    {
+     "mot": "banque",
+     "debut": 6.16,
+     "fin": 6.44
+    },
+    {
+     "mot": "de",
+     "debut": 6.44,
+     "fin": 6.52
+    },
+    {
+     "mot": "photos,",
+     "debut": 6.52,
+     "fin": 6.94
+    },
+    {
+     "mot": "contre",
+     "debut": 6.94,
+     "fin": 7.24
+    },
+    {
+     "mot": "Stability",
+     "debut": 7.24,
+     "fin": 7.82
+    },
+    {
+     "mot": "AI,",
+     "debut": 7.82,
+     "fin": 8.1
+    },
+    {
+     "mot": "le",
+     "debut": 8.52,
+     "fin": 8.6
+    },
+    {
+     "mot": "créateur",
+     "debut": 8.6,
+     "fin": 8.98
+    },
+    {
+     "mot": "du",
+     "debut": 8.98,
+     "fin": 9.16
+    },
+    {
+     "mot": "générateur",
+     "debut": 9.16,
+     "fin": 9.6
+    },
+    {
+     "mot": "d'images",
+     "debut": 9.6,
+     "fin": 9.94
+    },
+    {
+     "mot": "Stable",
+     "debut": 9.94,
+     "fin": 10.44
+    },
+    {
+     "mot": "Diffusion.",
+     "debut": 10.44,
+     "fin": 10.9
+    }
+   ],
+   "fidelite": 1,
+   "mots_par_seconde": 2.62,
+   "texte": "Le dix décembre, la Cour d'appel d'Angleterre a rejeté, à l'unanimité, le recours de Getty Images, la grande banque de photos, contre Stability AI, le créateur du générateur d'images Stable Diffusion.",
+   "texte_prononce": "Le dix décembre, la Cour d'appel d'Angleterre a rejeté, à l'unanimité, le recours de Guetty Images, la grande banque de photos, contre Stabiliti a-i, le créateur du générateur d'images Stable Diffusion.",
+   "transcription": "Le dix décembre, la cour d 'appel d 'Angleterre a rejeté à l 'unanimité le recours de Getty Image, la Grande Banque de Photos contre Stability AI, le Créateur du Générateur d 'image Stable Diffusion."
   },
   {
    "id": "s3",
-   "duree": 16.25,
-   "mots": []
+   "fichier": "voix/getty-stability-droit-auteur/s3.wav",
+   "duree": 14.33,
+   "mots": [
+    {
+     "mot": "Getty",
+     "debut": 0,
+     "fin": 0.42
+    },
+    {
+     "mot": "accusait",
+     "debut": 0.42,
+     "fin": 1.06
+    },
+    {
+     "mot": "Stability",
+     "debut": 1.06,
+     "fin": 1.6
+    },
+    {
+     "mot": "d'avoir",
+     "debut": 1.6,
+     "fin": 2.14
+    },
+    {
+     "mot": "utilisé",
+     "debut": 2.14,
+     "fin": 2.8
+    },
+    {
+     "mot": "ses",
+     "debut": 2.8,
+     "fin": 2.94
+    },
+    {
+     "mot": "images",
+     "debut": 2.94,
+     "fin": 3.32
+    },
+    {
+     "mot": "sans",
+     "debut": 3.32,
+     "fin": 3.96
+    },
+    {
+     "mot": "autorisation.",
+     "debut": 3.96,
+     "fin": 4.62
+    },
+    {
+     "mot": "Mais",
+     "debut": 4.84,
+     "fin": 4.98
+    },
+    {
+     "mot": "l'entraînement",
+     "debut": 4.98,
+     "fin": 5.52
+    },
+    {
+     "mot": "s'est",
+     "debut": 5.52,
+     "fin": 5.78
+    },
+    {
+     "mot": "fait",
+     "debut": 5.78,
+     "fin": 6.02
+    },
+    {
+     "mot": "hors",
+     "debut": 6.02,
+     "fin": 6.42
+    },
+    {
+     "mot": "du",
+     "debut": 6.42,
+     "fin": 6.64
+    },
+    {
+     "mot": "Royaume-Uni.",
+     "debut": 6.64,
+     "fin": 7.28
+    },
+    {
+     "mot": "Or",
+     "debut": 7.6,
+     "fin": 7.74
+    },
+    {
+     "mot": "le",
+     "debut": 7.86,
+     "fin": 7.92
+    },
+    {
+     "mot": "droit",
+     "debut": 7.92,
+     "fin": 8.1
+    },
+    {
+     "mot": "d'auteur",
+     "debut": 8.1,
+     "fin": 8.46
+    },
+    {
+     "mot": "est",
+     "debut": 8.46,
+     "fin": 8.7
+    },
+    {
+     "mot": "territorial :",
+     "debut": 8.7,
+     "fin": 9.16
+    },
+    {
+     "mot": "chaque",
+     "debut": 9.86,
+     "fin": 10.28
+    },
+    {
+     "mot": "pays",
+     "debut": 10.28,
+     "fin": 10.52
+    },
+    {
+     "mot": "juge",
+     "debut": 10.52,
+     "fin": 10.96
+    },
+    {
+     "mot": "ce",
+     "debut": 10.96,
+     "fin": 11.18
+    },
+    {
+     "mot": "qui",
+     "debut": 11.18,
+     "fin": 11.3
+    },
+    {
+     "mot": "se",
+     "debut": 11.3,
+     "fin": 11.42
+    },
+    {
+     "mot": "passe",
+     "debut": 11.42,
+     "fin": 11.64
+    },
+    {
+     "mot": "chez",
+     "debut": 11.64,
+     "fin": 11.78
+    },
+    {
+     "mot": "lui.",
+     "debut": 11.78,
+     "fin": 11.96
+    },
+    {
+     "mot": "Getty",
+     "debut": 12.24,
+     "fin": 12.64
+    },
+    {
+     "mot": "a",
+     "debut": 12.64,
+     "fin": 12.78
+    },
+    {
+     "mot": "donc",
+     "debut": 12.78,
+     "fin": 12.94
+    },
+    {
+     "mot": "dû",
+     "debut": 12.94,
+     "fin": 13.2
+    },
+    {
+     "mot": "abandonner",
+     "debut": 13.2,
+     "fin": 13.86
+    },
+    {
+     "mot": "ce",
+     "debut": 13.86,
+     "fin": 14
+    },
+    {
+     "mot": "volet.",
+     "debut": 14,
+     "fin": 14.3
+    }
+   ],
+   "fidelite": 1,
+   "mots_par_seconde": 2.72,
+   "texte": "Getty accusait Stability d'avoir utilisé ses images sans autorisation. Mais l'entraînement s'est fait hors du Royaume-Uni. Or le droit d'auteur est territorial : chaque pays juge ce qui se passe chez lui. Getty a donc dû abandonner ce volet.",
+   "texte_prononce": "Guetty accusait Stability d'avoir utilisé ses images sans autorisation. Mais l'entraînement s'est fait hors du Royaume-Uni. Or le droit d'auteur est territorial : chaque pays juge ce qui se passe chez lui. Guetty a donc dû abandonner ce volet.",
+   "transcription": "Getty accusait Stability d 'avoir utilisé ses images sans autorisation, mais l 'entraînement s 'est fait hors du Royaume -Uni. Or, le droit d 'auteur est territorial. Chaque pays juge ce qui se passe chez lui. Getty a donc dû abandonner ce volet."
   },
   {
    "id": "s4",
-   "duree": 16.666666666666668,
-   "mots": []
+   "fichier": "voix/getty-stability-droit-auteur/s4.wav",
+   "duree": 16.12,
+   "mots": [
+    {
+     "mot": "Entraîner,",
+     "debut": 0,
+     "fin": 0.6
+    },
+    {
+     "mot": "c'est",
+     "debut": 0.78,
+     "fin": 1.14
+    },
+    {
+     "mot": "montrer",
+     "debut": 1.14,
+     "fin": 1.38
+    },
+    {
+     "mot": "au",
+     "debut": 1.38,
+     "fin": 1.54
+    },
+    {
+     "mot": "programme",
+     "debut": 1.54,
+     "fin": 1.86
+    },
+    {
+     "mot": "des",
+     "debut": 1.86,
+     "fin": 2.08
+    },
+    {
+     "mot": "images",
+     "debut": 2.08,
+     "fin": 2.52
+    },
+    {
+     "mot": "avec",
+     "debut": 2.52,
+     "fin": 2.84
+    },
+    {
+     "mot": "leur",
+     "debut": 2.84,
+     "fin": 3.08
+    },
+    {
+     "mot": "légende :",
+     "debut": 3.08,
+     "fin": 3.6
+    },
+    {
+     "mot": "environ",
+     "debut": 3.6,
+     "fin": 4.2
+    },
+    {
+     "mot": "trois",
+     "debut": 4.2,
+     "fin": 4.56
+    },
+    {
+     "mot": "milliards,",
+     "debut": 4.56,
+     "fin": 4.92
+    },
+    {
+     "mot": "selon",
+     "debut": 5.44,
+     "fin": 5.76
+    },
+    {
+     "mot": "le",
+     "debut": 5.76,
+     "fin": 6
+    },
+    {
+     "mot": "jugement.",
+     "debut": 6,
+     "fin": 6.38
+    },
+    {
+     "mot": "À",
+     "debut": 6.64,
+     "fin": 6.76
+    },
+    {
+     "mot": "chaque",
+     "debut": 6.76,
+     "fin": 6.96
+    },
+    {
+     "mot": "essai,",
+     "debut": 6.96,
+     "fin": 7.38
+    },
+    {
+     "mot": "il",
+     "debut": 7.7,
+     "fin": 7.78
+    },
+    {
+     "mot": "ajuste",
+     "debut": 7.78,
+     "fin": 8.16
+    },
+    {
+     "mot": "ses",
+     "debut": 8.16,
+     "fin": 8.24
+    },
+    {
+     "mot": "réglages.",
+     "debut": 8.24,
+     "fin": 8.7
+    },
+    {
+     "mot": "À",
+     "debut": 10.24,
+     "fin": 10.8
+    },
+    {
+     "mot": "la",
+     "debut": 10.8,
+     "fin": 10.88
+    },
+    {
+     "mot": "fin,",
+     "debut": 10.88,
+     "fin": 11.14
+    },
+    {
+     "mot": "il",
+     "debut": 11.64,
+     "fin": 11.68
+    },
+    {
+     "mot": "ne",
+     "debut": 11.68,
+     "fin": 11.82
+    },
+    {
+     "mot": "garde",
+     "debut": 11.82,
+     "fin": 12.04
+    },
+    {
+     "mot": "pas",
+     "debut": 12.04,
+     "fin": 12.28
+    },
+    {
+     "mot": "les",
+     "debut": 12.28,
+     "fin": 12.4
+    },
+    {
+     "mot": "photos,",
+     "debut": 12.4,
+     "fin": 12.7
+    },
+    {
+     "mot": "seulement",
+     "debut": 12.7,
+     "fin": 13.42
+    },
+    {
+     "mot": "ces",
+     "debut": 13.42,
+     "fin": 13.7
+    },
+    {
+     "mot": "réglages.",
+     "debut": 13.7,
+     "fin": 14.16
+    },
+    {
+     "mot": "Getty",
+     "debut": 14.34,
+     "fin": 14.82
+    },
+    {
+     "mot": "l'a",
+     "debut": 14.82,
+     "fin": 15.22
+    },
+    {
+     "mot": "admis",
+     "debut": 15.22,
+     "fin": 15.58
+    },
+    {
+     "mot": "lui-même.",
+     "debut": 15.58,
+     "fin": 15.98
+    }
+   ],
+   "fidelite": 0.929,
+   "mots_par_seconde": 2.48,
+   "texte": "Entraîner, c'est montrer au programme des images avec leur légende : environ trois milliards, selon le jugement. À chaque essai, il ajuste ses réglages. À la fin, il ne garde pas les photos, seulement ces réglages. Getty l'a admis lui-même.",
+   "texte_prononce": "Entraîner, c'est montrer au programme des images avec leur légende : environ trois milliards, selon le jugement. À chaque essai, il ajuste ses réglages. À la fin, il ne garde pas les photos, seulement ces réglages. Guetty l'a admis lui-même.",
+   "transcription": "Entraîner, c 'est montrer au programme des images avec leurs légendes environ trois milliards, selon le jugement. À chaque essai, il ajuste ses réglages. À la fin, il ne garde pas les photos seulement ses réglages. Getty l 'admire lui -même."
   },
   {
    "id": "s5",
-   "duree": 13.75,
-   "mots": []
+   "fichier": "voix/getty-stability-droit-auteur/s5.wav",
+   "duree": 14.4,
+   "mots": [
+    {
+     "mot": "Getty",
+     "debut": 0,
+     "fin": 0.46
+    },
+    {
+     "mot": "plaidait",
+     "debut": 0.46,
+     "fin": 0.96
+    },
+    {
+     "mot": "autre",
+     "debut": 0.96,
+     "fin": 1.22
+    },
+    {
+     "mot": "chose :",
+     "debut": 1.22,
+     "fin": 1.62
+    },
+    {
+     "mot": "importer",
+     "debut": 1.98,
+     "fin": 2.3
+    },
+    {
+     "mot": "ce",
+     "debut": 2.3,
+     "fin": 2.48
+    },
+    {
+     "mot": "modèle,",
+     "debut": 2.48,
+     "fin": 2.78
+    },
+    {
+     "mot": "ce",
+     "debut": 3.1,
+     "fin": 3.28
+    },
+    {
+     "mot": "serait",
+     "debut": 3.28,
+     "fin": 3.5
+    },
+    {
+     "mot": "importer",
+     "debut": 3.5,
+     "fin": 4
+    },
+    {
+     "mot": "une",
+     "debut": 4,
+     "fin": 4.2
+    },
+    {
+     "mot": "copie",
+     "debut": 4.2,
+     "fin": 4.54
+    },
+    {
+     "mot": "contrefaisante.",
+     "debut": 4.54,
+     "fin": 5.58
+    },
+    {
+     "mot": "Les",
+     "debut": 5.58,
+     "fin": 5.68
+    },
+    {
+     "mot": "juges",
+     "debut": 5.68,
+     "fin": 5.9
+    },
+    {
+     "mot": "répondent",
+     "debut": 5.9,
+     "fin": 6.38
+    },
+    {
+     "mot": "non.",
+     "debut": 6.38,
+     "fin": 6.62
+    },
+    {
+     "mot": "Une",
+     "debut": 6.88,
+     "fin": 7
+    },
+    {
+     "mot": "copie",
+     "debut": 7,
+     "fin": 7.34
+    },
+    {
+     "mot": "doit",
+     "debut": 7.34,
+     "fin": 7.46
+    },
+    {
+     "mot": "contenir",
+     "debut": 7.46,
+     "fin": 7.9
+    },
+    {
+     "mot": "l'œuvre.",
+     "debut": 7.9,
+     "fin": 9.36
+    },
+    {
+     "mot": "Et",
+     "debut": 9.36,
+     "fin": 9.62
+    },
+    {
+     "mot": "la",
+     "debut": 9.62,
+     "fin": 9.74
+    },
+    {
+     "mot": "loi",
+     "debut": 9.74,
+     "fin": 9.98
+    },
+    {
+     "mot": "vise",
+     "debut": 10.34,
+     "fin": 10.74
+    },
+    {
+     "mot": "des",
+     "debut": 10.74,
+     "fin": 10.86
+    },
+    {
+     "mot": "objets",
+     "debut": 10.86,
+     "fin": 11.1
+    },
+    {
+     "mot": "physiques,",
+     "debut": 11.1,
+     "fin": 11.58
+    },
+    {
+     "mot": "pas",
+     "debut": 11.94,
+     "fin": 12.06
+    },
+    {
+     "mot": "un",
+     "debut": 12.06,
+     "fin": 12.24
+    },
+    {
+     "mot": "fichier.",
+     "debut": 12.24,
+     "fin": 12.6
+    }
+   ],
+   "fidelite": 0.97,
+   "mots_par_seconde": 2.29,
+   "texte": "Getty plaidait autre chose : importer ce modèle, ce serait importer une copie contrefaisante. Les juges répondent non. Une copie doit contenir l'œuvre. Et la loi vise des objets physiques, pas un fichier.",
+   "texte_prononce": "Guetty plaidait autre chose : importer ce modèle, ce serait importer une copie contrefaisante. Les juges répondent non. Une copie doit contenir l'œuvre. Et la loi vise des objets physiques, pas un fichier.",
+   "transcription": "Getty plaidait autre chose. Importer ce modèle, ce serait importer une copie contre -faisante. Les juges répondent non, une copie doit contenir l 'œuvre. D 'œuvre et la loi, vise des objets physiques, pas un fichier."
   },
   {
    "id": "s6",
-   "duree": 11.666666666666668,
-   "mots": []
+   "fichier": "voix/getty-stability-droit-auteur/s6.wav",
+   "duree": 11.38,
+   "mots": [
+    {
+     "mot": "Pour",
+     "debut": 0,
+     "fin": 0.14
+    },
+    {
+     "mot": "un",
+     "debut": 0.14,
+     "fin": 0.24
+    },
+    {
+     "mot": "photographe",
+     "debut": 0.24,
+     "fin": 0.78
+    },
+    {
+     "mot": "britannique,",
+     "debut": 0.78,
+     "fin": 1.34
+    },
+    {
+     "mot": "attaquer",
+     "debut": 1.34,
+     "fin": 2.04
+    },
+    {
+     "mot": "un",
+     "debut": 2.04,
+     "fin": 2.16
+    },
+    {
+     "mot": "modèle",
+     "debut": 2.16,
+     "fin": 2.4
+    },
+    {
+     "mot": "entraîné",
+     "debut": 2.4,
+     "fin": 2.94
+    },
+    {
+     "mot": "à",
+     "debut": 2.94,
+     "fin": 3.04
+    },
+    {
+     "mot": "l'étranger",
+     "debut": 3.04,
+     "fin": 3.52
+    },
+    {
+     "mot": "devient",
+     "debut": 3.52,
+     "fin": 4.08
+    },
+    {
+     "mot": "très",
+     "debut": 4.08,
+     "fin": 4.36
+    },
+    {
+     "mot": "difficile.",
+     "debut": 4.36,
+     "fin": 4.8
+    },
+    {
+     "mot": "Getty",
+     "debut": 5.8,
+     "fin": 6.42
+    },
+    {
+     "mot": "garde",
+     "debut": 6.42,
+     "fin": 6.6
+    },
+    {
+     "mot": "une",
+     "debut": 6.6,
+     "fin": 6.78
+    },
+    {
+     "mot": "petite",
+     "debut": 6.78,
+     "fin": 6.96
+    },
+    {
+     "mot": "victoire",
+     "debut": 6.96,
+     "fin": 7.44
+    },
+    {
+     "mot": "sur",
+     "debut": 7.44,
+     "fin": 7.64
+    },
+    {
+     "mot": "ses",
+     "debut": 7.64,
+     "fin": 7.8
+    },
+    {
+     "mot": "filigranes,",
+     "debut": 7.8,
+     "fin": 8.3
+    },
+    {
+     "mot": "ces",
+     "debut": 8.3,
+     "fin": 8.82
+    },
+    {
+     "mot": "logos",
+     "debut": 8.82,
+     "fin": 9.02
+    },
+    {
+     "mot": "reproduits",
+     "debut": 9.02,
+     "fin": 9.66
+    },
+    {
+     "mot": "dans",
+     "debut": 9.66,
+     "fin": 9.92
+    },
+    {
+     "mot": "certaines",
+     "debut": 9.92,
+     "fin": 10.28
+    },
+    {
+     "mot": "images",
+     "debut": 10.28,
+     "fin": 10.66
+    },
+    {
+     "mot": "générées.",
+     "debut": 10.66,
+     "fin": 11.16
+    }
+   ],
+   "fidelite": 0.966,
+   "mots_par_seconde": 2.46,
+   "texte": "Pour un photographe britannique, attaquer un modèle entraîné à l'étranger devient très difficile. Getty garde une petite victoire sur ses filigranes, ces logos reproduits dans certaines images générées.",
+   "texte_prononce": "Pour un photographe britannique, attaquer un modèle entraîné à l'étranger devient très difficile. Guetty garde une petite victoire sur ses filigranes, ces logos reproduits dans certaines images générées.",
+   "transcription": "pour un photographe britannique attaquer un modèle entraîné à l 'étranger devient très difficile. Getty garde une petite victoire sur ses filigrane, ses logos reproduits dans certaines images générées."
   },
   {
    "id": "s7",
-   "duree": 17.916666666666668,
-   "mots": []
+   "fichier": "voix/getty-stability-droit-auteur/s7.wav",
+   "duree": 14.78,
+   "mots": [
+    {
+     "mot": "L'Europe",
+     "debut": 0,
+     "fin": 0.38
+    },
+    {
+     "mot": "a",
+     "debut": 0.38,
+     "fin": 0.6
+    },
+    {
+     "mot": "choisi",
+     "debut": 0.6,
+     "fin": 0.98
+    },
+    {
+     "mot": "une",
+     "debut": 0.98,
+     "fin": 1.22
+    },
+    {
+     "mot": "autre",
+     "debut": 1.22,
+     "fin": 1.38
+    },
+    {
+     "mot": "logique.",
+     "debut": 1.38,
+     "fin": 1.86
+    },
+    {
+     "mot": "La",
+     "debut": 2.1,
+     "fin": 2.18
+    },
+    {
+     "mot": "fouille",
+     "debut": 2.18,
+     "fin": 2.54
+    },
+    {
+     "mot": "de",
+     "debut": 2.54,
+     "fin": 2.7
+    },
+    {
+     "mot": "données",
+     "debut": 2.7,
+     "fin": 3.02
+    },
+    {
+     "mot": "y",
+     "debut": 3.02,
+     "fin": 3.36
+    },
+    {
+     "mot": "est",
+     "debut": 3.36,
+     "fin": 3.42
+    },
+    {
+     "mot": "permise,",
+     "debut": 3.42,
+     "fin": 3.92
+    },
+    {
+     "mot": "sauf",
+     "debut": 4.3,
+     "fin": 4.74
+    },
+    {
+     "mot": "si",
+     "debut": 4.74,
+     "fin": 4.96
+    },
+    {
+     "mot": "l'auteur",
+     "debut": 4.96,
+     "fin": 5.34
+    },
+    {
+     "mot": "s'y",
+     "debut": 5.34,
+     "fin": 5.6
+    },
+    {
+     "mot": "oppose.",
+     "debut": 5.6,
+     "fin": 5.88
+    },
+    {
+     "mot": "L'AI",
+     "debut": 6.28,
+     "fin": 6.38
+    },
+    {
+     "mot": "Act",
+     "debut": 6.38,
+     "fin": 6.64
+    },
+    {
+     "mot": "demande",
+     "debut": 6.64,
+     "fin": 7.08
+    },
+    {
+     "mot": "de",
+     "debut": 7.08,
+     "fin": 7.46
+    },
+    {
+     "mot": "respecter",
+     "debut": 7.46,
+     "fin": 7.98
+    },
+    {
+     "mot": "ce",
+     "debut": 7.98,
+     "fin": 8.1
+    },
+    {
+     "mot": "refus,",
+     "debut": 8.1,
+     "fin": 8.66
+    },
+    {
+     "mot": "peu",
+     "debut": 8.82,
+     "fin": 9.06
+    },
+    {
+     "mot": "importe",
+     "debut": 9.06,
+     "fin": 9.62
+    },
+    {
+     "mot": "où",
+     "debut": 9.62,
+     "fin": 9.74
+    },
+    {
+     "mot": "l'entraînement",
+     "debut": 9.74,
+     "fin": 10.18
+    },
+    {
+     "mot": "a",
+     "debut": 10.18,
+     "fin": 10.32
+    },
+    {
+     "mot": "eu",
+     "debut": 10.32,
+     "fin": 10.4
+    },
+    {
+     "mot": "lieu.",
+     "debut": 10.4,
+     "fin": 10.6
+    },
+    {
+     "mot": "Mais",
+     "debut": 10.9,
+     "fin": 11.02
+    },
+    {
+     "mot": "cette",
+     "debut": 11.02,
+     "fin": 11.2
+    },
+    {
+     "mot": "phrase",
+     "debut": 11.2,
+     "fin": 11.58
+    },
+    {
+     "mot": "n'est",
+     "debut": 11.58,
+     "fin": 11.82
+    },
+    {
+     "mot": "pas",
+     "debut": 11.82,
+     "fin": 11.94
+    },
+    {
+     "mot": "contraignante,",
+     "debut": 11.94,
+     "fin": 12.64
+    },
+    {
+     "mot": "et",
+     "debut": 12.96,
+     "fin": 13.1
+    },
+    {
+     "mot": "sa",
+     "debut": 13.1,
+     "fin": 13.22
+    },
+    {
+     "mot": "portée",
+     "debut": 13.22,
+     "fin": 13.72
+    },
+    {
+     "mot": "est",
+     "debut": 13.72,
+     "fin": 13.88
+    },
+    {
+     "mot": "contestée.",
+     "debut": 13.88,
+     "fin": 14.42
+    }
+   ],
+   "fidelite": 0.959,
+   "mots_par_seconde": 2.91,
+   "texte": "L'Europe a choisi une autre logique. La fouille de données y est permise, sauf si l'auteur s'y oppose. L'AI Act demande de respecter ce refus, peu importe où l'entraînement a eu lieu. Mais cette phrase n'est pas contraignante, et sa portée est contestée.",
+   "texte_prononce": "L'Europe a choisi une autre logique. La fouille de données y est permise, sauf si l'auteur s'y oppose. L'a-i acte demande de respecter ce refus, peu importe où l'entraînement a eu lieu. Mais cette phrase n'est pas contraignante, et sa portée est contestée.",
+   "transcription": "l 'Europe a choisi une autre logique. La fouille de données y est permise. Sauf si l 'auteur s 'y oppose. L 'IAC demande de respecter ce refus, peu importe où l 'entraînement a eu lieu. Mais cette phrase n 'est pas contraignante. Et sa portée est contestée."
   },
   {
    "id": "s8",
-   "duree": 7.5,
-   "mots": []
+   "fichier": "voix/getty-stability-droit-auteur/s8.wav",
+   "duree": 5.47,
+   "mots": [
+    {
+     "mot": "Pour",
+     "debut": 0,
+     "fin": 0.1
+    },
+    {
+     "mot": "les",
+     "debut": 0.1,
+     "fin": 0.22
+    },
+    {
+     "mot": "artistes,",
+     "debut": 0.22,
+     "fin": 1.1
+    },
+    {
+     "mot": "la",
+     "debut": 1.1,
+     "fin": 1.26
+    },
+    {
+     "mot": "question",
+     "debut": 1.26,
+     "fin": 1.6
+    },
+    {
+     "mot": "n'est",
+     "debut": 1.6,
+     "fin": 1.82
+    },
+    {
+     "mot": "plus",
+     "debut": 1.82,
+     "fin": 1.96
+    },
+    {
+     "mot": "seulement",
+     "debut": 1.96,
+     "fin": 2.18
+    },
+    {
+     "mot": "de",
+     "debut": 2.18,
+     "fin": 2.42
+    },
+    {
+     "mot": "savoir",
+     "debut": 2.42,
+     "fin": 2.74
+    },
+    {
+     "mot": "qui",
+     "debut": 2.74,
+     "fin": 2.995
+    },
+    {
+     "mot": "copie",
+     "debut": 2.995,
+     "fin": 3.42
+    },
+    {
+     "mot": "leurs",
+     "debut": 3.42,
+     "fin": 3.56
+    },
+    {
+     "mot": "œuvres.",
+     "debut": 3.56,
+     "fin": 4.06
+    },
+    {
+     "mot": "C'est",
+     "debut": 4.06,
+     "fin": 4.26
+    },
+    {
+     "mot": "de",
+     "debut": 4.26,
+     "fin": 4.36
+    },
+    {
+     "mot": "savoir",
+     "debut": 4.36,
+     "fin": 4.68
+    },
+    {
+     "mot": "où.",
+     "debut": 4.68,
+     "fin": 5.44
+    }
+   ],
+   "fidelite": 0.85,
+   "mots_par_seconde": 3.29,
+   "texte": "Pour les artistes, la question n'est plus seulement de savoir qui copie leurs œuvres. C'est de savoir où.",
+   "texte_prononce": "Pour les artistes, la question n'est plus seulement de savoir qui copie leurs œuvres. C'est de savoir où.",
+   "transcription": "Pour les artistes, la question n 'est plus seulement de savoir qu 'ils copient leurs oeuvres. C 'est de savoir où..."
   }
  ],
  "plan": [
   {
    "id": "s1",
    "debut": 8,
-   "duree": 358,
+   "duree": 308,
    "transition": "coupe"
   },
   {
    "id": "s2",
-   "debut": 366,
-   "duree": 401,
+   "debut": 316,
+   "duree": 380,
    "transition": "poussee"
   },
   {
    "id": "s3",
-   "debut": 767,
-   "duree": 501,
+   "debut": 696,
+   "duree": 446,
    "transition": "page"
   },
   {
    "id": "s4",
-   "debut": 1268,
-   "duree": 524,
+   "debut": 1142,
+   "duree": 498,
    "transition": "balayage"
   },
   {
    "id": "s5",
-   "debut": 1792,
-   "duree": 431,
+   "debut": 1640,
+   "duree": 445,
    "transition": "zoom"
   },
   {
    "id": "s6",
-   "debut": 2223,
-   "duree": 363,
+   "debut": 2085,
+   "duree": 355,
    "transition": "poussee"
   },
   {
    "id": "s7",
-   "debut": 2586,
-   "duree": 560,
+   "debut": 2440,
+   "duree": 463,
    "transition": "page"
   },
   {
    "id": "s8",
-   "debut": 3146,
-   "duree": 238,
+   "debut": 2903,
+   "duree": 177,
    "transition": "zoom"
   }
  ],
- "total": 3468,
+ "total": 3164,
  "finDuree": 84,
  "musique": {
   "fichier": "musique/piano-brady.mp3",
-  "volume": 0.5,
-  "sousVoix": 0.075,
+  "volume": 0.4786007203819286,
+  "sousVoix": 0.12885404010282692,
   "debut": 0
  },
  "motsCles": [
@@ -114,9 +1450,11 @@
   "contrefaisante",
   "physiques"
  ],
- "silences": [],
+ "silences": [
+  1807
+ ],
  "sources": "Court of Appeal, Pinsent Masons, The Next Web, Anadolu, Commission européenne",
- "mentionVoix": false,
+ "mentionVoix": true,
  "donnees": {
   "s1": {
    "ecran": "texte",
@@ -136,7 +1474,8 @@
   "s3": {
    "ecran": "chronologie",
    "dates": "2023=Getty porte plainte | juin 2025=Volet entraînement abandonné | nov. 2025=Défaite en première instance | déc. 2026=Appel rejeté",
-   "source": "The Next Web ; Anadolu ; High Court"
+   "source": "The Next Web ; Anadolu ; High Court",
+   "titre": "Près de quatre ans de *procédure*"
   },
   "s4": {
    "ecran": "schema",
@@ -166,7 +1505,8 @@
   "s8": {
    "ecran": "texte",
    "texte": "Pour les artistes, la question n'est plus seulement *qui* copie. C'est *où*.",
-   "fond": "encre"
+   "fond": "encre",
+   "motif": "photos"
   }
  }
 }
