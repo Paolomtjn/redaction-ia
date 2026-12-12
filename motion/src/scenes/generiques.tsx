@@ -134,7 +134,7 @@ export const GArticle: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   return (
     <AbsoluteFill>
       <Fond />
-      <Camera duree={duree} poussee={0.02} graine={g} cadres={[{f: 4, y: 760}, {f: tSurl - 8, y: 580, z: 1.18}, {f: Math.max(tSurl + 50, duree * 0.6), y: 780, z: 1.0}]}>
+      <Camera duree={duree} poussee={0.02} graine={g} cadres={[{f: 4, y: 760}, {f: tSurl - 8, y: 680, z: 1.12}, {f: Math.max(tSurl + 50, duree * 0.6), y: 780, z: 1.0}]}>
         {p.source && <Source texte={p.source} />}
         <Papier x={90} y={280} w={900} h={740} rot={-1.8 + rnd(g) * 3} debut={0} depuis={g % 2 ? 'droite' : 'bas'}>
           <div style={{padding: '56px 64px'}}>
