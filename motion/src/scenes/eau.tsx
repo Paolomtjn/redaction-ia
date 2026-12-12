@@ -96,7 +96,7 @@ export const S2Document: React.FC<SceneProps> = ({duree, mots, g}) => {
           </div>
         </Papier>
         {/* fiche « période mesurée » posée par-dessus */}
-        <Papier x={470} y={930} w={470} h={250} rot={4} debut={tMois - 8} depuis="droite" scotch>
+        <Papier x={470} y={830} w={470} h={250} rot={4} debut={tMois - 8} depuis="droite" scotch>
           <div style={{padding: '34px 36px', fontFamily: t.doc}}>
             <div style={{fontSize: 22, color: '#666', textTransform: 'uppercase', letterSpacing: '0.06em'}}>période mesurée</div>
             <div style={{fontFamily: t.titre, fontWeight: t.titreGraisse, fontSize: 92, lineHeight: 1, marginTop: 10, textTransform: t.titreCasse === 'upper' ? 'uppercase' : 'none'}}>Juillet 2026</div>
@@ -131,7 +131,7 @@ export const S3Mediane: React.FC<SceneProps> = ({duree, mots, g}) => {
       <Camera duree={duree} poussee={0.035} graine={g} cadres={[{f: tMoy, y: 840, z: 1.02}]}>
         <Source texte="OpenAI · juillet 2026 · Wh par requête" debut={3} />
         <div style={{position: 'absolute', left: 68, top: 250, right: 70}}>
-          <Titre texte="Premier piège" debut={0} taille={66} police="doc" casse={false} couleur={t.accent} graisse={600} />
+          <Titre texte="Premier piège" debut={0} taille={66} police="doc" casse={false} couleur={t.attenue} graisse={600} interligne={1.2} style={{marginBottom: 18}} />
           <Titre texte="la *médiane*" debut={tMed - 4} taille={150} />
         </div>
         {/* sol */}
@@ -246,7 +246,7 @@ export const S5HorsCalcul: React.FC<SceneProps> = ({duree, mots, g}) => {
       <Camera duree={duree} poussee={0.03} graine={g} cadres={[{f: tEtude - 6, y: 1020, z: 1.05}]}>
         <Source texte="OpenAI · AFP · Next" debut={3} />
         <div style={{position: 'absolute', left: 68, top: 250}}>
-          <Titre texte="Deuxième piège" debut={0} taille={66} police="doc" casse={false} couleur={t.accent} graisse={600} />
+          <Titre texte="Deuxième piège" debut={0} taille={66} police="doc" casse={false} couleur={t.attenue} graisse={600} interligne={1.2} style={{marginBottom: 18}} />
           <Titre texte="Hors du *calcul*" debut={6} taille={150} />
         </div>
         {items.map((it, i) => {

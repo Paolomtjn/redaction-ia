@@ -84,18 +84,24 @@ export const SousTitres: React.FC<{mots: MotT[]; motsCles?: string[]; masque?: [
   const actifMot = [...tousMots].reverse().find((m) => s >= m.debut - 0.04 && s < m.fin + 0.3);
   const entree = prog(f, page.debut * fps - 3, 6, E.sortie);
   return (
-    <div style={{position: 'absolute', left: ZONE.gauche + 10, right: ZONE.droite, bottom: ZONE.sousTitresBas, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4,
+    <div style={{position: 'absolute', left: ZONE.gauche + 10, right: ZONE.droite, bottom: ZONE.sousTitresBas, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4, isolation: 'isolate',
       transform: `translateY(${(1 - entree) * 18}px)`, opacity: entree}}>
+      {/* ombre portée diffuse (pas une boîte) : garde la lisibilité sur un document clair */}
+      <div style={{position: 'absolute', left: '-6%', right: '-6%', top: '-30%', bottom: '-30%', zIndex: -1, background: 'radial-gradient(ellipse 60% 55% at 50% 50%, rgba(6,14,28,0.78) 0%, rgba(6,14,28,0.5) 45%, rgba(6,14,28,0) 100%)', filter: 'blur(6px)'}} />
       {page.lignes.map((l, li) => (
-        <div key={li} style={{display: 'flex', gap: '0 12px', flexWrap: 'wrap', justifyContent: 'center', background: 'rgba(10,23,41,0.55)', borderRadius: 10, padding: '2px 10px', fontFamily: t.texte, fontWeight: 700, fontSize: 54, lineHeight: 1.18, letterSpacing: '-0.005em'}}>
+        <div key={li} style={{display: 'flex', gap: '0 14px', flexWrap: 'wrap', justifyContent: 'center', fontFamily: t.texte, fontWeight: 600, fontSize: 56, lineHeight: 1.22, letterSpacing: '-0.01em'}}>
           {l.map((m, i) => {
             const actif = m === actifMot;
             const dit = s >= m.debut - 0.05;
             const cle = cles.has(norm(m.mot));
+            // trait de feutre sous le mot actif : il se trace pendant que le mot est dit
+            const trace = actif ? Math.min(1, Math.max(0.15, (s - m.debut + 0.05) / Math.max(0.12, m.fin - m.debut))) : 0;
             return (
-              <span key={i} style={{position: 'relative', zIndex: 0, padding: '2px 8px', color: actif ? t.encre : cle ? t.accent : t.texteFond === '#0B0B0C' ? '#0B0B0C' : '#FFFFFF', opacity: dit ? 1 : 0.62,
-                textShadow: actif ? 'none' : '0 2px 14px rgba(0,0,0,0.55), 0 1px 2px rgba(0,0,0,0.6)'}}>
-                {actif && <span style={{position: 'absolute', inset: '4px 0 2px', background: cle ? t.accent : t.papier, borderRadius: 6, zIndex: -1, transform: 'rotate(-1deg)'}} />}
+              <span key={i} style={{position: 'relative', zIndex: 0, color: cle ? t.accent : '#F2F1EC', opacity: dit ? 1 : 0.55,
+                textShadow: '0 2px 10px rgba(5,12,24,0.85), 0 1px 2px rgba(5,12,24,0.9)'}}>
+                {actif && <svg viewBox="0 0 100 10" preserveAspectRatio="none" style={{position: 'absolute', left: '-3%', bottom: -4, width: '106%', height: 12, zIndex: -1, overflow: 'visible'}}>
+                  <path d="M2 6 C 25 4.2, 60 7.4, 98 5" stroke={cle ? '#FF5B3A' : t.accent} strokeWidth={5} strokeLinecap="round" fill="none" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - trace} />
+                </svg>}
                 {m.mot}
               </span>
             );
