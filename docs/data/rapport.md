@@ -1,13 +1,13 @@
-# Machinal : nouvelle identité, nouveau moteur, 4 vidéos avec ta voix, dont ton sujet sur l'IA et la police
+# Machinal : nouvelle identité, nouveau moteur, 5 vidéos avec ta voix, dont ton sujet sur l'IA et la police
 
-> Soirée du 12 décembre. Le média s'appelle Machinal partout. Nouvelle DA « Rotative » (bleu de Prusse, surligneur jaune, Big Shoulders), nouveau moteur de motion design (Remotion), effets sonores faits maison, vraies musiques libres, sous-titres synchronisés au mot près, et ta voix reconstruite par IA. 4 vidéos publiées : eau/électricité de ChatGPT, Samu, Getty, et une nouvelle, « Quand l'IA prévient la police ».
+> Soirée du 12 décembre. Le média s'appelle Machinal partout. Nouvelle DA « Rotative » (bleu de Prusse, surligneur jaune, Big Shoulders), nouveau moteur de motion design (Remotion), effets sonores faits maison, vraies musiques libres, sous-titres synchronisés au mot près, et ta voix reconstruite par IA. 5 vidéos publiées : eau/électricité de ChatGPT, Samu, Getty, jouets connectés, et une nouvelle, « Quand l'IA prévient la police ».
 
 ## En 5 lignes
 
 1. **La DA** : 3 pistes complètes testées sur la même scène ; la piste A « Rotative » est retenue (validée par Claude). Les 3 pistes restent dans [la charte](https://paolomtjn.github.io/redaction-ia/da/charte.html). Polices de vraies fonderies, sous licence OFL : Big Shoulders, Familjen Grotesk, Martian Mono.
 2. **Le moteur** : Remotion, dans `motion/`. La caméra bouge toujours, les documents sont de vrais papiers scotchés avec une ombre. Il y a aussi un surligneur dessiné, des entourages et des ratures à la main, des tampons, des compteurs, des barres qui se construisent, une carte de France animée, 5 transitions et du grain. Mode d'emploi : `MODE_EMPLOI.md`, section « Le moteur motion design ».
 3. **Le son** : 33 effets fabriqués par code, avec des variantes (souffles, papier, feutre, machine à écrire, tampon…). La musique est de Kevin MacLeod (CC BY 4.0, le crédit est dans la description). Elle baisse sous la voix et les fins de scène tombent sur ses temps. Niveau final -14 LUFS, sans saturation.
-4. **Les vidéos** : les 4 ont ta voix clonée (Chatterbox Multilingual), avec la mention « voix reconstruite par IA » dans la description. Les sous-titres tiennent sur 2 lignes et suivent le mot en cours avec un trait de feutre ; les mots-clés sont en jaune.
+4. **Les vidéos** : les 5 ont ta voix clonée (Chatterbox Multilingual), avec la mention « voix reconstruite par IA » dans la description. Les sous-titres tiennent sur 2 lignes et suivent le mot en cours avec un trait de feutre ; les mots-clés sont en jaune.
 5. **Le nom** : machinal.fr et machinal.com sont pris. Je conseille le pseudo **machinal.media** : il est libre sur TikTok, et le domaine machinal.media aussi.
 
 ## Les vidéos (à relire)
@@ -15,15 +15,16 @@
 - **ChatGPT, l'eau et l'électricité** (101 s) : [regarder](https://github.com/Paolomtjn/redaction-ia/releases/download/videos-machinal/chatgpt-eau-electricite.mp4)
 - **Le Samu et l'IA de Google** (106 s) : [regarder](https://github.com/Paolomtjn/redaction-ia/releases/download/videos-machinal/samu-ia-google.mp4)
 - **Getty contre Stability AI** (106 s) : [regarder](https://github.com/Paolomtjn/redaction-ia/releases/download/videos-machinal/getty-stability-droit-auteur.mp4)
+- **Les jouets IA qui écoutent tes enfants** (108 s) : [regarder](https://github.com/Paolomtjn/redaction-ia/releases/download/videos-machinal/jouets-ia-enfants.mp4)
 - **Nouveau : Quand l'IA prévient la police** (114 s), ton sujet, avec 2 sources par fait et la présomption d'innocence rappelée : [regarder](https://github.com/Paolomtjn/redaction-ia/releases/download/videos-machinal/ia-previent-police.mp4)
 - **Avant / après** (ancienne et nouvelle version côte à côte) : [regarder](https://github.com/Paolomtjn/redaction-ia/releases/download/videos-machinal/avant-apres-chatgpt-eau.mp4)
 - Toutes les vidéos sont aussi dans l'onglet [Vidéos](https://paolomtjn.github.io/redaction-ia/#/videos) de la plateforme.
 
-J'ai préféré 4 vidéos soignées à 6 moyennes. Les voix de « Jouets IA » et de « Présidentielle » se génèrent pendant que j'écris ; si elles sont prêtes avant minuit, je les monte et je les ajoute ici.
+J'ai préféré soigner 5 vidéos plutôt que de les faire toutes. La voix de « Présidentielle » se génère encore : la vidéo sera la première de la prochaine session.
 
 ## Ce que tu dois faire
 
-1. **Écouter ta voix** sur les 4 vidéos. Un passage reste fragile : dans Samu, « L'IA » peut s'entendre « Yann » (scène 4). Dis-moi si le timbre te va. Sinon, enregistre 1 à 2 minutes de plus dans le Studio.
+1. **Écouter ta voix** sur les 5 vidéos. Un passage reste fragile : dans Samu, « L'IA » peut s'entendre « Yann » (scène 4). Dis-moi si le timbre te va. Sinon, enregistre 1 à 2 minutes de plus dans le Studio.
 2. **Réserver le domaine machinal.media** et le pseudo TikTok **machinal.media**. Je n'ai pas pu vérifier Instagram : fais-le à la main.
 3. **Rechercher la marque** « Machinal » à l'INPI (data.inpi.fr) et à l'EUIPO avant de créer les comptes.
 4. **Activer les robots** : lance `./activer-robots.sh` (ton jeton GitHub n'a pas le droit `workflow`).
