@@ -11,7 +11,7 @@ export const SurligneurBloc: React.FC<{debut: number; duree?: number; seed?: num
   const p = prog(f, debut, duree, E.feutre);
   const W = 400, H = 100, id = 'sb' + seed + debut;
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" style={{position: 'absolute', left: '-6%', right: '-6%', top: '8%', bottom: '-4%', width: '112%', height: '96%', zIndex: -1, overflow: 'visible', mixBlendMode: t.surligneurMelange as any}}>
+    <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" style={{position: 'absolute', left: '-5%', right: '-5%', top: '-16%', bottom: '-6%', width: '110%', height: '122%', zIndex: -1, overflow: 'visible', mixBlendMode: t.surligneurMelange as any}}>
       <defs><clipPath id={id}><rect x={-40} y={-40} width={(W + 80) * p} height={H + 80} /></clipPath></defs>
       <path clipPath={`url(#${id})`} d={cheminSurligneur(W, H, seed)} fill={couleur || t.accent} opacity={0.95} />
     </svg>
@@ -85,11 +85,11 @@ export const Frappe: React.FC<{texte: string; debut: number; vitesse?: number; s
 };
 
 // Compteur qui défile (chiffres tabulaires) ; "flou" pendant la course
-export const Compteur: React.FC<{de?: number; a: number; debut: number; duree: number; decimales?: number; style?: React.CSSProperties; suffixe?: string; ease?: (t: number) => number}> = ({de = 0, a, debut, duree, decimales = 0, style, suffixe = '', ease = E.es}) => {
+export const Compteur: React.FC<{de?: number; a: number; debut: number; duree: number; decimales?: number; style?: React.CSSProperties; suffixe?: string; ease?: (t: number) => number; annee?: boolean}> = ({de = 0, a, debut, duree, decimales = 0, style, suffixe = '', ease = E.es, annee}) => {
   const f = useCurrentFrame();
   const p = prog(f, debut, duree, ease);
   const v = de + (a - de) * p;
   const vitesse = Math.abs(prog(f, debut, duree, ease) - prog(f - 1, debut, duree, ease));
-  const txt = v.toLocaleString('fr-FR', {minimumFractionDigits: decimales, maximumFractionDigits: decimales}).replace(/[  ]/g, ' ');
+  const txt = v.toLocaleString('fr-FR', {minimumFractionDigits: decimales, maximumFractionDigits: decimales, useGrouping: !annee}).replace(/[  ]/g, ' ');
   return <span style={{fontVariantNumeric: 'tabular-nums', filter: vitesse > 0.02 ? `blur(${Math.min(3, vitesse * 60)}px)` : undefined, ...style}}>{txt}{suffixe}</span>;
 };

@@ -1,7 +1,7 @@
 {
  "scenesDe": "generique",
  "piste": "rotative",
- "musique": "cap-tenu",
+ "musique": "piano-brady",
  "sources": "ICI (AFP), Le Monde, PIRG, Malwarebytes, CNIL, Journal du Geek",
  "transitions": {
   "s2": "poussee",
@@ -13,45 +13,35 @@
   "s8": "zoom"
  },
  "motsCles": [
-  "AI",
-  "Act",
-  "CNIL",
-  "Commission",
-  "El",
-  "Haïry",
-  "PIRG",
-  "RGPD",
-  "Sarah",
-  "artificielle",
-  "bouton",
-  "chatbot",
-  "européenne",
-  "intelligence",
   "micro",
-  "parle",
-  "personne",
-  "physique",
+  "chatbot",
+  "CNIL",
+  "RGPD",
+  "PIRG",
+  "allumettes",
   "sexuels",
-  "sujets",
-  "supprimer"
+  "transmet",
+  "personne",
+  "2028",
+  "parle-t-il"
  ],
  "respiration": 0.45,
  "finDuree": 2.8,
  "donnees": {
   "s1": {
-   "ecran": "citation",
-   "texte": "Qu'est-ce qu'il entend et qu'est-ce qu'elle lui répond ? Où vont les données ?",
-   "auteur": "Sarah El Haïry",
-   "role": "haute-commissaire à l'Enfance",
-   "source": "ICI (avec AFP), 10 déc. 2026"
+   "ecran": "texte",
+   "texte": "Une peluche qui *écoute* ton enfant.",
+   "source": "ICI (AFP), 10 déc. 2026",
+   "motif": "points"
   },
   "s2": {
    "ecran": "article",
    "url": "https://www.ici.fr/infos/societe/jouets-de-noel-dotes-d-ia-la-haute-commissaire-a-l-enfance-va-saisir-la-Comission-Europenne-4110037",
-   "surligne": "saisir, dans les tout prochains jours, la Commission européenne et la Cnil",
+   "surligne": "va saisir la Commission européenne",
    "media": "ICI",
    "date": "10 déc. 2026",
-   "source": "AFP, Le Monde, 10 déc. 2026"
+   "source": "AFP, Le Monde, 10 déc. 2026",
+   "titre": "Jouets de Noël dotés d'IA : la haute-commissaire à l'Enfance va saisir la Commission européenne"
   },
   "s3": {
    "ecran": "schema",
@@ -78,11 +68,10 @@
    "source": "Journal du Geek, JeChange, déc. 2026"
   },
   "s7": {
-   "ecran": "citation",
-   "texte": "Les normes en vigueur traquent les petites pièces et les substances toxiques mais aucune ne vérifie ce que le jouet raconte à un enfant de 4 ans",
-   "auteur": "Association e-Enfance",
-   "role": "communiqué, déc. 2026",
-   "source": "ICI (AFP)"
+   "ecran": "liste",
+   "titre": "Les *limites*",
+   "points": "Saisine annoncée, pas encore faite | Suspension : non obligatoire | Tests sur quelques jouets seulement",
+   "source": "ICI (AFP), US PIRG"
   },
   "s8": {
    "ecran": "texte",

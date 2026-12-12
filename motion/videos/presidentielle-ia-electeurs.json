@@ -1,7 +1,7 @@
 {
  "scenesDe": "generique",
  "piste": "rotative",
- "musique": "cap-tenu",
+ "musique": "demi-mystere",
  "sources": "Terra Nova, Toluna Harris Interactive, franceinfo, Fondation Jean-Jaurès, Autoriteit Persoonsgegevens",
  "transitions": {
   "s2": "poussee",
@@ -13,20 +13,17 @@
   "s8": "zoom"
  },
  "motsCles": [
-  "ChatGPT",
-  "Harris",
   "IA",
-  "Interactive",
-  "Toluna",
-  "comparer",
-  "conforter",
-  "dix",
   "intention",
-  "invisibles",
   "réel",
-  "sept",
-  "sur",
-  "trancher"
+  "trancher",
+  "influence",
+  "assuré",
+  "invisible",
+  "vote",
+  "choisit",
+  "quart",
+  "Français"
  ],
  "respiration": 0.45,
  "finDuree": 2.8,
@@ -41,7 +38,9 @@
    "ecran": "article",
    "url": "https://www.franceinfo.fr/elections/pour-l-election-presidentielle-42-des-francais-envisagent-de-consulter-un-outil-d-intelligence-artificielle-pour-les-aider-a-faire-leur-choix_8322942.html",
    "surligne": "42% des Français envisagent de consulter un outil d'intelligence artificielle",
-   "source": "franceinfo, 10 déc. 2026"
+   "source": "franceinfo, 10 déc. 2026",
+   "titre": "Pour l'élection présidentielle, 42% des Français envisagent de consulter un outil d'intelligence artificielle pour les aider à faire leur choix",
+   "media": "franceinfo"
   },
   "s3": {
    "ecran": "chronologie",

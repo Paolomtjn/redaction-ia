@@ -105,10 +105,10 @@ export const GChiffre: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   return (
     <AbsoluteFill>
       <Fond />
-      <Camera duree={duree} poussee={0.05} graine={g} cadres={[{f: fin + 10, y: 810, z: 1.03}]}>
+      <Camera duree={duree} poussee={0.05} graine={g} cadres={[{f: fin + 10, y: 860, z: 1.03}]}>
         {p.source && <Source texte={p.source} />}
         <div style={{position: 'absolute', left: 64, right: 60, top: 420, fontFamily: t.titre, fontWeight: t.titreGraisse, fontSize: taille, lineHeight: 0.9, color: t.accent, textTransform: 'uppercase', whiteSpace: long > 12 ? 'normal' : 'nowrap'}}>
-          {nb ? <>{nb.avant}<Compteur a={nb.n} decimales={nb.dec} debut={2} duree={fin} />{nb.apres}</> : p.valeur}
+          {nb ? <>{nb.avant}<Compteur a={nb.n} de={nb.n >= 1900 && nb.n <= 2100 && !nb.dec ? nb.n - 30 : 0} annee={nb.n >= 1900 && nb.n <= 2100 && !nb.dec} decimales={nb.dec} debut={2} duree={fin} />{nb.apres}</> : p.valeur}
         </div>
         <div style={{position: 'absolute', left: 68, right: 80, top: 420 + taille * (long > 12 ? 2 : 1) + 60}}>
           <Titre texte={md(p.legende || '')} debut={fin - 6} ecart={2} taille={56} police="texte" graisse={600} />
@@ -133,9 +133,9 @@ export const GArticle: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   return (
     <AbsoluteFill>
       <Fond />
-      <Camera duree={duree} poussee={0.02} graine={g} cadres={[{f: 4, y: 710}, {f: tSurl - 8, y: 530, z: 1.18}, {f: Math.max(tSurl + 50, duree * 0.6), y: 730, z: 1.0}]}>
+      <Camera duree={duree} poussee={0.02} graine={g} cadres={[{f: 4, y: 760}, {f: tSurl - 8, y: 580, z: 1.18}, {f: Math.max(tSurl + 50, duree * 0.6), y: 780, z: 1.0}]}>
         {p.source && <Source texte={p.source} />}
-        <Papier x={90} y={300} w={900} h={980} rot={-1.8 + rnd(g) * 3} debut={0} depuis={g % 2 ? 'droite' : 'bas'}>
+        <Papier x={90} y={290} w={900} h={920} rot={-1.8 + rnd(g) * 3} debut={0} depuis={g % 2 ? 'droite' : 'bas'}>
           <div style={{padding: '56px 64px'}}>
             <div style={{fontFamily: t.texte, fontWeight: 800, fontSize: 30, letterSpacing: '0.02em', color: '#14181F'}}>{p.media}</div>
             <div style={{height: 2, background: '#1112', margin: '22px 0 30px'}} />
@@ -164,12 +164,12 @@ export const GChronologie: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   const f = useCurrentFrame();
   const items: [string, string][] = (p.dates || '').split('|').map((x: string) => x.split('=').map((y) => y.trim()) as [string, string]);
   const n = items.length;
-  const y0 = 520, pas = Math.min(210, 720 / Math.max(1, n - 1));
+  const y0 = 520, pas = Math.min(200, 600 / Math.max(1, n - 1));
   const ligne = prog(f, 6, Math.max(30, duree * 0.6), E.es);
   return (
     <AbsoluteFill>
       <Fond />
-      <Camera duree={duree} poussee={0.03} graine={g} cadres={[{f: 0, y: 770}, {f: duree * 0.5, y: 910}]}>
+      <Camera duree={duree} poussee={0.03} graine={g} cadres={[{f: 0, y: 820}, {f: duree * 0.5, y: 960}]}>
         {p.source && <Source texte={p.source} />}
         <div style={{position: 'absolute', left: 68, right: 70, top: 260}}>
           <Titre texte={md(p.titre || 'Les dates')} taille={100} debut={0} />
@@ -202,7 +202,7 @@ export const GComparaison: React.FC<SceneProps> = ({duree, mots, g, p}) => {
     return [a, parseFloat((b || '0').replace(/\s/g, '').replace(',', '.')), b];
   });
   const max = Math.max(...barres.map((b) => b[1])) || 1;
-  const n = barres.length, base = 1230, H = 600, larg = Math.min(300, 820 / n - 40);
+  const n = barres.length, base = 1160, H = 560, larg = Math.min(300, 820 / n - 40);
   return (
     <AbsoluteFill>
       <Fond />
@@ -237,12 +237,12 @@ export const GListe: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   const f = useCurrentFrame();
   const pts: string[] = (p.points || p.etapes || '').split('|').map((x: string) => x.trim()).filter(Boolean);
   const n = pts.length;
-  const pas = Math.min(160, 760 / n);
+  const pas = Math.min(160, 660 / n);
   const etapes = !!p.etapes;
   return (
     <AbsoluteFill>
       <Fond />
-      <Camera duree={duree} poussee={0.03} graine={g} cadres={[{f: 0, y: 810}, {f: duree * 0.7, y: 910, z: 1.03}]}>
+      <Camera duree={duree} poussee={0.03} graine={g} cadres={[{f: 0, y: 860}, {f: duree * 0.7, y: 960, z: 1.03}]}>
         {p.source && <Source texte={p.source} />}
         <div style={{position: 'absolute', left: 68, right: 70, top: 250}}>
           <Titre texte={md(p.titre || '')} taille={(p.titre || '').length > 30 ? 88 : 110} debut={0} />
@@ -279,7 +279,7 @@ export const GCitation: React.FC<SceneProps> = ({duree, mots, g, p}) => {
       <Camera duree={duree} poussee={0.04} graine={g}>
         {p.source && <Source texte={p.source} />}
         <div style={{position: 'absolute', left: 60, top: 250, fontFamily: t.titre, fontSize: 380, lineHeight: 0.8, color: t.accent, opacity: 0.9 * prog(f, 0, 14)}}>«</div>
-        <Papier x={70} y={520} w={940} h={Math.min(760, 260 + cit.length * 2.6)} rot={-1.2 + rnd(g) * 2} debut={2} depuis="bas">
+        <Papier x={70} y={520} w={940} h={Math.min(660, 260 + cit.length * 2.6)} rot={-1.2 + rnd(g) * 2} debut={2} depuis="bas">
           <div style={{padding: '58px 60px'}}>
             <Frappe texte={cit} debut={a} vitesse={Math.max(1.2, cit.length / Math.max(30, duree * 0.55))} style={{fontSize: cit.length > 110 ? 42 : 50, lineHeight: 1.32, color: t.encre}} />
             <div style={{fontFamily: t.texte, fontSize: 30, color: '#555', marginTop: 34, opacity: prog(f, a + cit.length / 1.4, 12)}}>
@@ -312,7 +312,7 @@ export const GCarte: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   return (
     <AbsoluteFill>
       <Fond />
-      <Camera duree={duree} poussee={0.0} graine={g} cadres={[{f: 0, z: 0.94, y: 780}, {f: 30, z: 1.04, y: 800, d: 60} as any]}>
+      <Camera duree={duree} poussee={0.0} graine={g} cadres={[{f: 0, z: 0.94, y: 830}, {f: 30, z: 1.04, y: 850, d: 60} as any]}>
         {p.source && <Source texte={p.source} />}
         <div style={{position: 'absolute', left: 68, right: 70, top: 250}}>
           <Titre texte={md(p.titre || '')} taille={84} debut={0} />

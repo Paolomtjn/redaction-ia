@@ -2,6 +2,7 @@
 # Rendu final d'une vidéo Machinal : motion/outils/rendre.sh <video> [--scale 0.5] [--sans-voix]
 # 1) plan calé sur la voix et la musique  2) rendu Remotion  3) son à -14 LUFS (2 passes)  4) planche de contrôle + fiche
 set -e
+export LC_ALL=C
 cd "$(dirname "$0")/.."
 V="$1"; shift
 SCALE=1; EXTRA=()

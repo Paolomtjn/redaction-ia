@@ -23,7 +23,14 @@ const deuxLignes = (ws: MotT[], maxCar: number): MotT[][] => {
   }
   return [ws.slice(0, best), ws.slice(best)];
 };
-export const paginer = (mots: MotT[], maxCar = 24): Page[] => {
+export const paginer = (brut: MotT[], maxCar = 24): Page[] => {
+  // guillemet ouvrant collé au mot précédent (« part.« ») : on le rattache au mot suivant
+  const mots = brut.map((m) => ({...m}));
+  for (let i = 0; i < mots.length - 1; i++) {
+    const k = mots[i].mot.match(/\s*«\s*$/);
+    if (k && mots[i].mot.length > k[0].length) { mots[i].mot = mots[i].mot.slice(0, -k[0].length); mots[i + 1].mot = '«\u00a0' + mots[i + 1].mot; }
+    else if (mots[i].mot.trim() === '«') { mots[i + 1].mot = '«\u00a0' + mots[i + 1].mot; mots.splice(i, 1); }
+  }
   // 1. groupes de sens
   const groupes: MotT[][] = [];
   let g: MotT[] = [];
@@ -72,6 +79,9 @@ export const SousTitres: React.FC<{mots: MotT[]; motsCles?: string[]; masque?: [
   if (pi < 0) return null;
   if (masque.some(([a, b]) => s >= a && s < b)) return null;
   const page = pages[pi];
+  // un seul mot actif : le dernier mot commencé (et pas encore loin derrière nous)
+  const tousMots = page.lignes.flat();
+  const actifMot = [...tousMots].reverse().find((m) => s >= m.debut - 0.04 && s < m.fin + 0.3);
   const entree = prog(f, page.debut * fps - 3, 6, E.sortie);
   return (
     <div style={{position: 'absolute', left: ZONE.gauche + 10, right: ZONE.droite, bottom: ZONE.sousTitresBas, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4,
@@ -79,7 +89,7 @@ export const SousTitres: React.FC<{mots: MotT[]; motsCles?: string[]; masque?: [
       {page.lignes.map((l, li) => (
         <div key={li} style={{display: 'flex', gap: '0 14px', flexWrap: 'wrap', justifyContent: 'center', fontFamily: t.texte, fontWeight: 700, fontSize: 54, lineHeight: 1.18, letterSpacing: '-0.005em'}}>
           {l.map((m, i) => {
-            const actif = s >= m.debut - 0.05 && s < m.fin + 0.05;
+            const actif = m === actifMot;
             const dit = s >= m.debut - 0.05;
             const cle = cles.has(norm(m.mot));
             return (

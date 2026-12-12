@@ -5,30 +5,30 @@
  },
  {
   "id": "s2",
-  "texte": "Jeudi 10 décembre, la haute-commissaire à l'Enfance, Sarah El Haïry, a annoncé à l'AFP qu'elle allait saisir la Commission européenne et la CNIL, le gendarme français des données personnelles. Le 1er décembre, elle demandait déjà aux plateformes de suspendre la vente de ces jouets, « tant que leur innocuité pour les enfants n'est pas démontrée ». Amazon a depuis retiré temporairement certains produits."
+  "texte": "Le dix décembre, la haute-commissaire à l'Enfance, Sarah El Haïry, a annoncé qu'elle allait saisir la Commission européenne et la CNIL, le gendarme français des données personnelles."
  },
  {
   "id": "s3",
-  "texte": "Concrètement, ces jouets embarquent un micro et une connexion internet. La voix de l'enfant part vers des serveurs. Là, un chatbot, c'est-à-dire un programme qui fabrique des phrases, comme ChatGPT, écrit une réponse. La peluche la prononce aussitôt, sans que personne la relise."
+  "texte": "Concrètement, ces jouets embarquent un micro et une connexion internet. La voix de l'enfant part vers des serveurs. Un chatbot écrit une réponse. Et la peluche la prononce aussitôt, sans que personne la relise."
  },
  {
   "id": "s4",
-  "texte": "Une association de consommateurs américaine, le PIRG, a fait le test. Fin 2025, elle a parlé à des jouets à IA comme le ferait un enfant. Kumma, un ourson à 99 dollars, a expliqué où trouver des allumettes. Au fil de la conversation, l'échange a glissé vers des sujets sexuels explicites. Son fabricant a suspendu ses ventes."
+  "texte": "Une association de consommateurs américaine, le PIRG, a fait le test. Kumma, un ourson à quatre-vingt-dix-neuf dollars, a expliqué où trouver des allumettes. Puis la conversation a glissé vers des sujets sexuels explicites. Son fabricant a suspendu ses ventes."
  },
  {
   "id": "s5",
-  "texte": "Et le droit ? Les données de ton enfant sont déjà protégées par le RGPD, le règlement européen sur les données personnelles. La CNIL a déjà agi : en 2017, elle a mis en demeure le fabricant de la poupée Cayla, qu'un inconnu pouvait écouter à neuf mètres. Mais ce que le jouet dit n'est encadré par aucune règle précise. L'AI Act, la loi européenne sur l'IA, ne s'appliquera aux jouets qu'en août 2028. Le nouveau règlement sur la sécurité des jouets, à l'été 2030."
+  "texte": "Et le droit ? Les données de ton enfant sont protégées par le RGPD. Mais ce que le jouet dit n'est encadré par aucune règle précise. L'AI Act ne s'appliquera aux jouets qu'en août deux mille vingt-huit."
  },
  {
   "id": "s6",
-  "texte": "Pour toi, si un jouet à IA est sur la liste : vérifie qu'un bouton physique coupe le micro, que le jouet marche sans internet, et qu'on peut effacer l'historique des échanges. Le RGPD te permet de demander quelles données ont été gardées, et de les faire supprimer. Et un achat en ligne se renvoie sous quatorze jours."
+  "texte": "Avant d'acheter, vérifie qu'un bouton coupe le micro, que le jouet marche sans internet, et qu'on peut effacer l'historique. Le RGPD te permet aussi de faire supprimer ses données."
  },
  {
   "id": "s7",
-  "texte": "Restent les limites. La saisine est annoncée, pas encore faite. La demande de suspension n'oblige personne. Les tests du PIRG ont été faits par une association américaine, sur quelques jouets seulement. Et sur le développement des enfants, les effets à long terme restent inconnus."
+  "texte": "Restent les limites. La saisine est annoncée, pas encore faite. La demande de suspension n'oblige personne. Et les tests du PIRG ne portent que sur quelques jouets."
  },
  {
   "id": "s8",
-  "texte": "Un doudou, c'était le confident qui ne répétait rien. Celui-là écoute, répond, et transmet. Avant Noël, une question : à qui ton enfant parle-t-il vraiment ?"
+  "texte": "Un doudou, c'était le confident qui ne répétait rien. Celui-là écoute, répond, et transmet. Alors avant Noël : à qui ton enfant parle-t-il vraiment ?"
  }
 ]

@@ -4,101 +4,1292 @@
  "segments": [
   {
    "id": "s1",
-   "duree": 8.75,
-   "mots": []
+   "fichier": "voix/chatgpt-eau-electricite/s1.wav",
+   "duree": 9.9,
+   "mots": [
+    {
+     "mot": "Trente",
+     "debut": 0,
+     "fin": 0.22
+    },
+    {
+     "mot": "millions",
+     "debut": 0.22,
+     "fin": 0.46
+    },
+    {
+     "mot": "de",
+     "debut": 0.46,
+     "fin": 0.62
+    },
+    {
+     "mot": "questions",
+     "debut": 0.62,
+     "fin": 0.94
+    },
+    {
+     "mot": "à",
+     "debut": 0.94,
+     "fin": 1.56
+    },
+    {
+     "mot": "ChatGPT",
+     "debut": 1.56,
+     "fin": 2.26
+    },
+    {
+     "mot": "pour",
+     "debut": 2.26,
+     "fin": 2.54
+    },
+    {
+     "mot": "une",
+     "debut": 2.54,
+     "fin": 2.86
+    },
+    {
+     "mot": "seule",
+     "debut": 2.86,
+     "fin": 3.1
+    },
+    {
+     "mot": "douche.",
+     "debut": 3.1,
+     "fin": 3.5
+    },
+    {
+     "mot": "C'est",
+     "debut": 4.26,
+     "fin": 4.88
+    },
+    {
+     "mot": "le",
+     "debut": 4.88,
+     "fin": 4.92
+    },
+    {
+     "mot": "calcul",
+     "debut": 4.92,
+     "fin": 5.26
+    },
+    {
+     "mot": "d'OpenAI.",
+     "debut": 5.26,
+     "fin": 5.82
+    },
+    {
+     "mot": "Il",
+     "debut": 5.96,
+     "fin": 6.32
+    },
+    {
+     "mot": "est",
+     "debut": 6.32,
+     "fin": 6.46
+    },
+    {
+     "mot": "exact.",
+     "debut": 6.46,
+     "fin": 6.72
+    },
+    {
+     "mot": "Et",
+     "debut": 6.98,
+     "fin": 7.24
+    },
+    {
+     "mot": "il",
+     "debut": 7.24,
+     "fin": 7.38
+    },
+    {
+     "mot": "est",
+     "debut": 7.38,
+     "fin": 7.48
+    },
+    {
+     "mot": "trompeur.",
+     "debut": 7.48,
+     "fin": 7.86
+    }
+   ],
+   "fidelite": 1,
+   "mots_par_seconde": 2.12,
+   "texte": "Trente millions de questions à ChatGPT pour une seule douche. C'est le calcul d'OpenAI. Il est exact. Et il est trompeur.",
+   "texte_prononce": "Trente millions de questions à tchat-gé-pé-té pour une seule douche. C'est le calcul d'Opène-aï. Il est exact. Et il est trompeur.",
+   "transcription": "trente millions de questions à ChatGPT pour une seule douche. C 'est le calcul d 'OpenAI. Il est exact. Et il est trompeur. Et il est trompeur."
   },
   {
    "id": "s2",
-   "duree": 10.833333333333334,
-   "mots": []
+   "fichier": "voix/chatgpt-eau-electricite/s2.wav",
+   "duree": 10.78,
+   "mots": [
+    {
+     "mot": "Le",
+     "debut": 0,
+     "fin": 0.08
+    },
+    {
+     "mot": "neuf",
+     "debut": 0.08,
+     "fin": 0.26
+    },
+    {
+     "mot": "décembre,",
+     "debut": 0.26,
+     "fin": 0.9
+    },
+    {
+     "mot": "OpenAI",
+     "debut": 0.92,
+     "fin": 1.68
+    },
+    {
+     "mot": "a",
+     "debut": 1.68,
+     "fin": 2
+    },
+    {
+     "mot": "publié",
+     "debut": 2,
+     "fin": 2.5
+    },
+    {
+     "mot": "ses",
+     "debut": 2.5,
+     "fin": 2.62
+    },
+    {
+     "mot": "premiers",
+     "debut": 2.62,
+     "fin": 2.96
+    },
+    {
+     "mot": "chiffres",
+     "debut": 2.96,
+     "fin": 3.5
+    },
+    {
+     "mot": "détaillés",
+     "debut": 3.5,
+     "fin": 3.96
+    },
+    {
+     "mot": "sur",
+     "debut": 3.96,
+     "fin": 4.14
+    },
+    {
+     "mot": "l'eau",
+     "debut": 4.14,
+     "fin": 4.42
+    },
+    {
+     "mot": "et",
+     "debut": 4.42,
+     "fin": 4.98
+    },
+    {
+     "mot": "l'électricité",
+     "debut": 4.98,
+     "fin": 5.76
+    },
+    {
+     "mot": "de",
+     "debut": 5.76,
+     "fin": 5.9
+    },
+    {
+     "mot": "ChatGPT.",
+     "debut": 5.9,
+     "fin": 7.5
+    },
+    {
+     "mot": "Mesurés",
+     "debut": 7.5,
+     "fin": 7.98
+    },
+    {
+     "mot": "sur",
+     "debut": 7.98,
+     "fin": 8.14
+    },
+    {
+     "mot": "un",
+     "debut": 8.14,
+     "fin": 8.3
+    },
+    {
+     "mot": "seul",
+     "debut": 8.3,
+     "fin": 8.54
+    },
+    {
+     "mot": "mois :",
+     "debut": 8.54,
+     "fin": 8.78
+    },
+    {
+     "mot": "juillet",
+     "debut": 8.92,
+     "fin": 9.68
+    },
+    {
+     "mot": "deux",
+     "debut": 9.68,
+     "fin": 9.826
+    },
+    {
+     "mot": "mille",
+     "debut": 9.826,
+     "fin": 10.07
+    },
+    {
+     "mot": "vingt-six.",
+     "debut": 10.07,
+     "fin": 10.46
+    }
+   ],
+   "fidelite": 0.964,
+   "mots_par_seconde": 2.41,
+   "texte": "Le neuf décembre, OpenAI a publié ses premiers chiffres détaillés sur l'eau et l'électricité de ChatGPT. Mesurés sur un seul mois : juillet deux mille vingt-six.",
+   "texte_prononce": "Le neuf décembre, Opène-aï a publié ses premiers chiffres détaillés sur l'eau et l'électricité de tchat-gé-pé-té. Mesurés sur un seul mois : juillet deux mille vingt-six.",
+   "transcription": "Le neuf décembre, OpenAI a publié ses premiers chiffres détaillés sur l 'eau et l 'électricité de ChaGPT. Mesurés sur un seul mois, juillet deux mille vingt-six."
   },
   {
    "id": "s3",
-   "duree": 14.166666666666668,
-   "mots": []
+   "fichier": "voix/chatgpt-eau-electricite/s3.wav",
+   "duree": 13.27,
+   "mots": [
+    {
+     "mot": "Premier",
+     "debut": 0,
+     "fin": 0.26
+    },
+    {
+     "mot": "piège :",
+     "debut": 0.26,
+     "fin": 0.7
+    },
+    {
+     "mot": "la",
+     "debut": 0.78,
+     "fin": 1.38
+    },
+    {
+     "mot": "douche",
+     "debut": 1.38,
+     "fin": 1.8
+    },
+    {
+     "mot": "repose",
+     "debut": 1.8,
+     "fin": 2.44
+    },
+    {
+     "mot": "sur",
+     "debut": 2.44,
+     "fin": 2.58
+    },
+    {
+     "mot": "la",
+     "debut": 2.58,
+     "fin": 2.74
+    },
+    {
+     "mot": "médiane,",
+     "debut": 2.74,
+     "fin": 3.22
+    },
+    {
+     "mot": "la",
+     "debut": 3.28,
+     "fin": 3.68
+    },
+    {
+     "mot": "requête",
+     "debut": 3.68,
+     "fin": 4.1
+    },
+    {
+     "mot": "du",
+     "debut": 4.1,
+     "fin": 4.2
+    },
+    {
+     "mot": "milieu.",
+     "debut": 4.2,
+     "fin": 4.48
+    },
+    {
+     "mot": "Zéro",
+     "debut": 4.64,
+     "fin": 4.945
+    },
+    {
+     "mot": "virgule",
+     "debut": 4.945,
+     "fin": 5.478
+    },
+    {
+     "mot": "trente-trois",
+     "debut": 5.478,
+     "fin": 6.24
+    },
+    {
+     "mot": "wattheure.",
+     "debut": 6.24,
+     "fin": 8.42
+    },
+    {
+     "mot": "Mais",
+     "debut": 8.42,
+     "fin": 8.7
+    },
+    {
+     "mot": "la",
+     "debut": 8.7,
+     "fin": 9
+    },
+    {
+     "mot": "moyenne",
+     "debut": 9,
+     "fin": 9.48
+    },
+    {
+     "mot": "est",
+     "debut": 9.48,
+     "fin": 9.72
+    },
+    {
+     "mot": "neuf",
+     "debut": 9.72,
+     "fin": 9.88
+    },
+    {
+     "mot": "fois",
+     "debut": 9.88,
+     "fin": 10.12
+    },
+    {
+     "mot": "plus",
+     "debut": 10.12,
+     "fin": 10.28
+    },
+    {
+     "mot": "haute,",
+     "debut": 10.28,
+     "fin": 10.66
+    },
+    {
+     "mot": "tirée",
+     "debut": 10.68,
+     "fin": 11.22
+    },
+    {
+     "mot": "par",
+     "debut": 11.22,
+     "fin": 11.34
+    },
+    {
+     "mot": "les",
+     "debut": 11.34,
+     "fin": 11.46
+    },
+    {
+     "mot": "tâches",
+     "debut": 11.46,
+     "fin": 11.74
+    },
+    {
+     "mot": "lourdes,",
+     "debut": 11.74,
+     "fin": 12.08
+    },
+    {
+     "mot": "comme",
+     "debut": 12.08,
+     "fin": 12.42
+    },
+    {
+     "mot": "écrire",
+     "debut": 12.42,
+     "fin": 12.72
+    },
+    {
+     "mot": "du",
+     "debut": 12.72,
+     "fin": 12.86
+    },
+    {
+     "mot": "code.",
+     "debut": 12.86,
+     "fin": 13.06
+    }
+   ],
+   "fidelite": 0.971,
+   "mots_par_seconde": 2.56,
+   "texte": "Premier piège : la douche repose sur la médiane, la requête du milieu. Zéro virgule trente-trois wattheure. Mais la moyenne est neuf fois plus haute, tirée par les tâches lourdes, comme écrire du code.",
+   "texte_prononce": "Premier piège : la douche repose sur la médiane, la requête du milieu. Zéro virgule trente-trois wattheure. Mais la moyenne est neuf fois plus haute, tirée par les tâches lourdes, comme écrire du code.",
+   "transcription": "Premier piège, la douche repose sur la médiane, la requête du milieu, zéro virgule trente-trois watt -heure. Mais la moyenne est neuf fois plus haute, tirée par les tâches lourdes comme écrire du code."
   },
   {
    "id": "s4",
-   "duree": 14.583333333333334,
-   "mots": []
+   "fichier": "voix/chatgpt-eau-electricite/s4.wav",
+   "duree": 12.7,
+   "mots": [
+    {
+     "mot": "Et",
+     "debut": 0,
+     "fin": 0.1
+    },
+    {
+     "mot": "l'eau",
+     "debut": 0.1,
+     "fin": 0.26
+    },
+    {
+     "mot": "comptée,",
+     "debut": 0.26,
+     "fin": 0.7
+    },
+    {
+     "mot": "c'est",
+     "debut": 0.7,
+     "fin": 1.22
+    },
+    {
+     "mot": "seulement",
+     "debut": 1.22,
+     "fin": 1.44
+    },
+    {
+     "mot": "celle",
+     "debut": 1.44,
+     "fin": 1.8
+    },
+    {
+     "mot": "qui",
+     "debut": 1.8,
+     "fin": 2.04
+    },
+    {
+     "mot": "refroidit",
+     "debut": 2.04,
+     "fin": 2.6
+    },
+    {
+     "mot": "les",
+     "debut": 2.6,
+     "fin": 2.68
+    },
+    {
+     "mot": "serveurs.",
+     "debut": 2.68,
+     "fin": 3.2
+    },
+    {
+     "mot": "Ajoutez",
+     "debut": 3.3,
+     "fin": 3.76
+    },
+    {
+     "mot": "l'eau",
+     "debut": 3.76,
+     "fin": 4
+    },
+    {
+     "mot": "qu'il",
+     "debut": 4,
+     "fin": 4.44
+    },
+    {
+     "mot": "faut",
+     "debut": 4.44,
+     "fin": 4.64
+    },
+    {
+     "mot": "pour",
+     "debut": 4.64,
+     "fin": 4.8
+    },
+    {
+     "mot": "produire",
+     "debut": 4.8,
+     "fin": 5.24
+    },
+    {
+     "mot": "l'électricité,",
+     "debut": 5.24,
+     "fin": 5.94
+    },
+    {
+     "mot": "prenez",
+     "debut": 6.18,
+     "fin": 6.64
+    },
+    {
+     "mot": "la",
+     "debut": 6.64,
+     "fin": 6.72
+    },
+    {
+     "mot": "moyenne :",
+     "debut": 6.72,
+     "fin": 7.2
+    },
+    {
+     "mot": "la",
+     "debut": 7.24,
+     "fin": 7.66
+    },
+    {
+     "mot": "douche",
+     "debut": 7.66,
+     "fin": 8.06
+    },
+    {
+     "mot": "ne",
+     "debut": 8.06,
+     "fin": 8.28
+    },
+    {
+     "mot": "vaut",
+     "debut": 8.28,
+     "fin": 8.48
+    },
+    {
+     "mot": "plus",
+     "debut": 8.48,
+     "fin": 8.56
+    },
+    {
+     "mot": "trente",
+     "debut": 8.56,
+     "fin": 8.84
+    },
+    {
+     "mot": "millions",
+     "debut": 8.84,
+     "fin": 9.1
+    },
+    {
+     "mot": "de",
+     "debut": 9.1,
+     "fin": 9.28
+    },
+    {
+     "mot": "requêtes.",
+     "debut": 9.28,
+     "fin": 9.72
+    },
+    {
+     "mot": "Elle",
+     "debut": 9.78,
+     "fin": 10.04
+    },
+    {
+     "mot": "en",
+     "debut": 10.04,
+     "fin": 10.16
+    },
+    {
+     "mot": "vaut",
+     "debut": 10.16,
+     "fin": 10.44
+    },
+    {
+     "mot": "cinq",
+     "debut": 10.44,
+     "fin": 10.724
+    },
+    {
+     "mot": "mille.",
+     "debut": 10.724,
+     "fin": 11.08
+    }
+   ],
+   "fidelite": 1,
+   "mots_par_seconde": 2.76,
+   "texte": "Et l'eau comptée, c'est seulement celle qui refroidit les serveurs. Ajoutez l'eau qu'il faut pour produire l'électricité, prenez la moyenne : la douche ne vaut plus trente millions de requêtes. Elle en vaut cinq mille.",
+   "texte_prononce": "Et l'eau comptée, c'est seulement celle qui refroidit les serveurs. Ajoutez l'eau qu'il faut pour produire l'électricité, prenez la moyenne : la douche ne vaut plus trente millions de requêtes. Elle en vaut cinq mille.",
+   "transcription": "Et l 'eau comptée, c 'est seulement celle qui refroidit les serveurs. Ajoutez l 'eau qu 'il faut pour produire l 'électricité. Prenez la moyenne. La douche ne vaut plus trente millions de requêtes. Elle en vaut cinq mille."
   },
   {
    "id": "s5",
-   "duree": 14.583333333333334,
-   "mots": []
+   "fichier": "voix/chatgpt-eau-electricite/s5.wav",
+   "duree": 11.51,
+   "mots": [
+    {
+     "mot": "Deuxième",
+     "debut": 0,
+     "fin": 0.46
+    },
+    {
+     "mot": "piège :",
+     "debut": 0.46,
+     "fin": 0.94
+    },
+    {
+     "mot": "ce",
+     "debut": 0.98,
+     "fin": 1.34
+    },
+    {
+     "mot": "qui",
+     "debut": 1.34,
+     "fin": 1.46
+    },
+    {
+     "mot": "reste",
+     "debut": 1.46,
+     "fin": 1.7
+    },
+    {
+     "mot": "hors",
+     "debut": 1.7,
+     "fin": 1.96
+    },
+    {
+     "mot": "du",
+     "debut": 1.96,
+     "fin": 2.14
+    },
+    {
+     "mot": "calcul.",
+     "debut": 2.14,
+     "fin": 2.36
+    },
+    {
+     "mot": "L'entraînement",
+     "debut": 2.62,
+     "fin": 3.42
+    },
+    {
+     "mot": "des",
+     "debut": 3.42,
+     "fin": 3.58
+    },
+    {
+     "mot": "modèles.",
+     "debut": 3.58,
+     "fin": 4
+    },
+    {
+     "mot": "La",
+     "debut": 4.02,
+     "fin": 4.28
+    },
+    {
+     "mot": "fabrication",
+     "debut": 4.28,
+     "fin": 4.64
+    },
+    {
+     "mot": "des",
+     "debut": 4.64,
+     "fin": 5.04
+    },
+    {
+     "mot": "puces.",
+     "debut": 5.04,
+     "fin": 5.44
+    },
+    {
+     "mot": "La",
+     "debut": 5.5,
+     "fin": 5.9
+    },
+    {
+     "mot": "construction",
+     "debut": 5.9,
+     "fin": 6.34
+    },
+    {
+     "mot": "des",
+     "debut": 6.34,
+     "fin": 6.72
+    },
+    {
+     "mot": "data",
+     "debut": 6.72,
+     "fin": 7
+    },
+    {
+     "mot": "centers.",
+     "debut": 7,
+     "fin": 7.38
+    },
+    {
+     "mot": "Et",
+     "debut": 7.5,
+     "fin": 7.86
+    },
+    {
+     "mot": "l'étude",
+     "debut": 7.86,
+     "fin": 8.24
+    },
+    {
+     "mot": "ne",
+     "debut": 8.24,
+     "fin": 8.32
+    },
+    {
+     "mot": "couvre",
+     "debut": 8.32,
+     "fin": 8.68
+    },
+    {
+     "mot": "qu'un",
+     "debut": 8.68,
+     "fin": 8.86
+    },
+    {
+     "mot": "peu",
+     "debut": 8.86,
+     "fin": 8.96
+    },
+    {
+     "mot": "plus",
+     "debut": 8.96,
+     "fin": 9.28
+    },
+    {
+     "mot": "d'un",
+     "debut": 9.28,
+     "fin": 9.82
+    },
+    {
+     "mot": "quart",
+     "debut": 9.82,
+     "fin": 10.04
+    },
+    {
+     "mot": "de",
+     "debut": 10.04,
+     "fin": 10.18
+    },
+    {
+     "mot": "sa",
+     "debut": 10.18,
+     "fin": 10.34
+    },
+    {
+     "mot": "capacité",
+     "debut": 10.34,
+     "fin": 10.88
+    },
+    {
+     "mot": "de",
+     "debut": 10.88,
+     "fin": 10.96
+    },
+    {
+     "mot": "calcul.",
+     "debut": 10.96,
+     "fin": 11.2
+    }
+   ],
+   "fidelite": 1,
+   "mots_par_seconde": 3.04,
+   "texte": "Deuxième piège : ce qui reste hors du calcul. L'entraînement des modèles. La fabrication des puces. La construction des data centers. Et l'étude ne couvre qu'un peu plus d'un quart de sa capacité de calcul.",
+   "texte_prononce": "Deuxième piège : ce qui reste hors du calcul. L'entraînement des modèles. La fabrication des puces. La construction des data centers. Et l'étude ne couvre qu'un peu plus d'un quart de sa capacité de calcul.",
+   "transcription": "Deuxième piège, ce qui reste hors du calcul, l 'entraînement des modèles, la fabrication des puces, la construction des data centers. Et l 'étude ne couvre qu 'un peu plus d 'un quart de sa capacité de calcul."
   },
   {
    "id": "s6",
-   "duree": 9.166666666666668,
-   "mots": []
+   "fichier": "voix/chatgpt-eau-electricite/s6.wav",
+   "duree": 9.85,
+   "mots": [
+    {
+     "mot": "Or,",
+     "debut": 0,
+     "fin": 0.18
+    },
+    {
+     "mot": "en",
+     "debut": 0.26,
+     "fin": 0.7
+    },
+    {
+     "mot": "deux",
+     "debut": 0.7,
+     "fin": 0.76
+    },
+    {
+     "mot": "mille",
+     "debut": 0.76,
+     "fin": 0.86
+    },
+    {
+     "mot": "vingt-cinq,",
+     "debut": 0.86,
+     "fin": 1.04
+    },
+    {
+     "mot": "OpenAI",
+     "debut": 1.04,
+     "fin": 2.4
+    },
+    {
+     "mot": "revendiquait",
+     "debut": 2.4,
+     "fin": 3.16
+    },
+    {
+     "mot": "déjà",
+     "debut": 3.16,
+     "fin": 3.4
+    },
+    {
+     "mot": "deux",
+     "debut": 3.4,
+     "fin": 3.72
+    },
+    {
+     "mot": "milliards",
+     "debut": 3.72,
+     "fin": 4
+    },
+    {
+     "mot": "et",
+     "debut": 4,
+     "fin": 4.28
+    },
+    {
+     "mot": "demi",
+     "debut": 4.28,
+     "fin": 4.62
+    },
+    {
+     "mot": "de",
+     "debut": 4.62,
+     "fin": 4.76
+    },
+    {
+     "mot": "messages",
+     "debut": 4.76,
+     "fin": 4.98
+    },
+    {
+     "mot": "par",
+     "debut": 4.98,
+     "fin": 5.28
+    },
+    {
+     "mot": "jour.",
+     "debut": 5.28,
+     "fin": 5.54
+    },
+    {
+     "mot": "Une",
+     "debut": 5.68,
+     "fin": 5.94
+    },
+    {
+     "mot": "goutte,",
+     "debut": 5.94,
+     "fin": 6.36
+    },
+    {
+     "mot": "multipliée",
+     "debut": 6.36,
+     "fin": 7.28
+    },
+    {
+     "mot": "par",
+     "debut": 7.28,
+     "fin": 7.5
+    },
+    {
+     "mot": "des",
+     "debut": 7.5,
+     "fin": 7.64
+    },
+    {
+     "mot": "milliards.",
+     "debut": 7.64,
+     "fin": 7.88
+    }
+   ],
+   "fidelite": 0.957,
+   "mots_par_seconde": 2.23,
+   "texte": "Or, en deux mille vingt-cinq, OpenAI revendiquait déjà deux milliards et demi de messages par jour. Une goutte, multipliée par des milliards.",
+   "texte_prononce": "Or, en deux mille vingt-cinq, Opène-aï revendiquait déjà deux milliards et demi de messages par jour. Une goutte, multipliée par des milliards.",
+   "transcription": "Or, en deux mille vingt-cinq, OpenEye revendiquait déjà deux milliards et demi de messages par jour, une goutte multipliée par des milliards."
   },
   {
    "id": "s7",
-   "duree": 16.25,
-   "mots": []
+   "fichier": "voix/chatgpt-eau-electricite/s7.wav",
+   "duree": 12.96,
+   "mots": [
+    {
+     "mot": "Surtout,",
+     "debut": 0,
+     "fin": 0.42
+    },
+    {
+     "mot": "l'eau",
+     "debut": 0.46,
+     "fin": 1
+    },
+    {
+     "mot": "ne",
+     "debut": 1,
+     "fin": 1.08
+    },
+    {
+     "mot": "manque",
+     "debut": 1.08,
+     "fin": 1.3
+    },
+    {
+     "mot": "pas",
+     "debut": 1.3,
+     "fin": 1.46
+    },
+    {
+     "mot": "en",
+     "debut": 1.46,
+     "fin": 1.56
+    },
+    {
+     "mot": "moyenne.",
+     "debut": 1.56,
+     "fin": 1.92
+    },
+    {
+     "mot": "Elle",
+     "debut": 2.66,
+     "fin": 3.1
+    },
+    {
+     "mot": "manque",
+     "debut": 3.1,
+     "fin": 3.32
+    },
+    {
+     "mot": "quelque",
+     "debut": 3.32,
+     "fin": 3.56
+    },
+    {
+     "mot": "part.«",
+     "debut": 3.56,
+     "fin": 3.9
+    },
+    {
+     "mot": "L'eau",
+     "debut": 4.06,
+     "fin": 4.62
+    },
+    {
+     "mot": "est",
+     "debut": 4.62,
+     "fin": 4.84
+    },
+    {
+     "mot": "par",
+     "debut": 4.84,
+     "fin": 5
+    },
+    {
+     "mot": "nature",
+     "debut": 5,
+     "fin": 5.32
+    },
+    {
+     "mot": "une",
+     "debut": 5.32,
+     "fin": 5.66
+    },
+    {
+     "mot": "ressource",
+     "debut": 5.66,
+     "fin": 6.06
+    },
+    {
+     "mot": "locale",
+     "debut": 6.06,
+     "fin": 6.52
+    },
+    {
+     "mot": "et",
+     "debut": 6.52,
+     "fin": 6.62
+    },
+    {
+     "mot": "saisonnière»,",
+     "debut": 6.62,
+     "fin": 7.22
+    },
+    {
+     "mot": "rappelle",
+     "debut": 7.24,
+     "fin": 7.72
+    },
+    {
+     "mot": "le",
+     "debut": 7.72,
+     "fin": 7.9
+    },
+    {
+     "mot": "chercheur",
+     "debut": 7.9,
+     "fin": 8.28
+    },
+    {
+     "mot": "Shaolei",
+     "debut": 8.28,
+     "fin": 8.658
+    },
+    {
+     "mot": "Ren.",
+     "debut": 8.658,
+     "fin": 8.82
+    },
+    {
+     "mot": "Et",
+     "debut": 8.82,
+     "fin": 9.08
+    },
+    {
+     "mot": "selon",
+     "debut": 9.08,
+     "fin": 9.32
+    },
+    {
+     "mot": "l'AFP,",
+     "debut": 9.32,
+     "fin": 9.48
+    },
+    {
+     "mot": "ces",
+     "debut": 9.8,
+     "fin": 10.22
+    },
+    {
+     "mot": "chiffres",
+     "debut": 10.22,
+     "fin": 10.68
+    },
+    {
+     "mot": "n'ont",
+     "debut": 10.68,
+     "fin": 10.96
+    },
+    {
+     "mot": "pas",
+     "debut": 10.96,
+     "fin": 11.08
+    },
+    {
+     "mot": "été",
+     "debut": 11.08,
+     "fin": 11.28
+    },
+    {
+     "mot": "vérifiés",
+     "debut": 11.28,
+     "fin": 11.84
+    },
+    {
+     "mot": "de",
+     "debut": 11.84,
+     "fin": 11.9
+    },
+    {
+     "mot": "façon",
+     "debut": 11.9,
+     "fin": 12.12
+    },
+    {
+     "mot": "indépendante.",
+     "debut": 12.12,
+     "fin": 12.82
+    }
+   ],
+   "fidelite": 0.927,
+   "mots_par_seconde": 3.01,
+   "texte": "Surtout, l'eau ne manque pas en moyenne. Elle manque quelque part. « L'eau est par nature une ressource locale et saisonnière », rappelle le chercheur Shaolei Ren. Et selon l'AFP, ces chiffres n'ont pas été vérifiés de façon indépendante.",
+   "texte_prononce": "Surtout, l'eau ne manque pas en moyenne. Elle manque quelque part.« L'eau est par nature une ressource locale et saisonnière», rappelle le chercheur Shaolei Ren. Et selon l'AFP, ces chiffres n'ont pas été vérifiés de façon indépendante.",
+   "transcription": "Surtout, l 'eau ne manque pas en moyenne. Elle manque quelque part. L 'eau est par nature une ressource locale et saisonnière, rappelle le chercheur Shao Leran. Et selon l 'AF, ces chiffres n 'ont pas été vérifiés de façon indépendante."
   },
   {
    "id": "s8",
-   "duree": 8.75,
-   "mots": []
+   "fichier": "voix/chatgpt-eau-electricite/s8.wav",
+   "duree": 11.83,
+   "mots": [
+    {
+     "mot": "Une",
+     "debut": 0,
+     "fin": 0.14
+    },
+    {
+     "mot": "requête,",
+     "debut": 0.14,
+     "fin": 0.6
+    },
+    {
+     "mot": "c'est",
+     "debut": 0.6,
+     "fin": 1.06
+    },
+    {
+     "mot": "une",
+     "debut": 1.06,
+     "fin": 1.18
+    },
+    {
+     "mot": "goutte.",
+     "debut": 1.18,
+     "fin": 1.54
+    },
+    {
+     "mot": "La",
+     "debut": 3.16,
+     "fin": 3.56
+    },
+    {
+     "mot": "vraie",
+     "debut": 3.56,
+     "fin": 3.92
+    },
+    {
+     "mot": "question,",
+     "debut": 3.92,
+     "fin": 4.26
+    },
+    {
+     "mot": "c'est",
+     "debut": 4.36,
+     "fin": 5.02
+    },
+    {
+     "mot": "le",
+     "debut": 5.02,
+     "fin": 5.08
+    },
+    {
+     "mot": "nombre",
+     "debut": 5.08,
+     "fin": 5.38
+    },
+    {
+     "mot": "de",
+     "debut": 5.38,
+     "fin": 5.66
+    },
+    {
+     "mot": "gouttes.",
+     "debut": 5.66,
+     "fin": 6.04
+    },
+    {
+     "mot": "Et",
+     "debut": 7.78,
+     "fin": 8.18
+    },
+    {
+     "mot": "ce",
+     "debut": 8.18,
+     "fin": 8.3
+    },
+    {
+     "mot": "chiffre-là,",
+     "debut": 8.3,
+     "fin": 8.9
+    },
+    {
+     "mot": "OpenAI",
+     "debut": 9,
+     "fin": 9.76
+    },
+    {
+     "mot": "ne",
+     "debut": 9.76,
+     "fin": 10.14
+    },
+    {
+     "mot": "le",
+     "debut": 10.14,
+     "fin": 10.26
+    },
+    {
+     "mot": "donne",
+     "debut": 10.26,
+     "fin": 10.46
+    },
+    {
+     "mot": "pas.",
+     "debut": 10.46,
+     "fin": 10.66
+    }
+   ],
+   "fidelite": 0.958,
+   "mots_par_seconde": 1.78,
+   "texte": "Une requête, c'est une goutte. La vraie question, c'est le nombre de gouttes. Et ce chiffre-là, OpenAI ne le donne pas.",
+   "texte_prononce": "Une requête, c'est une goutte. La vraie question, c'est le nombre de gouttes. Et ce chiffre-là, Opène-aï ne le donne pas.",
+   "transcription": "Une roquette, c 'est une goutte. La vraie question, c 'est le nombre de gouttes. Et ce chiffre -là, OpenAI ne le donne pas."
   }
  ],
  "plan": [
   {
    "id": "s1",
    "debut": 8,
-   "duree": 281,
+   "duree": 323,
    "transition": "coupe"
   },
   {
    "id": "s2",
-   "debut": 289,
-   "duree": 342,
+   "debut": 331,
+   "duree": 350,
    "transition": "zoom"
   },
   {
    "id": "s3",
-   "debut": 631,
-   "duree": 449,
+   "debut": 681,
+   "duree": 425,
    "transition": "poussee"
   },
   {
    "id": "s4",
-   "debut": 1080,
-   "duree": 476,
+   "debut": 1106,
+   "duree": 406,
    "transition": "balayage"
   },
   {
    "id": "s5",
-   "debut": 1556,
-   "duree": 449,
+   "debut": 1512,
+   "duree": 369,
    "transition": "page"
   },
   {
    "id": "s6",
-   "debut": 2005,
-   "duree": 301,
+   "debut": 1881,
+   "duree": 309,
    "transition": "zoom"
   },
   {
    "id": "s7",
-   "debut": 2306,
-   "duree": 500,
+   "debut": 2190,
+   "duree": 402,
    "transition": "poussee"
   },
   {
    "id": "s8",
-   "debut": 2806,
-   "duree": 276,
+   "debut": 2592,
+   "duree": 369,
    "transition": "page"
   }
  ],
- "total": 3166,
+ "total": 3045,
  "finDuree": 84,
  "musique": {
   "fichier": "musique/demi-mystere.mp3",
-  "volume": 0.5,
-  "sousVoix": 0.075,
+  "volume": 0.26,
+  "sousVoix": 0.07,
   "debut": 0
  },
  "motsCles": [
@@ -118,8 +1309,8 @@
   "mille"
  ],
  "silences": [
-  1493
+  1419
  ],
  "sources": "OpenAI (9 déc. 2026) · AFP / franceinfo · Le Monde · Next · Axios",
- "mentionVoix": false
+ "mentionVoix": true
 }
