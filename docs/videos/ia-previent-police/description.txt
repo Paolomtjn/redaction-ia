@@ -1,0 +1,17 @@
+Quand l'IA prévient la police : que deviennent tes conversations ?
+
+En Israël, un homme a été inculpé après avoir écrit à Claude (Anthropic) qu'il pourrait tuer sa femme, puis demandé d'effacer la conversation. Comment les entreprises d'IA repèrent les menaces, quand elles préviennent la police, et ce que ça change pour ta vie privée. Il n'a pas été jugé : il est présumé innocent.
+
+Sources :
+– Ynet, « 'I won't let her go unpunished': man asks AI chatbot how to kill his wife, inadvertently exposes plot » (30/11/2026) : https://www.ynetnews.com/article/bkptp2q17x
+– The Jerusalem Post, « Israeli man indicted after asking AI chatbot how to murder wife without bloodshed » (30/11/2026) : https://www.jpost.com/israel-news/crime-in-israel/article-916587
+– Gulf News, « He told AI he wanted to kill his wife. Police came knocking » (02/12/2026) : https://gulfnews.com/world/mena/he-told-ai-he-wanted-to-kill-his-wife-police-came-knocking-1.500769286
+– San Francisco Standard, « People threatened Anthropic in Claude. The company gave their information to SFPD » (08/12/2026) : https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/
+– MediaNama, « Florida man pleads guilty after OpenAI reported his ChatGPT murder plot to the FBI » (17/08/2026) : https://www.medianama.com/2026/08/223-openai-reports-chatgpt-murder-threats-to-fbi/
+– Anthropic, « What is Anthropic's policy for handling governmental requests for user information? » (16/03/2026) : https://privacy.claude.com/en/articles/9519291
+– Palm Beach Post (via Yahoo), « Florida man told ChatGPT he'd murder his ex. OpenAI alerted the FBI » (14/08/2026) : https://www.yahoo.com/news/us/articles/florida-man-told-chatgpt-hed-163405163.html
+– OpenAI, « Helping people when they need it most » (26/08/2025) : https://openai.com/index/helping-people-when-they-need-it-most/
+
+Script écrit et vérifié par la rédaction. Motion design et montage : Machinal.
+
+#IA #vieprivée #police #Anthropic #OpenAI #apprendresurtiktok

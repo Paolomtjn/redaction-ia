@@ -30,7 +30,7 @@ mus = json.load(open("motion/public/musique/musique.json"))
 m = next((x for x in mus if props.get("musique") and x["fichier"] in props["musique"]["fichier"]), None)
 txt = open(p, encoding="utf-8").read() if os.path.exists(p) else ""
 txt = re.split(r"\n—\n", txt)[0].rstrip()
-txt = txt.replace("Contrecoup", "Machinal")
+txt = txt.replace("Contrecoup", "Machinal").replace("Montage automatisé, musique originale.", "Motion design et montage : Machinal.")
 add = ["—"]
 if props.get("mentionVoix"): add.append("Voix reconstruite par IA à partir de la voix de l'auteur.")
 if m: add.append(f"Musique : {m.get('attribution', m['titre'] + ' – ' + m['auteur'] + ' (CC BY 4.0)')}")
