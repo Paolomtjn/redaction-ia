@@ -54,6 +54,8 @@ def construire() -> list[dict]:
                 s["video"]["carrousel_zip"] = f"videos/{d.name}/carrousel/carrousel.zip"
         out.append(s)
     out.sort(key=lambda s: (ORDRE.index(s.get("statut", "idee")) if s.get("statut") in ORDRE else 0, s.get("cree_le", "")), reverse=True)
+    # les essais techniques et la vidéo de présentation passent après les sujets d'actualité
+    out.sort(key=lambda s: s.get("origine") in ("essai", "presentation"))
     (DOCS / "data").mkdir(parents=True, exist_ok=True)
     (DOCS / "data" / "sujets.json").write_text(json.dumps({"sujets": out}, ensure_ascii=False, indent=1), encoding="utf-8")
     for src, dst in [("GUIDE_ECRITURE.md", "guide-ecriture.md"), ("MODE_EMPLOI.md", "mode-emploi.md")]:
