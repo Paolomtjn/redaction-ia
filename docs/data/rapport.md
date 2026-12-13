@@ -67,6 +67,7 @@ Ce que ça veut dire : une machine qui lit un texte **invente** la mélodie de l
 - **Personnages** : tout est dessiné et animé par le moteur (aucune image générée). Ils clignent des yeux, respirent, marchent, pointent, doutent, refusent. Un écran générique « personnages » permet d'en mettre dans n'importe quelle vidéo depuis les réglages. Ton dépôt Contre-pied a été consulté en lecture seule (rien modifié, copie supprimée) : les portraits des agents n'y sont pas, mais la méthode du « Dessinateur » (illustrations écrites par du code) est la même que la nôtre. Notes : `~/media-ia/matieres/illustrations/METHODE_CONTRE_PIED.md`.
 - **Vraie voix dans le montage** : `motion/outils/rendre.sh <video> --voix vraie` monte ta voix exactement comme la voix reconstruite. Les animations se calent sur tes mots.
 - **Sous-titres** : une page de sous-titres ne chevauche plus deux scènes.
+- **Deux défauts corrigés en fin de nuit**, vus sur les planches : la coupure de presse qui descendait sur les sous-titres pendant la première seconde (le chevauchement que tu avais signalé), et sur la carte du Samu, les étiquettes de Toulouse et de Marseille qui se recouvraient. Samu, jouets, présidentielle, police et Getty ont été re-rendues et republiées avec ces corrections entre 08h30 et 08h53 ; j'ai contrôlé les images du Samu et des jouets, pas celles des trois dernières. L'eau en ligne date de 06h16, sans ce correctif.
 
 ## Ce qui a changé sur la plateforme
 
