@@ -6,7 +6,7 @@ export LC_ALL=C
 cd "$(dirname "$0")/.."
 V="$1"; shift
 SCALE=1; EXTRA=(); SUF=""; CONC="${CONCURRENCE:-3}"
-while [ $# -gt 0 ]; do case "$1" in --scale) SCALE="$2"; shift 2;; --voix) EXTRA+=("$1" "$2"); [ "$2" = vraie ] && SUF="-vraie"; shift 2;; *) EXTRA+=("$1"); shift;; esac; done
+while [ $# -gt 0 ]; do case "$1" in --scale) SCALE="$2"; shift 2;; --voix) EXTRA+=("$1" "$2"); SUF="-$2"; shift 2;; *) EXTRA+=("$1"); shift;; esac; done
 N="$V$SUF"
 OUT="$HOME/media-ia/travail/rendus-motion"; mkdir -p "$OUT"
 node outils/preparer.mjs "$V" "${EXTRA[@]}"

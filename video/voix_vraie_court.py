@@ -166,6 +166,7 @@ def monter_video(vid: str, plan: dict, ali: dict, cp: Coupeur, corr: dict) -> No
             else:
                 fus.append((mots, colle))
         morceaux, mots_out, t = [], [], 0.06
+        prec = None
         morceaux.append(cp.bruit(0.06, rng))
         for n, (mots, colle) in enumerate(fus):
             k0, k1 = mots[0]["w"][0], mots[-1]["w"][-1]
@@ -186,7 +187,13 @@ def monter_video(vid: str, plan: dict, ali: dict, cp: Coupeur, corr: dict) -> No
                 t += pause
             for e in mots:
                 w0, w1 = W[e["w"][0]], W[e["w"][-1]]
-                mot = corr.get(e["mot"], e["mot"])
+                mot = e["mot"]
+                # un mot ajouté par Paolo devant une phrase du texte (« En fait, Le 9 décembre ») : la majuscule du texte tombe
+                if prec is not None and prec.get("statut") != "texte" and not re.search(r"[.?!:»]$", prec["mot"]) \
+                        and len(mot) > 1 and mot[0].isupper() and (mot[1].islower() or mot[1] in "'’"):
+                    mot = mot[0].lower() + mot[1:]
+                prec = e
+                mot = corr.get(mot, mot)
                 mots_out.append({"mot": mot, "debut": round(max(0, w0["debut"] - d) + t, 3), "fin": round(min(f, w1["fin"]) - d + t, 3)})
             morceaux.append(son)
             t += len(son) / SR
@@ -198,8 +205,12 @@ def monter_video(vid: str, plan: dict, ali: dict, cp: Coupeur, corr: dict) -> No
         # « c » + « 'est » → « c'est » ; pas d'espace avant une apostrophe
         propres = []
         for m in mots_out:
-            if propres and m["mot"].startswith("'"):
+            if propres and m["mot"].startswith("-"):  # « est » + « -ce »
                 propres[-1]["mot"] += m["mot"]
+                propres[-1]["fin"] = m["fin"]
+            elif propres and m["mot"].startswith("'"):
+                if "'" not in propres[-1]["mot"]:  # « n'est » + « 'a » (bafouillage) : on n'affiche pas le second
+                    propres[-1]["mot"] += m["mot"]
                 propres[-1]["fin"] = m["fin"]
             else:
                 propres.append(m)

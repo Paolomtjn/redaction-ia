@@ -7,13 +7,14 @@ set -e
 cd "$(dirname "$0")/.."
 V="$1"; shift
 PY="$HOME/media-ia/travail/venv-voix/bin/python"
-OUT="public/voix/$V"; mkdir -p "$OUT"
+# DOSSIER_VOIX=public/voix-tons pour un essai à côté de la voix en place
+OUT="${DOSSIER_VOIX:-public/voix}/$V"; mkdir -p "$OUT"
 TMP=$(mktemp -d "$OUT/lot.XXXX")
 N=$(python3 -c "import json;print(len(json.load(open('videos/$V.narration.json'))))")
 for ((i=0; i<N; i+=2)); do
   python3 -c "import json;d=json.load(open('videos/$V.narration.json'));json.dump(d[$i:$i+2],open('$TMP/entree.json','w'),ensure_ascii=False)"
   mkdir -p "$TMP/l$i"
-  "$PY" ../video/voix_clone.py "$TMP/entree.json" "$TMP/l$i/" "$@"
+  "$PY" ../video/voix_clone.py "$TMP/entree.json" "$TMP/l$i/" --decalage "$i" --total "$N" "$@"
 done
 python3 - "$TMP" "$OUT" <<'PY'
 import json, sys, glob, os, shutil

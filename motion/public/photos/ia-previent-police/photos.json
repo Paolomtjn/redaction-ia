@@ -1,0 +1,1313 @@
+{
+ "video": "ia-previent-police",
+ "outil": "outils/photos.py",
+ "genere_le": "2026-12-13",
+ "regles": "licences commerciales uniquement (domaine public, CC0, CC BY, CC BY-SA, licences d'État)",
+ "scenes": {
+  "s1": {
+   "scene": "s1",
+   "texte": "« Efface toute la conversation. » Voilà ce qu'un homme a demandé à Claude, l'assistant d'Anthropic. Trop tard : elle était déjà signalée.",
+   "sujet": "Clavier dans la pénombre",
+   "requetes": [
+    "laptop keyboard dark",
+    "backlit keyboard dark",
+    "keyboard night typing"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Persons hand in handcuffs resting on a laptop keyboard in a dark setting",
+     "auteur": "Shixart1985",
+     "licence": "CC BY 2.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Persons_hand_in_handcuffs_resting_on_a_laptop_keyboard_in_a_dark_setting.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Persons_hand_in_handcuffs_resting_on_a_laptop_keyboard_in_a_dark_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4016,
+     "hauteur": 6016,
+     "attribution_requise": true,
+     "description": "A person's hand is secured in handcuffs while placed on a laptop keyboard. The setting appears dimly lit, conveying a sense of urgency or restraint.",
+     "avertissements": [
+      "1 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "File:Persons hand in handcuffs resting on a laptop keyboard in a dark setting.jpg",
+     "date": "2022-10-08 13:30:45",
+     "requete": "laptop keyboard dark",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Shixart1985 / Wikimedia Commons, CC BY 2.0",
+     "lettre": "a",
+     "fichier": "photos/ia-previent-police/s1-a.jpg",
+     "largeur_fichier": 855,
+     "hauteur_fichier": 1280,
+     "poids_ko": 130,
+     "mesures": {
+      "contraste": 0.241,
+      "luminosite": 0.208,
+      "densite_bords": 0.095,
+      "matiere_gardee_9x16": 0.909,
+      "surface_gardee_9x16": 0.842,
+      "recadrage_9x16": {
+       "x": 0.125,
+       "y": 0.0,
+       "l": 0.8417,
+       "h": 1.0
+      },
+      "visages_detectes": 1
+     },
+     "note": 63.5,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 20.0,
+      "simplicite": 8.5,
+      "licence": 10,
+      "pertinence": 15.0,
+      "malus_visages": -25
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Keyboard in dark",
+     "auteur": "The indian dev",
+     "licence": "CC BY-SA 4.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Keyboard_in_dark.png",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Keyboard_in_dark.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4624,
+     "hauteur": 3456,
+     "attribution_requise": true,
+     "description": "This is a photo of my laptops keyboard in dark with white backlight turned on.",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA"
+     ],
+     "ident": "File:Keyboard in dark.png",
+     "date": "2020-11-02",
+     "requete": "laptop keyboard dark",
+     "pertinence": 0.973,
+     "credit_court": "Photo : The indian dev / Wikimedia Commons, CC BY-SA 4.0",
+     "lettre": "b",
+     "fichier": "photos/ia-previent-police/s1-b.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1614,
+     "poids_ko": 331,
+     "mesures": {
+      "contraste": 0.197,
+      "luminosite": 0.063,
+      "densite_bords": 0.056,
+      "matiere_gardee_9x16": 0.634,
+      "surface_gardee_9x16": 0.419,
+      "recadrage_9x16": {
+       "x": 0.3611,
+       "y": 0.0,
+       "l": 0.4194,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 76.3,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 19.0,
+      "lisibilite": 11.5,
+      "simplicite": 11.2,
+      "licence": 5,
+      "pertinence": 14.6
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Cooler Master QuickFire Ultimate, backlight on",
+     "auteur": "Alexander van Loon",
+     "licence": "CC BY-SA 2.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Cooler_Master_QuickFire_Ultimate,_backlight_on.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Cooler_Master_QuickFire_Ultimate%2C_backlight_on.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4928,
+     "hauteur": 3264,
+     "attribution_requise": true,
+     "description": "All the keys have a cool red backlight, but I never use it. I type blindly with two index fingers and it's never so dark in my bedroom that I would need a backlight to distinguish the keys.",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA"
+     ],
+     "ident": "File:Cooler Master QuickFire Ultimate, backlight on.jpg",
+     "date": "2014-01-31 18:32:09",
+     "requete": "backlit keyboard dark",
+     "pertinence": 0.973,
+     "credit_court": "Photo : Alexander van Loon / Wikimedia Commons, CC BY-SA 2.0",
+     "lettre": "c",
+     "fichier": "photos/ia-previent-police/s1-c.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 847,
+     "poids_ko": 76,
+     "mesures": {
+      "contraste": 0.148,
+      "luminosite": 0.26,
+      "densite_bords": 0.029,
+      "matiere_gardee_9x16": 0.488,
+      "surface_gardee_9x16": 0.372,
+      "recadrage_9x16": {
+       "x": 0.2306,
+       "y": 0.0,
+       "l": 0.3722,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 74.5,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 14.6,
+      "lisibilite": 12.3,
+      "simplicite": 13.0,
+      "licence": 5,
+      "pertinence": 14.6
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "b",
+   "choix_manuel": false,
+   "raison": "meilleure note (76.3/100) : cadrage vertical 19.0, resolution 15.0, pertinence 14.6",
+   "fichier": "photos/ia-previent-police/s1-b.jpg",
+   "credit_court": "Photo : The indian dev / Wikimedia Commons, CC BY-SA 4.0",
+   "recadrage_9x16": {
+    "x": 0.3611,
+    "y": 0.0,
+    "l": 0.4194,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "Commodore C286-LT laptop (1)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Commodore_C286-LT_laptop_(1).jpg",
+     "raison": "trop petite (480×510)"
+    },
+    {
+     "titre": "Toshiba T2100 laptop (2)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Toshiba_T2100_laptop_(2).jpg",
+     "raison": "trop petite (1460×980)"
+    },
+    {
+     "titre": "Winkeylaptop",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Winkeylaptop.jpg",
+     "raison": "trop petite (1024×768)"
+    },
+    {
+     "titre": "Razer Orbweaver Mechanical PC Gaming Keypad",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Razer_Orbweaver_Mechanical_PC_Gaming_Keypad.jpg",
+     "raison": "trop petite (500×375)"
+    },
+    {
+     "titre": "Roma dall'aereo",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Roma_dall%27aereo.JPG",
+     "raison": "trop petite (1024×768)"
+    },
+    {
+     "titre": "Laptop Keyboard",
+     "page_url": "https://stocksnap.io/photo/laptop-keyboard-QGU10TMNPE",
+     "raison": "fichier réellement servi trop petit (960×640)"
+    },
+    {
+     "titre": "Top Workspace",
+     "page_url": "https://stocksnap.io/photo/top-workspace-ILQA1VXXOJ",
+     "raison": "fichier réellement servi trop petit (960×641)"
+    },
+    {
+     "titre": "Top Workspace",
+     "page_url": "https://stocksnap.io/photo/top-workspace-95I2IUOQ8A",
+     "raison": "fichier réellement servi trop petit (960×641)"
+    },
+    {
+     "titre": "Apple Watch",
+     "page_url": "https://stocksnap.io/photo/apple-watch-QBGU3ISCKI",
+     "raison": "fichier réellement servi trop petit (960×640)"
+    },
+    {
+     "titre": "Laptop Keyboard",
+     "page_url": "https://stocksnap.io/photo/laptop-keyboard-NPC4CGLXO4",
+     "raison": "fichier réellement servi trop petit (960×1449)"
+    },
+    {
+     "titre": "Top Workspace",
+     "page_url": "https://stocksnap.io/photo/top-workspace-XJN5SPL3IM",
+     "raison": "fichier réellement servi trop petit (960×641)"
+    },
+    {
+     "titre": "Laptop Apple",
+     "page_url": "https://stocksnap.io/photo/laptop-apple-95HWO7JQJR",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Laptop Keyboard",
+     "page_url": "https://stocksnap.io/photo/laptop-keyboard-XWYGNTPBBF",
+     "raison": "fichier réellement servi trop petit (960×1449)"
+    }
+   ],
+   "refus_total": 13
+  },
+  "s2": {
+   "scene": "s2",
+   "texte": "Israël, novembre. Un homme de quarante et un ans, en plein divorce, écrit à l'IA qu'il pourrait charger son arme et tuer sa femme. Les systèmes de sécurité d'Anthropic repèrent la menace. L'alerte arrive à la police israélienne. Il est arrêté, puis inculpé pour menaces. Il n'a pas encore été jugé.",
+   "sujet": "Police israélienne, Tel-Aviv",
+   "requetes": [
+    "Israel Police car",
+    "Israel police vehicle Tel Aviv",
+    "police station Tel Aviv"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Israeli police vehicle",
+     "auteur": "MoserB",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Israeli_police_vehicle.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Israeli_police_vehicle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 3206,
+     "hauteur": 1834,
+     "attribution_requise": false,
+     "description": "Israeli police vehicle in Tel Aviv",
+     "avertissements": [],
+     "ident": "File:Israeli police vehicle.jpg",
+     "date": "2026-02-28 14:18:19",
+     "requete": "Israel police vehicle Tel Aviv",
+     "pertinence": 0.973,
+     "credit_court": "Photo : MoserB / Wikimedia Commons, CC0 1.0",
+     "lettre": "a",
+     "fichier": "photos/ia-previent-police/s2-a.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1236,
+     "poids_ko": 703,
+     "mesures": {
+      "contraste": 0.34,
+      "luminosite": 0.422,
+      "densite_bords": 0.196,
+      "matiere_gardee_9x16": 0.381,
+      "surface_gardee_9x16": 0.322,
+      "recadrage_9x16": {
+       "x": 0.4778,
+       "y": 0.0,
+       "l": 0.3222,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 77.6,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 11.4,
+      "lisibilite": 20.0,
+      "simplicite": 1.6,
+      "licence": 15,
+      "pertinence": 14.6
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "124574 tel avivs old central bus station PikiWiki Israel",
+     "auteur": "זאב שטיין",
+     "licence": "CC BY 2.5",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/2.5",
+     "page_url": "https://commons.wikimedia.org/wiki/File:124574_tel_avivs_old_central_bus_station_PikiWiki_Israel.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/124574_tel_avivs_old_central_bus_station_PikiWiki_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4000,
+     "hauteur": 2252,
+     "attribution_requise": true,
+     "description": "Name: Tel Aviv's Old Central Bus Station Description: The old Tel Aviv Central Bus Station served as Tel Aviv's main bus station for 52 years, serving both city and intercity buses. The station also housed taxi ranks and was a bustling commercial center.",
+     "avertissements": [],
+     "ident": "File:124574 tel avivs old central bus station PikiWiki Israel.jpg",
+     "date": "2024-12-30",
+     "requete": "police station Tel Aviv",
+     "pertinence": 0.973,
+     "credit_court": "Photo : זאב שטיין / Wikimedia Commons, CC BY 2.5",
+     "lettre": "b",
+     "fichier": "photos/ia-previent-police/s2-b.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 721,
+     "poids_ko": 191,
+     "mesures": {
+      "contraste": 0.244,
+      "luminosite": 0.536,
+      "densite_bords": 0.145,
+      "matiere_gardee_9x16": 0.374,
+      "surface_gardee_9x16": 0.317,
+      "recadrage_9x16": {
+       "x": 0.2639,
+       "y": 0.0,
+       "l": 0.3167,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 75.9,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 11.2,
+      "lisibilite": 20.0,
+      "simplicite": 5.1,
+      "licence": 10,
+      "pertinence": 14.6
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Isuzu D-Max Border Police car in Israel 06",
+     "auteur": "Dickelbers",
+     "licence": "CC BY-SA 3.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Isuzu_D-Max_Border_Police_car_in_Israel_06.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Isuzu_D-Max_Border_Police_car_in_Israel_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4320,
+     "hauteur": 3240,
+     "attribution_requise": true,
+     "description": "Politieauto uit Israel",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA"
+     ],
+     "ident": "File:Isuzu D-Max Border Police car in Israel 06.jpg",
+     "date": "2012-04-11 13:39:22",
+     "requete": "Israel Police car",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Dickelbers / Wikimedia Commons, CC BY-SA 3.0",
+     "lettre": "c",
+     "fichier": "photos/ia-previent-police/s2-c.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 960,
+     "poids_ko": 209,
+     "mesures": {
+      "contraste": 0.261,
+      "luminosite": 0.477,
+      "densite_bords": 0.11,
+      "matiere_gardee_9x16": 0.472,
+      "surface_gardee_9x16": 0.422,
+      "recadrage_9x16": {
+       "x": 0.4528,
+       "y": 0.0,
+       "l": 0.4222,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 76.7,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 14.2,
+      "lisibilite": 20.0,
+      "simplicite": 7.5,
+      "licence": 5,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "a",
+   "choix_manuel": false,
+   "raison": "meilleure note (77.6/100) : lisibilite 20.0, resolution 15.0, licence 15",
+   "fichier": "photos/ia-previent-police/s2-a.jpg",
+   "credit_court": "Photo : MoserB / Wikimedia Commons, CC0 1.0",
+   "recadrage_9x16": {
+    "x": 0.4778,
+    "y": 0.0,
+    "l": 0.3222,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "Škoda Octavia I police car in Israel (2007).jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Octavia_I_police_car_in_Israel_(2007).jpg",
+     "raison": "licence non reconnue ou pas claire (Attribution)"
+    },
+    {
+     "titre": "Toyota Corolla police car in Israel (2007)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_police_car_in_Israel_(2007).jpg",
+     "raison": "trop petite (450×600)"
+    },
+    {
+     "titre": "Audi A4 Security police vehicle (unmarked), Tel Aviv-Jaffa, Israel (2011)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Audi_A4_Security_police_vehicle_(unmarked),_Tel_Aviv-Jaffa,_Israel_(2011).jpg",
+     "raison": "trop petite (1141×1342)"
+    },
+    {
+     "titre": "Tel Aviv-Yafo 997009323542805171",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Tel_Aviv-Yafo_997009323542805171.jpg",
+     "raison": "trop petite (636×986)"
+    },
+    {
+     "titre": "Machine-gun coach at the rear of passenger train",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Machine-gun_coach_at_the_rear_of_passenger_train.jpg",
+     "raison": "trop petite (856×642)"
+    },
+    {
+     "titre": "94779 tel aviv police station in the fifties PikiWiki Israel",
+     "page_url": "https://commons.wikimedia.org/wiki/File:94779_tel_aviv_police_station_in_the_fifties_PikiWiki_Israel.jpg",
+     "raison": "trop petite (1114×861)"
+    },
+    {
+     "titre": "Tel Aviv occurrence (5263793002)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_occurrence_(5263793002).jpg",
+     "raison": "trop petite (680×1024)"
+    },
+    {
+     "titre": "Donaukanal U-Bahn-Schottenring Tel Aviv Beach 2012.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Donaukanal_U-Bahn-Schottenring_Tel_Aviv_Beach_2012.jpg",
+     "raison": "droits de la personnalité signalés (personne reconnaissable)"
+    },
+    {
+     "titre": "Raoel012.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Raoel012.jpg",
+     "raison": "licence non reconnue ou pas claire (Attribution)"
+    },
+    {
+     "titre": "Visit to Shderot 2012 No.027 (7982955917)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Visit_to_Shderot_2012_No.027_(7982955917).jpg",
+     "raison": "trop petite (1200×800)"
+    },
+    {
+     "titre": "Visit to Shderot 2012 No.015 (7982961534)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Visit_to_Shderot_2012_No.015_(7982961534).jpg",
+     "raison": "trop petite (1200×800)"
+    },
+    {
+     "titre": "תל אביב - המשטרה המרכזית בתל אביב-JNF033008",
+     "page_url": "https://commons.wikimedia.org/wiki/File:%D7%AA%D7%9C_%D7%90%D7%91%D7%99%D7%91_-_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94_%D7%94%D7%9E%D7%A8%D7%9B%D7%96%D7%99%D7%AA_%D7%91%D7%AA%D7%9C_%D7%90%D7%91%D7%99%D7%91-JNF033008.jpeg",
+     "raison": "trop petite (391×600)"
+    },
+    {
+     "titre": "Galilee (997009323162005171",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Galilee_(997009323162005171.jpg",
+     "raison": "trop petite (1289×1249)"
+    },
+    {
+     "titre": "Safed (997008136114505171)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Safed_(997008136114505171).jpg",
+     "raison": "trop petite (1322×1354)"
+    },
+    {
+     "titre": "חטיבת הראל הגדוד הרביעי הפורצים 1 - בסיסי הקליטה והאימונים - מחנה אימונים בגבעת-153278",
+     "page_url": "https://commons.wikimedia.org/wiki/File:%D7%97%D7%98%D7%99%D7%91%D7%AA_%D7%94%D7%A8%D7%90%D7%9C_%D7%94%D7%92%D7%93%D7%95%D7%93_%D7%94%D7%A8%D7%91%D7%99%D7%A2%D7%99_%D7%94%D7%A4%D7%95%D7%A8%D7%A6%D7%99%D7%9D_1_-_%D7%91%D7%A1%D7%99%D7%A1%D7%99_%D7%94%D7%A7%D7%9C%D7%99%D7%98%D7%94_%D7%95%D7%94%D7%90%D7%99%D7%9E%D7%95%D7%A0%D7%99%D7%9D_-_%D7%9E%D7%97%D7%A0%D7%94_%D7%90%D7%99%D7%9E%D7%95%D7%A0%D7%99%D7%9D_%D7%91%D7%92%D7%91%D7%A2%D7%AA-153278.jpg",
+     "raison": "trop petite (1171×900)"
+    },
+    {
+     "titre": "1948 Arab-Israeli War (997008137445605171)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:1948_Arab-Israeli_War_(997008137445605171).jpg",
+     "raison": "trop petite (1305×1314)"
+    },
+    {
+     "titre": "1948 Arab-Israeli War (997008137445405171)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:1948_Arab-Israeli_War_(997008137445405171).jpg",
+     "raison": "trop petite (1305×1305)"
+    },
+    {
+     "titre": "Safed (997008137093505171)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Safed_(997008137093505171).jpg",
+     "raison": "trop petite (1330×1297)"
+    },
+    {
+     "titre": "Jenin (997009452174005171)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Jenin_(997009452174005171).jpg",
+     "raison": "trop petite (984×602)"
+    },
+    {
+     "titre": "Negative - Police Station, Charlton, Victoria, Apr 1898",
+     "page_url": "https://collections.museumsvictoria.com.au/items/773184",
+     "raison": "trop petite (1502×1032)"
+    },
+    {
+     "titre": "Police Station Living Quarters, Dromana",
+     "page_url": "https://collections.museumsvictoria.com.au/articles/1239",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Politieagenten voeren controles uit aan verschillende auto's aan de kant van de weg, op de",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Politieagenten_voeren_controles_uit_aan_verschillende_auto%27s_aan_de_kant_van_de_weg,_op_de_achtergrond_ligt_de_stad_Tel_Aviv,_Bestanddeelnr_255-2025.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    }
+   ],
+   "refus_total": 22
+  },
+  "s3": {
+   "scene": "s3",
+   "texte": "Ce n'est pas un cas isolé. En Floride, OpenAI, l'entreprise de ChatGPT, a alerté le FBI après des menaces de mort. L'homme a plaidé coupable.",
+   "sujet": "Siège du FBI",
+   "requetes": [
+    "FBI headquarters J. Edgar Hoover Building",
+    "FBI building Washington"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "FBI Headquarters - J. Edgar Hoover Building (53840035941)",
+     "auteur": "ajay_suresh",
+     "licence": "CC BY 2.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4107,
+     "hauteur": 2310,
+     "attribution_requise": true,
+     "description": "Washington, DC",
+     "avertissements": [],
+     "ident": "File:FBI Headquarters - J. Edgar Hoover Building (53840035941).jpg",
+     "date": "2024-06-21 10:37",
+     "requete": "FBI headquarters J. Edgar Hoover Building",
+     "pertinence": 1.0,
+     "credit_court": "Photo : ajay_suresh / Wikimedia Commons, CC BY 2.0",
+     "lettre": "a",
+     "fichier": "photos/ia-previent-police/s3-a.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1215,
+     "poids_ko": 778,
+     "mesures": {
+      "contraste": 0.214,
+      "luminosite": 0.547,
+      "densite_bords": 0.16,
+      "matiere_gardee_9x16": 0.372,
+      "surface_gardee_9x16": 0.317,
+      "recadrage_9x16": {
+       "x": 0.525,
+       "y": 0.0,
+       "l": 0.3167,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 73.1,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 11.2,
+      "lisibilite": 17.8,
+      "simplicite": 4.1,
+      "licence": 10,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "FBI Building diagonal Washington DC 2026-01-11 13-34-52",
+     "auteur": "G. Edward Johnson",
+     "licence": "CC BY 4.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:FBI_Building_diagonal_Washington_DC_2026-01-11_13-34-52.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/FBI_Building_diagonal_Washington_DC_2026-01-11_13-34-52.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 7749,
+     "hauteur": 3875,
+     "attribution_requise": true,
+     "description": "A view of the Federal Bureau of Investigation (FBI) main headquarters building, the J. Edgar Hoover building from diagonally across the street. 935 Pennsylvania Avenue NW, Washington, DC 20535.",
+     "avertissements": [],
+     "ident": "File:FBI Building diagonal Washington DC 2026-01-11 13-34-52.jpg",
+     "date": "Taken on 11 January 2026, 13:3",
+     "requete": "FBI building Washington",
+     "pertinence": 1.0,
+     "credit_court": "Photo : G. Edward Johnson / Wikimedia Commons, CC BY 4.0",
+     "lettre": "b",
+     "fichier": "photos/ia-previent-police/s3-b.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 640,
+     "poids_ko": 178,
+     "mesures": {
+      "contraste": 0.224,
+      "luminosite": 0.42,
+      "densite_bords": 0.201,
+      "matiere_gardee_9x16": 0.35,
+      "surface_gardee_9x16": 0.281,
+      "recadrage_9x16": {
+       "x": 0.5528,
+       "y": 0.0,
+       "l": 0.2806,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 70.5,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 10.5,
+      "lisibilite": 18.7,
+      "simplicite": 1.3,
+      "licence": 10,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "FBI Headquarters - J. Edgar Hoover Building (53840035941) b",
+     "auteur": "File:FBI Headquarters - J. Edgar Hoover Building (53840035941).jpg : a",
+     "licence": "CC BY 2.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941)_b.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4107,
+     "hauteur": 2310,
+     "attribution_requise": true,
+     "description": "Washington, DC",
+     "avertissements": [],
+     "ident": "File:FBI Headquarters - J. Edgar Hoover Building (53840035941) b.jpg",
+     "date": "2024-06-21 10:37",
+     "requete": "FBI headquarters J. Edgar Hoover Building",
+     "pertinence": 0.973,
+     "credit_court": "Photo : File:FBI Headquarters - J. Edgar Hoover Building (53840035941).jpg : a / Wikimedia Commons, CC BY 2.0",
+     "lettre": "c",
+     "fichier": "photos/ia-previent-police/s3-c.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 720,
+     "poids_ko": 213,
+     "mesures": {
+      "contraste": 0.21,
+      "luminosite": 0.615,
+      "densite_bords": 0.171,
+      "matiere_gardee_9x16": 0.356,
+      "surface_gardee_9x16": 0.317,
+      "recadrage_9x16": {
+       "x": 0.2417,
+       "y": 0.0,
+       "l": 0.3167,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 71.1,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 10.7,
+      "lisibilite": 17.5,
+      "simplicite": 3.3,
+      "licence": 10,
+      "pertinence": 14.6
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "a",
+   "choix_manuel": false,
+   "raison": "meilleure note (73.1/100) : lisibilite 17.8, resolution 15.0, pertinence 15.0",
+   "fichier": "photos/ia-previent-police/s3-a.jpg",
+   "credit_court": "Photo : ajay_suresh / Wikimedia Commons, CC BY 2.0",
+   "recadrage_9x16": {
+    "x": 0.525,
+    "y": 0.0,
+    "l": 0.3167,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "J. Edgar Hoover Building flags",
+     "page_url": "https://commons.wikimedia.org/wiki/File:J._Edgar_Hoover_Building_flags.jpg",
+     "raison": "trop petite (408×550)"
+    },
+    {
+     "titre": "J. Edgar Hoover Building 78aa04c3-98bc-4305-8ef8-fc49f39c2b14",
+     "page_url": "https://commons.wikimedia.org/wiki/File:J._Edgar_Hoover_Building_78aa04c3-98bc-4305-8ef8-fc49f39c2b14.jpg",
+     "raison": "trop petite (247×183)"
+    },
+    {
+     "titre": "J. Edgar Hoover Building",
+     "page_url": "https://commons.wikimedia.org/wiki/File:J._Edgar_Hoover_Building.png",
+     "raison": "trop petite (1474×992)"
+    },
+    {
+     "titre": "J. Edgar Hoover Building 38315f5a-89c0-45a3-913d-c2171fc1ea96",
+     "page_url": "https://commons.wikimedia.org/wiki/File:J._Edgar_Hoover_Building_38315f5a-89c0-45a3-913d-c2171fc1ea96.jpg",
+     "raison": "trop petite (247×178)"
+    },
+    {
+     "titre": "J. Edgar Hoover Building 0f184ad7-6623-4d39-8739-c5929cad2daf",
+     "page_url": "https://commons.wikimedia.org/wiki/File:J._Edgar_Hoover_Building_0f184ad7-6623-4d39-8739-c5929cad2daf.jpg",
+     "raison": "trop petite (400×247)"
+    },
+    {
+     "titre": "Original entrance sign - SE corner - J Edgar Hoover Building - Washington DC - 2012",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Original_entrance_sign_-_SE_corner_-_J_Edgar_Hoover_Building_-_Washington_DC_-_2012.jpg",
+     "raison": "trop petite (1500×1000)"
+    },
+    {
+     "titre": "Security planters on 9th Street NW - J Edgar Hoover Building - Washington DC - 2012",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Security_planters_on_9th_Street_NW_-_J_Edgar_Hoover_Building_-_Washington_DC_-_2012.jpg",
+     "raison": "trop petite (1000×1500)"
+    },
+    {
+     "titre": "Modern sign at SE corner - J Edgar Hoover Building - Washington DC - 2012",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Modern_sign_at_SE_corner_-_J_Edgar_Hoover_Building_-_Washington_DC_-_2012.jpg",
+     "raison": "trop petite (729×1500)"
+    },
+    {
+     "titre": "Higgitt and Hoover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Higgitt_and_Hoover.jpg",
+     "raison": "trop petite (842×628)"
+    },
+    {
+     "titre": "FBI Building (27452698460)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:FBI_Building_(27452698460).jpg",
+     "raison": "panorama trop allongé pour un cadrage vertical"
+    },
+    {
+     "titre": "Panorama view of lower Pennsylvania toward the U.S. Capitol with the FBI Building at the l",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Panorama_view_of_lower_Pennsylvania_toward_the_U.S._Capitol_with_the_FBI_Building_at_the_left,_Washington,_D.C_LCCN2011634788.tif",
+     "raison": "panorama trop allongé pour un cadrage vertical"
+    }
+   ],
+   "refus_total": 11
+  },
+  "s4": {
+   "scene": "s4",
+   "texte": "Comment ça marche ? Un logiciel repère les conversations inquiétantes. Chez OpenAI, une petite équipe humaine les relit. Si la menace semble grave et imminente, la police peut être prévenue.",
+   "sujet": "Gyrophare",
+   "requetes": [
+    "police light bar blue",
+    "emergency lights police car night",
+    "gyrophare police"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Code 3 Pursuit light bar NSW Police configuration (front)",
+     "auteur": "DraftSaturn15",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Code_3_Pursuit_light_bar_NSW_Police_configuration_(front).jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Code_3_Pursuit_light_bar_NSW_Police_configuration_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4032,
+     "hauteur": 3024,
+     "attribution_requise": false,
+     "description": "A Code 3 Pursuit lightbar on a NSW Police Hyundai iLoad van",
+     "avertissements": [],
+     "ident": "File:Code 3 Pursuit light bar NSW Police configuration (front).jpg",
+     "date": "2022-10-18 15:07:13",
+     "requete": "police light bar blue",
+     "pertinence": 0.973,
+     "credit_court": "Photo : DraftSaturn15 / Wikimedia Commons, CC0 1.0",
+     "lettre": "a",
+     "fichier": "photos/ia-previent-police/s4-a.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1620,
+     "poids_ko": 713,
+     "mesures": {
+      "contraste": 0.292,
+      "luminosite": 0.452,
+      "densite_bords": 0.192,
+      "matiere_gardee_9x16": 0.571,
+      "surface_gardee_9x16": 0.422,
+      "recadrage_9x16": {
+       "x": 0.5361,
+       "y": 0.0,
+       "l": 0.4222,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 83.6,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 17.1,
+      "lisibilite": 20.0,
+      "simplicite": 1.9,
+      "licence": 15,
+      "pertinence": 14.6
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Code 3 Pursuit light bar NSW Police configuration (rear)",
+     "auteur": "DraftSaturn15",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Code_3_Pursuit_light_bar_NSW_Police_configuration_(rear).jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Code_3_Pursuit_light_bar_NSW_Police_configuration_%28rear%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4032,
+     "hauteur": 3024,
+     "attribution_requise": false,
+     "description": "A Code 3 Pursuit lightbar on a NSW Police Hyundai iLoad van",
+     "avertissements": [],
+     "ident": "File:Code 3 Pursuit light bar NSW Police configuration (rear).jpg",
+     "date": "2022-10-18 15:07:02",
+     "requete": "police light bar blue",
+     "pertinence": 0.947,
+     "credit_court": "Photo : DraftSaturn15 / Wikimedia Commons, CC0 1.0",
+     "lettre": "b",
+     "fichier": "photos/ia-previent-police/s4-b.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 960,
+     "poids_ko": 192,
+     "mesures": {
+      "contraste": 0.282,
+      "luminosite": 0.413,
+      "densite_bords": 0.148,
+      "matiere_gardee_9x16": 0.461,
+      "surface_gardee_9x16": 0.422,
+      "recadrage_9x16": {
+       "x": 0.4694,
+       "y": 0.0,
+       "l": 0.4222,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 82.9,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 13.8,
+      "lisibilite": 20.0,
+      "simplicite": 4.9,
+      "licence": 15,
+      "pertinence": 14.2
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "DPSP véhicule 2019",
+     "auteur": "Oliviervdf",
+     "licence": "CC BY-SA 4.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:DPSP_v%C3%A9hicule_2019.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/DPSP_v%C3%A9hicule_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 3456,
+     "hauteur": 3456,
+     "attribution_requise": true,
+     "description": "Voiture de la DPSP, mairie de Paris, avec gyrophare.",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA"
+     ],
+     "ident": "File:DPSP véhicule 2019.jpg",
+     "date": "2019-01-17 15:26:24",
+     "requete": "gyrophare police",
+     "pertinence": 0.947,
+     "credit_court": "Photo : Oliviervdf / Wikimedia Commons, CC BY-SA 4.0",
+     "lettre": "c",
+     "fichier": "photos/ia-previent-police/s4-c.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 1280,
+     "poids_ko": 280,
+     "mesures": {
+      "contraste": 0.196,
+      "luminosite": 0.381,
+      "densite_bords": 0.113,
+      "matiere_gardee_9x16": 0.642,
+      "surface_gardee_9x16": 0.561,
+      "recadrage_9x16": {
+       "x": 0.2528,
+       "y": 0.0,
+       "l": 0.5611,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 77.1,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 19.3,
+      "lisibilite": 16.3,
+      "simplicite": 7.3,
+      "licence": 5,
+      "pertinence": 14.2
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "a",
+   "choix_manuel": false,
+   "raison": "meilleure note (83.6/100) : lisibilite 20.0, cadrage vertical 17.1, resolution 15.0",
+   "fichier": "photos/ia-previent-police/s4-a.jpg",
+   "credit_court": "Photo : DraftSaturn15 / Wikimedia Commons, CC0 1.0",
+   "recadrage_9x16": {
+    "x": 0.5361,
+    "y": 0.0,
+    "l": 0.4222,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "Austrian police car evening ctrb",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Austrian_police_car_evening_ctrb.jpg",
+     "raison": "trop petite (690×762)"
+    },
+    {
+     "titre": "Streifenwagen Bundespolizei",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Streifenwagen_Bundespolizei.jpg",
+     "raison": "trop petite (900×600)"
+    },
+    {
+     "titre": "Token - 1 Penny, S. Deeble, Draper, Melbourne, Victoria, Australia, 1862",
+     "page_url": "https://collections.museumsvictoria.com.au/items/70867",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Token - 1 Penny, Thomas Stokes, Diesinker, Token Maker & Medallist, Melbourne, Victoria, A",
+     "page_url": "https://collections.museumsvictoria.com.au/items/71486",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Token - 1 Penny, Robison Bros.& Co, Victoria Copper Works, Melbourne, Victoria, Australia,",
+     "page_url": "https://collections.museumsvictoria.com.au/items/52071",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Token - 1 Penny, Thomas Stokes, Diesinker, Token Maker & Medallist, Melbourne, Victoria, A",
+     "page_url": "https://collections.museumsvictoria.com.au/items/71488",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Token - 1 Penny, Robison Bros.& Co, Victoria Copper Works, Melbourne, Victoria, Australia,",
+     "page_url": "https://collections.museumsvictoria.com.au/items/52072",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Token - 1 Penny, J. Hosie, The Scotch Pie Shop, Melbourne, Victoria, Australia, 1862",
+     "page_url": "https://collections.museumsvictoria.com.au/items/57299",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Token - 1 Penny, Evans & Foster, Booksellers & Stationers, Melbourne, Victoria, Australia,",
+     "page_url": "https://collections.museumsvictoria.com.au/items/70871",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Token - 1 Penny, Thomas Stokes, Diesinker, Token Maker & Medallist, Melbourne, Victoria, A",
+     "page_url": "https://collections.museumsvictoria.com.au/items/71515",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Token - 1 Penny, T. Warburton, Iron & Zinc Spouting Works, Melbourne, Victoria, Australia,",
+     "page_url": "https://collections.museumsvictoria.com.au/items/71898",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Token - 1 Penny, Thomas Stokes, Diesinker, Token Maker & Medallist, Melbourne, Victoria, A",
+     "page_url": "https://collections.museumsvictoria.com.au/items/71804",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Token - 1 Penny, T. Warburton, Iron & Zinc Spouting Works, Melbourne, Victoria, Australia,",
+     "page_url": "https://collections.museumsvictoria.com.au/items/69762",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Token - 1 Penny, Robison Bros.& Co, Victoria Copper Works, Melbourne, Victoria, Australia,",
+     "page_url": "https://collections.museumsvictoria.com.au/items/52070",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Police Light-Bar",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Police_Light-Bar.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    }
+   ],
+   "refus_total": 15
+  },
+  "s6": {
+   "scene": "s6",
+   "texte": "Pour toi, retiens ceci : effacer n'est pas supprimer. Une conversation effacée quitte les serveurs d'Anthropic sous trente jours. Mais si elle a été signalée, elle peut être gardée jusqu'à deux ans.",
+   "sujet": "Disque dur ouvert",
+   "requetes": [
+    "hard disk drive open platter",
+    "hard drive platter head",
+    "disque dur ouvert"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "~Hitachi 2.5 Inch Drive, Opened",
+     "auteur": "ViveaLiyevi",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page_url": "https://commons.wikimedia.org/wiki/File:~Hitachi_2.5_Inch_Drive,_Opened.tif",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/~Hitachi_2.5_Inch_Drive%2C_Opened.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 6000,
+     "hauteur": 4000,
+     "attribution_requise": false,
+     "description": "An opened 2.5 Inch HDD. This drive experienced Click of death but had no apparent damage on its platter when I opened it. Possibly suffered head or PCB failure.",
+     "avertissements": [
+      "1 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "File:~Hitachi 2.5 Inch Drive, Opened.tif",
+     "date": "2026-08-01",
+     "requete": "hard disk drive open platter",
+     "pertinence": 0.84,
+     "credit_court": "Photo : ViveaLiyevi / Wikimedia Commons, CC0 1.0",
+     "lettre": "a",
+     "fichier": "photos/ia-previent-police/s6-a.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 853,
+     "poids_ko": 165,
+     "mesures": {
+      "contraste": 0.217,
+      "luminosite": 0.377,
+      "densite_bords": 0.084,
+      "matiere_gardee_9x16": 0.561,
+      "surface_gardee_9x16": 0.375,
+      "recadrage_9x16": {
+       "x": 0.4528,
+       "y": 0.0,
+       "l": 0.375,
+       "h": 1.0
+      },
+      "visages_detectes": 1
+     },
+     "note": 61.8,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 16.8,
+      "lisibilite": 18.1,
+      "simplicite": 9.3,
+      "licence": 15,
+      "pertinence": 12.6,
+      "malus_visages": -25
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "3.5 inch hard disk drive, side view",
+     "auteur": "Gunnar Wolf",
+     "licence": "CC BY-SA 4.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:3.5_inch_hard_disk_drive,_side_view.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/3.5_inch_hard_disk_drive%2C_side_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4160,
+     "hauteur": 2394,
+     "attribution_requise": true,
+     "description": "Side view of an open Samsung SV0844A hard drive (8.4GB), showing two platters and four heads",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA"
+     ],
+     "ident": "File:3.5 inch hard disk drive, side view.jpg",
+     "date": "2021-07-01 11:38:40",
+     "requete": "hard disk drive open platter",
+     "pertinence": 0.947,
+     "credit_court": "Photo : Gunnar Wolf / Wikimedia Commons, CC BY-SA 4.0",
+     "lettre": "b",
+     "fichier": "photos/ia-previent-police/s6-b.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 737,
+     "poids_ko": 106,
+     "mesures": {
+      "contraste": 0.264,
+      "luminosite": 0.253,
+      "densite_bords": 0.108,
+      "matiere_gardee_9x16": 0.4,
+      "surface_gardee_9x16": 0.322,
+      "recadrage_9x16": {
+       "x": 0.1472,
+       "y": 0.0,
+       "l": 0.3222,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 73.8,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 12.0,
+      "lisibilite": 20.0,
+      "simplicite": 7.6,
+      "licence": 5,
+      "pertinence": 14.2
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Actuator arm assembly of a hard disk drive",
+     "auteur": "Mk2010",
+     "licence": "CC BY 4.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Actuator_arm_assembly_of_a_hard_disk_drive.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Actuator_arm_assembly_of_a_hard_disk_drive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 3120,
+     "hauteur": 2080,
+     "attribution_requise": true,
+     "description": "This image shows a component from a hard disk drive, specifically the actuator arm assembly. The actuator arm is the part of the HDD that moves the read/write heads across the disk platters to access data. The assembly includes the actuator arm itself, the read/write head at the end of the arm, and",
+     "avertissements": [],
+     "ident": "File:Actuator arm assembly of a hard disk drive.jpg",
+     "date": "2024-08-24 14:59:41",
+     "requete": "hard disk drive open platter",
+     "pertinence": 0.8,
+     "credit_court": "Photo : Mk2010 / Wikimedia Commons, CC BY 4.0",
+     "lettre": "c",
+     "fichier": "photos/ia-previent-police/s6-c.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1440,
+     "poids_ko": 314,
+     "mesures": {
+      "contraste": 0.24,
+      "luminosite": 0.837,
+      "densite_bords": 0.044,
+      "matiere_gardee_9x16": 0.545,
+      "surface_gardee_9x16": 0.375,
+      "recadrage_9x16": {
+       "x": 0.3278,
+       "y": 0.0,
+       "l": 0.375,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 85.4,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 16.4,
+      "lisibilite": 20.0,
+      "simplicite": 12.0,
+      "licence": 10,
+      "pertinence": 12.0
+     },
+     "modifications": "redimensionnée"
+    }
+   ],
+   "choix": "c",
+   "choix_manuel": false,
+   "raison": "meilleure note (85.4/100) : lisibilite 20.0, cadrage vertical 16.4, resolution 15.0",
+   "fichier": "photos/ia-previent-police/s6-c.jpg",
+   "credit_court": "Photo : Mk2010 / Wikimedia Commons, CC BY 4.0",
+   "recadrage_9x16": {
+    "x": 0.3278,
+    "y": 0.0,
+    "l": 0.375,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "Hard disk head.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hard_disk_head.jpg",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Teteplateau",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Teteplateau.png",
+     "raison": "panorama trop allongé pour un cadrage vertical"
+    },
+    {
+     "titre": "Hard disk failure",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hard_disk_failure.jpeg",
+     "raison": "trop petite (1200×900)"
+    },
+    {
+     "titre": "IBM 10SR MODII Head-Disk Assembly, US, 1988 - Computer History Museum - Mountain View, Cal",
+     "page_url": "https://commons.wikimedia.org/wiki/File:IBM_10SR_MODII_Head-Disk_Assembly,_US,_1988_-_Computer_History_Museum_-_Mountain_View,_California.jpg",
+     "raison": "trop petite (1280×960)"
+    },
+    {
+     "titre": "IRiver H320 ouvert.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:IRiver_H320_ouvert.jpg",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Priest with Divine Standards",
+     "page_url": "https://www.brooklynmuseum.org/opencollection/objects/3800",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Personal Computer - IBM PS/2, Model 30, circa 1987",
+     "page_url": "https://collections.museumsvictoria.com.au/items/394398",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Videotex Workstation - Sony, circa 1985",
+     "page_url": "https://collections.museumsvictoria.com.au/items/398375",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Hard Drive - Trevor Pearcey, Western Digital, Caviar 2420 AT, Singapore, circa 1994",
+     "page_url": "https://collections.museumsvictoria.com.au/items/406925",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "External Hard Drive - Apple HD20, 1985",
+     "page_url": "https://collections.museumsvictoria.com.au/items/1223797",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Head crash",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Head_crash.JPG",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Open hard-drive",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Open_hard-drive.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Hard disk drive platter, Samsung MP0402H",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hard_disk_drive_platter,_Samsung_MP0402H.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Hard disk head on platter",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hard_disk_head_on_platter.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Hard disk drive platter, Western Digital Caviar 250Gb WD2500AAKS",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hard_disk_drive_platter,_Western_Digital_Caviar_250Gb_WD2500AAKS.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Hard Drive",
+     "page_url": "https://stocksnap.io/photo/hard-drive-GP4J9CBZUU",
+     "raison": "fichier réellement servi trop petit (960×1449)"
+    },
+    {
+     "titre": "Computer Hard",
+     "page_url": "https://stocksnap.io/photo/computer-hard-2J3PLNMO9M",
+     "raison": "fichier réellement servi trop petit (960×636)"
+    },
+    {
+     "titre": "Hard-drive-after-head-crash-seagate",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hard-drive-after-head-crash-seagate.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Technology Equipment",
+     "page_url": "https://stocksnap.io/photo/technology-equipment-FPMO1H8DCI",
+     "raison": "fichier réellement servi trop petit (960×641)"
+    }
+   ],
+   "refus_total": 19
+  }
+ }
+}

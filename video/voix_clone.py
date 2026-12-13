@@ -267,6 +267,26 @@ def generer_phrase(m, texte: str, seed: int, exaggeration: float, cfg: float, te
     return meilleur
 
 
+# ---------------------------------------------------------------- le ton, phrase par phrase
+# (expressivité, cfg_weight, pause avant la phrase en secondes) : réglages par ton
+TONS = {"accroche": (0.62, 0.42, 0.0), "explication": (0.42, 0.5, 0.30), "chiffre": (0.48, 0.4, 0.42),
+        "question": (0.58, 0.45, 0.34), "chute": (0.36, 0.38, 0.50)}
+_TON_NOMBRE = re.compile(r"\d|\b(z[ée]ro|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|treize|quatorze|quinze|seize|vingt|trente|quarante|cinquante|soixante|cent|mille|millions?|milliards?|quart|moiti[ée]|pour cent)\b", re.I)
+
+
+def ton_de(phrase: str, n_seg: int, k: int, n_segs: int, n_phr: int) -> str:
+    """Accroche = première phrase de la vidéo ; chute = dernière phrase ; question ; chiffre ; sinon explication."""
+    if n_seg == 0 and k == 0:
+        return "accroche"
+    if n_seg == n_segs - 1 and k == n_phr - 1:
+        return "chute"
+    if phrase.rstrip().endswith("?"):
+        return "question"
+    if _TON_NOMBRE.search(phrase) and len(phrase) < 140:
+        return "chiffre"
+    return "explication"
+
+
 # ---------------------------------------------------------------- transcription et alignement
 
 def charger_whisper(nom: str):
@@ -378,6 +398,10 @@ def main() -> None:
     ap.add_argument("--sans-whisper", action="store_true", help="ne pas transcrire (pas d'horodatage par mot)")
     ap.add_argument("--lexique", type=Path, help='JSON {"mot écrit": "façon de le dire"} ajouté au lexique intégré')
     ap.add_argument("--en-ligne", action="store_true", help="autoriser le téléchargement des modèles absents du cache")
+    ap.add_argument("--tons", type=Path, help="dossier de références par ton (accroche-1.wav, explication-1.wav, chiffre-1.wav, question-1.wav, chute-1.wav) : "
+                    "chaque phrase est dite avec la référence et l'expressivité de son ton, et les pauses varient")
+    ap.add_argument("--decalage", type=int, default=0, help="rang du premier segment dans la vidéo entière (génération par lots)")
+    ap.add_argument("--total", type=int, default=0, help="nombre de segments de la vidéo entière (génération par lots)")
     a = ap.parse_args()
 
     if not a.en_ligne:
@@ -397,6 +421,7 @@ def main() -> None:
     print(f"• Chatterbox prêt sur {device} ({time.time() - t0:.0f} s) ; exaggeration={a.exaggeration} cfg={a.cfg} seed={a.seed}")
 
     resultats, t_gen, d_tot = [], 0.0, 0.0
+    conds: dict = {}
     for n_seg, seg in enumerate(segments):
         sid, texte = str(seg["id"]), seg["texte"].strip()
         origine = mots_origine(texte)
@@ -405,10 +430,23 @@ def main() -> None:
         print(f"• {sid} : {texte_parle}")
         t1 = time.time()
         morceaux = []
-        for k, ph in enumerate(phrases(texte_parle)):
-            w = generer_phrase(m, ph, a.seed + 97 * n_seg + k, a.exaggeration, a.cfg, a.temperature)
+        phs = phrases(texte_parle)
+        for k, ph in enumerate(phs):
+            ex, cfg, pause = a.exaggeration, a.cfg, a.pause
+            if a.tons:
+                ton = ton_de(ph, n_seg + a.decalage, k, a.total or len(segments), len(phs))
+                ex, cfg, pause = TONS[ton]
+                if ton not in conds:  # une référence par ton, prise dans la vraie voix (la 1re qui existe)
+                    ref = next((f for f in sorted(a.tons.glob(f"{ton}-*.wav"))), a.reference)
+                    m.prepare_conditionals(str(ref), exaggeration=ex)
+                    conds[ton] = m.conds
+                m.conds = conds[ton]
+                # respiration : jamais deux silences identiques (± 30 %), plus longue avant un chiffre ou la chute
+                pause = max(0.16, pause * (0.7 + 0.6 * ((hash((sid, k)) % 1000) / 1000)))
+                print(f"    [{ton}] {ph[:70]}")
+            w = generer_phrase(m, ph, a.seed + 97 * n_seg + k, ex, cfg, a.temperature)
             if morceaux:
-                morceaux.append(np.zeros(int(m.sr * a.pause), dtype=np.float32))
+                morceaux.append(np.zeros(int(m.sr * pause), dtype=np.float32))
             morceaux.append(w)
         wav = np.concatenate(morceaux)
         wav = reechantillonner(wav, m.sr, SR_SORTIE)

@@ -15,7 +15,8 @@ const reglages = JSON.parse(fs.readFileSync(path.join(racine, 'videos', nom + '.
 const narration = JSON.parse(fs.readFileSync(path.join(racine, 'videos', nom + '.narration.json'), 'utf8'));
 // --voix vraie : la vraie voix de Paolo (public/voix-vraie/<video>/, découpée par video/voix_vraie.py), montée exactement comme la voix reconstruite
 const vraie = arg('--voix') === 'vraie';
-const dossierVoix = vraie ? 'voix-vraie' : 'voix';
+const variante = arg('--voix'); // vraie | tons (voix reconstruite réglée phrase par phrase)
+const dossierVoix = variante ? 'voix-' + variante : 'voix';
 const fSeg = path.join(racine, 'public', dossierVoix, nom, 'segments.json');
 await import('./inventaire.mjs');
 let segments;
@@ -92,6 +93,6 @@ const props = {
   photos, creditsPhotos: [...new Set(creditsPhotos)],
 };
 fs.mkdirSync(path.join(racine, 'props'), {recursive: true});
-const sortie = path.join(racine, 'props', `${nom}${arg('--piste') ? '-' + arg('--piste') : ''}${vraie ? '-vraie' : ''}.json`);
+const sortie = path.join(racine, 'props', `${nom}${arg('--piste') ? '-' + arg('--piste') : ''}${variante ? '-' + variante : ''}.json`);
 fs.writeFileSync(sortie, JSON.stringify(props, null, 1));
 console.log(`${sortie} : ${(total / FPS).toFixed(1)} s, ${plan.length} scènes, voix=${avecVoix}, musique=${mus?.fichier || 'aucune'}`);
