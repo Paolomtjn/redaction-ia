@@ -37,9 +37,9 @@
      "credit_court": "Photo : PRABIN M / Wordpress, CC0 1.0",
      "lettre": "a",
      "fichier": "photos/jouets-ia-enfants/s1-a.jpg",
-     "largeur_fichier": 1536,
-     "hauteur_fichier": 2048,
-     "poids_ko": 440,
+     "largeur_fichier": 960,
+     "hauteur_fichier": 1280,
+     "poids_ko": 179,
      "mesures": {
       "contraste": 0.216,
       "luminosite": 0.478,
@@ -63,7 +63,8 @@
       "licence": 15,
       "pertinence": 15.0
      },
-     "modifications": "aucune"
+     "modifications": "aucune",
+     "allege": true
     },
     {
      "source": "openverse",
@@ -141,9 +142,9 @@
      "credit_court": "Photo : sysbird / Wordpress, CC0 1.0",
      "lettre": "c",
      "fichier": "photos/jouets-ia-enfants/s1-c.jpg",
-     "largeur_fichier": 1280,
-     "hauteur_fichier": 854,
-     "poids_ko": 166,
+     "largeur_fichier": 2048,
+     "hauteur_fichier": 1366,
+     "poids_ko": 418,
      "mesures": {
       "contraste": 0.229,
       "luminosite": 0.355,
@@ -168,19 +169,18 @@
       "pertinence": 14.2,
       "malus_visages": -25
      },
-     "modifications": "aucune",
-     "allege": true
+     "modifications": "aucune"
     }
    ],
-   "choix": "a",
-   "choix_manuel": false,
-   "raison": "meilleure note (83.3/100) : cadrage vertical 20.0, lisibilite 18.0, licence 15",
-   "fichier": "photos/jouets-ia-enfants/s1-a.jpg",
-   "credit_court": "Photo : PRABIN M / Wordpress, CC0 1.0",
+   "choix": "c",
+   "choix_manuel": true,
+   "raison": "ours assis, visage lisible sous le fond assombri (la note préférait a : 83.3 contre 51.0)",
+   "fichier": "photos/jouets-ia-enfants/s1-c.jpg",
+   "credit_court": "Photo : sysbird / Wordpress, CC0 1.0",
    "recadrage_9x16": {
-    "x": 0.1861,
+    "x": 0.4611,
     "y": 0.0,
-    "l": 0.75,
+    "l": 0.375,
     "h": 1.0
    },
    "refus": [
@@ -922,9 +922,9 @@
      "credit_court": "Photo : Sohail Anwar / Wordpress, CC0 1.0",
      "lettre": "b",
      "fichier": "photos/jouets-ia-enfants/s8-b.jpg",
-     "largeur_fichier": 1280,
-     "hauteur_fichier": 720,
-     "poids_ko": 147,
+     "largeur_fichier": 2048,
+     "hauteur_fichier": 1152,
+     "poids_ko": 318,
      "mesures": {
       "contraste": 0.213,
       "luminosite": 0.288,
@@ -949,8 +949,7 @@
       "pertinence": 15.0,
       "malus_visages": -25
      },
-     "modifications": "aucune",
-     "allege": true
+     "modifications": "aucune"
     },
     {
      "source": "commons",
@@ -974,9 +973,9 @@
      "credit_court": "Photo : freestocks.org freestocks / Wikimedia Commons, CC0 1.0",
      "lettre": "c",
      "fichier": "photos/jouets-ia-enfants/s8-c.jpg",
-     "largeur_fichier": 2160,
-     "hauteur_fichier": 1440,
-     "poids_ko": 302,
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 853,
+     "poids_ko": 88,
      "mesures": {
       "contraste": 0.255,
       "luminosite": 0.544,
@@ -1000,18 +999,19 @@
       "licence": 15,
       "pertinence": 13.4
      },
-     "modifications": "redimensionnée"
+     "modifications": "redimensionnée",
+     "allege": true
     }
    ],
-   "choix": "c",
-   "choix_manuel": false,
-   "raison": "meilleure note (91.1/100) : lisibilite 20.0, cadrage vertical 16.0, resolution 15.0",
-   "fichier": "photos/jouets-ia-enfants/s8-c.jpg",
-   "credit_court": "Photo : freestocks.org freestocks / Wikimedia Commons, CC0 1.0",
+   "choix": "b",
+   "choix_manuel": true,
+   "raison": "ours en peluche sur un lit : le doudou (la note préférait c : 91.1 contre 46.8)",
+   "fichier": "photos/jouets-ia-enfants/s8-b.jpg",
+   "credit_court": "Photo : Sohail Anwar / Wordpress, CC0 1.0",
    "recadrage_9x16": {
-    "x": 0.1833,
+    "x": 0.5361,
     "y": 0.0,
-    "l": 0.375,
+    "l": 0.3167,
     "h": 1.0
    },
    "refus": [

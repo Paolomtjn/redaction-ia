@@ -82,6 +82,7 @@ export const GPersonnages: React.FC<SceneProps> = ({duree, mots, g, p}) => {
           <Titre texte={md(p.titre || '')} debut={6} ecart={4} taille={tailleT} />
         </div>
         {etiquettes.map((e, i) => {
+          if (f < e.f - 1) return null; // pas de papier en attente hors champ : il se verrait pendant la transition d'entrée
           const lignes = String(e.texte).split('|');
           const w = e.w ?? 470, h = 64 + lignes.length * 52;
           const yPile = etiquettes.slice(0, i).reduce((a, x) => a + 64 + String(x.texte).split('|').length * 52 + 22, p.yEtiquettes ?? 600);

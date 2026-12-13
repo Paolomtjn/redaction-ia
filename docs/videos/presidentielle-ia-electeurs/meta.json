@@ -1,8 +1,9 @@
 {
- "duree": 127.6,
- "voix": "aucune",
- "rendu_le": "2026-12-12 03:25",
+ "duree": 103.3,
+ "voix": "reconstruite",
+ "rendu_le": "2026-12-13 07:22",
  "blocs": 8,
- "format": "motion",
- "temps_de_rendu_s": 55
+ "format": "motion-remotion",
+ "temps_de_rendu_s": 55,
+ "mp4_url": "https://github.com/Paolomtjn/redaction-ia/releases/download/videos-machinal/presidentielle-ia-electeurs.mp4"
 }

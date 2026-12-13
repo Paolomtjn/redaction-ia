@@ -53,7 +53,7 @@
    "source": "AFP, Le Monde, 10 déc. 2026",
    "titre": "Jouets de Noël dotés d'IA : la haute-commissaire à l'Enfance va saisir la Commission européenne",
    "photo": "peluches",
-   "photoLegende": "photo d'illustration"
+   "photoLegende": "photo d'archive, vitrine de jouets de Noël"
   },
   "s3": {
    "ecran": "schema",
@@ -153,7 +153,7 @@
  },
  "photos": {
   "ours": "s1-c",
-  "peluches": "s1-a",
+  "peluches": "s2-a",
   "doudou": "s8-b"
  }
 }

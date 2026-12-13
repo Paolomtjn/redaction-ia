@@ -1460,7 +1460,8 @@
      "texte": "Un médecin|rappelle",
      "mot": "medecin"
     }
-   ]
+   ],
+   "yEtiquettes": 515
   },
   "s5": {
    "ecran": "citation",
@@ -1500,11 +1501,11 @@
    "h": 1440
   },
   "urgences2": {
-   "fichier": "photos/samu-ia-google/s5-c.jpg",
-   "bichro": "photos/samu-ia-google/s5-c-bichro.jpg",
+   "fichier": "photos/samu-ia-google/s7-a.jpg",
+   "bichro": "photos/samu-ia-google/s7-a-bichro.jpg",
    "credit": "Photo : A.BourgeoisP / Wikimedia Commons, CC BY 4.0",
-   "l": 1280,
-   "h": 853
+   "l": 2160,
+   "h": 1440
   }
  },
  "creditsPhotos": [

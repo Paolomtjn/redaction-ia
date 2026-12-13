@@ -1435,7 +1435,7 @@
    "source": "AFP, Le Monde, 10 déc. 2026",
    "titre": "Jouets de Noël dotés d'IA : la haute-commissaire à l'Enfance va saisir la Commission européenne",
    "photo": "peluches",
-   "photoLegende": "photo d'illustration"
+   "photoLegende": "photo d'archive, vitrine de jouets de Noël"
   },
   "s3": {
    "ecran": "schema",
@@ -1529,25 +1529,25 @@
   "ours": {
    "fichier": "photos/jouets-ia-enfants/s1-c.jpg",
    "bichro": "photos/jouets-ia-enfants/s1-c-bichro.jpg",
-   "l": 1280,
-   "h": 854
+   "l": 2048,
+   "h": 1366
   },
   "peluches": {
-   "fichier": "photos/jouets-ia-enfants/s1-a.jpg",
-   "bichro": "photos/jouets-ia-enfants/s1-a-bichro.jpg",
-   "l": 1536,
-   "h": 2048
+   "fichier": "photos/jouets-ia-enfants/s2-a.jpg",
+   "bichro": "photos/jouets-ia-enfants/s2-a-bichro.jpg",
+   "l": 2160,
+   "h": 1453
   },
   "doudou": {
    "fichier": "photos/jouets-ia-enfants/s8-b.jpg",
    "bichro": "photos/jouets-ia-enfants/s8-b-bichro.jpg",
-   "l": 1280,
-   "h": 720
+   "l": 2048,
+   "h": 1152
   }
  },
  "creditsPhotos": [
   "Photo : sysbird / Wordpress, CC0 1.0",
-  "Photo : PRABIN M / Wordpress, CC0 1.0",
+  "Photo : Bain News Service, publisher / Wikimedia Commons, domaine public",
   "Photo : Sohail Anwar / Wordpress, CC0 1.0"
  ]
 }

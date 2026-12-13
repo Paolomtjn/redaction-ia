@@ -43,10 +43,11 @@ CC BY-SA, la version retraitée reste disponible sous la même licence.
 
 | Scène | Photo | Auteur | Licence | Source | Modifications |
 |---|---|---|---|---|---|
-| s1 | A teddy bear perched on a wooden surface. | PRABIN M | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [wordpress](https://wordpress.org/photos/photo/6226549d1d/) | recadrée, retraitée (couleurs, trame) |
+| s1 | Teddy bear at antique market in Tokyo | sysbird | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [wordpress](https://wordpress.org/photos/photo/2856339736/) | recadrée, retraitée (couleurs, trame) |
 | s3 | Fritz!Box SL 2012-10-28-0860 | Slick | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fritz!Box_SL_2012-10-28-0860.jpg) | recadrée, retraitée (couleurs, trame) |
 | s5 | Model Of Grocery Store (USA), ca. 1870 (CH 18563703-2) | Unknown artist Unknown artist | [domaine public](https://creativecommons.org/publicdomain/mark/1.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Model_Of_Grocery_Store_(USA),_ca._1870_(CH_18563703-2).jpg) | recadrée, retraitée (couleurs, trame) |
-| s8 | Basinet and teddy bear mobile (Unsplash) | freestocks.org freestocks | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Basinet_and_teddy_bear_mobile_(Unsplash).jpg) | recadrée, retraitée (couleurs, trame) |
+| s8 | A large teddy bear holding a small penguin plush sits on a patterned bed, surrounded by other stuffed animals. | Sohail Anwar | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [wordpress](https://wordpress.org/photos/photo/46a1b27dbe/) | recadrée, retraitée (couleurs, trame) |
+| s2 | Xmas Toys LCCN2014700421 | Bain News Service, publisher | [domaine public](https://creativecommons.org/publicdomain/mark/1.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xmas_Toys_LCCN2014700421.jpg) | recadrée, retraitée (couleurs, trame) |
 
 ## presidentielle-ia-electeurs
 
@@ -66,10 +67,11 @@ CC BY-SA, la version retraitée reste disponible sous la même licence.
 | s2 | rotate-image from 'Butlletí del Centre Excursionista de Catalunya. any 1. no. 1.-any 48. no. 518/523. jan./juny 1891-ju | non précisé | [domaine public](https://creativecommons.org/publicdomain/mark/1.0/) | [europeana](https://flickr.com/photos/britishlibrary/11209689754) | recadrée, retraitée (couleurs, trame) |
 | s4 | HK blue male uniform Linde Group n close up hand holding smartphone with gold chain September 2025 N13P | POLANWOK Shingua | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HK_blue_male_uniform_Linde_Group_n_close_up_hand_holding_smartphone_with_gold_chain_September_2025_N13P.jpg) | recadrée, retraitée (couleurs, trame) |
 | s5 | 2023-08 - Hôpital Nord-Franche-Comté - Trévenans - 13 | A.BourgeoisP | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2023-08_-_H%C3%B4pital_Nord-Franche-Comt%C3%A9_-_Tr%C3%A9venans_-_13.jpg) | recadrée, retraitée (couleurs, trame) |
+| s7 | 2023-08 - Hôpital Nord-Franche-Comté - Trévenans - 24 | A.BourgeoisP | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2023-08_-_H%C3%B4pital_Nord-Franche-Comt%C3%A9_-_Tr%C3%A9venans_-_24.jpg) | recadrée, retraitée (couleurs, trame) |
 
 ## Outils
 
 - Détourage : [rembg](https://github.com/danielgatis/rembg) (MIT), modèle U²-Net (Xuebin Qin et al., Apache 2.0).
 - Recherche : API de Wikimedia Commons, d'Openverse et de la NASA.
 
-31 photo(s) utilisée(s).
+33 photo(s) utilisée(s).
