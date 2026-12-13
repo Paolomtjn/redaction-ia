@@ -7,6 +7,7 @@
 <meta name="theme-color" content="#10243F">
 <title>Charte graphique · Machinal</title>
 <link rel="icon" href="../assets/logo/favicon.svg">
+<link rel="stylesheet" href="../nav.css">
 <style>
 @font-face { font-family: "Big Shoulders"; src: url("../assets/fonts/BigShoulders-VF.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: "Familjen"; src: url("../assets/fonts/FamiljenGrotesk-VF.ttf") format("truetype"); font-weight: 400 700; font-display: swap; }
@@ -127,7 +128,8 @@ audio { width: 100%; height: 36px; }
 .interdits { display: flex; flex-wrap: wrap; gap: 8px; }
 .interdits span { border: 1.5px solid var(--encre); border-radius: 99px; padding: 6px 14px; font-weight: 600; text-decoration: line-through; text-decoration-color: var(--rouge); text-decoration-thickness: 3px; }
 @media (max-width: 860px) {
-  .une, .zones, .piste, .regle-couleur { grid-template-columns: 1fr; }
+  .une, .zones, .piste { grid-template-columns: 1fr; }
+  .regle-couleur { grid-template-columns: minmax(0, 1fr); }
   .g3, .g4, .gestes, .matiere, .courbes { grid-template-columns: repeat(2, minmax(0,1fr)); }
 }
 @media (max-width: 520px) {
@@ -136,11 +138,13 @@ audio { width: 100%; height: 36px; }
   .g4 { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .chapo { font-size: 19px; }
   .une { gap: 22px; padding-bottom: 36px; }
-  table { font-size: 13.5px; }
+  table { font-size: 13.5px; } td.num { white-space: normal; }
 }
 </style>
 </head>
 <body>
+<header class="barre-haut" id="barre-haut" data-base="../" data-actif="identite"></header>
+<script src="../nav.js"></script>
 <div class="une-fond">
   <div class="page" style="padding-bottom:0">
     <a class="retour" href="../#/identite">← Retour à la rédaction</a>

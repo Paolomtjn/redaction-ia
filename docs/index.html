@@ -9,32 +9,16 @@
 <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="nav.css">
 <link rel="stylesheet" href="app.css">
 </head>
 <body>
-<div class="app">
-  <aside class="nav" id="nav">
-    <a class="marque" href="#/">
-      <span class="marque-nom" data-media-nom>Machinal</span><span class="marque-point" aria-hidden="true"></span>
-      <span class="marque-sous">Rédaction</span>
-    </a>
-    <nav class="nav-liens" id="nav-liens"></nav>
-    <div class="nav-pied">
-      <div class="mode" id="mode-badge">En ligne</div>
-      <div class="maj" id="maj-veille"></div>
-    </div>
-  </aside>
-  <header class="barre-mobile">
-    <a class="marque" href="#/"><span class="marque-nom" data-media-nom>Machinal</span><span class="marque-point" aria-hidden="true"></span></a>
-    <span class="barre-titre" id="barre-titre"></span>
-    <button class="menu-btn" id="menu-btn" aria-label="Menu">☰</button>
-  </header>
-  <main class="contenu" id="vue" tabindex="-1">
-    <div class="chargement">Chargement…</div>
-  </main>
-  <nav class="onglets" id="onglets"></nav>
-</div>
+<header class="barre-haut" id="barre-haut" data-app data-actif=""></header>
+<main class="contenu" id="vue" tabindex="-1">
+  <div class="chargement">Chargement…</div>
+</main>
 <div class="toast" id="toast" role="status"></div>
+<script src="nav.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

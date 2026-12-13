@@ -9,20 +9,7 @@
 const REPO = "Paolomtjn/redaction-ia";
 const ETAT = { media: null, veille: null, sujets: null, calendrier: null, noms: null, studio: false, cache: {} };
 
-const MODULES = [
-  { id: "", nom: "Accueil", ico: "◐", court: "Accueil" },
-  { id: "veille", nom: "Veille", ico: "◉", court: "Veille" },
-  { id: "conference", nom: "Conférence de rédaction", ico: "▦", court: "Sujets" },
-  { id: "scripts", nom: "Scripts", ico: "¶", court: "Scripts" },
-  { id: "videos", nom: "Vidéos", ico: "▶", court: "Vidéos" },
-  { id: "calendrier", nom: "Calendrier", ico: "▤" },
-  { sep: true },
-  { id: "identite", nom: "Identité", ico: "◆" },
-  { id: "outils", nom: "Outils du studio", ico: "⌘" },
-  { id: "mode-emploi", nom: "Mode d'emploi", ico: "?" },
-  { id: "rapport", nom: "Rapport de la nuit", ico: "☾" },
-];
-const ONGLETS = ["", "veille", "conference", "videos"];
+/* La liste des pages de la barre du haut est dans nav.js (commune à toutes les pages). */
 
 const STATUTS = [
   { id: "idee", nom: "Idée", couleur: "#A89F90" },
@@ -139,9 +126,7 @@ async function detecterStudio() {
     if (r.ok) { const d = await r.json(); ETAT.studio = !!d.studio; }
   } catch (e) { /* en ligne */ }
   document.body.classList.toggle("studio", ETAT.studio);
-  const b = $("#mode-badge");
-  b.textContent = ETAT.studio ? "Mode studio (Mac)" : "En ligne";
-  b.classList.toggle("studio", ETAT.studio);
+  BARRE.mode(ETAT.studio);
 }
 async function api(chemin, corps) {
   const r = await fetch("api/" + chemin, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(corps || {}) });
@@ -212,28 +197,19 @@ async function chargerDonnees() {
   Object.assign(ETAT, { media, veille, sujets: sujets.sujets || [], calendrier });
   document.querySelectorAll("[data-media-nom]").forEach((e) => (e.textContent = media.nom));
   document.title = "Rédaction · " + media.nom;
-  if (veille) $("#maj-veille").textContent = "Veille mise à jour " + depuis(veille.genere_le);
+  if (veille) BARRE.maj("Veille : " + depuis(veille.genere_le), "Veille mise à jour " + depuis(veille.genere_le));
 }
 
 /* ---------- Navigation ---------- */
 function dessinerNav(actif) {
   const n = ETAT.sujets.length, v = ETAT.sujets.filter((s) => s.video).length;
   const comptes = { conference: n, videos: v, veille: ETAT.veille ? ETAT.veille.stats.gros_sujets : "" };
-  $("#nav-liens").innerHTML = MODULES.map((m) =>
-    m.sep ? '<div class="sep"></div>' :
-    `<a href="#/${m.id}" class="${m.id === actif ? "actif" : ""}"><span class="ico">${m.ico}</span>${m.nom}${comptes[m.id] ? `<span class="compte">${comptes[m.id]}</span>` : ""}</a>`
-  ).join("");
-  $("#onglets").innerHTML = ONGLETS.map((id) => { const m = MODULES.find((x) => x.id === id);
-    return `<a href="#/${id}" class="${id === actif ? "actif" : ""}"><span>${m.ico}</span>${m.court || m.nom}</a>`; }).join("") +
-    `<a href="#" onclick="document.getElementById('nav').classList.add('ouverte');return false"><span>☰</span>Plus</a>`;
-  const m = MODULES.find((x) => x.id === actif);
-  $("#barre-titre").textContent = m && m.id ? m.nom : "";
+  BARRE.marquer(actif, comptes);
 }
 
 async function route() {
   const h = location.hash.replace(/^#\/?/, "");
   const [page, arg] = h.split("/");
-  $("#nav").classList.remove("ouverte");
   const actif = page === "sujet" ? "conference" : page === "script" ? "scripts" : page || "";
   dessinerNav(actif);
   const vue = $("#vue");
@@ -594,14 +570,16 @@ function carteNom(n, fav, ancien) {
 /* ========================================================= */
 async function pageOutils() {
   const o = await json("data/outils.json", { commandes: [] });
-  return `<div class="entete"><div><h1>Outils du studio</h1><p class="chapo">Les commandes à taper dans le Terminal du Mac, dans le dossier <code>~/media-ia/redaction-ia</code>. ${ETAT.studio ? "Tu es en mode studio : les boutons lancent directement les outils." : "En mode studio (<code>./studio.sh</code>), ces boutons lancent les outils sans taper de commande."}</p></div></div>
+  return `<div class="entete"><div><h1>Outils du studio</h1><p class="chapo">Les commandes à taper dans le Terminal du Mac, dans le dossier <code>~/media-ia/redaction-ia</code>. ${ETAT.studio ? "Tu es en mode studio : les boutons lancent directement les outils." : "En mode studio (<code>./studio.sh</code>), ces boutons lancent les outils sans taper de commande."}</p></div>
+    <div class="actions"><a class="btn" href="#/mode-emploi">Mode d'emploi</a><a class="btn discret" href="enregistrer.html">Studio d'enregistrement</a></div></div>
   ${o.commandes.map((c) => `<div class="commande"><div><h3>${esc(c.titre)}</h3><p style="margin:0" class="muet">${esc(c.explication)}</p><pre class="cmd">${esc(c.commande)}</pre></div>
   ${c.action ? `<button class="btn studio-seul" onclick="lancer('${c.action}',{},'#jo')">Lancer</button>` : "<span></span>"}</div>`).join("")}
   <pre class="journal-studio" id="jo" data-recharger="non"></pre>`;
 }
 async function pageModeEmploi() {
   const t = await json("data/mode-emploi.md", "");
-  return `<div class="entete"><div><h1>Mode d'emploi</h1><p class="chapo">Faire une vidéo de A à Z, sans jamais avoir codé.</p></div></div><div class="texte">${md((t || "Bientôt.").replace(/^# .*\n/, ""))}</div>`;
+  return `<div class="entete"><div><h1>Mode d'emploi</h1><p class="chapo">Faire une vidéo de A à Z, sans jamais avoir codé.</p></div>
+    <div class="actions"><a class="btn discret" href="#/outils">← Outils du studio</a></div></div><div class="texte">${md((t || "Bientôt.").replace(/^# .*\n/, ""))}</div>`;
 }
 async function pageRapport() {
   const r = await json("data/rapport.json", null);
@@ -613,8 +591,6 @@ async function pageRapport() {
 }
 
 /* ---------- Démarrage ---------- */
-$("#menu-btn").addEventListener("click", () => $("#nav").classList.toggle("ouverte"));
-$("#nav").addEventListener("click", (e) => { if (e.target === $("#nav")) $("#nav").classList.remove("ouverte"); });
 window.addEventListener("hashchange", route);
 (async () => {
   await Promise.all([detecterStudio(), chargerDonnees()]);

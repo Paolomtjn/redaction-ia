@@ -7,6 +7,7 @@
 <meta name="theme-color" content="#10243F">
 <title>Studio d'enregistrement · Machinal</title>
 <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="nav.css">
 <style>
   :root {
     --fond: #10243F; --fond2: #0B1A2F; --carte: #16304F; --trait: #2A4466;
@@ -24,7 +25,10 @@
   kbd { font: 12px ui-monospace, Menlo, monospace; border: 1px solid var(--trait); border-radius: 4px; padding: 0 5px; color: var(--muet); }
 
   /* ----- Grille : réglages | prompteur + aperçu | texte ----- */
-  .studio { display: grid; grid-template-columns: 290px 1fr 320px; height: 100vh; }
+  .studio { display: grid; grid-template-columns: 290px 1fr 320px; height: calc(100vh - var(--barre-h, 52px)); }
+  /* Pendant la prise, la barre de navigation disparaît : le prompteur remonte tout en haut, sous l'objectif. */
+  body.enregistre .barre-haut { display: none; }
+  body.enregistre .studio { height: 100vh; }
   .panneau { padding: 18px 18px 24px; overflow-y: auto; background: var(--fond2); transition: opacity .3s; }
   .panneau.gauche { border-right: 1px solid var(--trait); }
   .panneau.droite { border-left: 1px solid var(--trait); }
@@ -129,11 +133,21 @@
   @media (max-width: 1100px) {
     .studio { grid-template-columns: 250px 1fr; }
     .panneau.droite { grid-column: 1 / -1; }
-    body { overflow: auto; } .studio { height: auto; }
+    body { overflow: auto; } .studio, body.enregistre .studio { height: auto; }
+  }
+  /* Téléphone : une seule colonne, rien ne dépasse en largeur. */
+  @media (max-width: 720px) {
+    .studio { grid-template-columns: minmax(0, 1fr); }
+    .panneau.gauche { border-right: 0; }
+    .centre { padding: 0 12px 18px; }
+    .bas { flex-wrap: wrap; justify-content: center; }
+    .colonne-niveau { max-width: 100%; }
   }
 </style>
 </head>
 <body>
+<header class="barre-haut" id="barre-haut" data-base="" data-actif="videos"></header>
+<script src="nav.js"></script>
 <div class="studio">
 
   <!-- ===== Réglages matériel et image ===== -->
