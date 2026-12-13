@@ -32,7 +32,9 @@
    "ecran": "texte",
    "texte": "Pour la justice britannique, ce modèle n'est *pas une copie*.",
    "fond": "encre",
-   "motif": "photos"
+   "motif": "photos",
+   "photo": "perruque",
+   "photoLegende": "photo d'illustration"
   },
   "s2": {
    "ecran": "article",
@@ -41,7 +43,9 @@
    "media": "Pinsent Masons",
    "date": "10/12/2026",
    "surligne": "Getty loses appeal",
-   "source": "Court of Appeal, 10 déc. 2026 ; Pinsent Masons"
+   "source": "Court of Appeal, 10 déc. 2026 ; Pinsent Masons",
+   "photo": "cour",
+   "photoLegende": "Royal Courts of Justice, Londres"
   },
   "s3": {
    "ecran": "chronologie",
@@ -53,7 +57,15 @@
    "ecran": "schema",
    "titre": "Entraîner un *modèle*",
    "etapes": "Une image et sa légende | Le modèle devine, se trompe | Il ajuste ses réglages | Des milliards de fois",
-   "source": "High Court, 4 nov. 2025"
+   "source": "High Court, 4 nov. 2025",
+   "insert": {
+    "plans": [
+     "main",
+     "main-ecrit"
+    ],
+    "mot": "reglages",
+    "duree": 34
+   }
   },
   "s5": {
    "ecran": "personnages",
@@ -102,22 +114,22 @@
      "texte": "Une copie doit|contenir l'œuvre",
      "mot": "contenir",
      "x": 36,
-     "y": 1000,
+     "y": 930,
      "w": 470
     },
     {
      "texte": "La loi vise des|objets physiques",
      "mot": "objets",
      "x": 570,
-     "y": 1040,
+     "y": 970,
      "w": 470
     }
    ],
    "tampon": {
     "texte": "Recours rejeté",
     "mot": "non",
-    "x": 810,
-    "y": 650,
+    "x": 820,
+    "y": 450,
     "taille": 34
    }
   },
@@ -154,5 +166,9 @@
    "role": "Cour d'appel d'Angleterre et du pays de Galles (traduit de l'anglais)",
    "source": "[2026] EWCA Civ 1599, § 110"
   }
+ },
+ "photos": {
+  "perruque": "s5-a",
+  "cour": "s2-a"
  }
 }

@@ -38,7 +38,16 @@
    "titre": "Appels au 15 : *jusqu'à*",
    "barres": "Toulouse=5 | Lyon=10 | Nantes=10 | Marseille=17 | Région parisienne=25",
    "unite": "%",
-   "source": "France Inter, sept. 2025 - sept. 2026"
+   "source": "France Inter, sept. 2025 - sept. 2026",
+   "insert": {
+    "plans": [
+     "telephone",
+     "standard",
+     "standard-telephonique"
+    ],
+    "mot": "appels",
+    "duree": 38
+   }
   },
   "s3": {
    "ecran": "article",
@@ -47,7 +56,9 @@
    "media": "franceinfo · Radio France",
    "date": "10/12/2026",
    "source": "France Inter, franceinfo, ICI",
-   "titre": "L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an"
+   "titre": "L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an",
+   "photo": "urgences",
+   "photoLegende": "photo d'illustration"
   },
   "s4": {
    "ecran": "personnages",
@@ -102,14 +113,23 @@
      "texte": "Un médecin|rappelle",
      "mot": "medecin"
     }
-   ]
+   ],
+   "yEtiquettes": 515
   },
   "s5": {
    "ecran": "citation",
    "texte": "On n'est clairement pas dimensionnés pour faire face à ces appels en plus.",
    "auteur": "Un urgentiste de Nantes",
    "role": "cité par France Inter",
-   "source": "franceinfo, JIM"
+   "source": "franceinfo, JIM",
+   "insert": {
+    "plans": [
+     "hopital",
+     "hopital-couloir"
+    ],
+    "mot": "attente",
+    "duree": 36
+   }
   },
   "s6": {
    "ecran": "liste",
@@ -120,7 +140,9 @@
   "s7": {
    "ecran": "texte",
    "texte": "Une réponse prudente, répétée des *millions* de fois, devient une charge.",
-   "motif": "points"
+   "motif": "points",
+   "photo": "urgences2",
+   "photoLegende": "photo d'illustration"
   }
  },
  "silences": [
@@ -136,5 +158,9 @@
    "etapes": "Tu cherches un symptôme | L'IA résume | « Appelle le 15 » | Un assistant décroche | Un médecin rappelle",
    "source": "France Inter, franceinfo"
   }
+ },
+ "photos": {
+  "urgences": "s5-a",
+  "urgences2": "s5-c"
  }
 }

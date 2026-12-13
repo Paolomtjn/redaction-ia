@@ -1,0 +1,1393 @@
+{
+ "video": "jouets-ia-enfants",
+ "outil": "outils/photos.py",
+ "genere_le": "2026-12-13",
+ "regles": "licences commerciales uniquement (domaine public, CC0, CC BY, CC BY-SA, licences d'État)",
+ "scenes": {
+  "s1": {
+   "scene": "s1",
+   "texte": "Une peluche qui écoute ton enfant, lui répond grâce à une intelligence artificielle, et envoie ses mots sur internet. C'est l'un des cadeaux de ce Noël. Et l'État commence à s'en inquiéter.",
+   "sujet": "Ours en peluche",
+   "requetes": [
+    "teddy bear",
+    "old teddy bear",
+    "ours en peluche"
+   ],
+   "candidats": [
+    {
+     "source": "openverse",
+     "fournisseur": "wordpress",
+     "titre": "A teddy bear perched on a wooden surface.",
+     "auteur": "PRABIN M",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page_url": "https://wordpress.org/photos/photo/6226549d1d/",
+     "image_url": "https://pd.w.org/2023/11/6226549d1ddc6f429.70021011-1536x2048.jpg",
+     "largeur": 1536,
+     "hauteur": 2048,
+     "attribution_requise": false,
+     "description": "Teddy Bear orange toy",
+     "avertissements": [
+      "licence déclarée par Openverse : à recouper sur la page d'origine"
+     ],
+     "ident": "openverse:1454fb19-cb90-4045-a490-af2579fba5df",
+     "requete": "teddy bear",
+     "pertinence": 1.0,
+     "credit_court": "Photo : PRABIN M / Wordpress, CC0 1.0",
+     "lettre": "a",
+     "fichier": "photos/jouets-ia-enfants/s1-a.jpg",
+     "largeur_fichier": 1536,
+     "hauteur_fichier": 2048,
+     "poids_ko": 440,
+     "mesures": {
+      "contraste": 0.216,
+      "luminosite": 0.478,
+      "densite_bords": 0.119,
+      "matiere_gardee_9x16": 0.856,
+      "surface_gardee_9x16": 0.75,
+      "recadrage_9x16": {
+       "x": 0.1861,
+       "y": 0.0,
+       "l": 0.75,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 83.3,
+     "detail_note": {
+      "resolution": 8.4,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 18.0,
+      "simplicite": 6.9,
+      "licence": 15,
+      "pertinence": 15.0
+     },
+     "modifications": "aucune"
+    },
+    {
+     "source": "openverse",
+     "fournisseur": "wordpress",
+     "titre": "Colourful Teddy Bears aligned in a row at a Shop",
+     "auteur": "Masud",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page_url": "https://wordpress.org/photos/photo/51464d891e/",
+     "image_url": "https://pd.w.org/2023/08/51464d891ec3e4b41.42332241-2048x1204.jpg",
+     "largeur": 2048,
+     "hauteur": 1204,
+     "attribution_requise": false,
+     "description": "Teddy Bear doll pink textile toy",
+     "avertissements": [
+      "licence déclarée par Openverse : à recouper sur la page d'origine"
+     ],
+     "ident": "openverse:d4cb6e8b-3cd0-4fc1-9f83-899bed13afc2",
+     "requete": "teddy bear",
+     "pertinence": 0.973,
+     "credit_court": "Photo : Masud / Wordpress, CC0 1.0",
+     "lettre": "b",
+     "fichier": "photos/jouets-ia-enfants/s1-b.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 753,
+     "poids_ko": 110,
+     "mesures": {
+      "contraste": 0.198,
+      "luminosite": 0.527,
+      "densite_bords": 0.091,
+      "matiere_gardee_9x16": 0.374,
+      "surface_gardee_9x16": 0.331,
+      "recadrage_9x16": {
+       "x": 0.4361,
+       "y": 0.0,
+       "l": 0.3306,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 74.5,
+     "detail_note": {
+      "resolution": 8.4,
+      "cadrage_vertical": 11.2,
+      "lisibilite": 16.5,
+      "simplicite": 8.8,
+      "licence": 15,
+      "pertinence": 14.6
+     },
+     "modifications": "aucune",
+     "allege": true
+    },
+    {
+     "source": "openverse",
+     "fournisseur": "wordpress",
+     "titre": "Teddy bear at antique market in Tokyo",
+     "auteur": "sysbird",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page_url": "https://wordpress.org/photos/photo/2856339736/",
+     "image_url": "https://pd.w.org/2022/10/2856339736259eb31.07324894-2048x1366.jpg",
+     "largeur": 2048,
+     "hauteur": 1366,
+     "attribution_requise": false,
+     "description": "Teddy Bear chair furniture table tokyo toy yellow",
+     "avertissements": [
+      "licence déclarée par Openverse : à recouper sur la page d'origine",
+      "1 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "openverse:d6cb6cd6-d218-4010-b34c-c57ec36ae45a",
+     "requete": "teddy bear",
+     "pertinence": 0.947,
+     "credit_court": "Photo : sysbird / Wordpress, CC0 1.0",
+     "lettre": "c",
+     "fichier": "photos/jouets-ia-enfants/s1-c.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 854,
+     "poids_ko": 166,
+     "mesures": {
+      "contraste": 0.229,
+      "luminosite": 0.355,
+      "densite_bords": 0.144,
+      "matiere_gardee_9x16": 0.47,
+      "surface_gardee_9x16": 0.375,
+      "recadrage_9x16": {
+       "x": 0.4611,
+       "y": 0.0,
+       "l": 0.375,
+       "h": 1.0
+      },
+      "visages_detectes": 1
+     },
+     "note": 51.0,
+     "detail_note": {
+      "resolution": 8.4,
+      "cadrage_vertical": 14.1,
+      "lisibilite": 19.1,
+      "simplicite": 5.2,
+      "licence": 15,
+      "pertinence": 14.2,
+      "malus_visages": -25
+     },
+     "modifications": "aucune",
+     "allege": true
+    }
+   ],
+   "choix": "a",
+   "choix_manuel": false,
+   "raison": "meilleure note (83.3/100) : cadrage vertical 20.0, lisibilite 18.0, licence 15",
+   "fichier": "photos/jouets-ia-enfants/s1-a.jpg",
+   "credit_court": "Photo : PRABIN M / Wordpress, CC0 1.0",
+   "recadrage_9x16": {
+    "x": 0.1861,
+    "y": 0.0,
+    "l": 0.75,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "Teddy-Express",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Teddy-Express.jpg",
+     "raison": "panorama trop allongé pour un cadrage vertical"
+    },
+    {
+     "titre": "Teddy bear early 1900s - Smithsonian Museum of Natural History",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg",
+     "raison": "trop petite (777×1000)"
+    },
+    {
+     "titre": "Teddy Bear GPS Drawing",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Teddy_Bear_GPS_Drawing.jpg",
+     "raison": "logo, schéma ou illustration (pas une photographie)"
+    },
+    {
+     "titre": "Teddy bear hand puppet 3",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Teddy_bear_hand_puppet_3.jpg",
+     "raison": "trop petite (1537×1153)"
+    },
+    {
+     "titre": "Teddy bear hand puppet 1",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Teddy_bear_hand_puppet_1.jpg",
+     "raison": "trop petite (1552×1164)"
+    },
+    {
+     "titre": "Teddy Bear on Stage Image",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Teddy_Bear_on_Stage_Image.jpg",
+     "raison": "trop petite (1000×1000)"
+    },
+    {
+     "titre": "Teddy bear hand puppet 4",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Teddy_bear_hand_puppet_4.jpg",
+     "raison": "trop petite (1563×1173)"
+    },
+    {
+     "titre": "Small 1930s German teddy bear 1",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Small_1930s_German_teddy_bear_1.jpg",
+     "raison": "trop petite (1259×1260)"
+    },
+    {
+     "titre": "Samoyed-and-teddy-bear",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Samoyed-and-teddy-bear.jpg",
+     "raison": "trop petite (896×592)"
+    },
+    {
+     "titre": "Small 1930s German teddy bear 3",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Small_1930s_German_teddy_bear_3.jpg",
+     "raison": "trop petite (1242×1242)"
+    },
+    {
+     "titre": "Small 1930s German teddy bear 2",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Small_1930s_German_teddy_bear_2.jpg",
+     "raison": "trop petite (1086×1086)"
+    },
+    {
+     "titre": "Old Teddy Bear",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Old_Teddy_Bear.jpg",
+     "raison": "trop petite (257×300)"
+    },
+    {
+     "titre": "Abandoned Teddy Bear on Old Largs Road - geograph.org.uk - 5776810",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Abandoned_Teddy_Bear_on_Old_Largs_Road_-_geograph.org.uk_-_5776810.jpg",
+     "raison": "trop petite (640×480)"
+    },
+    {
+     "titre": "Teddy bear - Rory",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Teddy_bear_-_Rory.JPG",
+     "raison": "trop petite (250×341)"
+    },
+    {
+     "titre": "Vintage teddy bear, manufacturer unknown (front view)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Vintage_teddy_bear,_manufacturer_unknown_(front_view).JPG",
+     "raison": "trop petite (1152×1532)"
+    },
+    {
+     "titre": "Teddy and the Bear mechanical bank, J. & E. Stevens 1906 catalog",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Teddy_and_the_Bear_mechanical_bank,_J._%26_E._Stevens_1906_catalog.jpg",
+     "raison": "trop petite (546×901)"
+    },
+    {
+     "titre": "The 'Teddy' Bears (1907) Snapshot - 5",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_%27Teddy%27_Bears_(1907)_Snapshot_-_5.png",
+     "raison": "trop petite (720×540)"
+    },
+    {
+     "titre": "The 'Teddy' Bears (1907) Snapshot - 8",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_%27Teddy%27_Bears_(1907)_Snapshot_-_8.png",
+     "raison": "trop petite (720×540)"
+    },
+    {
+     "titre": "The 'Teddy' Bears (1907) Snapshot - 7",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_%27Teddy%27_Bears_(1907)_Snapshot_-_7.png",
+     "raison": "trop petite (720×540)"
+    },
+    {
+     "titre": "The 'Teddy' Bears (1907) Snapshot - 6",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_%27Teddy%27_Bears_(1907)_Snapshot_-_6.png",
+     "raison": "trop petite (720×540)"
+    },
+    {
+     "titre": "William Tell and Teddy and the Bear mechanical banks, J. & E. Stevens 1906 export catalog",
+     "page_url": "https://commons.wikimedia.org/wiki/File:William_Tell_and_Teddy_and_the_Bear_mechanical_banks,_J._%26_E._Stevens_1906_export_catalog.jpg",
+     "raison": "trop petite (900×440)"
+    },
+    {
+     "titre": "Bear collection 221310.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Bear_collection_221310.jpg",
+     "raison": "GFDL seule (inutilisable en vidéo)"
+    },
+    {
+     "titre": "Schooner TEDDY BEAR in Lutke Harbor, Siberia, 1922 (AL+CA 4936)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Schooner_TEDDY_BEAR_in_Lutke_Harbor,_Siberia,_1922_(AL%2BCA_4936).jpg",
+     "raison": "trop petite (768×473)"
+    },
+    {
+     "titre": "Teddy Bears Nursery, Washford - geograph.org.uk - 1662103",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Teddy_Bears_Nursery,_Washford_-_geograph.org.uk_-_1662103.jpg",
+     "raison": "trop petite (640×460)"
+    },
+    {
+     "titre": "Algot med teddybjörn - Algot with a teddy bear",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Algot_med_teddybj%C3%B6rn_-_Algot_with_a_teddy_bear.jpg",
+     "raison": "trop petite (1068×1327)"
+    },
+    {
+     "titre": "Ours en peluche - 1960",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ours_en_peluche_-_1960.jpg",
+     "raison": "trop petite (517×814)"
+    },
+    {
+     "titre": "Ours en peluche géant en terrasse, Le Choupinet, Paris 6e",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ours_en_peluche_g%C3%A9ant_en_terrasse,_Le_Choupinet,_Paris_6e.jpg",
+     "raison": "trop petite (1080×1080)"
+    },
+    {
+     "titre": "Ours en peluche géants attablés en terrasse, Le Choupinet, Paris 6e",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ours_en_peluche_g%C3%A9ants_attabl%C3%A9s_en_terrasse,_Le_Choupinet,_Paris_6e.jpg",
+     "raison": "trop petite (793×582)"
+    },
+    {
+     "titre": "Ours en peluche géant, croissant et café, Le Choupinet, Paris 6e",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ours_en_peluche_g%C3%A9ant,_croissant_et_caf%C3%A9,_Le_Choupinet,_Paris_6e.jpg",
+     "raison": "trop petite (1242×1242)"
+    },
+    {
+     "titre": "Teddy Bear - JakasToys, Light Blue 'Cuddle Bear', Melbourne, 1970s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/253464",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Teddy Bear - Richmond Football Club, 1960s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/1495989",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Teddy Bear -Jakas Soft Toys, Beige 'Cuddle' Bear, Melbourne, 1990s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/247796",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Teddy Bear - Jakas Soft Toys, White, 'Honeycomb' Bear, Melbourne, 1990s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/253457",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Teddy Bear - Jakas Soft Toys, Green Christmas Jumpsuit, Melbourne, 1990s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/253477",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Teddy Bear - Jakas Toys, Pale Blue, 'Cuddle' Bear, Melbourne, 1970s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/253467",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Teddy Bear - JakasToys, Beige, Melbourne, 1970s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/253463",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Teddy Bear - Jakas Soft Toys, Light Blue 'Cuddle' Bear, Melbourne, 1980s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/253468",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Teddy Bear - JakasToys, Light Blue, 'Honeycomb' Bear, Melbourne, 1970s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/253465",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Teddy Bear - Jakas Soft Toys, Golden 'Big Ted', Melbourne, 1990s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/807387",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "2023 Pluszowy miś",
+     "page_url": "https://commons.wikimedia.org/wiki/File:2023_Pluszowy_mi%C5%9B.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    }
+   ],
+   "refus_total": 41
+  },
+  "s3": {
+   "scene": "s3",
+   "texte": "Concrètement, ces jouets embarquent un micro et une connexion internet. La voix de l'enfant part vers des serveurs. Un chatbot écrit une réponse. Et la peluche la prononce aussitôt, sans que personne la relise.",
+   "sujet": "Microphone et circuit imprimé",
+   "requetes": [
+    "electret microphone circuit board",
+    "printed circuit board macro",
+    "toy circuit board speaker"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Macro circuit board",
+     "auteur": "Ingo Dierking",
+     "licence": "CC BY-SA 4.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Macro_circuit_board.JPG",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Macro_circuit_board.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 3888,
+     "hauteur": 2592,
+     "attribution_requise": true,
+     "description": "Close up of a circuit board with capacitors, transistors and resistors",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA"
+     ],
+     "ident": "File:Macro circuit board.JPG",
+     "date": "2013-03-15",
+     "requete": "printed circuit board macro",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Ingo Dierking / Wikimedia Commons, CC BY-SA 4.0",
+     "lettre": "a",
+     "fichier": "photos/jouets-ia-enfants/s3-a.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 853,
+     "poids_ko": 117,
+     "mesures": {
+      "contraste": 0.209,
+      "luminosite": 0.476,
+      "densite_bords": 0.098,
+      "matiere_gardee_9x16": 0.455,
+      "surface_gardee_9x16": 0.375,
+      "recadrage_9x16": {
+       "x": 0.0694,
+       "y": 0.0,
+       "l": 0.375,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 74.4,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 13.7,
+      "lisibilite": 17.4,
+      "simplicite": 8.3,
+      "licence": 5,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "openverse",
+     "fournisseur": "wordpress",
+     "titre": "A close-up image of a green printed circuit board featuring various electronic components, including capacitors, resisto",
+     "auteur": "Moses Cursor Ssebunya",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page_url": "https://wordpress.org/photos/photo/430689b35a/",
+     "image_url": "https://pd.w.org/2025/08/430689b35a5991c78.45498990-1152x2048.jpg",
+     "largeur": 1152,
+     "hauteur": 2048,
+     "attribution_requise": false,
+     "description": "#SummerPhotoContest circuit electronics technology",
+     "avertissements": [
+      "licence déclarée par Openverse : à recouper sur la page d'origine",
+      "2 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "openverse:d889fa94-54e9-41c6-a6d0-52034afb068f",
+     "requete": "printed circuit board macro",
+     "pertinence": 0.85,
+     "credit_court": "Photo : Moses Cursor Ssebunya / Wordpress, CC0 1.0",
+     "lettre": "b",
+     "fichier": "photos/jouets-ia-enfants/s3-b.jpg",
+     "largeur_fichier": 720,
+     "hauteur_fichier": 1280,
+     "poids_ko": 110,
+     "mesures": {
+      "contraste": 0.215,
+      "luminosite": 0.348,
+      "densite_bords": 0.087,
+      "matiere_gardee_9x16": 1.0,
+      "surface_gardee_9x16": 1.0,
+      "recadrage_9x16": {
+       "x": 0.0,
+       "y": 0.0,
+       "l": 1.0,
+       "h": 1.0
+      },
+      "visages_detectes": 2
+     },
+     "note": 58.2,
+     "detail_note": {
+      "resolution": 8.4,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 17.9,
+      "simplicite": 9.1,
+      "licence": 15,
+      "pertinence": 12.8,
+      "malus_visages": -25
+     },
+     "modifications": "aucune",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Fritz!Box SL 2012-10-28-0860",
+     "auteur": "Slick",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Fritz!Box_SL_2012-10-28-0860.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Fritz%21Box_SL_2012-10-28-0860.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4752,
+     "hauteur": 3168,
+     "attribution_requise": false,
+     "description": "Fritz!Box SL",
+     "avertissements": [],
+     "ident": "File:Fritz!Box SL 2012-10-28-0860.jpg",
+     "date": "2012-10-28",
+     "requete": "printed circuit board macro",
+     "pertinence": 0.787,
+     "credit_court": "Photo : Slick / Wikimedia Commons, CC0 1.0",
+     "lettre": "c",
+     "fichier": "photos/jouets-ia-enfants/s3-c.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1440,
+     "poids_ko": 369,
+     "mesures": {
+      "contraste": 0.139,
+      "luminosite": 0.331,
+      "densite_bords": 0.052,
+      "matiere_gardee_9x16": 0.591,
+      "surface_gardee_9x16": 0.375,
+      "recadrage_9x16": {
+       "x": 0.2583,
+       "y": 0.0,
+       "l": 0.375,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 82.6,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 17.7,
+      "lisibilite": 11.6,
+      "simplicite": 11.5,
+      "licence": 15,
+      "pertinence": 11.8
+     },
+     "modifications": "redimensionnée"
+    }
+   ],
+   "choix": "c",
+   "choix_manuel": false,
+   "raison": "meilleure note (82.6/100) : cadrage vertical 17.7, resolution 15.0, licence 15",
+   "fichier": "photos/jouets-ia-enfants/s3-c.jpg",
+   "credit_court": "Photo : Slick / Wikimedia Commons, CC0 1.0",
+   "recadrage_9x16": {
+    "x": 0.2583,
+    "y": 0.0,
+    "l": 0.375,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "Labyrinthine circuit board lines - Flickr - quapan",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Labyrinthine_circuit_board_lines_-_Flickr_-_quapan.jpg",
+     "raison": "trop petite (1273×927)"
+    },
+    {
+     "titre": "Leiterbahnen IMGP2839 smial wp.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Leiterbahnen_IMGP2839_smial_wp.jpg",
+     "raison": "licence non reconnue ou pas claire (FAL)"
+    },
+    {
+     "titre": "Chips and FCC logo on Asus H170M-Plus ATX motherboard",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Chips_and_FCC_logo_on_Asus_H170M-Plus_ATX_motherboard.jpg",
+     "raison": "logo, schéma ou illustration (pas une photographie)"
+    },
+    {
+     "titre": "Computer sound card01",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Computer_sound_card01.JPEG",
+     "raison": "trop petite (1024×768)"
+    },
+    {
+     "titre": "Computer Modules - IBM, circa 1965",
+     "page_url": "https://collections.museumsvictoria.com.au/items/399671",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Robot - 'Jessop' Turtle, Jessop Micoelectronics, London, UK, circa 1984",
+     "page_url": "https://collections.museumsvictoria.com.au/items/2620712",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Computer System - Ferranti, Sirius, circa 1961",
+     "page_url": "https://collections.museumsvictoria.com.au/items/407668",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "The Ferranti Sirius in Museum Victoria's Collection - brief technical description.",
+     "page_url": "https://collections.museumsvictoria.com.au/articles/12540",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Personal Computer - IBM, PC/AT, circa 1984",
+     "page_url": "https://collections.museumsvictoria.com.au/items/406927",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Green circuit board II (2389301870)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Green_circuit_board_II_(2389301870).jpg",
+     "raison": "téléchargement ou décodage impossible"
+    }
+   ],
+   "refus_total": 10
+  },
+  "s5": {
+   "scene": "s5",
+   "texte": "Et le droit ? Les données de ton enfant sont protégées par le RGPD. Mais ce que le jouet dit n'est encadré par aucune règle précise. L'AI Act ne s'appliquera aux jouets qu'en août deux mille vingt-huit.",
+   "sujet": "Rayon de jouets",
+   "requetes": [
+    "toy store shelves",
+    "toy aisle store",
+    "rayon jouets magasin"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Model Of Grocery Store (USA), ca. 1870 (CH 18563703)",
+     "auteur": "Unknown artist Unknown artist",
+     "licence": "domaine public",
+     "famille": "pd",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Model_Of_Grocery_Store_(USA),_ca._1870_(CH_18563703).jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Model_Of_Grocery_Store_%28USA%29%2C_ca._1870_%28CH_18563703%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4096,
+     "hauteur": 4096,
+     "attribution_requise": false,
+     "description": "Miniature of a store made with solid back and two sidewalls, front panels showing two painted windows and central opening for doorway with \"Grocery Stores\" above it. Against the back wall, a cabinet with shelves and partitions and 16 drawers (-2b - -2l) each with a gold painted knob and handwritten",
+     "avertissements": [],
+     "ident": "File:Model Of Grocery Store (USA), ca. 1870 (CH 18563703).jpg",
+     "date": "circa 1870 date QS:P571,+1870-",
+     "requete": "toy store shelves",
+     "pertinence": 0.973,
+     "credit_court": "Photo : Unknown artist Unknown artist / Wikimedia Commons, domaine public",
+     "lettre": "a",
+     "fichier": "photos/jouets-ia-enfants/s5-a.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 1280,
+     "poids_ko": 113,
+     "mesures": {
+      "contraste": 0.213,
+      "luminosite": 0.709,
+      "densite_bords": 0.055,
+      "matiere_gardee_9x16": 0.887,
+      "surface_gardee_9x16": 0.561,
+      "recadrage_9x16": {
+       "x": 0.2278,
+       "y": 0.0,
+       "l": 0.5611,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 93.6,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 17.8,
+      "simplicite": 11.2,
+      "licence": 15,
+      "pertinence": 14.6
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Model Of Grocery Store (USA), ca. 1870 (CH 18563703-2)",
+     "auteur": "Unknown artist Unknown artist",
+     "licence": "domaine public",
+     "famille": "pd",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Model_Of_Grocery_Store_(USA),_ca._1870_(CH_18563703-2).jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Model_Of_Grocery_Store_%28USA%29%2C_ca._1870_%28CH_18563703-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4096,
+     "hauteur": 3606,
+     "attribution_requise": false,
+     "description": "Miniature of a store made with solid back and two sidewalls, front panels showing two painted windows and central opening for doorway with \"Grocery Stores\" above it. Against the back wall, a cabinet with shelves and partitions and 16 drawers (-2b - -2l) each with a gold painted knob and handwritten",
+     "avertissements": [],
+     "ident": "File:Model Of Grocery Store (USA), ca. 1870 (CH 18563703-2).jpg",
+     "date": "circa 1870 date QS:P571,+1870-",
+     "requete": "toy store shelves",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Unknown artist Unknown artist / Wikimedia Commons, domaine public",
+     "lettre": "b",
+     "fichier": "photos/jouets-ia-enfants/s5-b.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1902,
+     "poids_ko": 475,
+     "mesures": {
+      "contraste": 0.241,
+      "luminosite": 0.687,
+      "densite_bords": 0.069,
+      "matiere_gardee_9x16": 0.748,
+      "surface_gardee_9x16": 0.494,
+      "recadrage_9x16": {
+       "x": 0.1833,
+       "y": 0.0,
+       "l": 0.4944,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 95.3,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 20.0,
+      "simplicite": 10.3,
+      "licence": 15,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Close-up view of novelty candy, Halloween-themed toys, and confectionery displays in toy aisle at B&M discount store, 134-142 High Street, Gillingham, Kent, England",
+     "auteur": "Own work , taken with an iPhone 14 Pro .",
+     "licence": "CC BY-SA 4.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Close-up_view_of_novelty_candy,_Halloween-themed_toys,_and_confectionery_displays_in_toy_aisle_at_B%26M_discount_store,_134-142_High_Street,_Gillingham,_Kent,_England.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Close-up_view_of_novelty_candy%2C_Halloween-themed_toys%2C_and_confectionery_displays_in_toy_aisle_at_B%26M_discount_store%2C_134-142_High_Street%2C_Gillingham%2C_Kent%2C_England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 8064,
+     "hauteur": 4536,
+     "attribution_requise": true,
+     "description": "Close-up view of novelty candy, Halloween-themed toys, and confectionery displays in toy aisle at B&M discount store, 134-142 High Street, Gillingham, Kent, England",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA",
+      "1 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "File:Close-up view of novelty candy, Halloween-themed toys, and confectionery displays in toy aisle at B&M discount store, 134-142 High Street, Gillingham, Kent, England.jpg",
+     "date": "2025-11-19 12:03:13",
+     "requete": "toy aisle store",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Own work , taken with an iPhone 14 Pro . / Wikimedia Commons, CC BY-SA 4.0",
+     "lettre": "c",
+     "fichier": "photos/jouets-ia-enfants/s5-c.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 720,
+     "poids_ko": 328,
+     "mesures": {
+      "contraste": 0.294,
+      "luminosite": 0.441,
+      "densite_bords": 0.273,
+      "matiere_gardee_9x16": 0.342,
+      "surface_gardee_9x16": 0.317,
+      "recadrage_9x16": {
+       "x": 0.5917,
+       "y": 0.0,
+       "l": 0.3167,
+       "h": 1.0
+      },
+      "visages_detectes": 1
+     },
+     "note": 40.3,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 10.3,
+      "lisibilite": 20.0,
+      "simplicite": 0.0,
+      "licence": 5,
+      "pertinence": 15.0,
+      "malus_visages": -25
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "b",
+   "choix_manuel": false,
+   "raison": "meilleure note (95.3/100) : cadrage vertical 20.0, lisibilite 20.0, resolution 15.0",
+   "fichier": "photos/jouets-ia-enfants/s5-b.jpg",
+   "credit_court": "Photo : Unknown artist Unknown artist / Wikimedia Commons, domaine public",
+   "recadrage_9x16": {
+    "x": 0.1833,
+    "y": 0.0,
+    "l": 0.4944,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "Pink girls section of toy store",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Pink_girls_section_of_toy_store.jpeg",
+     "raison": "trop petite (600×800)"
+    },
+    {
+     "titre": "Methodist Church, Fulwood Road-Ashgate Road, Broomhill - geograph.org.uk - 1141785",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Methodist_Church,_Fulwood_Road-Ashgate_Road,_Broomhill_-_geograph.org.uk_-_1141785.jpg",
+     "raison": "trop petite (640×480)"
+    },
+    {
+     "titre": "EatonMontrealChristmasShoppers",
+     "page_url": "https://commons.wikimedia.org/wiki/File:EatonMontrealChristmasShoppers.JPG",
+     "raison": "trop petite (1400×884)"
+    },
+    {
+     "titre": "Christmas. Morgan BAnQ P48S1P10208",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Christmas._Morgan_BAnQ_P48S1P10208.jpg",
+     "raison": "trop petite (960×721)"
+    },
+    {
+     "titre": "London - 2010-July - IMG7833",
+     "page_url": "https://commons.wikimedia.org/wiki/File:London_-_2010-July_-_IMG7833.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "London - 2010-July - IMG7831",
+     "page_url": "https://commons.wikimedia.org/wiki/File:London_-_2010-July_-_IMG7831.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Halloween displays in a Publix in Clearwater, Florida, Sep 2020",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Halloween_displays_in_a_Publix_in_Clearwater,_Florida,_Sep_2020.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    }
+   ],
+   "refus_total": 7
+  },
+  "s8": {
+   "scene": "s8",
+   "texte": "Un doudou, c'était le confident qui ne répétait rien. Celui-là écoute, répond, et transmet. Alors avant Noël : à qui ton enfant parle-t-il vraiment ?",
+   "sujet": "Chambre d'enfant vide, doudou sur un lit",
+   "requetes": [
+    "teddy bear on bed",
+    "child bedroom toys",
+    "chambre d'enfant"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Child enjoys mobile game while relaxing on bed in cozy bedroom environment during afternoon hours",
+     "auteur": "Shixart1985",
+     "licence": "CC BY 2.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Child_enjoys_mobile_game_while_relaxing_on_bed_in_cozy_bedroom_environment_during_afternoon_hours.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Child_enjoys_mobile_game_while_relaxing_on_bed_in_cozy_bedroom_environment_during_afternoon_hours.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 6016,
+     "hauteur": 4016,
+     "attribution_requise": true,
+     "description": "A young child is sitting on a bed, focusing intently on a bright yellow mobile device. Soft blankets and pillows surround them, creating a warm, comfortable atmosphere ideal for play.",
+     "avertissements": [],
+     "ident": "File:Child enjoys mobile game while relaxing on bed in cozy bedroom environment during afternoon hours.jpg",
+     "date": "2020-02-10 15:44:59",
+     "requete": "child bedroom toys",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Shixart1985 / Wikimedia Commons, CC BY 2.0",
+     "lettre": "a",
+     "fichier": "photos/jouets-ia-enfants/s8-a.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 855,
+     "poids_ko": 85,
+     "mesures": {
+      "contraste": 0.241,
+      "luminosite": 0.49,
+      "densite_bords": 0.052,
+      "matiere_gardee_9x16": 0.508,
+      "surface_gardee_9x16": 0.375,
+      "recadrage_9x16": {
+       "x": 0.2361,
+       "y": 0.0,
+       "l": 0.375,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 86.7,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 15.2,
+      "lisibilite": 20.0,
+      "simplicite": 11.5,
+      "licence": 10,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "openverse",
+     "fournisseur": "wordpress",
+     "titre": "A large teddy bear holding a small penguin plush sits on a patterned bed, surrounded by other stuffed animals.",
+     "auteur": "Sohail Anwar",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page_url": "https://wordpress.org/photos/photo/46a1b27dbe/",
+     "image_url": "https://pd.w.org/2026/05/46a1b27dbe25a98.62344493-2048x1152.jpeg",
+     "largeur": 2048,
+     "hauteur": 1152,
+     "attribution_requise": false,
+     "description": "bear carnivores plush textile toy",
+     "avertissements": [
+      "licence déclarée par Openverse : à recouper sur la page d'origine",
+      "1 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "openverse:c02c8eff-31f6-4460-9541-ca9ab50e93f7",
+     "requete": "teddy bear on bed",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Sohail Anwar / Wordpress, CC0 1.0",
+     "lettre": "b",
+     "fichier": "photos/jouets-ia-enfants/s8-b.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 720,
+     "poids_ko": 147,
+     "mesures": {
+      "contraste": 0.213,
+      "luminosite": 0.288,
+      "densite_bords": 0.153,
+      "matiere_gardee_9x16": 0.366,
+      "surface_gardee_9x16": 0.317,
+      "recadrage_9x16": {
+       "x": 0.5361,
+       "y": 0.0,
+       "l": 0.3167,
+       "h": 1.0
+      },
+      "visages_detectes": 1
+     },
+     "note": 46.8,
+     "detail_note": {
+      "resolution": 8.4,
+      "cadrage_vertical": 11.0,
+      "lisibilite": 17.8,
+      "simplicite": 4.6,
+      "licence": 15,
+      "pertinence": 15.0,
+      "malus_visages": -25
+     },
+     "modifications": "aucune",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Basinet and teddy bear mobile (Unsplash)",
+     "auteur": "freestocks.org freestocks",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Basinet_and_teddy_bear_mobile_(Unsplash).jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Basinet_and_teddy_bear_mobile_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 5472,
+     "hauteur": 3648,
+     "attribution_requise": false,
+     "description": "Olsztyn, Poland",
+     "avertissements": [],
+     "ident": "File:Basinet and teddy bear mobile (Unsplash).jpg",
+     "date": "2016-03-23",
+     "requete": "teddy bear on bed",
+     "pertinence": 0.893,
+     "credit_court": "Photo : freestocks.org freestocks / Wikimedia Commons, CC0 1.0",
+     "lettre": "c",
+     "fichier": "photos/jouets-ia-enfants/s8-c.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1440,
+     "poids_ko": 302,
+     "mesures": {
+      "contraste": 0.255,
+      "luminosite": 0.544,
+      "densite_bords": 0.048,
+      "matiere_gardee_9x16": 0.532,
+      "surface_gardee_9x16": 0.375,
+      "recadrage_9x16": {
+       "x": 0.1833,
+       "y": 0.0,
+       "l": 0.375,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 91.1,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 16.0,
+      "lisibilite": 20.0,
+      "simplicite": 11.7,
+      "licence": 15,
+      "pertinence": 13.4
+     },
+     "modifications": "redimensionnée"
+    }
+   ],
+   "choix": "c",
+   "choix_manuel": false,
+   "raison": "meilleure note (91.1/100) : lisibilite 20.0, cadrage vertical 16.0, resolution 15.0",
+   "fichier": "photos/jouets-ia-enfants/s8-c.jpg",
+   "credit_court": "Photo : freestocks.org freestocks / Wikimedia Commons, CC0 1.0",
+   "recadrage_9x16": {
+    "x": 0.1833,
+    "y": 0.0,
+    "l": 0.375,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "TEDDY BEAR 2M",
+     "page_url": "https://commons.wikimedia.org/wiki/File:TEDDY_BEAR_2M.jpg",
+     "raison": "trop petite (581×1032)"
+    },
+    {
+     "titre": "Deutscher Jugendherbergs-Schlafsack2",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Deutscher_Jugendherbergs-Schlafsack2.jpg",
+     "raison": "trop petite (1328×1492)"
+    },
+    {
+     "titre": "EFTA00001150 - Bedroom with purple walls a yellow carpet and a bed covered in a gray fur b",
+     "page_url": "https://commons.wikimedia.org/wiki/File:EFTA00001150_-_Bedroom_with_purple_walls_a_yellow_carpet_and_a_bed_covered_in_a_gray_fur_blanket_A_TV_stand_with_a_teddy_bear_sits_beside_the_window_which_has_light_curtains.jpg",
+     "raison": "trop petite (768×1152)"
+    },
+    {
+     "titre": "Bears",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Bears.png",
+     "raison": "trop petite (806×1071)"
+    },
+    {
+     "titre": "Trousse etoile rose",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Trousse_etoile_rose.jpg",
+     "raison": "trop petite (800×600)"
+    },
+    {
+     "titre": "Komuun",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Komuun.jpg",
+     "raison": "trop petite (986×653)"
+    },
+    {
+     "titre": "Ourson",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ourson.jpg",
+     "raison": "trop petite (1290×1200)"
+    },
+    {
+     "titre": "Paulina James at set Not The Bradys XXX 16",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Paulina_James_at_set_Not_The_Bradys_XXX_16.jpg",
+     "raison": "trop petite (598×269)"
+    },
+    {
+     "titre": "Child playing with her dolls on the verandah of her home at Kangaroo Point, Brisbane, ca. ",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Child_playing_with_her_dolls_on_the_verandah_of_her_home_at_Kangaroo_Point,_Brisbane,_ca._1918_(8740198234).jpg",
+     "raison": "trop petite (1000×634)"
+    },
+    {
+     "titre": "Foster Parents Plan London Nursery- Caring For Displaced Children, London, England, 1941 D",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Foster_Parents_Plan_London_Nursery-_Caring_For_Displaced_Children,_London,_England,_1941_D6160.jpg",
+     "raison": "trop petite (540×800)"
+    },
+    {
+     "titre": "Portrait of toddler in bassinet (AM 85066-1)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_toddler_in_bassinet_(AM_85066-1).jpg",
+     "raison": "trop petite (1275×962)"
+    },
+    {
+     "titre": "American homes and gardens (1909) (18154745015)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:American_homes_and_gardens_(1909)_(18154745015).jpg",
+     "raison": "panorama trop allongé pour un cadrage vertical"
+    },
+    {
+     "titre": "Clara von Rappard - Chambre d'enfant",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Clara_von_Rappard_-_Chambre_d%27enfant.png",
+     "raison": "trop petite (745×580)"
+    },
+    {
+     "titre": "Francis Jourdain - Gazette du bon ton - Chambre d'enfant",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Francis_Jourdain_-_Gazette_du_bon_ton_-_Chambre_d%27enfant.jpg",
+     "raison": "trop petite (1456×936)"
+    },
+    {
+     "titre": "Child's bedroom, Casa Loma (Fonds 1244, Item 4077)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Child%27s_bedroom,_Casa_Loma_(Fonds_1244,_Item_4077).jpg",
+     "raison": "trop petite (1010×735)"
+    },
+    {
+     "titre": "Greenbelt, Maryland. Child's bedroom in a house 8d44862v",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Greenbelt,_Maryland._Child%27s_bedroom_in_a_house_8d44862v.jpg",
+     "raison": "trop petite (979×1024)"
+    },
+    {
+     "titre": "Greenbelt, Maryland. Child's bedroom in a house 8d44862v, cut",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Greenbelt,_Maryland._Child%27s_bedroom_in_a_house_8d44862v,_cut.jpg",
+     "raison": "trop petite (806×605)"
+    },
+    {
+     "titre": "Child's bedroom in a house 8d21177v",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Child%27s_bedroom_in_a_house_8d21177v.jpg",
+     "raison": "trop petite (1024×1013)"
+    },
+    {
+     "titre": "Clara von Rappard - Chambre d'enfant",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Clara_von_Rappard_-_Chambre_d%27enfant.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Kid, teddy bear, hobby horse, bed Fortepan 14743",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Kid,_teddy_bear,_hobby_horse,_bed_Fortepan_14743.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Teddy Bear (15571350437)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Teddy_Bear_(15571350437).jpg",
+     "raison": "téléchargement ou décodage impossible"
+    }
+   ],
+   "refus_total": 21
+  },
+  "s2": {
+   "scene": "s2",
+   "texte": "Le dix décembre, la haute-commissaire à l'Enfance, Sarah El Haïry, a annoncé qu'elle allait saisir la Commission européenne et la CNIL, le gendarme français des données personnelles.",
+   "sujet": "Peluches en rayon (article sur les jouets IA)",
+   "requetes": [
+    "plush toys shop shelf",
+    "stuffed animals toy shop",
+    "colourful plush toys"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Xmas Toys LCCN2014700421",
+     "auteur": "Bain News Service, publisher",
+     "licence": "domaine public",
+     "famille": "pd",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Xmas_Toys_LCCN2014700421.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Xmas_Toys_LCCN2014700421.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4872,
+     "hauteur": 3277,
+     "attribution_requise": false,
+     "description": "Title: Xmas Toys Abstract/medium: 1 negative : glass ; 5 x 7 in. or smaller.",
+     "avertissements": [],
+     "ident": "File:Xmas Toys LCCN2014700421.jpg",
+     "date": "between ca. 1910 and ca. 1915",
+     "requete": "stuffed animals toy shop",
+     "pertinence": 0.973,
+     "credit_court": "Photo : Bain News Service, publisher / Wikimedia Commons, domaine public",
+     "lettre": "a",
+     "fichier": "photos/jouets-ia-enfants/s2-a.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1453,
+     "poids_ko": 547,
+     "mesures": {
+      "contraste": 0.248,
+      "luminosite": 0.518,
+      "densite_bords": 0.122,
+      "matiere_gardee_9x16": 0.402,
+      "surface_gardee_9x16": 0.378,
+      "recadrage_9x16": {
+       "x": 0.6028,
+       "y": 0.0,
+       "l": 0.3778,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 83.4,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 12.1,
+      "lisibilite": 20.0,
+      "simplicite": 6.7,
+      "licence": 15,
+      "pertinence": 14.6
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "openverse",
+     "fournisseur": "wordpress",
+     "titre": "Plush menagerie in a whimsical teddy shop, showcasing diverse stuffed animals and birds with cotton.",
+     "auteur": "Satyam Vishwakarma (Satya)",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page_url": "https://wordpress.org/photos/photo/41765ae1f9/",
+     "image_url": "https://pd.w.org/2024/01/41765ae1f9e18f447.90524270-2048x1536.jpg",
+     "largeur": 2048,
+     "hauteur": 1536,
+     "attribution_requise": false,
+     "description": "toys",
+     "avertissements": [
+      "licence déclarée par Openverse : à recouper sur la page d'origine",
+      "1 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "openverse:cf084182-72b2-4fbd-bdbb-d1948382ef53",
+     "requete": "stuffed animals toy shop",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Satyam Vishwakarma (Satya) / Wordpress, CC0 1.0",
+     "lettre": "b",
+     "fichier": "photos/jouets-ia-enfants/s2-b.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 960,
+     "poids_ko": 261,
+     "mesures": {
+      "contraste": 0.245,
+      "luminosite": 0.398,
+      "densite_bords": 0.23,
+      "matiere_gardee_9x16": 0.487,
+      "surface_gardee_9x16": 0.422,
+      "recadrage_9x16": {
+       "x": 0.3944,
+       "y": 0.0,
+       "l": 0.4222,
+       "h": 1.0
+      },
+      "visages_detectes": 1
+     },
+     "note": 48.0,
+     "detail_note": {
+      "resolution": 8.4,
+      "cadrage_vertical": 14.6,
+      "lisibilite": 20.0,
+      "simplicite": 0.0,
+      "licence": 15,
+      "pertinence": 15.0,
+      "malus_visages": -25
+     },
+     "modifications": "aucune",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Animal Soft Toys For Sale, Blue Reef Aquarium Gift Shop",
+     "auteur": "Tim Sheerman-Chase",
+     "licence": "CC BY 2.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Animal_Soft_Toys_For_Sale,_Blue_Reef_Aquarium_Gift_Shop.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Animal_Soft_Toys_For_Sale%2C_Blue_Reef_Aquarium_Gift_Shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4608,
+     "hauteur": 3456,
+     "attribution_requise": true,
+     "description": "Animal Soft Toys For Sale, Blue Reef Aquarium Gift Shop",
+     "avertissements": [],
+     "ident": "File:Animal Soft Toys For Sale, Blue Reef Aquarium Gift Shop.jpg",
+     "date": "2025-05-11 12:21:11",
+     "requete": "stuffed animals toy shop",
+     "pertinence": 0.85,
+     "credit_court": "Photo : Tim Sheerman-Chase / Wikimedia Commons, CC BY 2.0",
+     "lettre": "c",
+     "fichier": "photos/jouets-ia-enfants/s2-c.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 960,
+     "poids_ko": 299,
+     "mesures": {
+      "contraste": 0.225,
+      "luminosite": 0.522,
+      "densite_bords": 0.233,
+      "matiere_gardee_9x16": 0.522,
+      "surface_gardee_9x16": 0.422,
+      "recadrage_9x16": {
+       "x": 0.3167,
+       "y": 0.0,
+       "l": 0.4222,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 72.3,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 15.7,
+      "lisibilite": 18.8,
+      "simplicite": 0.0,
+      "licence": 10,
+      "pertinence": 12.8
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "a",
+   "choix_manuel": false,
+   "raison": "meilleure note (83.4/100) : lisibilite 20.0, resolution 15.0, licence 15",
+   "fichier": "photos/jouets-ia-enfants/s2-a.jpg",
+   "credit_court": "Photo : Bain News Service, publisher / Wikimedia Commons, domaine public",
+   "recadrage_9x16": {
+    "x": 0.6028,
+    "y": 0.0,
+    "l": 0.3778,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "Dear old Neddy - he never let her down! (16799889413)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Dear_old_Neddy_-_he_never_let_her_down!_(16799889413).jpg",
+     "raison": "trop petite (719×878)"
+    },
+    {
+     "titre": "Blackout Accessories For Sale, Selfridge's, London, England, C 1940 D66",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Blackout_Accessories_For_Sale,_Selfridge%27s,_London,_England,_C_1940_D66.jpg",
+     "raison": "trop petite (800×570)"
+    },
+    {
+     "titre": "Teddy Bear -Jakas Soft Toys, Beige 'Cuddle' Bear, Melbourne, 1990s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/247796",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Teddy Bear - Jakas Soft Toys, White, 'Honeycomb' Bear, Melbourne, 1990s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/253457",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Teddy Bear - Jakas Soft Toys, Green Christmas Jumpsuit, Melbourne, 1990s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/253477",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Teddy Bear - Jakas Toys, Pale Blue, 'Cuddle' Bear, Melbourne, 1970s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/253467",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Toy Koala - Jakas Toys, Light Blue & White, Melbourne, 1980s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/253474",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Teddy Bear - Jakas Soft Toys, Light Blue 'Cuddle' Bear, Melbourne, 1980s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/253468",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Puppet Koala - Jakas Soft Toys, Grey & White 'Handy Koala', Melbourne, 1990s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/253478",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Toy Dog - Jakas Soft Toys, White & Brown 'Playful Puppy', Melbourne, 1990s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/247797",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Toy Koala - Jakas Toys, Beige & White, Melbourne, 1984-1989",
+     "page_url": "https://collections.museumsvictoria.com.au/items/247802",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Puppet Penguin - Jakas Soft Toys, Grey & White 'Tiny Penguin', Melbourne, 1990s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/253479",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Teddy Bear - Jakas Soft Toys, Golden 'Big Ted', Melbourne, 1990s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/807387",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Toy Kangaroo - Jakas Soft Toys, Brown, Grey & White 'Junior Kanga', Melbourne, 1990s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/247801",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Donkeys - Xi'an (4535200571)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Donkeys_-_Xi%27an_(4535200571).jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Browsing for Labubu",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Browsing_for_Labubu.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Blagnac - Magasin Alinéa - 20110421 (1)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Blagnac_-_Magasin_Alin%C3%A9a_-_20110421_(1).jpg",
+     "raison": "téléchargement ou décodage impossible"
+    }
+   ],
+   "refus_total": 17
+  }
+ }
+}

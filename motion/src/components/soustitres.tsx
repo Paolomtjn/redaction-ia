@@ -57,7 +57,8 @@ export const paginer = (brut: MotT[], maxCar = 24): Page[] => {
       continue;
     }
     const finPhrase = cur.length && /[.!?]$/.test(cur[cur.length - 1].mot);
-    if (cur.length && (len(cur) + len(gr) + 1 > max || cur.length + gr.length > 11 || (finPhrase && len(cur) + len(gr) > 30))) { pages.push(cur); cur = []; }
+    const silence = cur.length && gr[0].debut - cur[cur.length - 1].fin > 0.43; // jamais deux scènes (ou deux phrases séparées par un vrai silence) sur la même page
+    if (cur.length && (silence || len(cur) + len(gr) + 1 > max || cur.length + gr.length > 11 || (finPhrase && len(cur) + len(gr) > 30))) { pages.push(cur); cur = []; }
     cur = cur.concat(gr);
   }
   if (cur.length) pages.push(cur);

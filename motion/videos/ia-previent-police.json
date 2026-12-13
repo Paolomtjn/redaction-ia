@@ -42,7 +42,9 @@
    "surligne": "inadvertently exposes plot",
    "media": "Ynet",
    "source": "Ynet, Jerusalem Post, Gulf News, Times of Israel",
-   "titre": "'I won't let her go unpunished': man asks AI chatbot how to kill his wife, inadvertently exposes plot"
+   "titre": "'I won't let her go unpunished': man asks AI chatbot how to kill his wife, inadvertently exposes plot",
+   "photo": "police",
+   "photoLegende": "photo d'illustration"
   },
   "s3": {
    "ecran": "chronologie",
@@ -98,7 +100,8 @@
      "texte": "La police",
      "mot": "police"
     }
-   ]
+   ],
+   "yEtiquettes": 515
   },
   "s5": {
    "ecran": "liste",
@@ -110,7 +113,15 @@
    "ecran": "chiffre",
    "valeur": "2 ans",
    "legende": "de conservation possible pour une conversation **signalée**, même effacée",
-   "source": "Anthropic, centre d'aide confidentialité"
+   "source": "Anthropic, centre d'aide confidentialité",
+   "insert": {
+    "plans": [
+     "clavier",
+     "clavier-telescripteur"
+    ],
+    "mot": "effacer",
+    "duree": 34
+   }
   },
   "s7": {
    "ecran": "comparaison",
@@ -121,7 +132,9 @@
   },
   "s8": {
    "ecran": "texte",
-   "texte": "Qui décide qu'une phrase devient une *menace* ?"
+   "texte": "Qui décide qu'une phrase devient une *menace* ?",
+   "photo": "clavier",
+   "photoLegende": "photo d'illustration"
   }
  },
  "donneesSansPersonnages": {
@@ -131,5 +144,9 @@
    "etapes": "Tu écris | Un logiciel repère | Une équipe relit | Menace imminente ? | La police",
    "source": "OpenAI, août 2025"
   }
+ },
+ "photos": {
+  "police": "s2-a",
+  "clavier": "s1-b"
  }
 }

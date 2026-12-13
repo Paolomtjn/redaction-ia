@@ -1414,7 +1414,17 @@
    "ecran": "texte",
    "texte": "Une peluche qui *écoute* ton enfant.",
    "source": "ICI (AFP), 10 déc. 2026",
-   "motif": "points"
+   "motif": "points",
+   "insert": {
+    "plans": [
+     "peluche",
+     "ours-peluche"
+    ],
+    "mot": "peluche",
+    "duree": 40,
+    "decalage": 6
+   },
+   "photo": "ours"
   },
   "s2": {
    "ecran": "article",
@@ -1423,7 +1433,9 @@
    "media": "ICI",
    "date": "10 déc. 2026",
    "source": "AFP, Le Monde, 10 déc. 2026",
-   "titre": "Jouets de Noël dotés d'IA : la haute-commissaire à l'Enfance va saisir la Commission européenne"
+   "titre": "Jouets de Noël dotés d'IA : la haute-commissaire à l'Enfance va saisir la Commission européenne",
+   "photo": "peluches",
+   "photoLegende": "photo d'illustration"
   },
   "s3": {
    "ecran": "schema",
@@ -1508,9 +1520,34 @@
   },
   "s8": {
    "ecran": "texte",
-   "texte": "Un doudou gardait les secrets. Celui-ci les *transmet*."
+   "texte": "Un doudou gardait les secrets. Celui-ci les *transmet*.",
+   "photo": "doudou",
+   "photoLegende": "photo d'illustration"
   }
  },
- "photos": {},
- "creditsPhotos": []
+ "photos": {
+  "ours": {
+   "fichier": "photos/jouets-ia-enfants/s1-c.jpg",
+   "bichro": "photos/jouets-ia-enfants/s1-c-bichro.jpg",
+   "l": 1280,
+   "h": 854
+  },
+  "peluches": {
+   "fichier": "photos/jouets-ia-enfants/s1-a.jpg",
+   "bichro": "photos/jouets-ia-enfants/s1-a-bichro.jpg",
+   "l": 1536,
+   "h": 2048
+  },
+  "doudou": {
+   "fichier": "photos/jouets-ia-enfants/s8-b.jpg",
+   "bichro": "photos/jouets-ia-enfants/s8-b-bichro.jpg",
+   "l": 1280,
+   "h": 720
+  }
+ },
+ "creditsPhotos": [
+  "Photo : sysbird / Wordpress, CC0 1.0",
+  "Photo : PRABIN M / Wordpress, CC0 1.0",
+  "Photo : Sohail Anwar / Wordpress, CC0 1.0"
+ ]
 }

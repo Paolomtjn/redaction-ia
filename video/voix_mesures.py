@@ -138,7 +138,7 @@ def comparer_f0(w: np.ndarray, w_vrai: np.ndarray, f0: np.ndarray, f0_vrai: np.n
     import librosa
     m1 = librosa.feature.mfcc(y=w, sr=sr, n_mfcc=13, hop_length=160, n_fft=1024)[1:]
     m2 = librosa.feature.mfcc(y=w_vrai, sr=sr, n_mfcc=13, hop_length=160, n_fft=1024)[1:]
-    _, chemin = librosa.sequence.dtw(X=m1, Y=m2, metric="cosine")
+    _, chemin = librosa.sequence.dtw(X=m1 + 1e-6, Y=m2 + 1e-6, metric="euclidean")  # « cosine » donne des NaN sur les trames de silence complet
     chemin = chemin[::-1]
     i = np.clip(chemin[:, 0], 0, len(f0) - 1)
     j = np.clip(chemin[:, 1], 0, len(f0_vrai) - 1)

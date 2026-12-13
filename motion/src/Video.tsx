@@ -4,6 +4,7 @@ import {PISTES, ZONE} from './theme';
 import {ThemeCtx, Fond, Grain, useTheme, Camera} from './components/base';
 import {SousTitres, MotT} from './components/soustitres';
 import {E, prog} from './lib/anim';
+import {quand} from './lib/temps';
 import {SceneProps} from './scenes/communs';
 import {SCENES_EAU} from './scenes/eau';
 import {SCENES_GENERIQUES} from './scenes/generiques';
@@ -142,6 +143,8 @@ export const MachinalVideo: React.FC<VideoProps> = (p) => {
             <Sequence key={sc.id} from={from} durationInFrames={dur + (suivant ? 0 : 0)}>
               <Transit type={sc.transition || 'coupe'} duree={dur} entre={entre} sort={suivant?.transition && suivant.transition !== 'coupe' && suivant.transition !== 'balayage' ? suivant.transition : undefined}>
                 <Comp duree={dur} mots={mots} g={i * 7 + 3} p={d || {}} />
+                {/* insert filmé d'une à deux secondes (donnees.<scene>.insert = {plans: [...], mot, duree}) : les plans de Paolo (broll/) passent avant les archives */}
+                {d?.insert && plan(...d.insert.plans) && <InsertFilme fichier={plan(...d.insert.plans)!} debut={quand(mots, d.insert.mot, d.insert.a ?? 2) + (d.insert.decalage ?? 2)} duree={d.insert.duree ?? 36} depart={d.insert.depart ?? 0.4} />}
               </Transit>
             </Sequence>
           );

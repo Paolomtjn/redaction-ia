@@ -64,13 +64,16 @@ export const GPersonnages: React.FC<SceneProps> = ({duree, mots, g, p}) => {
     <AbsoluteFill>
       <Fond graine={g} />
       <Camera duree={duree} poussee={0.045} graine={g}>
-        {couche('arriere')}
-        <AbsoluteFill style={{transform: `translate(${-cam.x}px, 0)`}}>{persos.filter((x) => x.plan === 'fond').map(dessine)}</AbsoluteFill>
-        {couche('milieu')}
-        <AbsoluteFill style={{transform: `translate(${-cam.x}px, 0)`}}>{persos.filter((x) => x.plan !== 'fond').map(dessine)}</AbsoluteFill>
-        {couche('avant')}
+        {/* décor et personnages remontés : les pieds restent au-dessus de la bande des sous-titres */}
+        <AbsoluteFill style={{transform: `translateY(${p.monte ?? -70}px)`}}>
+          {couche('arriere')}
+          <AbsoluteFill style={{transform: `translate(${-cam.x}px, 0)`}}>{persos.filter((x) => x.plan === 'fond').map(dessine)}</AbsoluteFill>
+          {couche('milieu')}
+          <AbsoluteFill style={{transform: `translate(${-cam.x}px, 0)`}}>{persos.filter((x) => x.plan !== 'fond').map(dessine)}</AbsoluteFill>
+          {couche('avant')}
+        </AbsoluteFill>
         {/* le sol s'éteint vers le bas : les sous-titres restent sur le bleu nuit */}
-        <AbsoluteFill style={{background: `linear-gradient(180deg, ${t.fond}00 0px, ${t.fond}00 1215px, ${t.fond}C4 1300px, ${t.fond}F2 1380px, ${t.fond} 1500px)`}} />
+        <AbsoluteFill style={{background: `linear-gradient(180deg, ${t.fond}00 0px, ${t.fond}00 1190px, ${t.fond}D4 1275px, ${t.fond}F6 1345px, ${t.fond} 1460px)`}} />
         {/* bandeau sombre derrière le titre, pour les décors clairs */}
         <AbsoluteFill style={{background: `linear-gradient(180deg, ${t.fond} 0px, ${t.fond}F2 ${basTitre}px, ${t.fond}00 ${basTitre + 120}px)`}} />
         {p.source && <Source texte={p.source} />}

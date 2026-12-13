@@ -1385,7 +1385,16 @@
    "titre": "Appels au 15 : *jusqu'à*",
    "barres": "Toulouse=5 | Lyon=10 | Nantes=10 | Marseille=17 | Région parisienne=25",
    "unite": "%",
-   "source": "France Inter, sept. 2025 - sept. 2026"
+   "source": "France Inter, sept. 2025 - sept. 2026",
+   "insert": {
+    "plans": [
+     "telephone",
+     "standard",
+     "standard-telephonique"
+    ],
+    "mot": "appels",
+    "duree": 38
+   }
   },
   "s3": {
    "ecran": "article",
@@ -1394,7 +1403,9 @@
    "media": "franceinfo · Radio France",
    "date": "10/12/2026",
    "source": "France Inter, franceinfo, ICI",
-   "titre": "L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an"
+   "titre": "L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an",
+   "photo": "urgences",
+   "photoLegende": "photo d'illustration"
   },
   "s4": {
    "ecran": "personnages",
@@ -1456,7 +1467,15 @@
    "texte": "On n'est clairement pas dimensionnés pour faire face à ces appels en plus.",
    "auteur": "Un urgentiste de Nantes",
    "role": "cité par France Inter",
-   "source": "franceinfo, JIM"
+   "source": "franceinfo, JIM",
+   "insert": {
+    "plans": [
+     "hopital",
+     "hopital-couloir"
+    ],
+    "mot": "attente",
+    "duree": 36
+   }
   },
   "s6": {
    "ecran": "liste",
@@ -1467,9 +1486,28 @@
   "s7": {
    "ecran": "texte",
    "texte": "Une réponse prudente, répétée des *millions* de fois, devient une charge.",
-   "motif": "points"
+   "motif": "points",
+   "photo": "urgences2",
+   "photoLegende": "photo d'illustration"
   }
  },
- "photos": {},
- "creditsPhotos": []
+ "photos": {
+  "urgences": {
+   "fichier": "photos/samu-ia-google/s5-a.jpg",
+   "bichro": "photos/samu-ia-google/s5-a-bichro.jpg",
+   "credit": "Photo : A.BourgeoisP / Wikimedia Commons, CC BY 4.0",
+   "l": 2160,
+   "h": 1440
+  },
+  "urgences2": {
+   "fichier": "photos/samu-ia-google/s5-c.jpg",
+   "bichro": "photos/samu-ia-google/s5-c-bichro.jpg",
+   "credit": "Photo : A.BourgeoisP / Wikimedia Commons, CC BY 4.0",
+   "l": 1280,
+   "h": 853
+  }
+ },
+ "creditsPhotos": [
+  "Photo : A.BourgeoisP / Wikimedia Commons, CC BY 4.0 (recadrée et retraitée)"
+ ]
 }

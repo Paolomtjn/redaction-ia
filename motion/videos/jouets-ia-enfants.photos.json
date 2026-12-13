@@ -9,7 +9,9 @@
     "teddy bear",
     "old teddy bear",
     "ours en peluche"
-   ]
+   ],
+   "choix_manuel": "c",
+   "raison_manuelle": "ours assis, visage lisible sous le fond assombri"
   },
   "s3": {
    "scene": "s3",
@@ -36,6 +38,17 @@
     "teddy bear on bed",
     "child bedroom toys",
     "chambre d'enfant"
+   ],
+   "choix_manuel": "b",
+   "raison_manuelle": "ours en peluche sur un lit : le doudou"
+  },
+  "s2": {
+   "scene": "s2",
+   "sujet": "Peluches en rayon (article sur les jouets IA)",
+   "requetes": [
+    "plush toys shop shelf",
+    "stuffed animals toy shop",
+    "colourful plush toys"
    ]
   }
  }

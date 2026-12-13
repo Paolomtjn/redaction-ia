@@ -32,7 +32,17 @@
    "ecran": "texte",
    "texte": "Une peluche qui *écoute* ton enfant.",
    "source": "ICI (AFP), 10 déc. 2026",
-   "motif": "points"
+   "motif": "points",
+   "insert": {
+    "plans": [
+     "peluche",
+     "ours-peluche"
+    ],
+    "mot": "peluche",
+    "duree": 40,
+    "decalage": 6
+   },
+   "photo": "ours"
   },
   "s2": {
    "ecran": "article",
@@ -41,7 +51,9 @@
    "media": "ICI",
    "date": "10 déc. 2026",
    "source": "AFP, Le Monde, 10 déc. 2026",
-   "titre": "Jouets de Noël dotés d'IA : la haute-commissaire à l'Enfance va saisir la Commission européenne"
+   "titre": "Jouets de Noël dotés d'IA : la haute-commissaire à l'Enfance va saisir la Commission européenne",
+   "photo": "peluches",
+   "photoLegende": "photo d'illustration"
   },
   "s3": {
    "ecran": "schema",
@@ -126,7 +138,9 @@
   },
   "s8": {
    "ecran": "texte",
-   "texte": "Un doudou gardait les secrets. Celui-ci les *transmet*."
+   "texte": "Un doudou gardait les secrets. Celui-ci les *transmet*.",
+   "photo": "doudou",
+   "photoLegende": "photo d'illustration"
   }
  },
  "donneesSansPersonnages": {
@@ -136,5 +150,10 @@
    "points": "Un bouton qui coupe le micro | Fonctionne sans connexion ? | Historique des échanges effaçable | Droit d'accès et d'effacement",
    "source": "Journal du Geek, JeChange, déc. 2026"
   }
+ },
+ "photos": {
+  "ours": "s1-c",
+  "peluches": "s1-a",
+  "doudou": "s8-b"
  }
 }

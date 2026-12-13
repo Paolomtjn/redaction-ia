@@ -37,6 +37,16 @@
     "service des urgences hôpital",
     "entrée des urgences CHU"
    ]
+  },
+  "s7": {
+   "scene": "s7",
+   "sujet": "Façade des urgences (fond du dernier écran)",
+   "requetes": [],
+   "imposer": [
+    "File:2023-08 - Hôpital Nord-Franche-Comté - Trévenans - 24.jpg"
+   ],
+   "choix_manuel": "File:2023-08 - Hôpital Nord-Franche-Comté - Trévenans - 24.jpg",
+   "raison_manuelle": "façade d'hôpital sobre sous le texte"
   }
  }
 }

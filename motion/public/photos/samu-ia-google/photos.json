@@ -1078,6 +1078,77 @@
     }
    ],
    "refus_total": 1
+  },
+  "s7": {
+   "scene": "s7",
+   "texte": "Une réponse prudente, pour une personne, c'est raisonnable. Répétée des millions de fois, elle devient une charge pour un service public. Alors, quand tu cherches un symptôme : qui assume la réponse ?",
+   "sujet": "Façade des urgences (fond du dernier écran)",
+   "requetes": [],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "2023-08 - Hôpital Nord-Franche-Comté - Trévenans - 24",
+     "auteur": "A.BourgeoisP",
+     "licence": "CC BY 4.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:2023-08_-_H%C3%B4pital_Nord-Franche-Comt%C3%A9_-_Tr%C3%A9venans_-_24.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/2023-08_-_H%C3%B4pital_Nord-Franche-Comt%C3%A9_-_Tr%C3%A9venans_-_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 6000,
+     "hauteur": 4000,
+     "attribution_requise": true,
+     "description": "Le service des urgences de l'hôpital Nord Franche-Comté (abrégé HNFC), centre hospitalier de Trévenans desservant le Territoire de Belfort (90), l'agglomération de Montbéliard (Doubs-25) et le Pays d'Héricourt (Haute-Saône-70).",
+     "avertissements": [],
+     "ident": "File:2023-08 - Hôpital Nord-Franche-Comté - Trévenans - 24.jpg",
+     "date": "2023-08-11 15:41:59",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : A.BourgeoisP / Wikimedia Commons, CC BY 4.0",
+     "lettre": "a",
+     "fichier": "photos/samu-ia-google/s7-a.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1440,
+     "poids_ko": 802,
+     "mesures": {
+      "contraste": 0.24,
+      "luminosite": 0.536,
+      "densite_bords": 0.158,
+      "matiere_gardee_9x16": 0.441,
+      "surface_gardee_9x16": 0.375,
+      "recadrage_9x16": {
+       "x": 0.0722,
+       "y": 0.0,
+       "l": 0.375,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 77.4,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 13.2,
+      "lisibilite": 20.0,
+      "simplicite": 4.2,
+      "licence": 10,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée"
+    }
+   ],
+   "choix": "a",
+   "choix_manuel": true,
+   "raison": "façade d'hôpital sobre sous le texte",
+   "fichier": "photos/samu-ia-google/s7-a.jpg",
+   "credit_court": "Photo : A.BourgeoisP / Wikimedia Commons, CC BY 4.0",
+   "recadrage_9x16": {
+    "x": 0.0722,
+    "y": 0.0,
+    "l": 0.375,
+    "h": 1.0
+   },
+   "refus": [],
+   "refus_total": 0
   }
  }
 }

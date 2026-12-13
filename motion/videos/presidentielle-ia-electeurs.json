@@ -40,13 +40,24 @@
    "surligne": "42% des Français envisagent de consulter un outil d'intelligence artificielle",
    "source": "franceinfo, 10 déc. 2026",
    "titre": "Pour l'élection présidentielle, 42% des Français envisagent de consulter un outil d'intelligence artificielle pour les aider à faire leur choix",
-   "media": "franceinfo"
+   "media": "franceinfo",
+   "photo": "isoloirs",
+   "photoLegende": "photo d'archive, années 1930"
   },
   "s3": {
    "ecran": "chronologie",
    "dates": "Mars 2026=16 % ont consulté une IA (municipales) | Déc. 2026=42 % l'envisagent (présidentielle)",
    "titre": "L'IA entre dans l'isoloir",
-   "source": "Terra Nova, franceinfo"
+   "source": "Terra Nova, franceinfo",
+   "insert": {
+    "plans": [
+     "vote",
+     "vote-urne"
+    ],
+    "mot": "voter",
+    "duree": 38,
+    "decalage": -10
+   }
   },
   "s4": {
    "ecran": "comparaison",
@@ -109,5 +120,8 @@
    "ecran": "texte",
    "texte": "Qui choisit les sources de *ta* réponse ?"
   }
+ },
+ "photos": {
+  "isoloirs": "s3-a"
  }
 }

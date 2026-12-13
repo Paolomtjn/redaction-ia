@@ -1461,7 +1461,9 @@
    "ecran": "texte",
    "texte": "Pour la justice britannique, ce modèle n'est *pas une copie*.",
    "fond": "encre",
-   "motif": "photos"
+   "motif": "photos",
+   "photo": "perruque",
+   "photoLegende": "photo d'illustration"
   },
   "s2": {
    "ecran": "article",
@@ -1470,7 +1472,9 @@
    "media": "Pinsent Masons",
    "date": "10/12/2026",
    "surligne": "Getty loses appeal",
-   "source": "Court of Appeal, 10 déc. 2026 ; Pinsent Masons"
+   "source": "Court of Appeal, 10 déc. 2026 ; Pinsent Masons",
+   "photo": "cour",
+   "photoLegende": "Royal Courts of Justice, Londres"
   },
   "s3": {
    "ecran": "chronologie",
@@ -1482,7 +1486,15 @@
    "ecran": "schema",
    "titre": "Entraîner un *modèle*",
    "etapes": "Une image et sa légende | Le modèle devine, se trompe | Il ajuste ses réglages | Des milliards de fois",
-   "source": "High Court, 4 nov. 2025"
+   "source": "High Court, 4 nov. 2025",
+   "insert": {
+    "plans": [
+     "main",
+     "main-ecrit"
+    ],
+    "mot": "reglages",
+    "duree": 34
+   }
   },
   "s5": {
    "ecran": "personnages",
@@ -1530,24 +1542,24 @@
     {
      "texte": "Une copie doit|contenir l'œuvre",
      "mot": "contenir",
-     "x": 40,
-     "y": 1180,
-     "w": 480
+     "x": 36,
+     "y": 930,
+     "w": 470
     },
     {
      "texte": "La loi vise des|objets physiques",
      "mot": "objets",
-     "x": 560,
-     "y": 1210,
-     "w": 480
+     "x": 570,
+     "y": 970,
+     "w": 470
     }
    ],
    "tampon": {
     "texte": "Recours rejeté",
     "mot": "non",
-    "x": 760,
-    "y": 560,
-    "taille": 36
+    "x": 820,
+    "y": 450,
+    "taille": 34
    }
   },
   "s6": {
@@ -1569,6 +1581,23 @@
    "motif": "photos"
   }
  },
- "photos": {},
- "creditsPhotos": []
+ "photos": {
+  "perruque": {
+   "fichier": "photos/getty-stability-droit-auteur/s5-a.jpg",
+   "bichro": "photos/getty-stability-droit-auteur/s5-a-bichro.jpg",
+   "l": 1350,
+   "h": 2160
+  },
+  "cour": {
+   "fichier": "photos/getty-stability-droit-auteur/s2-a.jpg",
+   "bichro": "photos/getty-stability-droit-auteur/s2-a-bichro.jpg",
+   "credit": "Photo : The wub / Wikimedia Commons, CC BY-SA 4.0",
+   "l": 1440,
+   "h": 2160
+  }
+ },
+ "creditsPhotos": [
+  "Photo : Citoxo6521 / Wikimedia Commons, CC0 1.0",
+  "Photo : The wub / Wikimedia Commons, CC BY-SA 4.0 (recadrée et retraitée)"
+ ]
 }

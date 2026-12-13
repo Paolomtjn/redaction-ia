@@ -1,0 +1,1297 @@
+{
+ "video": "presidentielle-ia-electeurs",
+ "outil": "outils/photos.py",
+ "genere_le": "2026-12-13",
+ "regles": "licences commerciales uniquement (domaine public, CC0, CC BY, CC BY-SA, licences d'État)",
+ "scenes": {
+  "s1": {
+   "scene": "s1",
+   "texte": "Près d'un Français sur deux pourrait demander de l'aide à une IA pour choisir son président. Ou un sur quatre, selon d'autres titres. Lequel croire ?",
+   "sujet": "Palais de l'Élysée",
+   "requetes": [
+    "Palais de l'Élysée",
+    "Élysée Palace entrance Paris"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Palais de l'Élysée Rue du Faubourg Saint-Honoré Paris",
+     "auteur": "This Photo was taken by Wolfgang Moroder . Feel free to use my photos,",
+     "licence": "CC BY-SA 3.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Palais_de_l%27%C3%89lys%C3%A9e_Rue_du_Faubourg_Saint-Honor%C3%A9_Paris.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Palais_de_l%27%C3%89lys%C3%A9e_Rue_du_Faubourg_Saint-Honor%C3%A9_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 8197,
+     "hauteur": 11894,
+     "attribution_requise": true,
+     "description": "The entrance gate of the Palais de l'Élysée seen from the Rue du Faubourg Saint-Honoré in Paris, France",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA"
+     ],
+     "ident": "File:Palais de l'Élysée Rue du Faubourg Saint-Honoré Paris.jpg",
+     "date": "2018-11-30",
+     "requete": "Palais de l'Élysée",
+     "pertinence": 1.0,
+     "credit_court": "Photo : This Photo was taken by Wolfgang Moroder . Feel free to use my photos, / Wikimedia Commons, CC BY-SA 3.0",
+     "lettre": "a",
+     "fichier": "photos/presidentielle-ia-electeurs/s1-a.jpg",
+     "largeur_fichier": 882,
+     "hauteur_fichier": 1280,
+     "poids_ko": 162,
+     "mesures": {
+      "contraste": 0.144,
+      "luminosite": 0.429,
+      "densite_bords": 0.091,
+      "matiere_gardee_9x16": 0.872,
+      "surface_gardee_9x16": 0.817,
+      "recadrage_9x16": {
+       "x": 0.0028,
+       "y": 0.0,
+       "l": 0.8167,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 75.8,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 12.0,
+      "simplicite": 8.8,
+      "licence": 5,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Secretary Pompeo Arrives to Meet with French Foreign Minister Le Drian in Paris (50610423656) (cropped)",
+     "auteur": "U.S. Department of State from United States",
+     "licence": "domaine public",
+     "famille": "pd",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Secretary_Pompeo_Arrives_to_Meet_with_French_Foreign_Minister_Le_Drian_in_Paris_(50610423656)_(cropped).jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Secretary_Pompeo_Arrives_to_Meet_with_French_Foreign_Minister_Le_Drian_in_Paris_%2850610423656%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 8752,
+     "hauteur": 4459,
+     "attribution_requise": false,
+     "description": "Secretary of State Michael R. Pompeo arrives to meet with French Foreign Minister Jean-Yves Le Drian in Paris, France, on November 16, 2020. [State Department photo by Ron Przysucha/ Public Domain]",
+     "avertissements": [],
+     "ident": "File:Secretary Pompeo Arrives to Meet with French Foreign Minister Le Drian in Paris (50610423656) (cropped).jpg",
+     "date": "2020-11-16 05:56",
+     "requete": "Palais de l'Élysée",
+     "pertinence": 0.893,
+     "credit_court": "Photo : U.S. Department of State from United States / Wikimedia Commons, domaine public",
+     "lettre": "b",
+     "fichier": "photos/presidentielle-ia-electeurs/s1-b.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1100,
+     "poids_ko": 583,
+     "mesures": {
+      "contraste": 0.248,
+      "luminosite": 0.652,
+      "densite_bords": 0.158,
+      "matiere_gardee_9x16": 0.323,
+      "surface_gardee_9x16": 0.286,
+      "recadrage_9x16": {
+       "x": 0.0028,
+       "y": 0.0,
+       "l": 0.2861,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 77.3,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 9.7,
+      "lisibilite": 20.0,
+      "simplicite": 4.2,
+      "licence": 15,
+      "pertinence": 13.4
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Marly Horse in Context, Cour Marly, Louvre Palace (2)",
+     "auteur": "Julian Lupyan",
+     "licence": "domaine public",
+     "famille": "pd",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Marly_Horse_in_Context,_Cour_Marly,_Louvre_Palace_(2).jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Marly_Horse_in_Context%2C_Cour_Marly%2C_Louvre_Palace_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 7237,
+     "hauteur": 4385,
+     "attribution_requise": false,
+     "description": "One of the Marly Horses. Carrara marble, 1739-1745. Commissioned in 1739 for the park of the castle of Marly, the two sculptures were transferred in 1794 to the entrance to the Champs-Élysées in Paris and replaced by cement copies in 1985.",
+     "avertissements": [
+      "1 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "File:Marly Horse in Context, Cour Marly, Louvre Palace (2).jpg",
+     "date": "2026-07-05 15:25:45",
+     "requete": "Élysée Palace entrance Paris",
+     "pertinence": 0.84,
+     "credit_court": "Photo : Julian Lupyan / Wikimedia Commons, domaine public",
+     "lettre": "c",
+     "fichier": "photos/presidentielle-ia-electeurs/s1-c.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 776,
+     "poids_ko": 149,
+     "mesures": {
+      "contraste": 0.201,
+      "luminosite": 0.362,
+      "densite_bords": 0.14,
+      "matiere_gardee_9x16": 0.423,
+      "surface_gardee_9x16": 0.342,
+      "recadrage_9x16": {
+       "x": 0.0722,
+       "y": 0.0,
+       "l": 0.3417,
+       "h": 1.0
+      },
+      "visages_detectes": 1
+     },
+     "note": 52.6,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 12.7,
+      "lisibilite": 16.8,
+      "simplicite": 5.5,
+      "licence": 15,
+      "pertinence": 12.6,
+      "malus_visages": -25
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "b",
+   "choix_manuel": false,
+   "raison": "meilleure note (77.3/100) : lisibilite 20.0, resolution 15.0, licence 15",
+   "fichier": "photos/presidentielle-ia-electeurs/s1-b.jpg",
+   "credit_court": "Photo : U.S. Department of State from United States / Wikimedia Commons, domaine public",
+   "recadrage_9x16": {
+    "x": 0.0028,
+    "y": 0.0,
+    "l": 0.2861,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "Palais de l'Elysée - Monsieur et madame Poincaré à une fenêtre de l'Elysée - Paris 08 - Mé",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Palais_de_l%27Elys%C3%A9e_-_Monsieur_et_madame_Poincar%C3%A9_%C3%A0_une_fen%C3%AAtre_de_l%27Elys%C3%A9e_-_Paris_08_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_APZ0006562.jpg",
+     "raison": "trop petite (431×600)"
+    },
+    {
+     "titre": "Mi-carême 1910 - Palais de l'Élysée",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mi-car%C3%AAme_1910_-_Palais_de_l%27%C3%89lys%C3%A9e.jpg",
+     "raison": "trop petite (997×575)"
+    },
+    {
+     "titre": "Émile Eddé at the Élysée Palace",
+     "page_url": "https://commons.wikimedia.org/wiki/File:%C3%89mile_Edd%C3%A9_at_the_%C3%89lys%C3%A9e_Palace.jpg",
+     "raison": "trop petite (1087×771)"
+    },
+    {
+     "titre": "Garde républicaine, Palais de l'Élysée, Paris 2009",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Garde_r%C3%A9publicaine,_Palais_de_l%27%C3%89lys%C3%A9e,_Paris_2009.jpg",
+     "raison": "trop petite (1024×682)"
+    },
+    {
+     "titre": "President Prabowo Subianto with French President Emmanuel Macron at the Élysée Palace",
+     "page_url": "https://commons.wikimedia.org/wiki/File:President_Prabowo_Subianto_with_French_President_Emmanuel_Macron_at_the_%C3%89lys%C3%A9e_Palace.jpg",
+     "raison": "trop petite (696×1040)"
+    },
+    {
+     "titre": "Elysée Palace, Paris 2005",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Elys%C3%A9e_Palace,_Paris_2005.jpg",
+     "raison": "trop petite (800×600)"
+    },
+    {
+     "titre": "Reines tchèques et Reine des Reines de Paris 1911 à l'Elysée",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Reines_tch%C3%A8ques_et_Reine_des_Reines_de_Paris_1911_%C3%A0_l%27Elys%C3%A9e.jpg",
+     "raison": "trop petite (736×510)"
+    },
+    {
+     "titre": "Elysée Palace Hôtel CP 1909",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Elys%C3%A9e_Palace_H%C3%B4tel_CP_1909.jpg",
+     "raison": "trop petite (1024×655)"
+    },
+    {
+     "titre": "Elysée Palace Hôtel CP 1912",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Elys%C3%A9e_Palace_H%C3%B4tel_CP_1912.jpg",
+     "raison": "trop petite (1024×659)"
+    },
+    {
+     "titre": "The Crystal Palace page 17",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Crystal_Palace_page_17.jpg",
+     "raison": "trop petite (1540×1000)"
+    },
+    {
+     "titre": "The French Gunboat 'Farcy' en route for the Palace of Industry, Paris. L'Illustration 22 S",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_French_Gunboat_%27Farcy%27_en_route_for_the_Palace_of_Industry,_Paris._L%27Illustration_22_September_1888,_page_182.jpg",
+     "raison": "logo, schéma ou illustration (pas une photographie)"
+    },
+    {
+     "titre": "Paris Palais de l'Elysée facade N 02a",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Paris_Palais_de_l%27Elys%C3%A9e_facade_N_02a.jpg",
+     "raison": "trop petite (922×692)"
+    },
+    {
+     "titre": "exterieur Palais de Danse",
+     "page_url": "https://beeldbank.cultureelerfgoed.nl/alle-afbeeldingen/detail/a8f96e21-a289-da3e-c97d-4ae933f70800/media/201dfd40-c8af-f5d5-b25e-7bcd46693a40",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Brussel, Palais des Beaux Arts, Philips de Schone van Habsburg (1478-1506) gehuwd met Joha",
+     "page_url": "https://beeldbank.cultureelerfgoed.nl/alle-afbeeldingen/detail/98169d2f-2ce5-c1be-66c8-b2d6f010ad61/media/879b216a-5caa-757c-f4b9-5d9d1fe4baa2",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "'Projet du Palais de Justice d'Athenes'",
+     "page_url": "https://www.searchculture.gr/aggregator/edm/EIM/000042-354315",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Bibliothèque du palais de l'Élysée",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Biblioth%C3%A8que_du_palais_de_l%27%C3%89lys%C3%A9e.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Elysee Palace entrance dsc00799",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Elysee_Palace_entrance_dsc00799.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    }
+   ],
+   "refus_total": 17
+  },
+  "s3": {
+   "scene": "s3",
+   "texte": "Aux municipales de mars, seize pour cent des électeurs avaient déjà interrogé une IA avant de voter. Mais là, c'était un usage réel. Cette fois, c'est une intention.",
+   "sujet": "Urne et isoloir, bureau de vote français",
+   "requetes": [
+    "bureau de vote France urne",
+    "isoloir France élection",
+    "urne électorale France",
+    "French polling station ballot box"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Installation des isoloirs pour les élections - btv1b90513854",
+     "auteur": "Agence de presse Mondial Photo-Presse. Agence photographique (commandi",
+     "licence": "domaine public",
+     "famille": "pd",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Installation_des_isoloirs_pour_les_%C3%A9lections_-_btv1b90513854.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Installation_des_isoloirs_pour_les_%C3%A9lections_-_btv1b90513854.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 7000,
+     "hauteur": 5234,
+     "attribution_requise": false,
+     "description": "Sujet : Élections -- France Référence bibliographique : Mondial, 1658 Appartient à l’ensemble documentaire : Pho20MPP Image de presse Couverture : .. avril 1932 Langue : français Éditeur : diff. par l'Agence Mondial (Paris)",
+     "avertissements": [
+      "1 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "File:Installation des isoloirs pour les élections - btv1b90513854.jpg",
+     "date": "1932 date QS:P571,+1932-00-00T",
+     "requete": "isoloir France élection",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Agence de presse Mondial Photo-Presse. Agence photographique (commandi / Wikimedia Commons, domaine public",
+     "lettre": "a",
+     "fichier": "photos/presidentielle-ia-electeurs/s3-a.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1615,
+     "poids_ko": 991,
+     "mesures": {
+      "contraste": 0.259,
+      "luminosite": 0.318,
+      "densite_bords": 0.146,
+      "matiere_gardee_9x16": 0.493,
+      "surface_gardee_9x16": 0.419,
+      "recadrage_9x16": {
+       "x": 0.2611,
+       "y": 0.0,
+       "l": 0.4194,
+       "h": 1.0
+      },
+      "visages_detectes": 1
+     },
+     "note": 59.8,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 14.8,
+      "lisibilite": 20.0,
+      "simplicite": 5.0,
+      "licence": 15,
+      "pertinence": 15.0,
+      "malus_visages": -25
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Hôtel de ville (de Paris), salle St Jean (élection sénatoriale en préparation, le 3 avril 1925, les isoloirs et les urnes) - btv1b531449172",
+     "auteur": "Agence Rol. Agence photographique (commanditaire)",
+     "licence": "domaine public",
+     "famille": "pd",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "page_url": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_ville_(de_Paris),_salle_St_Jean_(%C3%A9lection_s%C3%A9natoriale_en_pr%C3%A9paration,_le_3_avril_1925,_les_isoloirs_et_les_urnes)_-_btv1b531449172.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/H%C3%B4tel_de_ville_%28de_Paris%29%2C_salle_St_Jean_%28%C3%A9lection_s%C3%A9natoriale_en_pr%C3%A9paration%2C_le_3_avril_1925%2C_les_isoloirs_et_les_urnes%29_-_btv1b531449172.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 8498,
+     "hauteur": 6131,
+     "attribution_requise": false,
+     "description": "Sujet : Urnes de vote -- Paris (France) Paris (France) -- Hôtel de Ville France. Sénat (1875-1942) -- Élections Référence bibliographique : Rol, 99661 Appartient à l’ensemble documentaire : Pho20Rol Image de presse Couverture : 03 avril 1925 Langue : français",
+     "avertissements": [
+      "1 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "File:Hôtel de ville (de Paris), salle St Jean (élection sénatoriale en préparation, le 3 avril 1925, les isoloirs et les urnes) - btv1b531449172.jpg",
+     "date": "1925 date QS:P571,+1925-00-00T",
+     "requete": "isoloir France élection",
+     "pertinence": 0.973,
+     "credit_court": "Photo : Agence Rol. Agence photographique (commanditaire) / Wikimedia Commons, domaine public",
+     "lettre": "b",
+     "fichier": "photos/presidentielle-ia-electeurs/s3-b.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 923,
+     "poids_ko": 214,
+     "mesures": {
+      "contraste": 0.182,
+      "luminosite": 0.451,
+      "densite_bords": 0.18,
+      "matiere_gardee_9x16": 0.529,
+      "surface_gardee_9x16": 0.406,
+      "recadrage_9x16": {
+       "x": 0.3333,
+       "y": 0.0,
+       "l": 0.4056,
+       "h": 1.0
+      },
+      "visages_detectes": 1
+     },
+     "note": 53.4,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 15.9,
+      "lisibilite": 15.2,
+      "simplicite": 2.7,
+      "licence": 15,
+      "pertinence": 14.6,
+      "malus_visages": -25
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Installation des isoloirs pour les élections - btv1b90513691",
+     "auteur": "Agence de presse Mondial Photo-Presse. Agence photographique (commandi",
+     "licence": "domaine public",
+     "famille": "pd",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Installation_des_isoloirs_pour_les_%C3%A9lections_-_btv1b90513691.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Installation_des_isoloirs_pour_les_%C3%A9lections_-_btv1b90513691.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 7000,
+     "hauteur": 5234,
+     "attribution_requise": false,
+     "description": "Sujet : Élections -- France Référence bibliographique : Mondial, 1657 Appartient à l’ensemble documentaire : Pho20MPP Image de presse Couverture : .. avril 1932 Langue : français Éditeur : diff. par l'Agence Mondial (Paris)",
+     "avertissements": [
+      "2 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "File:Installation des isoloirs pour les élections - btv1b90513691.jpg",
+     "date": "1932 date QS:P571,+1932-00-00T",
+     "requete": "isoloir France élection",
+     "pertinence": 0.947,
+     "credit_court": "Photo : Agence de presse Mondial Photo-Presse. Agence photographique (commandi / Wikimedia Commons, domaine public",
+     "lettre": "c",
+     "fichier": "photos/presidentielle-ia-electeurs/s3-c.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 957,
+     "poids_ko": 227,
+     "mesures": {
+      "contraste": 0.271,
+      "luminosite": 0.327,
+      "densite_bords": 0.148,
+      "matiere_gardee_9x16": 0.464,
+      "surface_gardee_9x16": 0.419,
+      "recadrage_9x16": {
+       "x": 0.2611,
+       "y": 0.0,
+       "l": 0.4194,
+       "h": 1.0
+      },
+      "visages_detectes": 2
+     },
+     "note": 58.0,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 13.9,
+      "lisibilite": 20.0,
+      "simplicite": 4.9,
+      "licence": 15,
+      "pertinence": 14.2,
+      "malus_visages": -25
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "a",
+   "choix_manuel": false,
+   "raison": "meilleure note (59.8/100) : lisibilite 20.0, resolution 15.0, licence 15",
+   "fichier": "photos/presidentielle-ia-electeurs/s3-a.jpg",
+   "credit_court": "Photo : Agence de presse Mondial Photo-Presse. Agence photographique (commandi / Wikimedia Commons, domaine public",
+   "recadrage_9x16": {
+    "x": 0.2611,
+    "y": 0.0,
+    "l": 0.4194,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "Election presidentielle 2007 Montauban Isoloirs 331",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Election_presidentielle_2007_Montauban_Isoloirs_331.jpg",
+     "raison": "trop petite (1280×960)"
+    },
+    {
+     "titre": "Isoloir2007",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Isoloir2007.JPG",
+     "raison": "trop petite (640×480)"
+    },
+    {
+     "titre": "04.03.1973. Mr Sanghinetti vote. (1973) - 53Fi3580 (cropped)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:04.03.1973._Mr_Sanghinetti_vote._(1973)_-_53Fi3580_(cropped).jpg",
+     "raison": "trop petite (711×1022)"
+    },
+    {
+     "titre": "2020-06-28 18-09-33 election-Belfort.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:2020-06-28_18-09-33_election-Belfort.jpg",
+     "raison": "droits de la personnalité signalés (personne reconnaissable)"
+    },
+    {
+     "titre": "2020-06-28 18-07-24 election-Belfort.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:2020-06-28_18-07-24_election-Belfort.jpg",
+     "raison": "droits de la personnalité signalés (personne reconnaissable)"
+    },
+    {
+     "titre": "Elections2007",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Elections2007.jpg",
+     "raison": "trop petite (659×513)"
+    },
+    {
+     "titre": "İdris Baluken November 2015 Turkish general election",
+     "page_url": "https://commons.wikimedia.org/wiki/File:%C4%B0dris_Baluken_November_2015_Turkish_general_election.jpg",
+     "raison": "trop petite (1025×683)"
+    },
+    {
+     "titre": "France vote",
+     "page_url": "https://commons.wikimedia.org/wiki/File:France_vote.JPG",
+     "raison": "trop petite (200×257)"
+    },
+    {
+     "titre": "Turkish general election, 2015 - Elector",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Turkish_general_election,_2015_-_Elector.jpg",
+     "raison": "trop petite (491×655)"
+    },
+    {
+     "titre": "Izmir barosu seçimleri 2021 - VOA 123123",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Izmir_barosu_se%C3%A7imleri_2021_-_VOA_123123.webp",
+     "raison": "trop petite (1597×898)"
+    },
+    {
+     "titre": "Koorstraat en gezicht in het Ritsevoort, met Hotel De Toelast. Op het uithangbord de tekst",
+     "page_url": "https://beeldbank.cultureelerfgoed.nl/alle-afbeeldingen/detail/745e457e-5655-19f8-b02a-60bd444b19c5/media/6ccc4b70-a11c-8358-77e4-785ccb4c411b",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Overzicht van de voorgevel van het stadhuis aan de Meelstraat - links een groep poserende ",
+     "page_url": "https://beeldbank.cultureelerfgoed.nl/alle-afbeeldingen/detail/65187023-3217-8af8-3746-99df20d06203/media/27f560a6-d749-a828-08f7-869104e063f3",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Studiedag KLEUR BEKENNEN: DECORATIE IN BOUWHISTORISCH ONDERZOEKVrijdag 14 december 2012 Ri",
+     "page_url": "https://beeldbank.cultureelerfgoed.nl/alle-afbeeldingen/detail/934e9001-7369-7a1c-afbc-2f19d3d5322b/media/112f1f62-a9af-59b0-97e5-40b307435af3",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Interieur, bureau en glas-in-loodraam in de slaapkamer op de eerste verdieping.",
+     "page_url": "https://beeldbank.cultureelerfgoed.nl/alle-afbeeldingen/detail/b11af2d0-230f-b257-a52b-7d971f26c24d/media/35e3f3ef-faa4-d78e-9387-de4952b1fec5",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Interieur, overzicht werkruimte in de woonkamer met verlaagd plafond en vast bureau, afleg",
+     "page_url": "https://beeldbank.cultureelerfgoed.nl/alle-afbeeldingen/detail/6e70794a-4616-2906-6966-304ecb1140df/media/6e7ec457-9e2c-415c-510c-b7579ff5c227",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Interieur, secretaresses aan het werk achter Gispen bureaus in de Van Nellefabriek",
+     "page_url": "https://beeldbank.cultureelerfgoed.nl/alle-afbeeldingen/detail/90a820f1-a293-e3ec-cc96-d66e3c3a1ebe/media/d8b22dc6-636e-e24d-117e-60890dc8632a",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Interieur, overzicht van het bureau van de architect en de directeur op de hoofdverdieping",
+     "page_url": "https://beeldbank.cultureelerfgoed.nl/alle-afbeeldingen/detail/9d5fe3c2-5b82-89fb-b1e6-b776f6011074/media/b54d0e97-4947-ae06-7092-4a1bef752f09",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Tiendweg 60 Krimpen aan de Lek, foto bureau VOLK! d.d. 5-5-2016",
+     "page_url": "https://beeldbank.cultureelerfgoed.nl/alle-afbeeldingen/detail/986bca04-3876-d71f-fd44-98176aae4a7c/media/7ff001cf-b677-6e55-752f-db8a4796ecd4",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Studiedag KLEUR BEKENNEN: DECORATIE IN BOUWHISTORISCH ONDERZOEKVrijdag 14 december 2012 Ri",
+     "page_url": "https://beeldbank.cultureelerfgoed.nl/alle-afbeeldingen/detail/b00448b1-ef1b-1665-575c-feb15f9bb51c/media/5e3e31fa-9262-89f0-dd06-db298fe6f251",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Studiedag KLEUR BEKENNEN: DECORATIE IN BOUWHISTORISCH ONDERZOEKVrijdag 14 december 2012 Ri",
+     "page_url": "https://beeldbank.cultureelerfgoed.nl/alle-afbeeldingen/detail/9186f8ee-aae8-ce76-4528-c9913ece863b/media/09c1f6ef-e340-1cc5-d070-a9f3997a331d",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Interieur, overzicht van het loket/plaats-bureau in de centrale hal/vestibule",
+     "page_url": "https://beeldbank.cultureelerfgoed.nl/alle-afbeeldingen/detail/84e5b746-b048-b711-deb0-4a96bf1a2c1f/media/d8f7620c-af43-8183-9ba4-f4322ae2b9a6",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Studiedag KLEUR BEKENNEN: DECORATIE IN BOUWHISTORISCH ONDERZOEKVrijdag 14 december 2012 Ri",
+     "page_url": "https://beeldbank.cultureelerfgoed.nl/alle-afbeeldingen/detail/a2706e6a-0fc0-2181-2597-d29e37af3d19/media/1ffb8d15-bb91-1127-2db9-08071f371d46",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Studiedag KLEUR BEKENNEN: DECORATIE IN BOUWHISTORISCH ONDERZOEKVrijdag 14 december 2012 Ri",
+     "page_url": "https://beeldbank.cultureelerfgoed.nl/alle-afbeeldingen/detail/7abd03b9-ca9d-29cf-d5f6-ee434e31f118/media/e2543097-67e4-7617-8897-1cdec9114937",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Interieur, overzicht van het bureau van de architect en de directeur op de hoofdverdieping",
+     "page_url": "https://beeldbank.cultureelerfgoed.nl/alle-afbeeldingen/detail/576d393e-e0d4-0f23-b8e6-d85399990f50/media/7ca0fe83-4af1-e561-76e4-3463a0c983b3",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    }
+   ],
+   "refus_total": 24
+  },
+  "s4": {
+   "scene": "s4",
+   "texte": "Les deux chiffres sont justes. Quarante-deux pour cent veulent consulter une IA, y compris pour conforter un choix déjà fait. Le quart compte sur elle pour trancher. C'est là que l'influence peut se jouer.",
+   "sujet": "Bulletins de vote",
+   "requetes": [
+    "bulletins de vote France",
+    "bulletins de vote élection présidentielle",
+    "enveloppe bulletin de vote"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Bureau de vote de Saint-Lô - Premier tour des élections présidentielles 2022",
+     "auteur": "Xfigpower",
+     "licence": "CC BY-SA 3.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Bureau_de_vote_de_Saint-L%C3%B4_-_Premier_tour_des_%C3%A9lections_pr%C3%A9sidentielles_2022.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Bureau_de_vote_de_Saint-L%C3%B4_-_Premier_tour_des_%C3%A9lections_pr%C3%A9sidentielles_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4608,
+     "hauteur": 3456,
+     "attribution_requise": true,
+     "description": "Bureau de vote Bouloir 15, elections présidentielles 2022 avec la table des bulletins, les isoloirs et l'urne",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA"
+     ],
+     "ident": "File:Bureau de vote de Saint-Lô - Premier tour des élections présidentielles 2022.jpg",
+     "date": "2022-04-10 18:43:32",
+     "requete": "bulletins de vote élection présidentielle",
+     "pertinence": 0.893,
+     "credit_court": "Photo : Xfigpower / Wikimedia Commons, CC BY-SA 3.0",
+     "lettre": "a",
+     "fichier": "photos/presidentielle-ia-electeurs/s4-a.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1620,
+     "poids_ko": 676,
+     "mesures": {
+      "contraste": 0.233,
+      "luminosite": 0.535,
+      "densite_bords": 0.124,
+      "matiere_gardee_9x16": 0.452,
+      "surface_gardee_9x16": 0.422,
+      "recadrage_9x16": {
+       "x": 0.3167,
+       "y": 0.0,
+       "l": 0.4222,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 72.9,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 13.6,
+      "lisibilite": 19.4,
+      "simplicite": 6.5,
+      "licence": 5,
+      "pertinence": 13.4
+     },
+     "modifications": "redimensionnée"
+    }
+   ],
+   "choix": "a",
+   "choix_manuel": false,
+   "raison": "meilleure note (72.9/100) : lisibilite 19.4, resolution 15.0, cadrage vertical 13.6",
+   "fichier": "photos/presidentielle-ia-electeurs/s4-a.jpg",
+   "credit_court": "Photo : Xfigpower / Wikimedia Commons, CC BY-SA 3.0",
+   "recadrage_9x16": {
+    "x": 0.3167,
+    "y": 0.0,
+    "l": 0.4222,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "Bulletins de vote référendum Nouvelle Calédonie 2018 2020 2021",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Bulletins_de_vote_r%C3%A9f%C3%A9rendum_Nouvelle_Cal%C3%A9donie_2018_2020_2021.png",
+     "raison": "trop petite (820×312)"
+    },
+    {
+     "titre": "Le Bulletin de vote 33 (And. Gill 1877)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Le_Bulletin_de_vote_33_(And._Gill_1877).jpg",
+     "raison": "trop petite (790×1245)"
+    },
+    {
+     "titre": "Bulletins de vote référendum uruguay 2022",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Bulletins_de_vote_r%C3%A9f%C3%A9rendum_uruguay_2022.jpg",
+     "raison": "trop petite (660×372)"
+    },
+    {
+     "titre": "Le Bulletin de vote 7 - Devoucoux (And. Gill 1877)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Le_Bulletin_de_vote_7_-_Devoucoux_(And._Gill_1877).jpg",
+     "raison": "trop petite (833×1260)"
+    },
+    {
+     "titre": "Le Bulletin de vote 54 - Raspail, Benjamin (And. Gill 1877)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Le_Bulletin_de_vote_54_-_Raspail,_Benjamin_(And._Gill_1877).jpg",
+     "raison": "trop petite (797×1243)"
+    },
+    {
+     "titre": "Bulletin de vote référendum Lituanie 2024",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Bulletin_de_vote_r%C3%A9f%C3%A9rendum_Lituanie_2024.jpg",
+     "raison": "trop petite (707×1000)"
+    },
+    {
+     "titre": "Bulletin de vote référendum Liechtenstein juin 2022",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Bulletin_de_vote_r%C3%A9f%C3%A9rendum_Liechtenstein_juin_2022.jpg",
+     "raison": "trop petite (440×314)"
+    },
+    {
+     "titre": "Bulletin de vote référendum Chypre du Nord 2020",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Bulletin_de_vote_r%C3%A9f%C3%A9rendum_Chypre_du_Nord_2020.jpg",
+     "raison": "trop petite (880×440)"
+    },
+    {
+     "titre": "France vote by Shapsed",
+     "page_url": "https://commons.wikimedia.org/wiki/File:France_vote_by_Shapsed.jpg",
+     "raison": "trop petite (640×480)"
+    },
+    {
+     "titre": "Bulletin de vote liste fontaine",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Bulletin_de_vote_liste_fontaine.jpg",
+     "raison": "trop petite (794×1123)"
+    },
+    {
+     "titre": "Le Bulletin de vote (...) bpt6k2059733",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Le_Bulletin_de_vote_(...)_bpt6k2059733.jpg",
+     "raison": "trop petite (1083×1566)"
+    },
+    {
+     "titre": "Bulletin de vote référendum Liechtenstein 2024b",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Bulletin_de_vote_r%C3%A9f%C3%A9rendum_Liechtenstein_2024b.png",
+     "raison": "trop petite (1499×1058)"
+    },
+    {
+     "titre": "Bulletin de vote référendum Liechtenstein 2024c",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Bulletin_de_vote_r%C3%A9f%C3%A9rendum_Liechtenstein_2024c.png",
+     "raison": "trop petite (1494×1058)"
+    },
+    {
+     "titre": "Bulletin de vote référendum Liechtenstein 2024f",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Bulletin_de_vote_r%C3%A9f%C3%A9rendum_Liechtenstein_2024f.jpg",
+     "raison": "trop petite (1108×785)"
+    },
+    {
+     "titre": "Chadian woman voting during the 2016 presidential election",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Chadian_woman_voting_during_the_2016_presidential_election.jpg",
+     "raison": "trop petite (960×720)"
+    },
+    {
+     "titre": "Bulletin de vote en Caroline du Nord",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Bulletin_de_vote_en_Caroline_du_Nord.png",
+     "raison": "trop petite (933×1400)"
+    },
+    {
+     "titre": "Abdelmadjid Tebboune (2023) (cropped)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Abdelmadjid_Tebboune_(2023)_(cropped).jpg",
+     "raison": "trop petite (882×1213)"
+    },
+    {
+     "titre": "Blaise Compaoré 2010 monochrome rogné",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Blaise_Compaor%C3%A9_2010_monochrome_rogn%C3%A9.jpg",
+     "raison": "trop petite (787×774)"
+    },
+    {
+     "titre": "Blaise Compaoré 2010 monochrome",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Blaise_Compaor%C3%A9_2010_monochrome.jpg",
+     "raison": "trop petite (1161×774)"
+    },
+    {
+     "titre": "6cts petain namdinh hanoi",
+     "page_url": "https://commons.wikimedia.org/wiki/File:6cts_petain_namdinh_hanoi.jpg",
+     "raison": "trop petite (500×419)"
+    },
+    {
+     "titre": "Battle of La Junquera from 'France militaire. Histoire des armées françaises de terre et",
+     "page_url": "https://flickr.com/photos/britishlibrary/11222183695",
+     "raison": "trop petite (1575×1380)"
+    },
+    {
+     "titre": "people from 'France militaire. Histoire des armées françaises de terre et de mer de 1792",
+     "page_url": "https://flickr.com/photos/britishlibrary/11009065584",
+     "raison": "trop petite (1558×1468)"
+    },
+    {
+     "titre": "people from 'France militaire. Histoire des armées françaises de terre et de mer de 1792",
+     "page_url": "https://flickr.com/photos/britishlibrary/11008613675",
+     "raison": "trop petite (1581×1473)"
+    },
+    {
+     "titre": "Comité Perron Service des Bulletins de vote - btv1b53022622h (1 of 2)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Comit%C3%A9_Perron_Service_des_Bulletins_de_vote_-_btv1b53022622h_(1_of_2).jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Social election 2020 in Luxembourg, electoral envelopes",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Social_election_2020_in_Luxembourg,_electoral_envelopes.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Comité Perron Service des Bulletins de vote - btv1b53022622h (2 of 2)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Comit%C3%A9_Perron_Service_des_Bulletins_de_vote_-_btv1b53022622h_(2_of_2).jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "2019-05-26 19-29-27 depouillement-belfort",
+     "page_url": "https://commons.wikimedia.org/wiki/File:2019-05-26_19-29-27_depouillement-belfort.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Neuf Bulletins de vote pour Louis-Napoléon Bonaparte, portant seulement ce nom, sauf les n",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Neuf_Bulletins_de_vote_pour_Louis-Napol%C3%A9on_Bonaparte,_portant_seulement_ce_nom,_sauf_les_n.os_De_Vinck_15.298_%C3%A0_15.300,_qui_portent,_en_plus,_la_mention_%22Bulletin_de_vote%22,_au-dessus_du_nom_-_dessin_-_btv1b530170987_(2_of_9).jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Neuf Bulletins de vote pour Louis-Napoléon Bonaparte, portant seulement ce nom, sauf les n",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Neuf_Bulletins_de_vote_pour_Louis-Napol%C3%A9on_Bonaparte,_portant_seulement_ce_nom,_sauf_les_n.os_De_Vinck_15.298_%C3%A0_15.300,_qui_portent,_en_plus,_la_mention_%22Bulletin_de_vote%22,_au-dessus_du_nom_-_dessin_-_btv1b530170987_(7_of_9).jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Neuf Bulletins de vote pour Louis-Napoléon Bonaparte, portant seulement ce nom, sauf les n",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Neuf_Bulletins_de_vote_pour_Louis-Napol%C3%A9on_Bonaparte,_portant_seulement_ce_nom,_sauf_les_n.os_De_Vinck_15.298_%C3%A0_15.300,_qui_portent,_en_plus,_la_mention_%22Bulletin_de_vote%22,_au-dessus_du_nom_-_dessin_-_btv1b530170987_(3_of_9).jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Neuf Bulletins de vote pour Louis-Napoléon Bonaparte, portant seulement ce nom, sauf les n",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Neuf_Bulletins_de_vote_pour_Louis-Napol%C3%A9on_Bonaparte,_portant_seulement_ce_nom,_sauf_les_n.os_De_Vinck_15.298_%C3%A0_15.300,_qui_portent,_en_plus,_la_mention_%22Bulletin_de_vote%22,_au-dessus_du_nom_-_dessin_-_btv1b530170987_(4_of_9).jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Neuf Bulletins de vote pour Louis-Napoléon Bonaparte, portant seulement ce nom, sauf les n",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Neuf_Bulletins_de_vote_pour_Louis-Napol%C3%A9on_Bonaparte,_portant_seulement_ce_nom,_sauf_les_n.os_De_Vinck_15.298_%C3%A0_15.300,_qui_portent,_en_plus,_la_mention_%22Bulletin_de_vote%22,_au-dessus_du_nom_-_dessin_-_btv1b530170987_(1_of_9).jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Neuf Bulletins de vote pour Louis-Napoléon Bonaparte, portant seulement ce nom, sauf les n",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Neuf_Bulletins_de_vote_pour_Louis-Napol%C3%A9on_Bonaparte,_portant_seulement_ce_nom,_sauf_les_n.os_De_Vinck_15.298_%C3%A0_15.300,_qui_portent,_en_plus,_la_mention_%22Bulletin_de_vote%22,_au-dessus_du_nom_-_dessin_-_btv1b530170987_(6_of_9).jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Neuf Bulletins de vote pour Louis-Napoléon Bonaparte, portant seulement ce nom, sauf les n",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Neuf_Bulletins_de_vote_pour_Louis-Napol%C3%A9on_Bonaparte,_portant_seulement_ce_nom,_sauf_les_n.os_De_Vinck_15.298_%C3%A0_15.300,_qui_portent,_en_plus,_la_mention_%22Bulletin_de_vote%22,_au-dessus_du_nom_-_dessin_-_btv1b530170987_(8_of_9).jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Bulletin de vote pour Abel Ferry- Archives nationales- C-7165",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Bulletin_de_vote_pour_Abel_Ferry-_Archives_nationales-_C-7165.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Neuf Bulletins de vote pour Louis-Napoléon Bonaparte, portant seulement ce nom, sauf les n",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Neuf_Bulletins_de_vote_pour_Louis-Napol%C3%A9on_Bonaparte,_portant_seulement_ce_nom,_sauf_les_n.os_De_Vinck_15.298_%C3%A0_15.300,_qui_portent,_en_plus,_la_mention_%22Bulletin_de_vote%22,_au-dessus_du_nom_-_dessin_-_btv1b530170987_(9_of_9).jpg",
+     "raison": "téléchargement ou décodage impossible"
+    }
+   ],
+   "refus_total": 36
+  },
+  "s7": {
+   "scene": "s7",
+   "texte": "Prudence, pourtant. Ce sondage mesure une intention, pas un vote. Le libellé exact de la question n'est pas publié. Et près d'un Français sur deux doute que l'IA sache trier le vrai du faux.",
+   "sujet": "Panneaux d'affichage électoral",
+   "requetes": [
+    "panneaux électoraux France",
+    "panneaux d'affichage électoral",
+    "election posters panels France"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "8-5-32, élections (législatives, panneaux d'affichage électoral) - btv1b532552481",
+     "auteur": "Agence Rol. Agence photographique (commanditaire)",
+     "licence": "domaine public",
+     "famille": "pd",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "page_url": "https://commons.wikimedia.org/wiki/File:8-5-32,_%C3%A9lections_(l%C3%A9gislatives,_panneaux_d%27affichage_%C3%A9lectoral)_-_btv1b532552481.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/8-5-32%2C_%C3%A9lections_%28l%C3%A9gislatives%2C_panneaux_d%27affichage_%C3%A9lectoral%29_-_btv1b532552481.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 8565,
+     "hauteur": 6186,
+     "attribution_requise": false,
+     "description": "Sujet : Élections -- Paris (France) Affiches politiques -- Paris (France) Paris (France) Référence bibliographique : Rol, 163053 Appartient à l’ensemble documentaire : Pho20Rol Image de presse Couverture : 08 mai 1932 Langue : français",
+     "avertissements": [
+      "1 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "File:8-5-32, élections (législatives, panneaux d'affichage électoral) - btv1b532552481.jpg",
+     "date": "1932 date QS:P571,+1932-00-00T",
+     "requete": "panneaux d'affichage électoral",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Agence Rol. Agence photographique (commanditaire) / Wikimedia Commons, domaine public",
+     "lettre": "a",
+     "fichier": "photos/presidentielle-ia-electeurs/s7-a.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 924,
+     "poids_ko": 182,
+     "mesures": {
+      "contraste": 0.298,
+      "luminosite": 0.522,
+      "densite_bords": 0.146,
+      "matiere_gardee_9x16": 0.441,
+      "surface_gardee_9x16": 0.406,
+      "recadrage_9x16": {
+       "x": 0.4028,
+       "y": 0.0,
+       "l": 0.4056,
+       "h": 1.0
+      },
+      "visages_detectes": 1
+     },
+     "note": 58.2,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 13.2,
+      "lisibilite": 20.0,
+      "simplicite": 5.0,
+      "licence": 15,
+      "pertinence": 15.0,
+      "malus_visages": -25
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "8-5-32, élections (législatives, badauds devant les panneaux d'affichage électoral) - btv1b53255247k",
+     "auteur": "Agence Rol. Agence photographique (commanditaire)",
+     "licence": "domaine public",
+     "famille": "pd",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "page_url": "https://commons.wikimedia.org/wiki/File:8-5-32,_%C3%A9lections_(l%C3%A9gislatives,_badauds_devant_les_panneaux_d%27affichage_%C3%A9lectoral)_-_btv1b53255247k.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/8-5-32%2C_%C3%A9lections_%28l%C3%A9gislatives%2C_badauds_devant_les_panneaux_d%27affichage_%C3%A9lectoral%29_-_btv1b53255247k.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 8565,
+     "hauteur": 6186,
+     "attribution_requise": false,
+     "description": "Sujet : Élections -- Paris (France) Affiches politiques -- Paris (France) Paris (France) Référence bibliographique : Rol, 163055 Appartient à l’ensemble documentaire : Pho20Rol Image de presse Couverture : 08 mai 1932 Langue : français",
+     "avertissements": [],
+     "ident": "File:8-5-32, élections (législatives, badauds devant les panneaux d'affichage électoral) - btv1b53255247k.jpg",
+     "date": "1932 date QS:P571,+1932-00-00T",
+     "requete": "panneaux d'affichage électoral",
+     "pertinence": 0.973,
+     "credit_court": "Photo : Agence Rol. Agence photographique (commanditaire) / Wikimedia Commons, domaine public",
+     "lettre": "b",
+     "fichier": "photos/presidentielle-ia-electeurs/s7-b.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1560,
+     "poids_ko": 746,
+     "mesures": {
+      "contraste": 0.248,
+      "luminosite": 0.484,
+      "densite_bords": 0.168,
+      "matiere_gardee_9x16": 0.457,
+      "surface_gardee_9x16": 0.406,
+      "recadrage_9x16": {
+       "x": 0.2972,
+       "y": 0.0,
+       "l": 0.4056,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 81.8,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 13.7,
+      "lisibilite": 20.0,
+      "simplicite": 3.5,
+      "licence": 15,
+      "pertinence": 14.6
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Panneaux électoraux, élections de 1932 - btv1b90516996",
+     "auteur": "Agence de presse Mondial Photo-Presse. Agence photographique (commandi",
+     "licence": "domaine public",
+     "famille": "pd",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Panneaux_%C3%A9lectoraux,_%C3%A9lections_de_1932_-_btv1b90516996.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Panneaux_%C3%A9lectoraux%2C_%C3%A9lections_de_1932_-_btv1b90516996.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 7000,
+     "hauteur": 5244,
+     "attribution_requise": false,
+     "description": "Sujet : Élections -- France Référence bibliographique : Mondial, 1419 Appartient à l’ensemble documentaire : Pho20MPP Image de presse Couverture : .. avril 1932 Langue : français Éditeur : diff. par l'Agence Mondial (Paris)",
+     "avertissements": [
+      "3 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "File:Panneaux électoraux, élections de 1932 - btv1b90516996.jpg",
+     "date": "1932 date QS:P571,+1932-00-00T",
+     "requete": "panneaux électoraux France",
+     "pertinence": 0.947,
+     "credit_court": "Photo : Agence de presse Mondial Photo-Presse. Agence photographique (commandi / Wikimedia Commons, domaine public",
+     "lettre": "c",
+     "fichier": "photos/presidentielle-ia-electeurs/s7-c.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 959,
+     "poids_ko": 245,
+     "mesures": {
+      "contraste": 0.299,
+      "luminosite": 0.46,
+      "densite_bords": 0.222,
+      "matiere_gardee_9x16": 0.465,
+      "surface_gardee_9x16": 0.422,
+      "recadrage_9x16": {
+       "x": 0.0194,
+       "y": 0.0,
+       "l": 0.4222,
+       "h": 1.0
+      },
+      "visages_detectes": 3
+     },
+     "note": 53.1,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 13.9,
+      "lisibilite": 20.0,
+      "simplicite": 0.0,
+      "licence": 15,
+      "pertinence": 14.2,
+      "malus_visages": -25
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "b",
+   "choix_manuel": false,
+   "raison": "meilleure note (81.8/100) : lisibilite 20.0, resolution 15.0, licence 15",
+   "fichier": "photos/presidentielle-ia-electeurs/s7-b.jpg",
+   "credit_court": "Photo : Agence Rol. Agence photographique (commanditaire) / Wikimedia Commons, domaine public",
+   "recadrage_9x16": {
+    "x": 0.2972,
+    "y": 0.0,
+    "l": 0.4056,
+    "h": 1.0
+   },
+   "refus": [],
+   "refus_total": 0
+  },
+  "s8": {
+   "scene": "s8",
+   "texte": "Une IA ne vote pas à ta place. Mais elle choisit ce que tu lis avant de voter. Reste à savoir qui choisit pour elle.",
+   "sujet": "Carte électorale",
+   "requetes": [
+    "carte électorale France",
+    "carte d'électeur France"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Carte statistique de la France électorale 1839",
+     "auteur": "Armand Joseph Frère de Montizon",
+     "licence": "domaine public",
+     "famille": "pd",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carte_statistique_de_la_France_%C3%A9lectorale_1839.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Carte_statistique_de_la_France_%C3%A9lectorale_1839.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 7761,
+     "hauteur": 6197,
+     "attribution_requise": false,
+     "description": "Carte statistique de la France électorale (Chambre de 1839) par Armand Joseph Frère de Montizon",
+     "avertissements": [
+      "1 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "File:Carte statistique de la France électorale 1839.jpg",
+     "date": "1839",
+     "requete": "carte électorale France",
+     "pertinence": 0.973,
+     "credit_court": "Photo : Armand Joseph Frère de Montizon / Wikimedia Commons, domaine public",
+     "lettre": "a",
+     "fichier": "photos/presidentielle-ia-electeurs/s8-a.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 1022,
+     "poids_ko": 306,
+     "mesures": {
+      "contraste": 0.067,
+      "luminosite": 0.781,
+      "densite_bords": 0.082,
+      "matiere_gardee_9x16": 0.493,
+      "surface_gardee_9x16": 0.45,
+      "recadrage_9x16": {
+       "x": 0.2917,
+       "y": 0.0,
+       "l": 0.45,
+       "h": 1.0
+      },
+      "visages_detectes": 1
+     },
+     "note": 49.4,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 14.8,
+      "lisibilite": 5.6,
+      "simplicite": 9.4,
+      "licence": 15,
+      "pertinence": 14.6,
+      "malus_visages": -25
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Carte électorale de la France parlementaire. Hallez d'Arros fecit - btv1b53029466m",
+     "auteur": "Hallez d'Arros, Charles (18..-....). Auteur du texte",
+     "licence": "domaine public",
+     "famille": "pd",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carte_%C3%A9lectorale_de_la_France_parlementaire._Hallez_d%27Arros_fecit_-_btv1b53029466m.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Carte_%C3%A9lectorale_de_la_France_parlementaire._Hallez_d%27Arros_fecit_-_btv1b53029466m.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 9323,
+     "hauteur": 6794,
+     "attribution_requise": false,
+     "description": "Sujet : Cartes électorales France -- Politique Couverture : France Langue : français Éditeur : imp. de P. Dupont (Paris)",
+     "avertissements": [
+      "1 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "File:Carte électorale de la France parlementaire. Hallez d'Arros fecit - btv1b53029466m.jpg",
+     "date": "1898 date QS:P571,+1898-00-00T",
+     "requete": "carte électorale France",
+     "pertinence": 0.947,
+     "credit_court": "Photo : Hallez d'Arros, Charles (18..-....). Auteur du texte / Wikimedia Commons, domaine public",
+     "lettre": "b",
+     "fichier": "photos/presidentielle-ia-electeurs/s8-b.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 933,
+     "poids_ko": 243,
+     "mesures": {
+      "contraste": 0.131,
+      "luminosite": 0.804,
+      "densite_bords": 0.176,
+      "matiere_gardee_9x16": 0.452,
+      "surface_gardee_9x16": 0.408,
+      "recadrage_9x16": {
+       "x": 0.0556,
+       "y": 0.0,
+       "l": 0.4083,
+       "h": 1.0
+      },
+      "visages_detectes": 1
+     },
+     "note": 46.7,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 13.6,
+      "lisibilite": 10.9,
+      "simplicite": 3.0,
+      "licence": 15,
+      "pertinence": 14.2,
+      "malus_visages": -25
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Carte de la France électorale. Paris Musées 20230524002321",
+     "auteur": "Yves et Barret, dessinateur-lithographe",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carte_de_la_France_%C3%A9lectorale._Paris_Mus%C3%A9es_20230524002321.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Carte_de_la_France_%C3%A9lectorale._Paris_Mus%C3%A9es_20230524002321.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 7872,
+     "hauteur": 11247,
+     "attribution_requise": false,
+     "description": "Auteur(s): Yves et Barret, dessinateur-lithographe Le Temps, editeur Autre titre: Les élections, les députés, la Chambre, cartes électorales de France, etc. (Titre de la série) Date de production: En 1877 Datation en siècle: 19e siècle Type(s) d'objet(s): Estampe, Manuscrits, imprimés, reliure, Arts",
+     "avertissements": [],
+     "ident": "File:Carte de la France électorale. Paris Musées 20230524002321.jpg",
+     "date": "En 1877",
+     "requete": "carte électorale France",
+     "pertinence": 0.867,
+     "credit_court": "Photo : Yves et Barret, dessinateur-lithographe / Wikimedia Commons, CC0 1.0",
+     "lettre": "c",
+     "fichier": "photos/presidentielle-ia-electeurs/s8-c.jpg",
+     "largeur_fichier": 1512,
+     "hauteur_fichier": 2160,
+     "poids_ko": 1030,
+     "mesures": {
+      "contraste": 0.112,
+      "luminosite": 0.758,
+      "densite_bords": 0.187,
+      "matiere_gardee_9x16": 0.955,
+      "surface_gardee_9x16": 0.803,
+      "recadrage_9x16": {
+       "x": 0.0944,
+       "y": 0.0,
+       "l": 0.8028,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 74.6,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 9.3,
+      "simplicite": 2.3,
+      "licence": 15,
+      "pertinence": 13.0
+     },
+     "modifications": "redimensionnée"
+    }
+   ],
+   "choix": "c",
+   "choix_manuel": false,
+   "raison": "meilleure note (74.6/100) : cadrage vertical 20.0, resolution 15.0, licence 15",
+   "fichier": "photos/presidentielle-ia-electeurs/s8-c.jpg",
+   "credit_court": "Photo : Yves et Barret, dessinateur-lithographe / Wikimedia Commons, CC0 1.0",
+   "recadrage_9x16": {
+    "x": 0.0944,
+    "y": 0.0,
+    "l": 0.8028,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "Carte électorale de l'élection de 1876 en Charente-Maritime",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carte_%C3%A9lectorale_de_l%27%C3%A9lection_de_1876_en_Charente-Maritime.png",
+     "raison": "trop petite (458×583)"
+    },
+    {
+     "titre": "Carte électorale de la France (...)Vivien de btv1b53083082x 1",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carte_%C3%A9lectorale_de_la_France_(...)Vivien_de_btv1b53083082x_1.jpg",
+     "raison": "trop petite (1484×1054)"
+    },
+    {
+     "titre": "Carte électorale de la France (...)Donnet Alexis btv1b530830121 1",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carte_%C3%A9lectorale_de_la_France_(...)Donnet_Alexis_btv1b530830121_1.jpg",
+     "raison": "trop petite (1325×1054)"
+    },
+    {
+     "titre": "Carte électorale de la France (...)Donnet Alexis btv1b530830121 1 Chiffres",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carte_%C3%A9lectorale_de_la_France_(...)Donnet_Alexis_btv1b530830121_1_Chiffres.jpg",
+     "raison": "trop petite (603×118)"
+    },
+    {
+     "titre": "Carte électorale de la France (...)Donnet Alexis btv1b530830121 1 Colones",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carte_%C3%A9lectorale_de_la_France_(...)Donnet_Alexis_btv1b530830121_1_Colones.jpg",
+     "raison": "trop petite (604×146)"
+    },
+    {
+     "titre": "Carte électorale de la France 1820 liste circonscriptions et cantons",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carte_%C3%A9lectorale_de_la_France_1820_liste_circonscriptions_et_cantons.jpg",
+     "raison": "trop petite (630×538)"
+    },
+    {
+     "titre": "Carte électorale de la France (...)Donnet Alexis btv1b530830121 1 carte28",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carte_%C3%A9lectorale_de_la_France_(...)Donnet_Alexis_btv1b530830121_1_carte28.jpg",
+     "raison": "trop petite (850×980)"
+    },
+    {
+     "titre": "Carte électorale de la France 1820 extrait département d'Eure-et-Loir",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carte_%C3%A9lectorale_de_la_France_1820_extrait_d%C3%A9partement_d%27Eure-et-Loir.jpg",
+     "raison": "trop petite (575×622)"
+    },
+    {
+     "titre": "Carte électorale de la France (...)Vivien de btv1b53083082x 1 Récapitulation générale",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carte_%C3%A9lectorale_de_la_France_(...)Vivien_de_btv1b53083082x_1_R%C3%A9capitulation_g%C3%A9n%C3%A9rale.jpg",
+     "raison": "trop petite (730×512)"
+    },
+    {
+     "titre": "Carte électorale de l'élection de 1881 en Charente-Maritime",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carte_%C3%A9lectorale_de_l%27%C3%A9lection_de_1881_en_Charente-Maritime.png",
+     "raison": "trop petite (477×583)"
+    },
+    {
+     "titre": "Carte électorale de l'élection de 1877 en Charente-Maritime",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carte_%C3%A9lectorale_de_l%27%C3%A9lection_de_1877_en_Charente-Maritime.png",
+     "raison": "trop petite (486×609)"
+    },
+    {
+     "titre": "Carte d'électeur - élections législatives du 13 mai 1849",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carte_d%27%C3%A9lecteur_-_%C3%A9lections_l%C3%A9gislatives_du_13_mai_1849.jpg",
+     "raison": "trop petite (1053×825)"
+    },
+    {
+     "titre": "Carte d'électeur en République démocratique du Congo",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carte_d%27%C3%A9lecteur_en_R%C3%A9publique_d%C3%A9mocratique_du_Congo.jpg",
+     "raison": "trop petite (722×438)"
+    },
+    {
+     "titre": "Carte d'électeur pour le scrutin sur le plébiscite de décembre 1851",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carte_d%27%C3%A9lecteur_pour_le_scrutin_sur_le_pl%C3%A9biscite_de_d%C3%A9cembre_1851.jpg",
+     "raison": "trop petite (939×1317)"
+    },
+    {
+     "titre": "Carte d'electeur des prud'hommes",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carte_d%27electeur_des_prud%27hommes.jpg",
+     "raison": "trop petite (825×558)"
+    },
+    {
+     "titre": "Carte d'electeur des prud'homme2",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carte_d%27electeur_des_prud%27homme2.jpg",
+     "raison": "trop petite (906×612)"
+    },
+    {
+     "titre": "Cham - Charivari - V5d033-b",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Cham_-_Charivari_-_V5d033-b.png",
+     "raison": "trop petite (857×858)"
+    },
+    {
+     "titre": "Carte d'électeur - estampe - btv1b53013460j",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carte_d%27%C3%A9lecteur_-_estampe_-_btv1b53013460j.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    }
+   ],
+   "refus_total": 18
+  }
+ }
+}
