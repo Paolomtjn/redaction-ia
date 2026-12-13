@@ -126,7 +126,7 @@
      "source": "commons",
      "fournisseur": "commons",
      "titre": "Royal Courts of Justice 2019",
-     "auteur": "This image was produced by me, David Castor ( user:dcastor ). The pict",
+     "auteur": "David Castor",
      "licence": "CC0 1.0",
      "famille": "cc0",
      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
@@ -143,7 +143,7 @@
      "date": "2019-04-20 14:44:27",
      "requete": "Royal Courts of Justice London",
      "pertinence": 0.85,
-     "credit_court": "Photo : This image was produced by me, David Castor ( user:dcastor ). The pict / Wikimedia Commons, CC0 1.0",
+     "credit_court": "Photo : David Castor / Wikimedia Commons, CC0 1.0",
      "lettre": "c",
      "fichier": "photos/getty-stability-droit-auteur/s2-c.jpg",
      "largeur_fichier": 1280,
@@ -177,15 +177,15 @@
      "allege": true
     }
    ],
-   "choix": "a",
-   "choix_manuel": false,
-   "raison": "meilleure note (52.7/100) : cadrage vertical 20.0, lisibilite 20.0, resolution 15.0",
-   "fichier": "photos/getty-stability-droit-auteur/s2-a.jpg",
-   "credit_court": "Photo : The wub / Wikimedia Commons, CC BY-SA 4.0",
+   "choix": "c",
+   "choix_manuel": true,
+   "raison": "choix fait en regardant les images : la façade montre la cour, l'horloge (a) n'était qu'un détail",
+   "fichier": "photos/getty-stability-droit-auteur/s2-c.jpg",
+   "credit_court": "Photo : David Castor / Wikimedia Commons, CC0 1.0",
    "recadrage_9x16": {
-    "x": 0.0083,
+    "x": 0.6222,
     "y": 0.0,
-    "l": 0.8444,
+    "l": 0.375,
     "h": 1.0
    },
    "refus": [

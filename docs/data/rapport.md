@@ -26,7 +26,7 @@ Sur ton Mac seulement :
 
 - **Les 6 vidéos avec ta vraie voix** : dossier `~/media-ia/videos-vraie-voix/` (fichiers `…-vraie.mp4`).
 - **L'avant / après texture** (3 plans de l'eau) : `~/media-ia/revue-claude/avant-apres-texture-eau.jpg`.
-- **L'eau avec la voix reconstruite « réglée par ton »** : `~/media-ia/travail/rendus-motion/chatgpt-eau-electricite-tons.mp4`, à comparer avec la version en ligne et avec ta vraie voix.
+- **L'eau avec la voix reconstruite « réglée par ton »** : `~/media-ia/travail/rendus-motion/chatgpt-eau-electricite-tons.mp4`, à comparer avec la version en ligne et avec ta vraie voix. C'est un essai brut : il y a au moins un raté (un « Euh… » ajouté par la machine dans la première scène).
 
 ## Ta voix : ce que j'ai trouvé
 
@@ -41,12 +41,13 @@ Sur ton Mac seulement :
 | Conversion de voix : ta vraie prise repassée dans le modèle | 0,91 | 0,94 |
 | Voix reconstruite, une seule référence (hier soir) | 0,84 | 0,30 |
 | Voix reconstruite, une référence par ton (accroche, explication, chiffre, question, chute) | 0,85 | 0,23 |
+| Voix reconstruite, puis repassée dans un modèle entraîné sur ta voix (Seed-VC, essai de 07h30, 6 phrases seulement) | 0,89 | 0,44 |
 
 Ce que ça veut dire : une machine qui lit un texte **invente** la mélodie de la phrase, quelle que soit la référence qu'on lui donne. Avec les outils gratuits qui tournent sur ton Mac, je n'ai pas trouvé de synthèse qui retrouve tes tons. La conversion de voix les garde, mais elle a besoin que tu lises : elle sert à nettoyer et homogénéiser une prise faite vite, pas à t'éviter de parler.
 
 **Ma recommandation** : pour les vidéos qui comptent, **ta vraie voix**. La page « Enregistrer ma voix » est faite pour que ça prenne 5 minutes par vidéo. La voix reconstruite reste le plan B des jours sans temps, avec la mention à l'écran et en description.
 
-**Pas fait** : l'entraînement d'un modèle sur ta voix. Un essai (Seed-VC) est lancé en fin de session ; son résultat est noté plus bas s'il a abouti. Toutes les licences vérifiées (seuls les modèles autorisés en usage commercial sont utilisés) sont dans `~/media-ia/voix/METHODES.md`.
+**L'entraînement sur ta voix, essayé en fin de nuit** (Seed-VC, sur 15 minutes de ta lecture). Ton Mac n'a pas tenu : la mémoire a saturé au bout de dix minutes et j'ai arrêté au tiers de l'entraînement prévu. Le résultat partiel va dans le sens attendu : le timbre se rapproche du tien (0,89 contre 0,84), la mélodie reste celle de la machine. Les 6 phrases sont à écouter dans `~/media-ia/voix/essais/D-seed-vc/` ; elles ne sont pas dans le test à l'aveugle. Toutes les licences vérifiées (seuls les modèles autorisés en usage commercial sont utilisés) sont dans `~/media-ia/voix/METHODES.md`.
 
 ## Ce que tu dois faire
 
