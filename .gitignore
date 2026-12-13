@@ -49,3 +49,4 @@ vrac/
 motion/public/broll/
 motion/public/photos/**/*.jpg
 motion/public/photos/**/*.png
+motion/props/*-vraie.json

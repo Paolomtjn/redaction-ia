@@ -5,7 +5,7 @@ on choisit, scène par scène, les phrases qui correspondent à la vidéo courte
     ~/media-ia/travail/venv-voix/bin/python video/voix_vraie_court.py [video ...]
 
 Lit   : ~/media-ia/voix/lecture/alignement.json + transcription.json, l'enregistrement d'origine,
-        motion/videos/voix-vraie-plan.json (le choix des phrases : aucun son, seulement des repères)
+        ~/media-ia/voix/lecture/plan-court.json (le choix des phrases : aucun son, seulement des repères)
 Écrit : motion/public/voix-vraie/<video>/sN.wav + segments.json (même format que la voix reconstruite ; dossier ignoré par git)
 
 Plan : {"<video>": {"s1": [extrait, ...], ...}, "_corrections": {"mot entendu": "mot affiché"}}
@@ -32,7 +32,7 @@ SR = vv.SR
 MEDIA = Path.home() / "media-ia"
 LECTURE = MEDIA / "voix" / "lecture"
 BRUT = MEDIA / "voix" / "lecture-scripts.aifc"
-PLAN = vv.ROOT / "motion" / "videos" / "voix-vraie-plan.json"
+PLAN = LECTURE / "plan-court.json"  # hors du dépôt public : il décrit la lecture privée de Paolo
 SORTIE = vv.ROOT / "motion" / "public" / "voix-vraie"
 
 
