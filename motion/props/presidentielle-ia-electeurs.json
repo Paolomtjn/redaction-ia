@@ -840,7 +840,7 @@
   {
    "id": "s6",
    "fichier": "voix/presidentielle-ia-electeurs/s6.wav",
-   "duree": 15.11,
+   "duree": 14.53,
    "mots": [
     {
      "mot": "Aux",
@@ -850,11 +850,11 @@
     {
      "mot": "Pays-Bas,",
      "debut": 0.18,
-     "fin": 0.58
+     "fin": 0.64
     },
     {
      "mot": "l'autorité",
-     "debut": 1.02,
+     "debut": 0.86,
      "fin": 1.68
     },
     {
@@ -865,179 +865,179 @@
     {
      "mot": "données",
      "debut": 1.82,
-     "fin": 2.08
+     "fin": 2.1
     },
     {
      "mot": "a",
-     "debut": 2.08,
-     "fin": 2.26
+     "debut": 2.1,
+     "fin": 2.38
     },
     {
      "mot": "testé",
-     "debut": 2.26,
-     "fin": 2.62
+     "debut": 2.38,
+     "fin": 2.78
     },
     {
      "mot": "quatre",
-     "debut": 2.62,
-     "fin": 2.86
+     "debut": 2.78,
+     "fin": 3.02
     },
     {
      "mot": "chatbots",
-     "debut": 2.86,
-     "fin": 3.36
+     "debut": 3.02,
+     "fin": 3.58
     },
     {
      "mot": "comme",
-     "debut": 3.36,
-     "fin": 3.56
+     "debut": 3.58,
+     "fin": 3.96
     },
     {
      "mot": "aides",
-     "debut": 3.56,
-     "fin": 3.896
+     "debut": 3.96,
+     "fin": 4.18
     },
     {
      "mot": "au",
-     "debut": 3.896,
-     "fin": 4.064
+     "debut": 4.18,
+     "fin": 4.3
     },
     {
      "mot": "vote.",
-     "debut": 4.064,
-     "fin": 4.4
+     "debut": 4.3,
+     "fin": 4.56
     },
     {
      "mot": "Dans",
-     "debut": 4.4,
-     "fin": 4.44
+     "debut": 5.18,
+     "fin": 5.68
     },
     {
      "mot": "plus",
-     "debut": 4.44,
-     "fin": 4.68
+     "debut": 5.68,
+     "fin": 5.92
     },
     {
      "mot": "de",
-     "debut": 4.68,
-     "fin": 4.84
+     "debut": 5.92,
+     "fin": 6.06
     },
     {
      "mot": "cinquante-six",
-     "debut": 4.84,
-     "fin": 5.34
+     "debut": 6.06,
+     "fin": 6.62
     },
     {
      "mot": "pour",
-     "debut": 5.34,
-     "fin": 5.49
+     "debut": 6.62,
+     "fin": 6.75
     },
     {
      "mot": "cent",
-     "debut": 5.49,
-     "fin": 5.64
+     "debut": 6.75,
+     "fin": 6.88
     },
     {
      "mot": "des",
-     "debut": 5.64,
-     "fin": 5.94
+     "debut": 6.88,
+     "fin": 7.18
     },
     {
      "mot": "cas,",
-     "debut": 5.94,
-     "fin": 6.18
+     "debut": 7.18,
+     "fin": 7.42
     },
     {
      "mot": "ils",
-     "debut": 6.18,
-     "fin": 6.51
+     "debut": 7.42,
+     "fin": 7.673
     },
     {
      "mot": "désignaient",
-     "debut": 6.51,
-     "fin": 7.72
+     "debut": 7.673,
+     "fin": 8.6
     },
     {
      "mot": "l'un",
-     "debut": 7.72,
-     "fin": 8.04
+     "debut": 8.6,
+     "fin": 8.92
     },
     {
      "mot": "des",
-     "debut": 8.04,
-     "fin": 8.18
+     "debut": 8.92,
+     "fin": 9.04
     },
     {
      "mot": "deux",
-     "debut": 8.18,
-     "fin": 8.4
+     "debut": 9.04,
+     "fin": 9.28
     },
     {
      "mot": "mêmes",
-     "debut": 8.4,
-     "fin": 8.58
+     "debut": 9.28,
+     "fin": 9.42
     },
     {
      "mot": "partis,",
-     "debut": 8.58,
-     "fin": 9.06
+     "debut": 9.42,
+     "fin": 9.86
     },
     {
      "mot": "situés",
-     "debut": 9.06,
-     "fin": 9.94
+     "debut": 10.22,
+     "fin": 10.76
     },
     {
      "mot": "aux",
-     "debut": 9.94,
-     "fin": 10.14
+     "debut": 10.76,
+     "fin": 10.92
     },
     {
      "mot": "deux",
-     "debut": 10.14,
-     "fin": 10.38
+     "debut": 10.92,
+     "fin": 11.14
     },
     {
      "mot": "pôles",
-     "debut": 10.38,
-     "fin": 10.62
+     "debut": 11.14,
+     "fin": 11.46
     },
     {
      "mot": "opposés.",
-     "debut": 10.62,
-     "fin": 11.06
+     "debut": 11.46,
+     "fin": 11.92
     },
     {
      "mot": "Le",
-     "debut": 11.32,
-     "fin": 11.42
+     "debut": 12.92,
+     "fin": 13.08
     },
     {
      "mot": "centre",
-     "debut": 11.42,
-     "fin": 11.8
+     "debut": 13.08,
+     "fin": 13.4
     },
     {
      "mot": "était",
-     "debut": 11.8,
-     "fin": 12.38
+     "debut": 13.4,
+     "fin": 13.58
     },
     {
      "mot": "presque",
-     "debut": 12.38,
-     "fin": 12.78
+     "debut": 13.58,
+     "fin": 13.86
     },
     {
      "mot": "invisible.",
-     "debut": 12.78,
-     "fin": 13.34
+     "debut": 13.86,
+     "fin": 14.26
     }
    ],
-   "fidelite": 0.857,
-   "mots_par_seconde": 2.51,
+   "fidelite": 0.905,
+   "mots_par_seconde": 2.62,
    "texte": "Aux Pays-Bas, l'autorité des données a testé quatre chatbots comme aides au vote. Dans plus de cinquante-six pour cent des cas, ils désignaient l'un des deux mêmes partis, situés aux deux pôles opposés. Le centre était presque invisible.",
    "texte_prononce": "Aux Pays-Bas, l'autorité des données a testé quatre chatbots comme aides au vote. Dans plus de cinquante-six pour cent des cas, ils désignaient l'un des deux mêmes partis, situés aux deux pôles opposés. Le centre était presque invisible.",
-   "transcription": "au Pays -Bas, l 'autorité des données a testé quatre chatbots comme Edzovote. Dans plus de cinquante-six pour cent des cas, il désignait l 'un des deux mêmes partis situés aux deux pôles opposés. Le centre était presque invisible."
+   "transcription": "au Pays -Bas, l 'autorité des données a testé quatre chattebots comme aide au vote. Dans plus de cinquante-six pour cent des cas, il désignait l 'un des deux mêmes partis, situés aux deux pôles opposés. Le centre était presque invisible."
   },
   {
    "id": "s7",
@@ -1393,23 +1393,23 @@
   {
    "id": "s6",
    "debut": 1931,
-   "duree": 475,
+   "duree": 450,
    "transition": "poussee"
   },
   {
    "id": "s7",
-   "debut": 2406,
+   "debut": 2381,
    "duree": 350,
    "transition": "page"
   },
   {
    "id": "s8",
-   "debut": 2756,
+   "debut": 2731,
    "duree": 256,
    "transition": "zoom"
   }
  ],
- "total": 3096,
+ "total": 3071,
  "finDuree": 84,
  "musique": {
   "fichier": "musique/demi-mystere.mp3",

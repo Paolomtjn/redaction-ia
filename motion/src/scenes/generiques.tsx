@@ -150,7 +150,7 @@ export const GArticle: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   return (
     <AbsoluteFill>
       <Fond graine={g} />
-      <Camera duree={duree} poussee={0.02} graine={g} cadres={[{f: 0, y: ph ? 720 : 800, z: ph ? 1.05 : 1}, {f: tSurl - 8, y: Math.max(yZoom, yC + hC - 285), z: 1.12}, {f: Math.max(tSurl + 50, duree * 0.6), y: ph ? 880 : 800, z: 1.0}]}>
+      <Camera duree={duree} poussee={0.02} graine={g} cadres={[{f: 0, y: ph ? 860 : 800, z: ph ? 1.04 : 1}, {f: tSurl - 8, y: Math.max(yZoom, yC + hC - 285), z: 1.12}, {f: Math.max(tSurl + 50, duree * 0.6), y: ph ? 880 : 800, z: 1.0}]}>
         {p.source && <Source texte={p.source} />}
         {ph && <PhotoCollage photo={ph} x={76} y={262} w={900} h={540} rot={1.2 + rnd(g) * 1.2} debut={0} depuis="haut" bichro={p.photoTraitement !== 'couleur'} legende={p.photoLegende} />}
         <Papier x={96} y={yC} w={880} h={hC} rot={-1.8 + rnd(g) * 3} debut={tCoup} depuis={g % 2 ? 'droite' : 'bas'} dechire scotch={!ph} matiere="papier-journal">
@@ -328,6 +328,33 @@ export const GCarte: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   const trace = prog(f, 2, 40, E.feutre);
   const ev = evolvePath(trace, F.pays.FRA);
   const n = pts.length;
+  // placement des étiquettes : côté habituel, sinon côté opposé, sinon au-dessus ou en dessous, pour ne recouvrir ni un autre point ni une autre étiquette
+  const poses: {x: number; y: number; anc: 'start' | 'end' | 'middle'}[] = [];
+  {
+    const pris: [number, number, number, number][] = [];
+    const geo = pts.map(([nom, v, brut]) => {
+      const c = F.villes[nom];
+      const r = 14 + 46 * Math.sqrt(v / max);
+      const w = Math.max((('+' + brut + ' %').length) * (v === max ? 84 : 64) * 0.47, nom.length * 15.5);
+      return {c, r, w};
+    });
+    const touche = (b: [number, number, number, number], i: number) =>
+      pris.some((q) => b[0] < q[2] && q[0] < b[2] && b[1] < q[3] && q[1] < b[3]) ||
+      geo.some((o, j) => j !== i && o.c && o.c[0] + o.r > b[0] && o.c[0] - o.r < b[2] && o.c[1] + o.r > b[1] && o.c[1] - o.r < b[3]) ||
+      b[0] < -70 || b[2] > F.w + 70;
+    geo.forEach((q, i) => {
+      if (!q.c) { poses.push({x: 0, y: 0, anc: 'start'}); return; }
+      const [cx, cy] = q.c;
+      const dr = {x: cx + q.r + 14, y: cy + 4, anc: 'start' as const, b: [cx + q.r + 8, cy - 52, cx + q.r + 20 + q.w, cy + 48] as [number, number, number, number]};
+      const ga = {x: cx - q.r - 14, y: cy + 4, anc: 'end' as const, b: [cx - q.r - 20 - q.w, cy - 52, cx - q.r - 8, cy + 48] as [number, number, number, number]};
+      const ha = {x: cx, y: cy - q.r - 52, anc: 'middle' as const, b: [cx - q.w / 2, cy - q.r - 112, cx + q.w / 2, cy - q.r - 6] as [number, number, number, number]};
+      const ba = {x: cx, y: cy + q.r + 62, anc: 'middle' as const, b: [cx - q.w / 2, cy + q.r + 6, cx + q.w / 2, cy + q.r + 108] as [number, number, number, number]};
+      const ordre = cx > 560 ? [ga, dr, ba, ha] : [dr, ga, ba, ha];
+      const choix = ordre.find((o) => !touche(o.b, i)) || ordre[0];
+      pris.push(choix.b);
+      poses.push({x: choix.x, y: choix.y, anc: choix.anc});
+    });
+  }
   return (
     <AbsoluteFill>
       <Fond graine={g} />
@@ -349,13 +376,12 @@ export const GCarte: React.FC<SceneProps> = ({duree, mots, g, p}) => {
             const r = 14 + 46 * Math.sqrt(v / max);
             const der = v === max;
             const onde = prog(f, a, 40, E.sortie);
-            const gauche = c[0] > 560;
             return (
               <g key={i} opacity={pp > 0 ? 1 : 0}>
                 <circle cx={c[0]} cy={c[1]} r={r * (1 + onde * 1.6)} fill="none" stroke={der ? t.accent : t.papier} strokeWidth={3} opacity={1 - onde} />
                 <circle cx={c[0]} cy={c[1]} r={r * pp} fill={der ? t.accent : t.papier} opacity={0.92} />
-                <text x={c[0] + (gauche ? -r - 14 : r + 14)} y={c[1] + 4} textAnchor={gauche ? 'end' : 'start'} style={{fontFamily: t.titre, fontWeight: t.titreGraisse, fontSize: der ? 84 : 64, fill: der ? t.accent : t.texteFond}} opacity={pp}>+{brut} %</text>
-                <text x={c[0] + (gauche ? -r - 14 : r + 14)} y={c[1] + 40} textAnchor={gauche ? 'end' : 'start'} style={{fontFamily: t.doc, fontSize: 24, fill: t.attenue, textTransform: 'uppercase'}} opacity={pp}>{nom}</text>
+                <text x={poses[i].x} y={poses[i].y} textAnchor={poses[i].anc} style={{fontFamily: t.titre, fontWeight: t.titreGraisse, fontSize: der ? 84 : 64, fill: der ? t.accent : t.texteFond}} opacity={pp}>+{brut} %</text>
+                <text x={poses[i].x} y={poses[i].y + 36} textAnchor={poses[i].anc} style={{fontFamily: t.doc, fontSize: 24, fill: t.attenue, textTransform: 'uppercase'}} opacity={pp}>{nom}</text>
               </g>
             );
           })}

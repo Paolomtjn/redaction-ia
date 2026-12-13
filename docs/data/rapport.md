@@ -79,7 +79,8 @@ Ce que ça veut dire : une machine qui lit un texte **invente** la mélodie de l
 - **4 h 20 perdues cette nuit** : la première session avait lancé trop d'agents à la fois et a épuisé la limite d'utilisation à 01h28. Depuis 05h50, j'ai travaillé avec 2 agents au plus, sur un modèle moins coûteux.
 - **Le test du doute** scène par scène n'a été mené à fond que sur la vidéo de l'eau. Les cinq autres ont reçu la matière, une scène à personnages, des photos et un insert filmé, mais leurs écrans « liste » et « chiffre » ressemblent encore à des gabarits.
 - **La vidéo de présentation** attend ton texte.
-- **Les voix reconstruites des 6 vidéos en ligne** sont celles d'hier soir (méthode à une référence). La présidentielle garde un passage mal articulé (« aides au vote », scène 6).
+- **Les voix reconstruites des 6 vidéos en ligne** sont celles d'hier soir (méthode à une référence). Seule la scène 6 de la présidentielle a été refaite ce matin (« aides au vote » était mal articulé) ; d'après la transcription automatique le passage est maintenant correct, à vérifier à l'oreille.
+- **Sous-titres** : Getty, police, l'eau et le Samu (vraie voix) ont été re-rendues avec le réglage « une page par scène ». Les quatre autres vidéos en vraie voix ont l'ancien réglage : quelques pages de sous-titres restent à cheval sur deux scènes.
 - **Le rendu en vraie voix** réutilise les images prévues pour le texte court : dans quelques scènes, un encadré montre une citation que tu ne lis pas.
 - **Une erreur de ma part** : un fichier qui décrivait le découpage de ta lecture (des numéros de phrases et un bout de phrase transcrit, **aucun son**) est parti dans le dépôt public pendant un commit, et a été retiré au suivant. Il reste dans l'historique git. Dis-moi si tu veux que je nettoie l'historique.
 - Le dépôt pèse toujours lourd à cause des anciens MP4 : nettoyage de l'historique seulement avec ton accord.
