@@ -13,7 +13,7 @@ URL="https://github.com/Paolomtjn/redaction-ia/releases/download/$TAG/$S.mp4"
 D="docs/videos/$S"; mkdir -p "$D"
 ffmpeg -v error -y -ss 6.5 -i "$F" -frames:v 1 -vf scale=540:-2 -q:v 3 "$D/cover.jpg"
 DUREE=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$F")
-VOIX=$(python3 -c "import json;print('reconstruite' if json.load(open('motion/props/$S.json')).get('mentionVoix') else 'aucune')")
+VOIX=$(python3 -c "import json;p=json.load(open('motion/props/$S.json'));print(p.get('voix') or ('reconstruite' if p.get('mentionVoix') else 'aucune'))")
 python3 - "$D/meta.json" "$URL" "$DUREE" "$VOIX" <<'PY'
 import json, sys, os, datetime
 p, url, duree, voix = sys.argv[1:]
@@ -34,6 +34,8 @@ txt = txt.replace("Contrecoup", "Machinal").replace("Montage automatisé, musiqu
 add = ["—"]
 if props.get("mentionVoix"): add.append("Voix reconstruite par IA à partir de la voix de l'auteur.")
 if m: add.append(f"Musique : {m.get('attribution', m['titre'] + ' – ' + m['auteur'] + ' (CC BY 4.0)')}")
+for c in props.get("creditsPhotos", []): add.append(c)
+if props.get("creditsPhotos"): add.append("Photos retraitées (recadrage, bichromie tramée) par Machinal.")
 add.append("Sources : " + props.get("sources", ""))
 open(p, "w", encoding="utf-8").write(txt + "\n\n" + "\n".join(add) + "\n")
 PY

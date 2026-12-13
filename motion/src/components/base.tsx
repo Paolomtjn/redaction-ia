@@ -3,21 +3,15 @@ import {AbsoluteFill, Img, staticFile, useCurrentFrame, useVideoConfig, interpol
 import {noise2D} from '@remotion/noise';
 import {Piste} from '../theme';
 import {E, prog, rnd} from '../lib/anim';
+import {FondImprime} from './matiere';
 
 export const ThemeCtx = React.createContext<Piste>(null as any);
 export const useTheme = () => React.useContext(ThemeCtx);
 
-// Fond plein + trame d'impression + vignettage. Jamais de dégradé lisse "IA" : la profondeur vient de la trame.
-export const Fond: React.FC<{couleur?: string}> = ({couleur}) => {
+// Fond imprimé (voir matiere.tsx). Chaque scène en montre un autre morceau (graine).
+export const Fond: React.FC<{couleur?: string; graine?: number; trame?: number}> = ({couleur, graine = 0, trame}) => {
   const t = useTheme();
-  const f = useCurrentFrame();
-  return (
-    <AbsoluteFill style={{background: couleur || t.fond}}>
-      <AbsoluteFill style={{backgroundImage: `url(${staticFile('textures/trame.png')})`, backgroundSize: '512px', opacity: 0.07, mixBlendMode: 'overlay',
-        backgroundPosition: `${Math.sin(f / 90) * 6}px ${f * 0.15}px`}} />
-      <AbsoluteFill style={{boxShadow: `inset 0 0 360px 60px ${t.fondProfond}`}} />
-    </AbsoluteFill>
-  );
+  return <FondImprime couleur={couleur || t.fond} profond={t.fondProfond} graine={graine} trame={trame} />;
 };
 
 // Grain argentique qui bouge (8 images, changées toutes les 2 frames, décalage aléatoire)

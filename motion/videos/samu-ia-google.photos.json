@@ -1,0 +1,42 @@
+{
+ "video": "samu-ia-google",
+ "note": "Requêtes de photos par scène (anglais et français). Lu par outils/photos.py video. Champs facultatifs par scène : scene, sources, imposer, exclure, choix_manuel, raison_manuelle, personne_publique, marque_ok, detourer, traitement.",
+ "scenes": {
+  "s1": {
+   "scene": "s1",
+   "sujet": "Ambulance du Samu / SMUR",
+   "requetes": [
+    "ambulance SAMU France",
+    "SMUR véhicule",
+    "ambulance SMUR hôpital"
+   ]
+  },
+  "s2": {
+   "scene": "s2",
+   "sujet": "Salle de régulation du 15, standard téléphonique",
+   "requetes": [
+    "SAMU centre 15 régulation",
+    "centre de régulation SAMU",
+    "salle de régulation centre 15"
+   ]
+  },
+  "s4": {
+   "scene": "s4",
+   "sujet": "Smartphone tenu en main",
+   "requetes": [
+    "hand holding smartphone",
+    "smartphone in hand search",
+    "smartphone main"
+   ]
+  },
+  "s5": {
+   "scene": "s5",
+   "sujet": "Entrée des urgences d'un hôpital français",
+   "requetes": [
+    "urgences hôpital entrée France",
+    "service des urgences hôpital",
+    "entrée des urgences CHU"
+   ]
+  }
+ }
+}

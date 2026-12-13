@@ -22,6 +22,8 @@ PY = sys.executable
 sys.path.insert(0, str(ICI))
 import construire  # noqa: E402
 import nouveau_sujet  # noqa: E402
+import voix_studio  # noqa: E402
+import vrac  # noqa: E402
 
 RUSHES = ROOT.parent / "rushes"
 RUSH_MAX = 8 * 1024**3          # 8 Go : ~1 h 20 à 12 Mb/s
@@ -38,6 +40,9 @@ ACTIONS = {
     "veille": [PY, str(ROOT / "veille" / "run.py")],
     "construire": [PY, str(ICI / "construire.py")],
     "recuperer": ["bash", "-c", "git pull --rebase --autostash && " + PY + " outils/construire.py"],
+    # La vraie voix (page docs/voix.html) : {slug} = une vidéo du moteur, {import} = un dossier de ~/media-ia/voix/imports/
+    "monter-vraie-voix": [voix_studio.PY_VOIX, str(ICI / "voix_studio.py"), "monter", "{slug}"],
+    "decouper-enregistrement": [voix_studio.PY_VOIX, str(ICI / "voix_studio.py"), "decouper", "{import}"],
 }
 
 
@@ -125,8 +130,12 @@ class Gestion(http.server.SimpleHTTPRequestHandler):
 
     def do_GET(self):
         chemin = self.path.split("?")[0]
+        if chemin.startswith("/api/vrac/"):
+            return vrac.gerer(self, "GET", chemin)
         if chemin == "/api/etat":
             return self._json(200, {"studio": True})
+        if chemin == "/api/voix/etat":
+            return self._json(200, voix_studio.etat())
         if chemin == "/api/rushes":
             d = ROOT.parent / "rushes"
             L = sorted(p.name for p in d.iterdir() if p.suffix.lower() in (".mp4", ".mov", ".m4v", ".webm")) if d.exists() else []
@@ -138,6 +147,8 @@ class Gestion(http.server.SimpleHTTPRequestHandler):
 
     def do_POST(self):
         n = int(self.headers.get("Content-Length") or 0)
+        if self.path.split("?")[0].startswith("/api/vrac/"):
+            return vrac.gerer(self, "POST", self.path.split("?")[0], n)
         if self.path.split("?")[0] == "/api/rush":
             # Vidéo envoyée par la page « Studio d'enregistrement » (docs/enregistrer.html).
             # L'en-tête personnalisé oblige un site tiers à passer par une requête CORS préalable, que le studio refuse.
@@ -157,6 +168,8 @@ class Gestion(http.server.SimpleHTTPRequestHandler):
                 self.close_connection = True
                 return self._json(400, {"erreur": str(e)})
             return self._json(200, {"ok": True, "fichier": f.name, "taille": f.stat().st_size, "dossier": "~/media-ia/rushes/"})
+        if self.path.split("?")[0] in ("/api/voix/prise", "/api/voix/scene", "/api/voix/import"):
+            return self._voix_binaire(self.path.split("?")[0], n)
         try:
             corps = json.loads(self.rfile.read(n) or b"{}")
         except Exception:
@@ -184,15 +197,52 @@ class Gestion(http.server.SimpleHTTPRequestHandler):
                 if "/" in slug or ".." in slug:
                     return self._json(400, {"erreur": "sujet invalide"})
                 cmd = [c.replace("{slug}", slug) for c in ACTIONS[a]]
+                if a == "monter-vraie-voix":
+                    voix_studio.id_video(slug)   # ValueError si ce n'est pas une vidéo du moteur
+                if a == "decouper-enregistrement":
+                    voix_studio.preparer_import(corps.get("import", ""), corps.get("texte", ""))   # valide l'identifiant
+                    cmd = [c.replace("{import}", corps["import"]) for c in cmd]
                 if a == "facecam":
                     rush = Path(corps.get("rush", "")).name   # uniquement un fichier du dossier rushes/
                     if not rush or not (ROOT.parent / "rushes" / rush).exists():
                         return self._json(400, {"erreur": "rush introuvable dans ~/media-ia/rushes/"})
                     cmd += [str(ROOT.parent / "rushes" / rush), corps.get("titre", ""), corps.get("domaine", "")]
                 return self._json(200, {"job": lancer_job(cmd)})
+            if chemin == "/api/voix/voixoff":
+                # Range et cale les prises d'une vidéo (segments.json), sans lancer le montage.
+                video = voix_studio.id_video(corps.get("video", ""))
+                return self._json(200, {"job": lancer_job([voix_studio.PY_VOIX, str(ICI / "voix_studio.py"), "voixoff", video])})
+        except ValueError as e:
+            return self._json(400, {"erreur": str(e)})
         except Exception as e:
             return self._json(500, {"erreur": str(e)})
         return self._json(404, {"erreur": "inconnu"})
+
+    def _voix_binaire(self, chemin: str, n: int):
+        """Son envoyé par la page « Enregistrer ma voix » : une prise du corpus, une scène de voix off, ou un long
+        enregistrement déjà fait. Tout est rangé sous ~/media-ia/voix/ par outils/voix_studio.py (chemins confinés)."""
+        if self.headers.get("X-Machinal") != "voix":   # même garde que /api/rush : un site tiers ne peut pas l'envoyer
+            return self._json(403, {"erreur": "en-tête X-Machinal manquant"})
+        from urllib.parse import parse_qs, urlsplit
+        q = {k: v[0] for k, v in parse_qs(urlsplit(self.path).query).items()}
+        maxi = {"/api/voix/prise": voix_studio.PRISE_MAX, "/api/voix/scene": voix_studio.SCENE_MAX, "/api/voix/import": voix_studio.IMPORT_MAX}[chemin]
+        try:
+            if n <= 0 or n > maxi:
+                raise ValueError("fichier vide ou trop gros")
+            if chemin == "/api/voix/import":
+                return self._json(200, {"ok": True, "import": voix_studio.recevoir_import(self.rfile, n, q.get("nom", ""), q.get("ext", ""))})
+            octets = self.rfile.read(n)
+            if len(octets) != n:
+                raise ValueError("envoi interrompu")
+            if chemin == "/api/voix/prise":
+                return self._json(200, voix_studio.ranger_prise(octets, q.get("id", ""), essai=q.get("essai") == "1"))
+            return self._json(200, voix_studio.ranger_scene(octets, q.get("video", ""), q.get("scene", "")))
+        except ValueError as e:
+            self.close_connection = True
+            return self._json(400, {"erreur": str(e)})
+        except Exception as e:
+            self.close_connection = True
+            return self._json(500, {"erreur": str(e)})
 
 
 def main() -> None:

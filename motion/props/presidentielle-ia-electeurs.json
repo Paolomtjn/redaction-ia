@@ -4,43 +4,1359 @@
  "segments": [
   {
    "id": "s1",
-   "duree": 10.833333333333334,
-   "mots": []
+   "fichier": "voix/presidentielle-ia-electeurs/s1.wav",
+   "duree": 10.81,
+   "mots": [
+    {
+     "mot": "Près",
+     "debut": 0,
+     "fin": 0.16
+    },
+    {
+     "mot": "d'un",
+     "debut": 0.16,
+     "fin": 0.3
+    },
+    {
+     "mot": "Français",
+     "debut": 0.3,
+     "fin": 0.56
+    },
+    {
+     "mot": "sur",
+     "debut": 0.56,
+     "fin": 0.82
+    },
+    {
+     "mot": "deux",
+     "debut": 0.82,
+     "fin": 1.1
+    },
+    {
+     "mot": "pourrait",
+     "debut": 1.36,
+     "fin": 1.64
+    },
+    {
+     "mot": "demander",
+     "debut": 1.64,
+     "fin": 2.08
+    },
+    {
+     "mot": "de",
+     "debut": 2.08,
+     "fin": 2.36
+    },
+    {
+     "mot": "l'aide",
+     "debut": 2.36,
+     "fin": 2.64
+    },
+    {
+     "mot": "à",
+     "debut": 2.64,
+     "fin": 2.88
+    },
+    {
+     "mot": "une",
+     "debut": 2.88,
+     "fin": 3.228
+    },
+    {
+     "mot": "IA",
+     "debut": 3.228,
+     "fin": 3.46
+    },
+    {
+     "mot": "pour",
+     "debut": 3.46,
+     "fin": 3.82
+    },
+    {
+     "mot": "choisir",
+     "debut": 3.82,
+     "fin": 4.18
+    },
+    {
+     "mot": "son",
+     "debut": 4.18,
+     "fin": 4.28
+    },
+    {
+     "mot": "président.",
+     "debut": 4.28,
+     "fin": 4.68
+    },
+    {
+     "mot": "Ou",
+     "debut": 4.94,
+     "fin": 5.04
+    },
+    {
+     "mot": "un",
+     "debut": 5.04,
+     "fin": 5.3
+    },
+    {
+     "mot": "sur",
+     "debut": 5.3,
+     "fin": 5.44
+    },
+    {
+     "mot": "quatre,",
+     "debut": 5.44,
+     "fin": 5.8
+    },
+    {
+     "mot": "selon",
+     "debut": 6.1,
+     "fin": 6.48
+    },
+    {
+     "mot": "d'autres",
+     "debut": 6.48,
+     "fin": 6.74
+    },
+    {
+     "mot": "titres.",
+     "debut": 6.74,
+     "fin": 7.4
+    },
+    {
+     "mot": "Lequel",
+     "debut": 8.14,
+     "fin": 8.74
+    },
+    {
+     "mot": "croire ?",
+     "debut": 8.74,
+     "fin": 9.3
+    }
+   ],
+   "fidelite": 0.929,
+   "mots_par_seconde": 2.41,
+   "texte": "Près d'un Français sur deux pourrait demander de l'aide à une IA pour choisir son président. Ou un sur quatre, selon d'autres titres. Lequel croire ?",
+   "texte_prononce": "Près d'un Français sur deux pourrait demander de l'aide à une i-a pour choisir son président. Ou un sur quatre, selon d'autres titres. Lequel croire ?",
+   "transcription": "près d 'un Français sur deux, pourrait demander de l 'aide à Uni A pour choisir son président. Ou un sur quatre, selon d 'autres titres, est lequel croire."
   },
   {
    "id": "s2",
-   "duree": 13.75,
-   "mots": []
+   "fichier": "voix/presidentielle-ia-electeurs/s2.wav",
+   "duree": 12.05,
+   "mots": [
+    {
+     "mot": "Le",
+     "debut": 0,
+     "fin": 0.16
+    },
+    {
+     "mot": "sondage",
+     "debut": 0.16,
+     "fin": 0.62
+    },
+    {
+     "mot": "vient",
+     "debut": 0.62,
+     "fin": 0.84
+    },
+    {
+     "mot": "de",
+     "debut": 0.84,
+     "fin": 1.04
+    },
+    {
+     "mot": "Toluna",
+     "debut": 1.04,
+     "fin": 1.5
+    },
+    {
+     "mot": "Harris",
+     "debut": 1.5,
+     "fin": 1.88
+    },
+    {
+     "mot": "Interactive,",
+     "debut": 1.88,
+     "fin": 2.74
+    },
+    {
+     "mot": "pour",
+     "debut": 2.74,
+     "fin": 3.36
+    },
+    {
+     "mot": "le",
+     "debut": 3.36,
+     "fin": 3.52
+    },
+    {
+     "mot": "think",
+     "debut": 3.52,
+     "fin": 3.78
+    },
+    {
+     "mot": "tank",
+     "debut": 3.78,
+     "fin": 4.02
+    },
+    {
+     "mot": "Terra",
+     "debut": 4.02,
+     "fin": 4.28
+    },
+    {
+     "mot": "Nova :",
+     "debut": 4.28,
+     "fin": 4.64
+    },
+    {
+     "mot": "deux",
+     "debut": 5.16,
+     "fin": 5.284
+    },
+    {
+     "mot": "mille",
+     "debut": 5.284,
+     "fin": 5.491
+    },
+    {
+     "mot": "quatre",
+     "debut": 5.491,
+     "fin": 5.74
+    },
+    {
+     "mot": "cent",
+     "debut": 5.74,
+     "fin": 5.906
+    },
+    {
+     "mot": "trente-cinq",
+     "debut": 5.906,
+     "fin": 6.32
+    },
+    {
+     "mot": "Français",
+     "debut": 6.32,
+     "fin": 6.86
+    },
+    {
+     "mot": "interrogés",
+     "debut": 6.86,
+     "fin": 7.58
+    },
+    {
+     "mot": "début",
+     "debut": 7.58,
+     "fin": 7.8
+    },
+    {
+     "mot": "décembre.",
+     "debut": 7.8,
+     "fin": 8.26
+    },
+    {
+     "mot": "Chez",
+     "debut": 8.54,
+     "fin": 8.78
+    },
+    {
+     "mot": "les",
+     "debut": 8.78,
+     "fin": 8.84
+    },
+    {
+     "mot": "dix-huit",
+     "debut": 8.84,
+     "fin": 9.12
+    },
+    {
+     "mot": "trente-quatre",
+     "debut": 9.12,
+     "fin": 9.56
+    },
+    {
+     "mot": "ans,",
+     "debut": 9.56,
+     "fin": 9.78
+    },
+    {
+     "mot": "c'est",
+     "debut": 10.26,
+     "fin": 10.4
+    },
+    {
+     "mot": "environ",
+     "debut": 10.4,
+     "fin": 10.7
+    },
+    {
+     "mot": "sept",
+     "debut": 10.7,
+     "fin": 11.14
+    },
+    {
+     "mot": "sur",
+     "debut": 11.14,
+     "fin": 11.54
+    },
+    {
+     "mot": "dix.",
+     "debut": 11.54,
+     "fin": 11.82
+    }
+   ],
+   "fidelite": 1,
+   "mots_par_seconde": 2.74,
+   "texte": "Le sondage vient de Toluna Harris Interactive, pour le think tank Terra Nova : deux mille quatre cent trente-cinq Français interrogés début décembre. Chez les dix-huit trente-quatre ans, c'est environ sept sur dix.",
+   "texte_prononce": "Le sondage vient de Toluna Harris Interactive, pour le think tank Terra Nova : deux mille quatre cent trente-cinq Français interrogés début décembre. Chez les dix-huit trente-quatre ans, c'est environ sept sur dix.",
+   "transcription": "Le sondage vient de Toluna Harris interactive pour le Think Tank Terra Nova, deux mille quatre cent trente-cinq Français interrogés début décembre. Chez les dix-huit -trente-quatre ans, c 'est environ sept sur dix."
   },
   {
    "id": "s3",
-   "duree": 11.666666666666668,
-   "mots": []
+   "fichier": "voix/presidentielle-ia-electeurs/s3.wav",
+   "duree": 10.59,
+   "mots": [
+    {
+     "mot": "Aux",
+     "debut": 0,
+     "fin": 0.125
+    },
+    {
+     "mot": "municipales",
+     "debut": 0.125,
+     "fin": 0.54
+    },
+    {
+     "mot": "de",
+     "debut": 0.54,
+     "fin": 0.82
+    },
+    {
+     "mot": "mars,",
+     "debut": 0.82,
+     "fin": 1.12
+    },
+    {
+     "mot": "seize",
+     "debut": 1.54,
+     "fin": 1.9
+    },
+    {
+     "mot": "pour",
+     "debut": 1.9,
+     "fin": 2.02
+    },
+    {
+     "mot": "cent",
+     "debut": 2.02,
+     "fin": 2.14
+    },
+    {
+     "mot": "des",
+     "debut": 2.14,
+     "fin": 2.52
+    },
+    {
+     "mot": "électeurs",
+     "debut": 2.52,
+     "fin": 3.14
+    },
+    {
+     "mot": "avaient",
+     "debut": 3.14,
+     "fin": 3.56
+    },
+    {
+     "mot": "déjà",
+     "debut": 3.56,
+     "fin": 3.82
+    },
+    {
+     "mot": "interrogé",
+     "debut": 3.82,
+     "fin": 4.6
+    },
+    {
+     "mot": "une",
+     "debut": 4.6,
+     "fin": 4.82
+    },
+    {
+     "mot": "IA",
+     "debut": 4.82,
+     "fin": 5.1
+    },
+    {
+     "mot": "avant",
+     "debut": 5.1,
+     "fin": 5.4
+    },
+    {
+     "mot": "de",
+     "debut": 5.4,
+     "fin": 5.54
+    },
+    {
+     "mot": "voter.",
+     "debut": 5.54,
+     "fin": 5.78
+    },
+    {
+     "mot": "Mais",
+     "debut": 6.42,
+     "fin": 6.94
+    },
+    {
+     "mot": "là,",
+     "debut": 6.94,
+     "fin": 7.12
+    },
+    {
+     "mot": "c'était",
+     "debut": 7.36,
+     "fin": 7.68
+    },
+    {
+     "mot": "un",
+     "debut": 7.68,
+     "fin": 7.98
+    },
+    {
+     "mot": "usage",
+     "debut": 7.98,
+     "fin": 8.2
+    },
+    {
+     "mot": "réel.",
+     "debut": 8.2,
+     "fin": 8.82
+    },
+    {
+     "mot": "Cette",
+     "debut": 8.98,
+     "fin": 9.12
+    },
+    {
+     "mot": "fois,",
+     "debut": 9.12,
+     "fin": 9.36
+    },
+    {
+     "mot": "c'est",
+     "debut": 9.7,
+     "fin": 9.92
+    },
+    {
+     "mot": "une",
+     "debut": 9.92,
+     "fin": 10.04
+    },
+    {
+     "mot": "intention.",
+     "debut": 10.04,
+     "fin": 10.34
+    }
+   ],
+   "fidelite": 0.933,
+   "mots_par_seconde": 2.64,
+   "texte": "Aux municipales de mars, seize pour cent des électeurs avaient déjà interrogé une IA avant de voter. Mais là, c'était un usage réel. Cette fois, c'est une intention.",
+   "texte_prononce": "Aux municipales de mars, seize pour cent des électeurs avaient déjà interrogé une i-a avant de voter. Mais là, c'était un usage réel. Cette fois, c'est une intention.",
+   "transcription": "au municipal de mars, seize pour cent des électeurs avaient déjà interrogé une IA avant de voter. Mais là, c 'était un usage réel. Cette fois, c 'est une intention."
   },
   {
    "id": "s4",
-   "duree": 14.166666666666668,
-   "mots": []
+   "fichier": "voix/presidentielle-ia-electeurs/s4.wav",
+   "duree": 12.6,
+   "mots": [
+    {
+     "mot": "Les",
+     "debut": 0,
+     "fin": 0.16
+    },
+    {
+     "mot": "deux",
+     "debut": 0.16,
+     "fin": 0.36
+    },
+    {
+     "mot": "chiffres",
+     "debut": 0.36,
+     "fin": 0.82
+    },
+    {
+     "mot": "sont",
+     "debut": 0.82,
+     "fin": 1.1
+    },
+    {
+     "mot": "justes.",
+     "debut": 1.1,
+     "fin": 1.68
+    },
+    {
+     "mot": "Quarante-deux",
+     "debut": 1.72,
+     "fin": 2.1
+    },
+    {
+     "mot": "pour",
+     "debut": 2.1,
+     "fin": 2.37
+    },
+    {
+     "mot": "cent",
+     "debut": 2.37,
+     "fin": 2.64
+    },
+    {
+     "mot": "veulent",
+     "debut": 2.64,
+     "fin": 3.1
+    },
+    {
+     "mot": "consulter",
+     "debut": 3.1,
+     "fin": 3.66
+    },
+    {
+     "mot": "une",
+     "debut": 3.66,
+     "fin": 3.84
+    },
+    {
+     "mot": "IA,",
+     "debut": 3.84,
+     "fin": 4.08
+    },
+    {
+     "mot": "y",
+     "debut": 4.64,
+     "fin": 4.66
+    },
+    {
+     "mot": "compris",
+     "debut": 4.66,
+     "fin": 4.98
+    },
+    {
+     "mot": "pour",
+     "debut": 4.98,
+     "fin": 5.22
+    },
+    {
+     "mot": "conforter",
+     "debut": 5.22,
+     "fin": 5.72
+    },
+    {
+     "mot": "un",
+     "debut": 5.72,
+     "fin": 5.96
+    },
+    {
+     "mot": "choix",
+     "debut": 5.96,
+     "fin": 6.12
+    },
+    {
+     "mot": "déjà",
+     "debut": 6.12,
+     "fin": 6.36
+    },
+    {
+     "mot": "fait.",
+     "debut": 6.36,
+     "fin": 6.62
+    },
+    {
+     "mot": "Le",
+     "debut": 7.28,
+     "fin": 7.68
+    },
+    {
+     "mot": "quart",
+     "debut": 7.68,
+     "fin": 7.86
+    },
+    {
+     "mot": "compte",
+     "debut": 7.86,
+     "fin": 8.16
+    },
+    {
+     "mot": "sur",
+     "debut": 8.16,
+     "fin": 8.34
+    },
+    {
+     "mot": "elle",
+     "debut": 8.34,
+     "fin": 8.48
+    },
+    {
+     "mot": "pour",
+     "debut": 8.48,
+     "fin": 8.68
+    },
+    {
+     "mot": "trancher.",
+     "debut": 8.68,
+     "fin": 9.14
+    },
+    {
+     "mot": "C'est",
+     "debut": 9.5,
+     "fin": 9.62
+    },
+    {
+     "mot": "là",
+     "debut": 9.62,
+     "fin": 9.8
+    },
+    {
+     "mot": "que",
+     "debut": 9.8,
+     "fin": 10.34
+    },
+    {
+     "mot": "l'influence",
+     "debut": 10.34,
+     "fin": 10.88
+    },
+    {
+     "mot": "peut",
+     "debut": 10.88,
+     "fin": 11.22
+    },
+    {
+     "mot": "se",
+     "debut": 11.22,
+     "fin": 11.36
+    },
+    {
+     "mot": "jouer.",
+     "debut": 11.36,
+     "fin": 11.56
+    }
+   ],
+   "fidelite": 1,
+   "mots_par_seconde": 2.7,
+   "texte": "Les deux chiffres sont justes. Quarante-deux pour cent veulent consulter une IA, y compris pour conforter un choix déjà fait. Le quart compte sur elle pour trancher. C'est là que l'influence peut se jouer.",
+   "texte_prononce": "Les deux chiffres sont justes. Quarante-deux pour cent veulent consulter une i-a, y compris pour conforter un choix déjà fait. Le quart compte sur elle pour trancher. C'est là que l'influence peut se jouer.",
+   "transcription": "Les deux chiffres sont justes. quarante-deux pour cent veulent consulter une IA, y compris pour conforter un choix déjà fait. Le quart compte sur elle pour trancher. C 'est là que l 'influence peut se jouer."
   },
   {
    "id": "s5",
-   "duree": 15,
-   "mots": []
+   "fichier": "voix/presidentielle-ia-electeurs/s5.wav",
+   "duree": 15.31,
+   "mots": [
+    {
+     "mot": "Or",
+     "debut": 0,
+     "fin": 0.34
+    },
+    {
+     "mot": "un",
+     "debut": 0.66,
+     "fin": 0.76
+    },
+    {
+     "mot": "chatbot",
+     "debut": 0.76,
+     "fin": 1.26
+    },
+    {
+     "mot": "prend",
+     "debut": 1.26,
+     "fin": 2
+    },
+    {
+     "mot": "un",
+     "debut": 2,
+     "fin": 2.18
+    },
+    {
+     "mot": "ton",
+     "debut": 2.18,
+     "fin": 2.34
+    },
+    {
+     "mot": "assuré,",
+     "debut": 2.34,
+     "fin": 2.96
+    },
+    {
+     "mot": "même",
+     "debut": 2.96,
+     "fin": 3.4
+    },
+    {
+     "mot": "quand",
+     "debut": 3.4,
+     "fin": 3.62
+    },
+    {
+     "mot": "il",
+     "debut": 3.62,
+     "fin": 3.76
+    },
+    {
+     "mot": "se",
+     "debut": 3.76,
+     "fin": 3.9
+    },
+    {
+     "mot": "trompe.",
+     "debut": 3.9,
+     "fin": 4.28
+    },
+    {
+     "mot": "En",
+     "debut": 4.5,
+     "fin": 4.6
+    },
+    {
+     "mot": "septembre,",
+     "debut": 4.6,
+     "fin": 5.18
+    },
+    {
+     "mot": "la",
+     "debut": 5.64,
+     "fin": 5.74
+    },
+    {
+     "mot": "Fondation",
+     "debut": 5.74,
+     "fin": 6.2
+    },
+    {
+     "mot": "Jean-Jaurès",
+     "debut": 6.2,
+     "fin": 6.82
+    },
+    {
+     "mot": "a",
+     "debut": 6.82,
+     "fin": 7.26
+    },
+    {
+     "mot": "interrogé",
+     "debut": 7.26,
+     "fin": 7.88
+    },
+    {
+     "mot": "ChatGPT",
+     "debut": 7.88,
+     "fin": 8.58
+    },
+    {
+     "mot": "et",
+     "debut": 8.58,
+     "fin": 8.86
+    },
+    {
+     "mot": "Perplexity",
+     "debut": 8.86,
+     "fin": 9.54
+    },
+    {
+     "mot": "sur",
+     "debut": 9.54,
+     "fin": 9.74
+    },
+    {
+     "mot": "la",
+     "debut": 9.74,
+     "fin": 9.86
+    },
+    {
+     "mot": "campagne.",
+     "debut": 9.86,
+     "fin": 10.34
+    },
+    {
+     "mot": "Les",
+     "debut": 11.08,
+     "fin": 11.3
+    },
+    {
+     "mot": "mouvements",
+     "debut": 11.3,
+     "fin": 11.68
+    },
+    {
+     "mot": "de",
+     "debut": 11.68,
+     "fin": 11.76
+    },
+    {
+     "mot": "la",
+     "debut": 11.76,
+     "fin": 11.86
+    },
+    {
+     "mot": "campagne,",
+     "debut": 11.86,
+     "fin": 12.4
+    },
+    {
+     "mot": "ralliements",
+     "debut": 12.74,
+     "fin": 13.18
+    },
+    {
+     "mot": "et",
+     "debut": 13.18,
+     "fin": 13.38
+    },
+    {
+     "mot": "candidatures,",
+     "debut": 13.38,
+     "fin": 14.1
+    },
+    {
+     "mot": "étaient",
+     "debut": 14.1,
+     "fin": 14.6
+    },
+    {
+     "mot": "mal",
+     "debut": 14.6,
+     "fin": 14.86
+    },
+    {
+     "mot": "saisis.",
+     "debut": 14.86,
+     "fin": 15.28
+    }
+   ],
+   "fidelite": 1,
+   "mots_par_seconde": 2.35,
+   "texte": "Or un chatbot prend un ton assuré, même quand il se trompe. En septembre, la Fondation Jean-Jaurès a interrogé ChatGPT et Perplexity sur la campagne. Les mouvements de la campagne, ralliements et candidatures, étaient mal saisis.",
+   "texte_prononce": "Or un tchatte-botte prend un ton assuré, même quand il se trompe. En septembre, la Fondation Jean-Jaurès a interrogé tchat-gé-pé-té et Perplexity sur la campagne. Les mouvements de la campagne, ralliements et candidatures, étaient mal saisis.",
+   "transcription": "Or, un chatbot prend un ton assuré même quand il se trompe. En septembre, la Fondation Jean -Jaurès a interrogé ChatGPT et Perplexity sur la campagne. Les mouvements de la campagne, ralliements et candidatures étaient mal saisis."
   },
   {
    "id": "s6",
-   "duree": 15.833333333333334,
-   "mots": []
+   "fichier": "voix/presidentielle-ia-electeurs/s6.wav",
+   "duree": 15.11,
+   "mots": [
+    {
+     "mot": "Aux",
+     "debut": 0,
+     "fin": 0.18
+    },
+    {
+     "mot": "Pays-Bas,",
+     "debut": 0.18,
+     "fin": 0.58
+    },
+    {
+     "mot": "l'autorité",
+     "debut": 1.02,
+     "fin": 1.68
+    },
+    {
+     "mot": "des",
+     "debut": 1.68,
+     "fin": 1.82
+    },
+    {
+     "mot": "données",
+     "debut": 1.82,
+     "fin": 2.08
+    },
+    {
+     "mot": "a",
+     "debut": 2.08,
+     "fin": 2.26
+    },
+    {
+     "mot": "testé",
+     "debut": 2.26,
+     "fin": 2.62
+    },
+    {
+     "mot": "quatre",
+     "debut": 2.62,
+     "fin": 2.86
+    },
+    {
+     "mot": "chatbots",
+     "debut": 2.86,
+     "fin": 3.36
+    },
+    {
+     "mot": "comme",
+     "debut": 3.36,
+     "fin": 3.56
+    },
+    {
+     "mot": "aides",
+     "debut": 3.56,
+     "fin": 3.896
+    },
+    {
+     "mot": "au",
+     "debut": 3.896,
+     "fin": 4.064
+    },
+    {
+     "mot": "vote.",
+     "debut": 4.064,
+     "fin": 4.4
+    },
+    {
+     "mot": "Dans",
+     "debut": 4.4,
+     "fin": 4.44
+    },
+    {
+     "mot": "plus",
+     "debut": 4.44,
+     "fin": 4.68
+    },
+    {
+     "mot": "de",
+     "debut": 4.68,
+     "fin": 4.84
+    },
+    {
+     "mot": "cinquante-six",
+     "debut": 4.84,
+     "fin": 5.34
+    },
+    {
+     "mot": "pour",
+     "debut": 5.34,
+     "fin": 5.49
+    },
+    {
+     "mot": "cent",
+     "debut": 5.49,
+     "fin": 5.64
+    },
+    {
+     "mot": "des",
+     "debut": 5.64,
+     "fin": 5.94
+    },
+    {
+     "mot": "cas,",
+     "debut": 5.94,
+     "fin": 6.18
+    },
+    {
+     "mot": "ils",
+     "debut": 6.18,
+     "fin": 6.51
+    },
+    {
+     "mot": "désignaient",
+     "debut": 6.51,
+     "fin": 7.72
+    },
+    {
+     "mot": "l'un",
+     "debut": 7.72,
+     "fin": 8.04
+    },
+    {
+     "mot": "des",
+     "debut": 8.04,
+     "fin": 8.18
+    },
+    {
+     "mot": "deux",
+     "debut": 8.18,
+     "fin": 8.4
+    },
+    {
+     "mot": "mêmes",
+     "debut": 8.4,
+     "fin": 8.58
+    },
+    {
+     "mot": "partis,",
+     "debut": 8.58,
+     "fin": 9.06
+    },
+    {
+     "mot": "situés",
+     "debut": 9.06,
+     "fin": 9.94
+    },
+    {
+     "mot": "aux",
+     "debut": 9.94,
+     "fin": 10.14
+    },
+    {
+     "mot": "deux",
+     "debut": 10.14,
+     "fin": 10.38
+    },
+    {
+     "mot": "pôles",
+     "debut": 10.38,
+     "fin": 10.62
+    },
+    {
+     "mot": "opposés.",
+     "debut": 10.62,
+     "fin": 11.06
+    },
+    {
+     "mot": "Le",
+     "debut": 11.32,
+     "fin": 11.42
+    },
+    {
+     "mot": "centre",
+     "debut": 11.42,
+     "fin": 11.8
+    },
+    {
+     "mot": "était",
+     "debut": 11.8,
+     "fin": 12.38
+    },
+    {
+     "mot": "presque",
+     "debut": 12.38,
+     "fin": 12.78
+    },
+    {
+     "mot": "invisible.",
+     "debut": 12.78,
+     "fin": 13.34
+    }
+   ],
+   "fidelite": 0.857,
+   "mots_par_seconde": 2.51,
+   "texte": "Aux Pays-Bas, l'autorité des données a testé quatre chatbots comme aides au vote. Dans plus de cinquante-six pour cent des cas, ils désignaient l'un des deux mêmes partis, situés aux deux pôles opposés. Le centre était presque invisible.",
+   "texte_prononce": "Aux Pays-Bas, l'autorité des données a testé quatre chatbots comme aides au vote. Dans plus de cinquante-six pour cent des cas, ils désignaient l'un des deux mêmes partis, situés aux deux pôles opposés. Le centre était presque invisible.",
+   "transcription": "au Pays -Bas, l 'autorité des données a testé quatre chatbots comme Edzovote. Dans plus de cinquante-six pour cent des cas, il désignait l 'un des deux mêmes partis situés aux deux pôles opposés. Le centre était presque invisible."
   },
   {
    "id": "s7",
-   "duree": 14.166666666666668,
-   "mots": []
+   "fichier": "voix/presidentielle-ia-electeurs/s7.wav",
+   "duree": 11.08,
+   "mots": [
+    {
+     "mot": "Prudence,",
+     "debut": 0,
+     "fin": 0.52
+    },
+    {
+     "mot": "pourtant.",
+     "debut": 0.52,
+     "fin": 0.9
+    },
+    {
+     "mot": "Ce",
+     "debut": 1.24,
+     "fin": 1.34
+    },
+    {
+     "mot": "sondage",
+     "debut": 1.34,
+     "fin": 1.82
+    },
+    {
+     "mot": "mesure",
+     "debut": 1.82,
+     "fin": 2.1
+    },
+    {
+     "mot": "une",
+     "debut": 2.1,
+     "fin": 2.28
+    },
+    {
+     "mot": "intention,",
+     "debut": 2.28,
+     "fin": 2.64
+    },
+    {
+     "mot": "pas",
+     "debut": 2.88,
+     "fin": 3.06
+    },
+    {
+     "mot": "un",
+     "debut": 3.06,
+     "fin": 3.22
+    },
+    {
+     "mot": "vote.",
+     "debut": 3.22,
+     "fin": 3.5
+    },
+    {
+     "mot": "Le",
+     "debut": 3.78,
+     "fin": 3.92
+    },
+    {
+     "mot": "libellé",
+     "debut": 3.92,
+     "fin": 4.28
+    },
+    {
+     "mot": "exact",
+     "debut": 4.28,
+     "fin": 4.68
+    },
+    {
+     "mot": "de",
+     "debut": 4.68,
+     "fin": 5
+    },
+    {
+     "mot": "la",
+     "debut": 5,
+     "fin": 5.12
+    },
+    {
+     "mot": "question",
+     "debut": 5.12,
+     "fin": 5.48
+    },
+    {
+     "mot": "n'est",
+     "debut": 5.48,
+     "fin": 6.12
+    },
+    {
+     "mot": "pas",
+     "debut": 6.12,
+     "fin": 6.28
+    },
+    {
+     "mot": "publié.",
+     "debut": 6.28,
+     "fin": 6.84
+    },
+    {
+     "mot": "Et",
+     "debut": 6.84,
+     "fin": 7.02
+    },
+    {
+     "mot": "près",
+     "debut": 7.02,
+     "fin": 7.3
+    },
+    {
+     "mot": "d'un",
+     "debut": 7.3,
+     "fin": 7.44
+    },
+    {
+     "mot": "Français",
+     "debut": 7.44,
+     "fin": 7.74
+    },
+    {
+     "mot": "sur",
+     "debut": 7.74,
+     "fin": 8.02
+    },
+    {
+     "mot": "deux",
+     "debut": 8.02,
+     "fin": 8.26
+    },
+    {
+     "mot": "doute",
+     "debut": 8.26,
+     "fin": 9
+    },
+    {
+     "mot": "que",
+     "debut": 9,
+     "fin": 9.1
+    },
+    {
+     "mot": "l'IA",
+     "debut": 9.1,
+     "fin": 9.26
+    },
+    {
+     "mot": "sache",
+     "debut": 9.26,
+     "fin": 9.83
+    },
+    {
+     "mot": "trier",
+     "debut": 9.83,
+     "fin": 10.4
+    },
+    {
+     "mot": "le",
+     "debut": 10.4,
+     "fin": 10.52
+    },
+    {
+     "mot": "vrai",
+     "debut": 10.52,
+     "fin": 10.68
+    },
+    {
+     "mot": "du",
+     "debut": 10.68,
+     "fin": 10.82
+    },
+    {
+     "mot": "faux.",
+     "debut": 10.82,
+     "fin": 11
+    }
+   ],
+   "fidelite": 0.865,
+   "mots_par_seconde": 3.07,
+   "texte": "Prudence, pourtant. Ce sondage mesure une intention, pas un vote. Le libellé exact de la question n'est pas publié. Et près d'un Français sur deux doute que l'IA sache trier le vrai du faux.",
+   "texte_prononce": "Prudence, pourtant. Ce sondage mesure une intention, pas un vote. Le libellé exact de la question n'est pas publié. Et près d'un Français sur deux doute que l'i-a sache trier le vrai du faux.",
+   "transcription": "prudence pourtant. Ce sondage mesure une intention, pas un vote. Le libellé exact de la question n 'est pas publié et prête un français sur deux doutes que l 'IASH triait le vrai du faux."
   },
   {
    "id": "s8",
-   "duree": 10.416666666666668,
-   "mots": []
+   "fichier": "voix/presidentielle-ia-electeurs/s8.wav",
+   "duree": 8.08,
+   "mots": [
+    {
+     "mot": "Une",
+     "debut": 0,
+     "fin": 0.28
+    },
+    {
+     "mot": "IA",
+     "debut": 0.28,
+     "fin": 0.82
+    },
+    {
+     "mot": "ne",
+     "debut": 0.82,
+     "fin": 1.32
+    },
+    {
+     "mot": "vote",
+     "debut": 1.32,
+     "fin": 1.48
+    },
+    {
+     "mot": "pas",
+     "debut": 1.48,
+     "fin": 1.7
+    },
+    {
+     "mot": "à",
+     "debut": 1.7,
+     "fin": 1.86
+    },
+    {
+     "mot": "ta",
+     "debut": 1.86,
+     "fin": 1.9
+    },
+    {
+     "mot": "place.",
+     "debut": 1.9,
+     "fin": 2.28
+    },
+    {
+     "mot": "Mais",
+     "debut": 2.7,
+     "fin": 3.34
+    },
+    {
+     "mot": "elle",
+     "debut": 3.34,
+     "fin": 3.48
+    },
+    {
+     "mot": "choisit",
+     "debut": 3.48,
+     "fin": 3.94
+    },
+    {
+     "mot": "ce",
+     "debut": 3.94,
+     "fin": 4.28
+    },
+    {
+     "mot": "que",
+     "debut": 4.28,
+     "fin": 4.42
+    },
+    {
+     "mot": "tu",
+     "debut": 4.42,
+     "fin": 4.58
+    },
+    {
+     "mot": "lis",
+     "debut": 4.58,
+     "fin": 4.82
+    },
+    {
+     "mot": "avant",
+     "debut": 4.82,
+     "fin": 5.18
+    },
+    {
+     "mot": "de",
+     "debut": 5.18,
+     "fin": 5.36
+    },
+    {
+     "mot": "voter.",
+     "debut": 5.36,
+     "fin": 5.62
+    },
+    {
+     "mot": "Reste",
+     "debut": 5.9,
+     "fin": 6.22
+    },
+    {
+     "mot": "à",
+     "debut": 6.22,
+     "fin": 6.32
+    },
+    {
+     "mot": "savoir",
+     "debut": 6.32,
+     "fin": 6.64
+    },
+    {
+     "mot": "qui",
+     "debut": 6.64,
+     "fin": 7
+    },
+    {
+     "mot": "choisit",
+     "debut": 7,
+     "fin": 7.38
+    },
+    {
+     "mot": "pour",
+     "debut": 7.38,
+     "fin": 7.58
+    },
+    {
+     "mot": "elle.",
+     "debut": 7.58,
+     "fin": 7.78
+    }
+   ],
+   "fidelite": 0.96,
+   "mots_par_seconde": 2.85,
+   "texte": "Une IA ne vote pas à ta place. Mais elle choisit ce que tu lis avant de voter. Reste à savoir qui choisit pour elle.",
+   "texte_prononce": "Une i-a ne vote pas à ta place. Mais elle choisit ce que tu lis avant de voter. Reste à savoir qui choisit pour elle.",
+   "transcription": "une IA ne vote pas à ta place, mais elle choisit ce que tu dis avant de voter. Reste à savoir qui choisit pour elle. En faux,"
   }
  ],
  "plan": [
@@ -53,51 +1369,51 @@
   {
    "id": "s2",
    "debut": 356,
-   "duree": 425,
+   "duree": 375,
    "transition": "poussee"
   },
   {
    "id": "s3",
-   "debut": 781,
-   "duree": 375,
+   "debut": 731,
+   "duree": 331,
    "transition": "page"
   },
   {
    "id": "s4",
-   "debut": 1156,
-   "duree": 450,
+   "debut": 1062,
+   "duree": 394,
    "transition": "balayage"
   },
   {
    "id": "s5",
-   "debut": 1606,
+   "debut": 1456,
    "duree": 475,
    "transition": "zoom"
   },
   {
    "id": "s6",
-   "debut": 2081,
-   "duree": 500,
+   "debut": 1931,
+   "duree": 475,
    "transition": "poussee"
   },
   {
    "id": "s7",
-   "debut": 2581,
-   "duree": 450,
+   "debut": 2406,
+   "duree": 350,
    "transition": "page"
   },
   {
    "id": "s8",
-   "debut": 3031,
-   "duree": 326,
+   "debut": 2756,
+   "duree": 256,
    "transition": "zoom"
   }
  ],
- "total": 3441,
+ "total": 3096,
  "finDuree": 84,
  "musique": {
   "fichier": "musique/demi-mystere.mp3",
-  "volume": 0.5,
+  "volume": 0.26,
   "sousVoix": 0.07,
   "debut": 0
  },
@@ -116,7 +1432,8 @@
  ],
  "silences": [],
  "sources": "Terra Nova, Toluna Harris Interactive, franceinfo, Fondation Jean-Jaurès, Autoriteit Persoonsgegevens",
- "mentionVoix": false,
+ "mentionVoix": true,
+ "voix": "reconstruite",
  "donnees": {
   "s1": {
    "ecran": "chiffre",
@@ -165,8 +1482,35 @@
    "source": "Terra Nova, déc. 2026"
   },
   "s8": {
-   "ecran": "texte",
-   "texte": "Qui choisit les sources de *ta* réponse ?"
+   "ecran": "personnages",
+   "decor": "vote",
+   "titre": "Qui choisit les sources de *ta* réponse ?",
+   "persos": [
+    {
+     "qui": "electrice",
+     "x": 560,
+     "y": 1270,
+     "echelle": 1,
+     "tient": "telephone",
+     "jeu": [
+      {
+       "a": 0,
+       "action": "consulte",
+       "args": [
+        80,
+        -370
+       ]
+      },
+      {
+       "a": "reste",
+       "action": "doute",
+       "decalage": -4
+      }
+     ]
+    }
+   ]
   }
- }
+ },
+ "photos": {},
+ "creditsPhotos": []
 }

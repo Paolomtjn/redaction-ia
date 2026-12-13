@@ -11,6 +11,9 @@ import {Titre} from './components/texte';
 import {Souligne} from './components/main';
 import {Son} from './components/objets';
 import {chargerPolices} from './polices';
+import {Poussieres, sonsReels, plan} from './components/matiere';
+import {InsertFilme} from './components/photo';
+import {PhotoT, PhotosCtx} from './components/photo';
 
 chargerPolices();
 
@@ -29,7 +32,10 @@ export type VideoProps = {
   sources: string;
   mentionVoix?: boolean;
   finDuree: number;
-  donnees?: Record<string, any>; // données de chaque scène (scènes génériques)
+  donnees?: Record<string, any>;
+  photos?: Record<string, PhotoT>;
+  creditsPhotos?: string[];
+  voix?: string; // données de chaque scène (scènes génériques)
 };
 
 export const SCENES: Record<string, Record<string, React.FC<SceneProps>>> = {eau: SCENES_EAU, generique: {}};
@@ -74,6 +80,8 @@ const Fin: React.FC<{sources: string; mentionVoix?: boolean}> = ({sources, menti
   return (
     <AbsoluteFill>
       <Fond />
+      {/* la signature : une vraie rotative tourne derrière le nom (archive du domaine public) */}
+      {plan('rotative', 'rotative-bobine') && <AbsoluteFill style={{opacity: 0.34 * prog(f, 0, 20)}}><InsertFilme fichier={plan('rotative', 'rotative-bobine')!} debut={0} duree={400} cadre="tirage" /></AbsoluteFill>}
       <Camera duree={90} poussee={0.03}>
         <div style={{position: 'absolute', left: 0, right: 0, top: 640, textAlign: 'center'}}>
           <div style={{position: 'relative', display: 'inline-block'}}>
@@ -118,6 +126,7 @@ export const MachinalVideo: React.FC<VideoProps> = (p) => {
   const finDebut = p.total - p.finDuree;
   return (
     <ThemeCtx.Provider value={theme}>
+    <PhotosCtx.Provider value={p.photos || {}}>
       <AbsoluteFill style={{background: theme.fond, overflow: 'hidden'}}>
         {p.plan.map((sc, i) => {
           const d = p.donnees?.[sc.id];
@@ -144,6 +153,7 @@ export const MachinalVideo: React.FC<VideoProps> = (p) => {
         </Sequence>
         <SousTitres mots={tous} motsCles={p.motsCles} />
         <Grain />
+        <Poussieres />
         {/* voix */}
         {p.plan.map((sc) => {
           const s = segs[sc.id];
@@ -162,8 +172,10 @@ export const MachinalVideo: React.FC<VideoProps> = (p) => {
         <Son nom="whoosh" a={finDebut - T - 4} graine={99} volume={0.3} />
         <Son nom="feutre" a={finDebut + 12} graine={98} volume={0.4} />
         {p.musique && <Audio src={staticFile(p.musique.fichier)} startFrom={p.musique.debut || 0} volume={volMusique} />}
-        <Audio src={staticFile('sons/room-tone.wav')} volume={(fr) => 0.5 * interpolate(fr, [0, 15, p.total - 15, p.total], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} loop />
+        {/* bruit de pièce : un vrai (enregistré) s'il existe, sous toute la vidéo ; la voix ne flotte jamais dans le vide numérique */}
+        <Audio src={staticFile(sonsReels('piece')[0] || 'sons/room-tone.wav')} volume={(fr) => (sonsReels('piece').length ? 0.9 : 0.5) * interpolate(fr, [0, 15, p.total - 15, p.total], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} loop />
       </AbsoluteFill>
+    </PhotosCtx.Provider>
     </ThemeCtx.Provider>
   );
 };

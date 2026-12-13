@@ -1,0 +1,159 @@
+{
+ "matieres": {
+  "papier": [
+   "matieres/papier-9.jpg"
+  ]
+ },
+ "sons": {
+  "ciseaux": [
+   "sons/reels/ciseaux-1.wav",
+   "sons/reels/ciseaux-2.wav",
+   "sons/reels/ciseaux-3.wav",
+   "sons/reels/ciseaux-4.wav"
+  ],
+  "clavier": [
+   "sons/reels/clavier-1.wav",
+   "sons/reels/clavier-2.wav",
+   "sons/reels/clavier-3.wav",
+   "sons/reels/clavier-4.wav"
+  ],
+  "crayon": [
+   "sons/reels/crayon-1.wav",
+   "sons/reels/crayon-2.wav",
+   "sons/reels/crayon-3.wav",
+   "sons/reels/crayon-4.wav"
+  ],
+  "dechirure": [
+   "sons/reels/dechirure-1.wav",
+   "sons/reels/dechirure-2.wav",
+   "sons/reels/dechirure-3.wav",
+   "sons/reels/dechirure-4.wav",
+   "sons/reels/dechirure-5.wav"
+  ],
+  "declic": [
+   "sons/reels/declic-1.wav",
+   "sons/reels/declic-2.wav",
+   "sons/reels/declic-3.wav",
+   "sons/reels/declic-4.wav"
+  ],
+  "feutre": [
+   "sons/reels/feutre-1.wav",
+   "sons/reels/feutre-2.wav",
+   "sons/reels/feutre-3.wav",
+   "sons/reels/feutre-4.wav",
+   "sons/reels/feutre-5.wav"
+  ],
+  "feutre-cercle": [
+   "sons/reels/feutre-cercle-1.wav"
+  ],
+  "feutre-long": [
+   "sons/reels/feutre-long-1.wav",
+   "sons/reels/feutre-long-2.wav"
+  ],
+  "froisse": [
+   "sons/reels/froisse-1.wav",
+   "sons/reels/froisse-2.wav",
+   "sons/reels/froisse-3.wav",
+   "sons/reels/froisse-4.wav"
+  ],
+  "machine": [
+   "sons/reels/machine-1.wav",
+   "sons/reels/machine-2.wav",
+   "sons/reels/machine-3.wav",
+   "sons/reels/machine-4.wav"
+  ],
+  "machine-retour": [
+   "sons/reels/machine-retour-1.wav",
+   "sons/reels/machine-retour-2.wav"
+  ],
+  "page": [
+   "sons/reels/page-1.wav",
+   "sons/reels/page-2.wav",
+   "sons/reels/page-3.wav",
+   "sons/reels/page-4.wav"
+  ],
+  "papier": [
+   "sons/reels/papier-1.wav",
+   "sons/reels/papier-2.wav",
+   "sons/reels/papier-3.wav",
+   "sons/reels/papier-4.wav",
+   "sons/reels/papier-5.wav"
+  ],
+  "piece": [
+   "sons/reels/piece-1.wav",
+   "sons/reels/piece-2.wav"
+  ],
+  "rotative": [
+   "sons/reels/rotative-1.wav",
+   "sons/reels/rotative-2.wav"
+  ],
+  "scotch": [
+   "sons/reels/scotch-1.wav",
+   "sons/reels/scotch-2.wav",
+   "sons/reels/scotch-3.wav",
+   "sons/reels/scotch-4.wav",
+   "sons/reels/scotch-5.wav"
+  ],
+  "surligneur": [
+   "sons/reels/surligneur-1.wav",
+   "sons/reels/surligneur-2.wav",
+   "sons/reels/surligneur-3.wav",
+   "sons/reels/surligneur-4.wav"
+  ],
+  "tampon": [
+   "sons/reels/tampon-1.wav",
+   "sons/reels/tampon-2.wav",
+   "sons/reels/tampon-3.wav",
+   "sons/reels/tampon-4.wav",
+   "sons/reels/tampon-5.wav"
+  ]
+ },
+ "broll": {
+  "test-vrac-plan-rue": [
+   "paolo/broll/test-vrac-plan-rue-2.mp4",
+   "paolo/broll/test-vrac-plan-rue.mp4"
+  ],
+  "barrage": [
+   "broll/archives/barrage.mp4"
+  ],
+  "clavier-telescripteur": [
+   "broll/archives/clavier-telescripteur.mp4"
+  ],
+  "eau-robinet": [
+   "broll/archives/eau-robinet.mp4"
+  ],
+  "hopital-couloir": [
+   "broll/archives/hopital-couloir.mp4"
+  ],
+  "journaux-defilent": [
+   "broll/archives/journaux-defilent.mp4"
+  ],
+  "lignes-electriques": [
+   "broll/archives/lignes-electriques.mp4"
+  ],
+  "main-ecrit": [
+   "broll/archives/main-ecrit.mp4"
+  ],
+  "ordinateur-baies": [
+   "broll/archives/ordinateur-baies.mp4"
+  ],
+  "ours-peluche": [
+   "broll/archives/ours-peluche.mp4"
+  ],
+  "rotative-bobine": [
+   "broll/archives/rotative-bobine.mp4"
+  ],
+  "rotative-salle": [
+   "broll/archives/rotative-salle.mp4"
+  ],
+  "rue-ville": [
+   "broll/archives/rue-ville-1906.mp4"
+  ],
+  "standard-telephonique": [
+   "broll/archives/standard-telephonique.mp4"
+  ],
+  "vote-urne": [
+   "broll/archives/vote-urne.mp4"
+  ]
+ }
+}

@@ -51,10 +51,54 @@
    "source": "Palm Beach Post, MediaNama, Jerusalem Post, SF Standard"
   },
   "s4": {
-   "ecran": "schema",
-   "titre": "Le circuit décrit par OpenAI",
-   "etapes": "Tu écris | Un logiciel repère | Une équipe relit | Menace imminente ? | La police",
-   "source": "OpenAI, août 2025"
+   "ecran": "personnages",
+   "decor": "regulation",
+   "source": "OpenAI, août 2025",
+   "titre": "Le circuit décrit par *OpenAI*",
+   "persos": [
+    {
+     "qui": "developpeuse",
+     "x": 330,
+     "y": 1262,
+     "echelle": 1.05,
+     "jeu": [
+      {
+       "a": 0,
+       "action": "tape",
+       "args": [
+        120,
+        -330
+       ]
+      },
+      {
+       "a": "imminente",
+       "action": "doute"
+      },
+      {
+       "a": "police",
+       "action": "telephone"
+      }
+     ]
+    }
+   ],
+   "etiquettes": [
+    {
+     "texte": "Un logiciel|repère",
+     "mot": "logiciel"
+    },
+    {
+     "texte": "Une équipe|relit",
+     "mot": "equipe"
+    },
+    {
+     "texte": "Menace grave|et imminente ?",
+     "mot": "grave"
+    },
+    {
+     "texte": "La police",
+     "mot": "police"
+    }
+   ]
   },
   "s5": {
    "ecran": "liste",
@@ -78,6 +122,14 @@
   "s8": {
    "ecran": "texte",
    "texte": "Qui décide qu'une phrase devient une *menace* ?"
+  }
+ },
+ "donneesSansPersonnages": {
+  "s4": {
+   "ecran": "schema",
+   "titre": "Le circuit décrit par OpenAI",
+   "etapes": "Tu écris | Un logiciel repère | Une équipe relit | Menace imminente ? | La police",
+   "source": "OpenAI, août 2025"
   }
  }
 }

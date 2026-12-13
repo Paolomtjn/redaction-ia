@@ -3,6 +3,7 @@ import {useCurrentFrame} from 'remotion';
 import {E, prog, rnd} from '../lib/anim';
 import {useTheme} from './base';
 import {cheminSurligneur} from './main';
+import {encre, reperage} from './matiere';
 
 // Surligneur étiré sur un mot (s'adapte à la taille du mot)
 export const SurligneurBloc: React.FC<{debut: number; duree?: number; seed?: number; couleur?: string}> = ({debut, duree = 12, seed = 4, couleur}) => {
@@ -49,14 +50,17 @@ export const Titre: React.FC<{texte: string; debut?: number; ecart?: number; tai
   const fam = police === 'titre' ? t.titre : police === 'doc' ? t.doc : t.texte;
   const upper = (casse ?? police === 'titre') && t.titreCasse === 'upper';
   const so = sortie !== undefined ? prog(f, sortie, 12, E.entree) : 0;
+  const gros = police === 'titre' && taille >= 70; // caractères d'affiche : encre imparfaite + repérage décalé
   return (
     <div style={{fontFamily: fam, fontSize: taille, lineHeight: interligne ?? (police === 'titre' ? t.titreInterligne : 1.15), letterSpacing: police === 'titre' ? `${t.titreInterlettre}em` : undefined, fontWeight: graisse ?? (police === 'titre' ? t.titreGraisse : 500), color: couleur || t.texteFond, textTransform: upper ? 'uppercase' : 'none', textAlign: alignement, ...style}}>
       {mots.map((m, i) => {
         if (m.br) return <br key={i} />;
-        const d = debut + k++ * ecart;
+        // rythme légèrement irrégulier : une main ne pose jamais deux mots au même intervalle
+        const gi = texte.length * 7 + i * 13;
+        const d = debut + k++ * ecart + (k > 1 ? Math.round((rnd(gi) - 0.4) * Math.min(3, ecart)) : 0);
         const p = prog(f, d, 14, E.sortie);
-        // révélation nette mot à mot : petite montée + fondu, sans masque (plus de « bandes hachées »)
-        const y = (1 - p) * 38 + so * -38;
+        const pr = prog(f, d, 17, E.ressort); // la montée dépasse un peu, puis se cale
+        const y = (1 - pr) * 42 + so * -38;
         const op = Math.min(1, p * 1.6) * (1 - so);
         const trait = m.accent ? prog(f, d + 12, 12, E.feutre) : 0;
         return (
@@ -66,7 +70,7 @@ export const Titre: React.FC<{texte: string; debut?: number; ecart?: number; tai
                 <path d="M1 6 C 30 3.6, 62 7.6, 99 4.6" stroke={t.accent} strokeWidth={7} strokeLinecap="round" fill="none" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - trait} />
               </svg>}
               {m.surligne && <SurligneurBloc debut={d + 8} seed={i + 2} couleur={couleurSurligne} />}
-              {m.t}
+              {gros ? <span style={{display: 'inline-block', ...encre(gi, false, 900), textShadow: m.surligne && f > d + 10 ? undefined : reperage(gi)}}>{m.t}</span> : m.t}
               {m.barre && <span style={{position: 'absolute', left: '-4%', right: '-4%', top: '52%', height: '0.09em', background: t.accent2, transformOrigin: 'left', transform: `scaleX(${prog(f, d + 14, 10, E.feutre)}) rotate(-2deg)`}} />}
             </span>
           </span>
@@ -97,5 +101,6 @@ export const Compteur: React.FC<{de?: number; a: number; debut: number; duree: n
   const v = de + (a - de) * p;
   const vitesse = Math.abs(prog(f, debut, duree, ease) - prog(f - 1, debut, duree, ease));
   const txt = v.toLocaleString('fr-FR', {minimumFractionDigits: decimales, maximumFractionDigits: decimales, useGrouping: !annee}).replace(/[  ]/g, ' ');
-  return <span style={{fontVariantNumeric: 'tabular-nums', filter: vitesse > 0.02 ? `blur(${Math.min(3, vitesse * 60)}px)` : undefined, ...style}}>{txt}{suffixe}</span>;
+  const gros = Number((style as any)?.fontSize || 0) >= 90;
+  return <span style={{fontVariantNumeric: 'tabular-nums', filter: vitesse > 0.02 ? `blur(${Math.min(3, vitesse * 60)}px)` : undefined, ...(gros ? {display: 'inline-block', ...encre(a, false, 900), textShadow: reperage(Math.round(a))} : {}), ...style}}>{txt}{suffixe}</span>;
 };

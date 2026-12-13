@@ -1,0 +1,1591 @@
+{
+ "version": 1,
+ "note": "Textes d'entraînement pour la voix de Paolo (page « Enregistrer ma voix »). Formulations génériques ou faits déjà vérifiés dans les scripts : ce ne sont pas des informations à publier.",
+ "mots_par_seconde": 2.8,
+ "tons": {
+  "accroche": {
+   "nom": "Accroche",
+   "consigne": "Accroche énergique : tu veux qu'on arrête de scroller. Attaque franche, débit vif, sourire dans la voix."
+  },
+  "explication": {
+   "nom": "Explication",
+   "consigne": "Explication posée : tu expliques à un ami intelligent. Débit calme, articulation nette."
+  },
+  "chiffre": {
+   "nom": "Chiffre",
+   "consigne": "Le chiffre : ralentis juste avant, détache le nombre."
+  },
+  "question": {
+   "nom": "Question",
+   "consigne": "La question : la voix monte, puis laisse un silence."
+  },
+  "nuance": {
+   "nom": "Nuance",
+   "consigne": "La nuance : honnête, un ton en dessous. « Mais rien n'est prouvé. »"
+  },
+  "chute": {
+   "nom": "Chute",
+   "consigne": "La chute : lent, grave, définitif. Le dernier mot tombe."
+  },
+  "enumeration": {
+   "nom": "Énumération",
+   "consigne": "L'énumération : trois temps, bien séparés. Le troisième pèse plus lourd que les deux autres."
+  },
+  "citation": {
+   "nom": "Citation",
+   "consigne": "La citation : léger changement de ton, comme si tu ouvrais des guillemets. Puis tu reviens à ta voix."
+  }
+ },
+ "textes": [
+  {
+   "id": "acc-001",
+   "ton": "accroche",
+   "texte": "Trente millions de questions à ChatGPT pour remplir une seule douche."
+  },
+  {
+   "id": "acc-002",
+   "ton": "accroche",
+   "texte": "Tu as parlé à une machine aujourd'hui. Elle, elle s'en souvient."
+  },
+  {
+   "id": "acc-003",
+   "ton": "accroche",
+   "texte": "Ce que tu viens d'écrire à une IA, quelqu'un d'autre peut-il le lire ?"
+  },
+  {
+   "id": "acc-004",
+   "ton": "accroche",
+   "texte": "Une photo, trois secondes de ta voix : il n'en faut pas plus pour te copier."
+  },
+  {
+   "id": "acc-005",
+   "ton": "accroche",
+   "texte": "Ton prochain entretien d'embauche, c'est peut-être un logiciel qui le fera passer."
+  },
+  {
+   "id": "acc-006",
+   "ton": "accroche",
+   "texte": "La comparaison est exacte. Et elle est trompeuse."
+  },
+  {
+   "id": "acc-007",
+   "ton": "accroche",
+   "texte": "Ce chiffre a fait le tour du monde. Il est faux."
+  },
+  {
+   "id": "acc-008",
+   "ton": "accroche",
+   "texte": "Arrête-toi deux secondes : cette image n'a jamais existé."
+  },
+  {
+   "id": "acc-009",
+   "ton": "accroche",
+   "texte": "Personne n'a voté pour ça. Et pourtant, c'est déjà là."
+  },
+  {
+   "id": "acc-010",
+   "ton": "accroche",
+   "texte": "Un jouet qui écoute ton enfant, et qui lui répond. Bonne idée ?"
+  },
+  {
+   "id": "acc-011",
+   "ton": "accroche",
+   "texte": "On t'a dit que l'IA allait prendre ton travail. C'est plus subtil, et plus intéressant."
+  },
+  {
+   "id": "acc-012",
+   "ton": "accroche",
+   "texte": "Cette voix au téléphone, c'était celle de sa fille. Sauf que ce n'était pas elle."
+  },
+  {
+   "id": "acc-013",
+   "ton": "accroche",
+   "texte": "Il y a un détail que personne ne regarde dans cette annonce."
+  },
+  {
+   "id": "acc-014",
+   "ton": "accroche",
+   "texte": "Une machine vient de corriger la copie de ton fils. Qui vérifie la machine ?"
+  },
+  {
+   "id": "acc-015",
+   "ton": "accroche",
+   "texte": "Tu crois choisir ce que tu regardes. Regarde mieux."
+  },
+  {
+   "id": "acc-016",
+   "ton": "accroche",
+   "texte": "Dix lignes de texte, et un métier entier vacille."
+  },
+  {
+   "id": "acc-017",
+   "ton": "accroche",
+   "texte": "Le résumé tout en haut de ta recherche, qui l'a écrit ?"
+  },
+  {
+   "id": "acc-018",
+   "ton": "accroche",
+   "texte": "Un juge vient de trancher. Et ça concerne toutes tes photos."
+  },
+  {
+   "id": "acc-019",
+   "ton": "accroche",
+   "texte": "Voici la phrase la plus chère de l'histoire de l'informatique."
+  },
+  {
+   "id": "acc-020",
+   "ton": "accroche",
+   "texte": "Derrière ta question, il y a un entrepôt, de l'eau, et une facture."
+  },
+  {
+   "id": "acc-021",
+   "ton": "accroche",
+   "texte": "Elle n'a pas de visage, pas d'âge, pas de diplôme. Et elle conseille des millions de malades."
+  },
+  {
+   "id": "acc-022",
+   "ton": "accroche",
+   "texte": "Ce matin, un algorithme a décidé à ta place. Tu ne l'as même pas remarqué."
+  },
+  {
+   "id": "acc-023",
+   "ton": "accroche",
+   "texte": "Un mot dans une conversation, et la police est prévenue."
+  },
+  {
+   "id": "acc-024",
+   "ton": "accroche",
+   "texte": "On a demandé à une IA pour qui voter. Elle a répondu."
+  },
+  {
+   "id": "acc-025",
+   "ton": "accroche",
+   "texte": "Non, cette machine ne pense pas. Mais ce qu'elle fait est déjà vertigineux."
+  },
+  {
+   "id": "acc-026",
+   "ton": "accroche",
+   "texte": "Tu veux savoir ce qu'une IA sait de toi ? Pose-lui la question."
+  },
+  {
+   "id": "acc-027",
+   "ton": "accroche",
+   "texte": "Le même devoir, rendu par trente élèves, au mot près."
+  },
+  {
+   "id": "acc-028",
+   "ton": "accroche",
+   "texte": "Une loi européenne vient de changer, et ton téléphone avec."
+  },
+  {
+   "id": "acc-029",
+   "ton": "accroche",
+   "texte": "Ils ont entraîné une machine avec tes messages. Sans te prévenir."
+  },
+  {
+   "id": "acc-030",
+   "ton": "accroche",
+   "texte": "Un seul clic. Voilà ce qu'il a fallu pour tromper un pays entier."
+  },
+  {
+   "id": "acc-031",
+   "ton": "accroche",
+   "texte": "Cette chanson est numéro un. Son interprète n'existe pas."
+  },
+  {
+   "id": "acc-032",
+   "ton": "accroche",
+   "texte": "Ce médecin gagne une heure par jour grâce à une machine. À quel prix ?"
+  },
+  {
+   "id": "acc-033",
+   "ton": "accroche",
+   "texte": "Regarde bien cette vidéo : rien, absolument rien, n'y est vrai."
+  },
+  {
+   "id": "acc-034",
+   "ton": "accroche",
+   "texte": "Une entreprise connaît tes brouillons, tes doutes, tes insomnies."
+  },
+  {
+   "id": "acc-035",
+   "ton": "accroche",
+   "texte": "Et si le problème, ce n'était pas la machine, mais le mode d'emploi ?"
+  },
+  {
+   "id": "acc-036",
+   "ton": "accroche",
+   "texte": "Il a suffi d'une mise à jour pour que tout bascule."
+  },
+  {
+   "id": "acc-037",
+   "ton": "accroche",
+   "texte": "L'intelligence artificielle a un secret bien gardé : sa facture d'électricité."
+  },
+  {
+   "id": "acc-038",
+   "ton": "accroche",
+   "texte": "Ton assistant préféré vient de changer ses règles. En silence."
+  },
+  {
+   "id": "acc-039",
+   "ton": "accroche",
+   "texte": "Une question banale, une réponse prudente, et le Samu déborde."
+  },
+  {
+   "id": "acc-040",
+   "ton": "accroche",
+   "texte": "Imagine un professeur qui ne dort jamais, et qui se trompe sans rougir."
+  },
+  {
+   "id": "acc-041",
+   "ton": "accroche",
+   "texte": "Ce graphique est juste. C'est sa légende qui ment."
+  },
+  {
+   "id": "acc-042",
+   "ton": "accroche",
+   "texte": "Tout le monde en parle. Presque personne ne l'a lu."
+  },
+  {
+   "id": "acc-043",
+   "ton": "accroche",
+   "texte": "Hier encore, c'était de la science-fiction. Aujourd'hui, c'est un abonnement."
+  },
+  {
+   "id": "acc-044",
+   "ton": "accroche",
+   "texte": "Ton patron peut-il lire ce que tu demandes à l'IA du bureau ?"
+  },
+  {
+   "id": "acc-045",
+   "ton": "accroche",
+   "texte": "Elle écrit plus vite que toi, elle code mieux que moi, et elle ne comprend rien."
+  },
+  {
+   "id": "acc-046",
+   "ton": "accroche",
+   "texte": "On nous promet une révolution. Commençons par vérifier les chiffres."
+  },
+  {
+   "id": "acc-047",
+   "ton": "accroche",
+   "texte": "Un agriculteur, une juge, une infirmière : tous utilisent le même outil."
+  },
+  {
+   "id": "acc-048",
+   "ton": "accroche",
+   "texte": "Ce que tu vas entendre a été dit par une machine. Ou pas."
+  },
+  {
+   "id": "acc-049",
+   "ton": "accroche",
+   "texte": "Quelques grammes de silicium, et des milliards d'euros en jeu."
+  },
+  {
+   "id": "acc-050",
+   "ton": "accroche",
+   "texte": "Attention, ce qui suit va changer ta façon de chercher sur Internet."
+  },
+  {
+   "id": "exp-001",
+   "ton": "explication",
+   "texte": "Un modèle de langage, c'est un programme qui prédit le mot suivant."
+  },
+  {
+   "id": "exp-002",
+   "ton": "explication",
+   "texte": "Il ne cherche pas la vérité : il cherche la suite la plus probable."
+  },
+  {
+   "id": "exp-003",
+   "ton": "explication",
+   "texte": "Entraîner un modèle, c'est lui montrer des milliards de phrases, puis corriger ses erreurs une à une."
+  },
+  {
+   "id": "exp-004",
+   "ton": "explication",
+   "texte": "À chaque essai, le modèle ajuste ses poids, c'est-à-dire des réglages numériques."
+  },
+  {
+   "id": "exp-005",
+   "ton": "explication",
+   "texte": "À la fin, il ne garde pas les textes, seulement ces réglages."
+  },
+  {
+   "id": "exp-006",
+   "ton": "explication",
+   "texte": "Un data center, c'est un entrepôt rempli de serveurs qui tournent jour et nuit."
+  },
+  {
+   "id": "exp-007",
+   "ton": "explication",
+   "texte": "Ces serveurs chauffent, alors on les refroidit, souvent avec de l'eau."
+  },
+  {
+   "id": "exp-008",
+   "ton": "explication",
+   "texte": "La médiane, c'est la requête du milieu : la moitié consomme moins, l'autre moitié consomme plus."
+  },
+  {
+   "id": "exp-009",
+   "ton": "explication",
+   "texte": "La moyenne, elle, est tirée vers le haut par une minorité de tâches très lourdes."
+  },
+  {
+   "id": "exp-010",
+   "ton": "explication",
+   "texte": "Une requête, c'est simplement une question envoyée à la machine."
+  },
+  {
+   "id": "exp-011",
+   "ton": "explication",
+   "texte": "Quand l'IA invente une réponse fausse avec aplomb, on appelle ça une hallucination."
+  },
+  {
+   "id": "exp-012",
+   "ton": "explication",
+   "texte": "Le mot est trompeur : la machine ne voit rien, elle calcule."
+  },
+  {
+   "id": "exp-013",
+   "ton": "explication",
+   "texte": "Un jeton, c'est un morceau de mot, l'unité que le modèle manipule."
+  },
+  {
+   "id": "exp-014",
+   "ton": "explication",
+   "texte": "Plus ta question est longue, plus elle coûte de jetons, donc d'énergie."
+  },
+  {
+   "id": "exp-015",
+   "ton": "explication",
+   "texte": "Le droit d'auteur est territorial : chaque pays juge ce qui se passe chez lui."
+  },
+  {
+   "id": "exp-016",
+   "ton": "explication",
+   "texte": "Un filigrane, c'est une marque discrète glissée dans une image pour signaler son origine."
+  },
+  {
+   "id": "exp-017",
+   "ton": "explication",
+   "texte": "L'API, c'est la porte d'entrée réservée aux développeurs."
+  },
+  {
+   "id": "exp-018",
+   "ton": "explication",
+   "texte": "Elle permet à une application de poser des questions au modèle, sans passer par le site."
+  },
+  {
+   "id": "exp-019",
+   "ton": "explication",
+   "texte": "Un GPU, c'est une puce conçue au départ pour les jeux vidéo."
+  },
+  {
+   "id": "exp-020",
+   "ton": "explication",
+   "texte": "On s'est aperçu qu'elle excellait dans les calculs dont l'IA a besoin."
+  },
+  {
+   "id": "exp-021",
+   "ton": "explication",
+   "texte": "Le clonage de voix repose sur un principe simple : imiter un timbre à partir d'un court extrait."
+  },
+  {
+   "id": "exp-022",
+   "ton": "explication",
+   "texte": "Quelques secondes suffisent, et c'est bien ce qui inquiète."
+  },
+  {
+   "id": "exp-023",
+   "ton": "explication",
+   "texte": "Un algorithme de recommandation classe les contenus selon ce qui te retient le plus longtemps."
+  },
+  {
+   "id": "exp-024",
+   "ton": "explication",
+   "texte": "Il ne te veut ni bien ni mal : il optimise un chiffre."
+  },
+  {
+   "id": "exp-025",
+   "ton": "explication",
+   "texte": "Les données d'entraînement, ce sont tous les textes, images et sons que le modèle a vus avant de te répondre."
+  },
+  {
+   "id": "exp-026",
+   "ton": "explication",
+   "texte": "Si ces données sont biaisées, les réponses le seront aussi."
+  },
+  {
+   "id": "exp-027",
+   "ton": "explication",
+   "texte": "Un biais, ici, c'est une erreur qui penche toujours du même côté."
+  },
+  {
+   "id": "exp-028",
+   "ton": "explication",
+   "texte": "Le RGPD, c'est le règlement européen qui protège tes données personnelles."
+  },
+  {
+   "id": "exp-029",
+   "ton": "explication",
+   "texte": "Il te donne un droit précis : savoir ce qu'une entreprise conserve sur toi."
+  },
+  {
+   "id": "exp-030",
+   "ton": "explication",
+   "texte": "La CNIL, c'est l'autorité française chargée de faire respecter ces règles."
+  },
+  {
+   "id": "exp-031",
+   "ton": "explication",
+   "texte": "Un agent, dans le jargon, c'est une IA à qui l'on confie une tâche entière, pas seulement une question."
+  },
+  {
+   "id": "exp-032",
+   "ton": "explication",
+   "texte": "Il lit, il clique, il écrit, et il recommence jusqu'à ce que le travail soit terminé."
+  },
+  {
+   "id": "exp-033",
+   "ton": "explication",
+   "texte": "Voilà pourquoi une seule demande peut déclencher des centaines de calculs."
+  },
+  {
+   "id": "exp-034",
+   "ton": "explication",
+   "texte": "La modération, c'est le tri des contenus : ce qui reste en ligne, ce qui disparaît."
+  },
+  {
+   "id": "exp-035",
+   "ton": "explication",
+   "texte": "Une partie de ce tri est désormais confiée à des machines."
+  },
+  {
+   "id": "exp-036",
+   "ton": "explication",
+   "texte": "Concrètement, pour toi, ça change une chose : le premier résultat n'est plus un lien, c'est un résumé."
+  },
+  {
+   "id": "exp-037",
+   "ton": "explication",
+   "texte": "Et ce résumé, tu ne sais ni qui l'a écrit, ni sur quoi il s'appuie."
+  },
+  {
+   "id": "exp-038",
+   "ton": "explication",
+   "texte": "Un modèle ouvert, c'est un modèle dont n'importe qui peut télécharger les réglages."
+  },
+  {
+   "id": "exp-039",
+   "ton": "explication",
+   "texte": "À l'inverse, un modèle fermé reste sur les serveurs de l'entreprise qui le loue."
+  },
+  {
+   "id": "exp-040",
+   "ton": "explication",
+   "texte": "Le contexte, c'est tout ce que la machine a sous les yeux au moment de répondre."
+  },
+  {
+   "id": "exp-041",
+   "ton": "explication",
+   "texte": "Au-delà d'une certaine longueur, elle oublie le début de la conversation."
+  },
+  {
+   "id": "exp-042",
+   "ton": "explication",
+   "texte": "Reprenons calmement, parce que la nuance compte."
+  },
+  {
+   "id": "exp-043",
+   "ton": "explication",
+   "texte": "Le mécanisme est simple, et il mérite qu'on s'y attarde vingt secondes."
+  },
+  {
+   "id": "exp-044",
+   "ton": "explication",
+   "texte": "Première étape : on rassemble des textes. Deuxième étape : on les découpe. Troisième étape : on fait deviner la suite."
+  },
+  {
+   "id": "exp-045",
+   "ton": "explication",
+   "texte": "L'électricité ne suffit pas : il faut aussi compter l'eau utilisée pour la produire."
+  },
+  {
+   "id": "exp-046",
+   "ton": "explication",
+   "texte": "C'est ce qu'on appelle l'empreinte indirecte, et elle est souvent oubliée."
+  },
+  {
+   "id": "exp-047",
+   "ton": "explication",
+   "texte": "Une étude vaut ce que vaut sa méthode : qui mesure, quoi, et pendant combien de temps ?"
+  },
+  {
+   "id": "exp-048",
+   "ton": "explication",
+   "texte": "Ici, les mesures portent sur un seul mois, et sur une partie seulement des machines."
+  },
+  {
+   "id": "exp-049",
+   "ton": "explication",
+   "texte": "Un considérant, dans un texte européen, c'est une explication placée avant les articles. Il éclaire la loi, mais n'oblige personne."
+  },
+  {
+   "id": "exp-050",
+   "ton": "explication",
+   "texte": "La fouille de textes, c'est le fait d'analyser automatiquement de très grandes quantités de documents."
+  },
+  {
+   "id": "exp-051",
+   "ton": "explication",
+   "texte": "En Europe, elle est autorisée, sauf si l'auteur s'y oppose."
+  },
+  {
+   "id": "exp-052",
+   "ton": "explication",
+   "texte": "Encore faut-il que ce refus soit lisible par une machine."
+  },
+  {
+   "id": "exp-053",
+   "ton": "explication",
+   "texte": "Quand tu écris à un assistant, tes messages voyagent jusqu'à un serveur, souvent à l'étranger."
+  },
+  {
+   "id": "exp-054",
+   "ton": "explication",
+   "texte": "Ils peuvent être conservés, relus, et parfois réutilisés pour améliorer le système."
+  },
+  {
+   "id": "exp-055",
+   "ton": "explication",
+   "texte": "Tu peux généralement t'y opposer, dans les réglages, mais l'option est rarement mise en avant."
+  },
+  {
+   "id": "exp-056",
+   "ton": "explication",
+   "texte": "Un régulateur médical, au Samu, c'est le médecin qui décide au téléphone de la suite à donner."
+  },
+  {
+   "id": "exp-057",
+   "ton": "explication",
+   "texte": "Chaque appel inutile lui prend du temps, et ce temps manque ailleurs."
+  },
+  {
+   "id": "exp-058",
+   "ton": "explication",
+   "texte": "Générer une image demande bien plus de calcul que générer une phrase."
+  },
+  {
+   "id": "exp-059",
+   "ton": "explication",
+   "texte": "Générer une vidéo en demande encore davantage, image après image."
+  },
+  {
+   "id": "exp-060",
+   "ton": "explication",
+   "texte": "Le modèle part d'un nuage de points, du bruit pur, et le nettoie peu à peu jusqu'à faire apparaître une image."
+  },
+  {
+   "id": "exp-061",
+   "ton": "explication",
+   "texte": "Une licence, c'est une autorisation : l'auteur dit ce qu'on a le droit de faire de son œuvre."
+  },
+  {
+   "id": "exp-062",
+   "ton": "explication",
+   "texte": "Certaines interdisent tout usage commercial ; d'autres demandent seulement de citer le nom de l'auteur."
+  },
+  {
+   "id": "exp-063",
+   "ton": "explication",
+   "texte": "L'apprentissage, pour une machine, n'a rien de scolaire : c'est une longue série d'ajustements minuscules."
+  },
+  {
+   "id": "exp-064",
+   "ton": "explication",
+   "texte": "On compare sa réponse à la bonne, on mesure l'écart, on corrige un peu, et l'on recommence."
+  },
+  {
+   "id": "exp-065",
+   "ton": "explication",
+   "texte": "Ce qui frappe, c'est l'échelle : des milliards d'exemples, des semaines de calcul, des milliers de puces."
+  },
+  {
+   "id": "exp-066",
+   "ton": "explication",
+   "texte": "Un détecteur de textes écrits par IA ne prouve rien : il estime une probabilité."
+  },
+  {
+   "id": "exp-067",
+   "ton": "explication",
+   "texte": "Il se trompe souvent, et il accuse parfois des élèves qui ont tout écrit eux-mêmes."
+  },
+  {
+   "id": "exp-068",
+   "ton": "explication",
+   "texte": "Brouiller une voix, flouter un visage, changer un nom : anonymiser, ce n'est pas seulement supprimer une ligne."
+  },
+  {
+   "id": "exp-069",
+   "ton": "explication",
+   "texte": "Avec assez de détails, on retrouve quelqu'un sans jamais connaître son nom."
+  },
+  {
+   "id": "exp-070",
+   "ton": "explication",
+   "texte": "Un filtre, ce n'est pas une compréhension : la machine repère des mots, pas des intentions."
+  },
+  {
+   "id": "exp-071",
+   "ton": "explication",
+   "texte": "Voilà pourquoi une phrase innocente peut déclencher une alerte."
+  },
+  {
+   "id": "exp-072",
+   "ton": "explication",
+   "texte": "Le terme exact, c'est inférence : le moment où le modèle, déjà entraîné, répond à ta question."
+  },
+  {
+   "id": "exp-073",
+   "ton": "explication",
+   "texte": "L'entraînement coûte cher une fois ; l'inférence coûte peu, mais des milliards de fois."
+  },
+  {
+   "id": "exp-074",
+   "ton": "explication",
+   "texte": "Un peu d'histoire éclaire le débat : le mot « intelligence artificielle » date des années cinquante."
+  },
+  {
+   "id": "exp-075",
+   "ton": "explication",
+   "texte": "Depuis, chaque génération a cru toucher au but, puis a déchanté."
+  },
+  {
+   "id": "exp-076",
+   "ton": "explication",
+   "texte": "Ce qui a changé, c'est la quantité de données et la puissance des puces."
+  },
+  {
+   "id": "exp-077",
+   "ton": "explication",
+   "texte": "Les juges ne disent pas que tout est permis : ils disent que la loi actuelle ne vise pas ce cas précis."
+  },
+  {
+   "id": "exp-078",
+   "ton": "explication",
+   "texte": "Autrement dit, la balle revient au législateur."
+  },
+  {
+   "id": "exp-079",
+   "ton": "explication",
+   "texte": "Une source primaire, c'est le document d'origine : le jugement, l'étude, le communiqué."
+  },
+  {
+   "id": "exp-080",
+   "ton": "explication",
+   "texte": "Tout le reste, ce sont des commentaires, et un commentaire peut se tromper."
+  },
+  {
+   "id": "exp-081",
+   "ton": "explication",
+   "texte": "Prends un exemple banal. Tu tapes un symptôme : de la fièvre, un mal de ventre. La machine ne connaît ni ton âge, ni ton dossier. Alors, par prudence, elle te renvoie vers les urgences. Pour une personne, c'est raisonnable. Répété des millions de fois, cela devient une charge pour un service public."
+  },
+  {
+   "id": "exp-082",
+   "ton": "explication",
+   "texte": "Imagine une immense bibliothèque dont on aurait brûlé les livres après les avoir lus. Il ne reste que le souvenir des tournures, des habitudes, des associations de mots. C'est à peu près ce que conserve un modèle de langage : aucune page, mais une trace statistique de toutes les pages."
+  },
+  {
+   "id": "exp-083",
+   "ton": "explication",
+   "texte": "Pour comprendre la facture d'eau, suis le trajet d'une question. Elle quitte ton téléphone, traverse un câble, atteint un serveur. Ce serveur chauffe. Pour le refroidir, on fait circuler de l'eau, dont une partie s'évapore. À cela s'ajoute l'eau des centrales qui produisent l'électricité. Deux compteurs, donc, et pas un seul."
+  },
+  {
+   "id": "exp-084",
+   "ton": "explication",
+   "texte": "Voici le raisonnement des juges, pas à pas. Pour qu'il y ait contrefaçon, il faut une copie. Or le modèle ne contient aucune image, seulement des réglages numériques. Pas de copie à l'intérieur, donc pas d'objet contrefaisant à importer. On peut trouver la conclusion frustrante ; elle n'en est pas moins logique."
+  },
+  {
+   "id": "exp-085",
+   "ton": "explication",
+   "texte": "Pourquoi les chiffres varient-ils autant d'une étude à l'autre ? Parce que personne ne compte la même chose. L'un mesure la requête seule. L'autre ajoute l'entraînement. Un troisième inclut la fabrication des puces et la construction des bâtiments. Avant de comparer deux nombres, demande toujours ce qu'ils contiennent."
+  },
+  {
+   "id": "exp-086",
+   "ton": "explication",
+   "texte": "Un jouet connecté fonctionne comme un téléphone déguisé. Il enregistre la voix de l'enfant, l'envoie sur Internet, reçoit une réponse fabriquée par un modèle, puis la prononce. Entre les deux, des entreprises que les parents ne connaissent pas peuvent conserver l'enregistrement. La peluche est mignonne ; le circuit, lui, est industriel."
+  },
+  {
+   "id": "exp-087",
+   "ton": "explication",
+   "texte": "Retiens surtout ceci : la machine ne sait pas qu'elle se trompe."
+  },
+  {
+   "id": "exp-088",
+   "ton": "explication",
+   "texte": "C'est toi qui dois garder le doute, et le réflexe de vérifier."
+  },
+  {
+   "id": "exp-089",
+   "ton": "explication",
+   "texte": "En pratique, cela tient en un geste : demander la source, puis aller la lire."
+  },
+  {
+   "id": "exp-090",
+   "ton": "explication",
+   "texte": "Ce n'est ni de la magie, ni une menace : c'est un outil, avec ses limites."
+  },
+  {
+   "id": "chi-001",
+   "ton": "chiffre",
+   "texte": "Deux virgule neuf wattheures en moyenne par requête."
+  },
+  {
+   "id": "chi-002",
+   "ton": "chiffre",
+   "texte": "Zéro virgule trente-trois wattheure : c'est la médiane."
+  },
+  {
+   "id": "chi-003",
+   "ton": "chiffre",
+   "texte": "Douze millilitres d'eau, une fois tout compté. Pas zéro virgule zéro zéro deux."
+  },
+  {
+   "id": "chi-004",
+   "ton": "chiffre",
+   "texte": "Environ cinq mille requêtes pour une douche. Pas trente millions."
+  },
+  {
+   "id": "chi-005",
+   "ton": "chiffre",
+   "texte": "Trois milliards de paires image-texte, selon le jugement de première instance."
+  },
+  {
+   "id": "chi-006",
+   "ton": "chiffre",
+   "texte": "Une hausse de cinq pour cent, entre septembre et novembre."
+  },
+  {
+   "id": "chi-007",
+   "ton": "chiffre",
+   "texte": "Jusqu'à un quart d'appels en plus, en un an."
+  },
+  {
+   "id": "chi-008",
+   "ton": "chiffre",
+   "texte": "Une requête sur dix. Pas davantage."
+  },
+  {
+   "id": "chi-009",
+   "ton": "chiffre",
+   "texte": "En deux ans, le chiffre a doublé."
+  },
+  {
+   "id": "chi-010",
+   "ton": "chiffre",
+   "texte": "Un emploi sur quatre serait concerné, pas forcément supprimé."
+  },
+  {
+   "id": "chi-011",
+   "ton": "chiffre",
+   "texte": "Le RGPD s'applique depuis le vingt-cinq mai deux mille dix-huit."
+  },
+  {
+   "id": "chi-012",
+   "ton": "chiffre",
+   "texte": "La CNIL existe depuis mille neuf cent soixante-dix-huit."
+  },
+  {
+   "id": "chi-013",
+   "ton": "chiffre",
+   "texte": "ChatGPT est sorti le trente novembre deux mille vingt-deux."
+  },
+  {
+   "id": "chi-014",
+   "ton": "chiffre",
+   "texte": "L'AI Act, le règlement européen sur l'IA, est entré en vigueur le premier août deux mille vingt-quatre."
+  },
+  {
+   "id": "chi-015",
+   "ton": "chiffre",
+   "texte": "Amende maximale prévue par le RGPD : quatre pour cent du chiffre d'affaires mondial."
+  },
+  {
+   "id": "chi-016",
+   "ton": "chiffre",
+   "texte": "Pour l'AI Act, le plafond monte à trente-cinq millions d'euros, ou sept pour cent du chiffre d'affaires."
+  },
+  {
+   "id": "chi-017",
+   "ton": "chiffre",
+   "texte": "OpenAI, Anthropic, Google, Mistral : quatre noms, une même course."
+  },
+  {
+   "id": "chi-018",
+   "ton": "chiffre",
+   "texte": "ChatGPT chez OpenAI, Claude chez Anthropic, Gemini chez Google."
+  },
+  {
+   "id": "chi-019",
+   "ton": "chiffre",
+   "texte": "Nvidia conçoit les GPU, ces puces dont toute l'industrie a besoin."
+  },
+  {
+   "id": "chi-020",
+   "ton": "chiffre",
+   "texte": "Stable Diffusion, c'est le générateur d'images de Stability AI."
+  },
+  {
+   "id": "chi-021",
+   "ton": "chiffre",
+   "texte": "Getty Images contre Stability AI : trois juges, une décision unanime."
+  },
+  {
+   "id": "chi-022",
+   "ton": "chiffre",
+   "texte": "Selon l'AFP, ces résultats n'ont pas été vérifiés de façon indépendante."
+  },
+  {
+   "id": "chi-023",
+   "ton": "chiffre",
+   "texte": "De Bruxelles à la Silicon Valley, neuf mille kilomètres et deux visions du droit."
+  },
+  {
+   "id": "chi-024",
+   "ton": "chiffre",
+   "texte": "Quinze secondes de voix. Parfois moins."
+  },
+  {
+   "id": "chi-025",
+   "ton": "chiffre",
+   "texte": "Quatre-vingt-dix-neuf virgule neuf pour cent : le chiffre impressionne, mais sur combien d'essais ?"
+  },
+  {
+   "id": "chi-026",
+   "ton": "chiffre",
+   "texte": "Mille milliards de paramètres : le nombre ne dit rien si l'on ne sait pas ce qu'il mesure."
+  },
+  {
+   "id": "chi-027",
+   "ton": "chiffre",
+   "texte": "Un kilowattheure, c'est mille wattheures : de quoi faire tourner un four pendant une demi-heure environ."
+  },
+  {
+   "id": "chi-028",
+   "ton": "chiffre",
+   "texte": "Un milliard, c'est mille millions. Écrit en chiffres : un, suivi de neuf zéros."
+  },
+  {
+   "id": "chi-029",
+   "ton": "chiffre",
+   "texte": "Soixante-dix pour cent des personnes interrogées. Mais l'échantillon ne comptait que deux cents réponses."
+  },
+  {
+   "id": "chi-030",
+   "ton": "chiffre",
+   "texte": "De huit heures à vingt heures, sept jours sur sept, trois cent soixante-cinq jours par an."
+  },
+  {
+   "id": "chi-031",
+   "ton": "chiffre",
+   "texte": "Entre deux mille vingt-deux et deux mille vingt-six, tout s'est accéléré."
+  },
+  {
+   "id": "chi-032",
+   "ton": "chiffre",
+   "texte": "Onze pays, vingt-sept langues, un seul règlement."
+  },
+  {
+   "id": "chi-033",
+   "ton": "chiffre",
+   "texte": "Un centime la requête. Multiplié par des milliards, cela fait une industrie."
+  },
+  {
+   "id": "chi-034",
+   "ton": "chiffre",
+   "texte": "Dix-sept euros par mois : c'est le prix d'un abonnement, pas celui du service."
+  },
+  {
+   "id": "chi-035",
+   "ton": "chiffre",
+   "texte": "Première lecture en juin, vote en juillet, application au premier janvier."
+  },
+  {
+   "id": "chi-036",
+   "ton": "chiffre",
+   "texte": "Le quinze, le dix-huit, le cent douze : trois numéros, trois services, une même urgence."
+  },
+  {
+   "id": "chi-037",
+   "ton": "chiffre",
+   "texte": "Trois cents millisecondes de silence : à l'oreille, c'est déjà une pause."
+  },
+  {
+   "id": "chi-038",
+   "ton": "chiffre",
+   "texte": "Un tiers des élèves, deux tiers des enseignants, et la quasi-totalité des étudiants."
+  },
+  {
+   "id": "chi-039",
+   "ton": "chiffre",
+   "texte": "Vingt et un grammes, quatre-vingts mètres, cent un kilomètres : lis chaque nombre sans te presser."
+  },
+  {
+   "id": "chi-040",
+   "ton": "chiffre",
+   "texte": "Le chiffre exact : un virgule cinq degré. L'arrondi change tout."
+  },
+  {
+   "id": "que-001",
+   "ton": "question",
+   "texte": "Alors, à qui appartiennent tes mots, une fois envoyés ?"
+  },
+  {
+   "id": "que-002",
+   "ton": "question",
+   "texte": "Et concrètement, pour toi, ça change quoi ?"
+  },
+  {
+   "id": "que-003",
+   "ton": "question",
+   "texte": "Qui vérifie la machine ?"
+  },
+  {
+   "id": "que-004",
+   "ton": "question",
+   "texte": "Peut-on faire confiance à un chiffre publié par celui qu'il arrange ?"
+  },
+  {
+   "id": "que-005",
+   "ton": "question",
+   "texte": "Qui t'a répondu, et qui assume la réponse ?"
+  },
+  {
+   "id": "que-006",
+   "ton": "question",
+   "texte": "Est-ce vraiment l'IA, ou simplement une coïncidence ?"
+  },
+  {
+   "id": "que-007",
+   "ton": "question",
+   "texte": "Que devient une conversation quand tu fermes l'application ?"
+  },
+  {
+   "id": "que-008",
+   "ton": "question",
+   "texte": "Pourquoi maintenant ?"
+  },
+  {
+   "id": "que-009",
+   "ton": "question",
+   "texte": "Entraîner une IA exige-t-il une licence ?"
+  },
+  {
+   "id": "que-010",
+   "ton": "question",
+   "texte": "Faut-il prévenir quand une voix est artificielle ?"
+  },
+  {
+   "id": "que-011",
+   "ton": "question",
+   "texte": "Si la machine se trompe, qui paie ?"
+  },
+  {
+   "id": "que-012",
+   "ton": "question",
+   "texte": "Tu saurais reconnaître une image fabriquée, toi ?"
+  },
+  {
+   "id": "que-013",
+   "ton": "question",
+   "texte": "Combien de temps garde-t-on ce que tu écris ?"
+  },
+  {
+   "id": "que-014",
+   "ton": "question",
+   "texte": "Et si personne ne lisait jamais les conditions d'utilisation ?"
+  },
+  {
+   "id": "que-015",
+   "ton": "question",
+   "texte": "À partir de quand un outil devient-il une béquille ?"
+  },
+  {
+   "id": "que-016",
+   "ton": "question",
+   "texte": "Un élève qui s'aide de l'IA triche-t-il, ou apprend-il autrement ?"
+  },
+  {
+   "id": "que-017",
+   "ton": "question",
+   "texte": "Où sont passées les données ?"
+  },
+  {
+   "id": "que-018",
+   "ton": "question",
+   "texte": "Que vaut un consentement donné en un clic, à minuit, sans avoir rien lu ?"
+  },
+  {
+   "id": "que-019",
+   "ton": "question",
+   "texte": "Qui décide de ce qu'une IA a le droit de dire ?"
+  },
+  {
+   "id": "que-020",
+   "ton": "question",
+   "texte": "Peut-on encore croire ce que l'on voit ?"
+  },
+  {
+   "id": "que-021",
+   "ton": "question",
+   "texte": "Le progrès, oui. Mais pour qui ?"
+  },
+  {
+   "id": "que-022",
+   "ton": "question",
+   "texte": "Ton médecin doit-il te dire qu'il s'est fait aider par un logiciel ?"
+  },
+  {
+   "id": "que-023",
+   "ton": "question",
+   "texte": "Un algorithme peut-il être juste, s'il a appris sur des décisions injustes ?"
+  },
+  {
+   "id": "que-024",
+   "ton": "question",
+   "texte": "Qu'est-ce qu'on mesure, exactement ?"
+  },
+  {
+   "id": "que-025",
+   "ton": "question",
+   "texte": "Est-ce bien raisonnable ?"
+  },
+  {
+   "id": "que-026",
+   "ton": "question",
+   "texte": "Et l'Europe, dans tout ça ?"
+  },
+  {
+   "id": "que-027",
+   "ton": "question",
+   "texte": "Une machine peut-elle être tenue pour responsable ?"
+  },
+  {
+   "id": "que-028",
+   "ton": "question",
+   "texte": "Jusqu'où ira-t-on pour gagner quelques minutes ?"
+  },
+  {
+   "id": "que-029",
+   "ton": "question",
+   "texte": "À qui profite la confusion ?"
+  },
+  {
+   "id": "que-030",
+   "ton": "question",
+   "texte": "Sommes-nous prêts ? Honnêtement ?"
+  },
+  {
+   "id": "nua-001",
+   "ton": "nuance",
+   "texte": "Mais rien n'est prouvé."
+  },
+  {
+   "id": "nua-002",
+   "ton": "nuance",
+   "texte": "Soyons honnêtes : on ne le sait pas encore."
+  },
+  {
+   "id": "nua-003",
+   "ton": "nuance",
+   "texte": "Les chiffres viennent de l'entreprise elle-même. Personne ne les a vérifiés."
+  },
+  {
+   "id": "nua-004",
+   "ton": "nuance",
+   "texte": "Le calendrier colle. Ce n'est pas une preuve."
+  },
+  {
+   "id": "nua-005",
+   "ton": "nuance",
+   "texte": "Une corrélation n'est pas une cause."
+  },
+  {
+   "id": "nua-006",
+   "ton": "nuance",
+   "texte": "Cette étude porte sur un seul mois, et sur un seul pays."
+  },
+  {
+   "id": "nua-007",
+   "ton": "nuance",
+   "texte": "D'autres chercheurs contestent la méthode."
+  },
+  {
+   "id": "nua-008",
+   "ton": "nuance",
+   "texte": "Il faut le dire aussi : l'outil rend de vrais services."
+  },
+  {
+   "id": "nua-009",
+   "ton": "nuance",
+   "texte": "Ce n'est qu'une hypothèse, et elle est fragile."
+  },
+  {
+   "id": "nua-010",
+   "ton": "nuance",
+   "texte": "L'entreprise, de son côté, n'a pas souhaité répondre."
+  },
+  {
+   "id": "nua-011",
+   "ton": "nuance",
+   "texte": "La décision peut encore être contestée en appel."
+  },
+  {
+   "id": "nua-012",
+   "ton": "nuance",
+   "texte": "À ce stade, aucun lien direct n'est établi."
+  },
+  {
+   "id": "nua-013",
+   "ton": "nuance",
+   "texte": "Le texte n'est pas définitif : il peut encore changer."
+  },
+  {
+   "id": "nua-014",
+   "ton": "nuance",
+   "texte": "Attention, l'échantillon est petit."
+  },
+  {
+   "id": "nua-015",
+   "ton": "nuance",
+   "texte": "Rien ne dit que ce sera vrai demain."
+  },
+  {
+   "id": "nua-016",
+   "ton": "nuance",
+   "texte": "Ce cas reste rare, heureusement."
+  },
+  {
+   "id": "nua-017",
+   "ton": "nuance",
+   "texte": "Les deux camps ont des arguments sérieux."
+  },
+  {
+   "id": "nua-018",
+   "ton": "nuance",
+   "texte": "Je n'ai trouvé qu'une seule source, alors je reste prudent."
+  },
+  {
+   "id": "nua-019",
+   "ton": "nuance",
+   "texte": "Ce chiffre est une estimation, pas une mesure."
+  },
+  {
+   "id": "nua-020",
+   "ton": "nuance",
+   "texte": "Peut-être. Peut-être pas."
+  },
+  {
+   "id": "nua-021",
+   "ton": "nuance",
+   "texte": "On manque de recul pour conclure."
+  },
+  {
+   "id": "nua-022",
+   "ton": "nuance",
+   "texte": "Dans ce dossier précis, et dans celui-là seulement."
+  },
+  {
+   "id": "nua-023",
+   "ton": "nuance",
+   "texte": "La nuance est mince, mais elle compte."
+  },
+  {
+   "id": "nua-024",
+   "ton": "nuance",
+   "texte": "Tout dépend de ce qu'on appelle « intelligent »."
+  },
+  {
+   "id": "nua-025",
+   "ton": "nuance",
+   "texte": "Le risque existe ; il n'est ni nul, ni démesuré."
+  },
+  {
+   "id": "nua-026",
+   "ton": "nuance",
+   "texte": "Personne, pour l'instant, ne peut l'affirmer."
+  },
+  {
+   "id": "nua-027",
+   "ton": "nuance",
+   "texte": "C'est vrai en laboratoire. Dans la vraie vie, c'est moins net."
+  },
+  {
+   "id": "nua-028",
+   "ton": "nuance",
+   "texte": "La portée de cette phrase est contestée par plusieurs juristes."
+  },
+  {
+   "id": "nua-029",
+   "ton": "nuance",
+   "texte": "Je me suis peut-être trompé ; si c'est le cas, je corrigerai."
+  },
+  {
+   "id": "nua-030",
+   "ton": "nuance",
+   "texte": "Ni peur, ni pub : seulement ce qu'on sait, et ce qu'on ignore."
+  },
+  {
+   "id": "chu-001",
+   "ton": "chute",
+   "texte": "Une requête, c'est une goutte. La vraie question, c'est le nombre de gouttes."
+  },
+  {
+   "id": "chu-002",
+   "ton": "chute",
+   "texte": "Et ce chiffre-là, personne ne le donne."
+  },
+  {
+   "id": "chu-003",
+   "ton": "chute",
+   "texte": "La question n'est plus de savoir qui copie. C'est de savoir où."
+  },
+  {
+   "id": "chu-004",
+   "ton": "chute",
+   "texte": "La machine a répondu. Reste à savoir qui en répond."
+  },
+  {
+   "id": "chu-005",
+   "ton": "chute",
+   "texte": "Ce n'est pas la technologie qui décide. C'est nous."
+  },
+  {
+   "id": "chu-006",
+   "ton": "chute",
+   "texte": "Le doute, lui, ne s'automatise pas."
+  },
+  {
+   "id": "chu-007",
+   "ton": "chute",
+   "texte": "À toi de voir."
+  },
+  {
+   "id": "chu-008",
+   "ton": "chute",
+   "texte": "On en reparlera. Très vite."
+  },
+  {
+   "id": "chu-009",
+   "ton": "chute",
+   "texte": "La machine n'oublie rien. Toi, n'oublie pas ça."
+  },
+  {
+   "id": "chu-010",
+   "ton": "chute",
+   "texte": "C'était écrit en tout petit. Maintenant, tu le sais."
+  },
+  {
+   "id": "chu-011",
+   "ton": "chute",
+   "texte": "Un outil ne vaut que par celui qui le tient."
+  },
+  {
+   "id": "chu-012",
+   "ton": "chute",
+   "texte": "Le progrès va vite. La loi, elle, marche à pied."
+  },
+  {
+   "id": "chu-013",
+   "ton": "chute",
+   "texte": "Ce n'est que le début."
+  },
+  {
+   "id": "chu-014",
+   "ton": "chute",
+   "texte": "Et pendant ce temps, le compteur tourne."
+  },
+  {
+   "id": "chu-015",
+   "ton": "chute",
+   "texte": "Rien n'est gratuit. Surtout pas ce qui en a l'air."
+  },
+  {
+   "id": "chu-016",
+   "ton": "chute",
+   "texte": "Demande toujours la source."
+  },
+  {
+   "id": "chu-017",
+   "ton": "chute",
+   "texte": "La réponse était fausse. Mais elle sonnait juste."
+  },
+  {
+   "id": "chu-018",
+   "ton": "chute",
+   "texte": "Derrière chaque machine, il y a quelqu'un. Cherche qui."
+  },
+  {
+   "id": "chu-019",
+   "ton": "chute",
+   "texte": "Voilà où nous en sommes."
+  },
+  {
+   "id": "chu-020",
+   "ton": "chute",
+   "texte": "La confiance, ça ne se télécharge pas."
+  },
+  {
+   "id": "chu-021",
+   "ton": "chute",
+   "texte": "On a gagné du temps. Reste à savoir pour quoi faire."
+  },
+  {
+   "id": "chu-022",
+   "ton": "chute",
+   "texte": "Le silence d'une entreprise est aussi une réponse."
+  },
+  {
+   "id": "chu-023",
+   "ton": "chute",
+   "texte": "Le chiffre est juste. L'histoire, elle, est incomplète."
+  },
+  {
+   "id": "chu-024",
+   "ton": "chute",
+   "texte": "Demain, ce sera banal. Aujourd'hui, c'est encore un choix."
+  },
+  {
+   "id": "chu-025",
+   "ton": "chute",
+   "texte": "Personne ne t'a demandé ton avis. Donne-le quand même."
+  },
+  {
+   "id": "chu-026",
+   "ton": "chute",
+   "texte": "Ce que tu confies à une machine, tu le confies à une entreprise."
+  },
+  {
+   "id": "chu-027",
+   "ton": "chute",
+   "texte": "Lis les petites lignes. Elles sont écrites pour toi."
+  },
+  {
+   "id": "chu-028",
+   "ton": "chute",
+   "texte": "L'intelligence est artificielle. Les conséquences, non."
+  },
+  {
+   "id": "chu-029",
+   "ton": "chute",
+   "texte": "La loi dira ce qui est permis. Pas ce qui est juste."
+  },
+  {
+   "id": "chu-030",
+   "ton": "chute",
+   "texte": "Garde ton esprit critique : c'est le seul outil sans abonnement."
+  },
+  {
+   "id": "chu-031",
+   "ton": "chute",
+   "texte": "Une voix peut se copier. Une parole, non."
+  },
+  {
+   "id": "chu-032",
+   "ton": "chute",
+   "texte": "La bonne question n'est pas « est-ce possible ? ». C'est « est-ce souhaitable ? »."
+  },
+  {
+   "id": "chu-033",
+   "ton": "chute",
+   "texte": "Le futur n'attend personne. Autant le regarder en face."
+  },
+  {
+   "id": "chu-034",
+   "ton": "chute",
+   "texte": "C'est légal. Est-ce que c'est loyal ?"
+  },
+  {
+   "id": "chu-035",
+   "ton": "chute",
+   "texte": "Elle ne ment pas. Elle ne sait pas ce qu'est la vérité."
+  },
+  {
+   "id": "chu-036",
+   "ton": "chute",
+   "texte": "La prudence d'une machine coûte parfois très cher aux humains."
+  },
+  {
+   "id": "chu-037",
+   "ton": "chute",
+   "texte": "On croyait parler à un outil. On parlait à un modèle économique."
+  },
+  {
+   "id": "chu-038",
+   "ton": "chute",
+   "texte": "Le débat ne fait que commencer. Et tu en fais partie."
+  },
+  {
+   "id": "chu-039",
+   "ton": "chute",
+   "texte": "Vérifie. Toujours."
+  },
+  {
+   "id": "chu-040",
+   "ton": "chute",
+   "texte": "C'est tout, et c'est déjà beaucoup."
+  },
+  {
+   "id": "enu-001",
+   "ton": "enumeration",
+   "texte": "Ni la fabrication des puces, ni la construction des bâtiments, ni l'accès réservé aux développeurs."
+  },
+  {
+   "id": "enu-002",
+   "ton": "enumeration",
+   "texte": "De l'eau, de l'électricité, du silicium."
+  },
+  {
+   "id": "enu-003",
+   "ton": "enumeration",
+   "texte": "Qui mesure, quoi, et pendant combien de temps."
+  },
+  {
+   "id": "enu-004",
+   "ton": "enumeration",
+   "texte": "Un texte, une image, une voix : tout se copie."
+  },
+  {
+   "id": "enu-005",
+   "ton": "enumeration",
+   "texte": "À l'école, à l'hôpital, au tribunal."
+  },
+  {
+   "id": "enu-006",
+   "ton": "enumeration",
+   "texte": "Elle résume, elle traduit, elle invente."
+  },
+  {
+   "id": "enu-007",
+   "ton": "enumeration",
+   "texte": "Ton âge, ton adresse, tes habitudes."
+  },
+  {
+   "id": "enu-008",
+   "ton": "enumeration",
+   "texte": "Plus vite, moins cher, sans prévenir."
+  },
+  {
+   "id": "enu-009",
+   "ton": "enumeration",
+   "texte": "Les auteurs, les plateformes, les juges."
+  },
+  {
+   "id": "enu-010",
+   "ton": "enumeration",
+   "texte": "Un fait, une source, une date."
+  },
+  {
+   "id": "enu-011",
+   "ton": "enumeration",
+   "texte": "Lundi une annonce, mardi un démenti, mercredi un procès."
+  },
+  {
+   "id": "enu-012",
+   "ton": "enumeration",
+   "texte": "Des ingénieurs à Paris, des serveurs en Virginie, des clients partout."
+  },
+  {
+   "id": "enu-013",
+   "ton": "enumeration",
+   "texte": "Écouter, comprendre, vérifier."
+  },
+  {
+   "id": "enu-014",
+   "ton": "enumeration",
+   "texte": "Le brouillon, la relecture, la signature : trois moments où l'humain reste indispensable."
+  },
+  {
+   "id": "enu-015",
+   "ton": "enumeration",
+   "texte": "Un peu d'enthousiasme, beaucoup de prudence, aucune panique."
+  },
+  {
+   "id": "cit-001",
+   "ton": "citation",
+   "texte": "France Inter cite un message de Gemini : « Il est très important que tu contactes un service d'urgence médicale. »"
+  },
+  {
+   "id": "cit-002",
+   "ton": "citation",
+   "texte": "Un médecin régulateur le dit lui-même : « La causalité scientifique n'est pas encore avérée. »"
+  },
+  {
+   "id": "cit-003",
+   "ton": "citation",
+   "texte": "En mille neuf cent cinquante, Alan Turing pose la question : « Les machines peuvent-elles penser ? »"
+  },
+  {
+   "id": "cit-004",
+   "ton": "citation",
+   "texte": "Rabelais l'écrivait déjà : « Science sans conscience n'est que ruine de l'âme. »"
+  },
+  {
+   "id": "cit-005",
+   "ton": "citation",
+   "texte": "Descartes, lui, tenait une certitude : « Je pense, donc je suis. »"
+  },
+  {
+   "id": "cit-006",
+   "ton": "citation",
+   "texte": "La réponse type d'un assistant : « Je ne suis pas médecin, consulte un professionnel de santé. »"
+  },
+  {
+   "id": "cit-007",
+   "ton": "citation",
+   "texte": "En bas de l'écran, une ligne grise : « Les réponses peuvent contenir des erreurs. »"
+  },
+  {
+   "id": "cit-008",
+   "ton": "citation",
+   "texte": "Sur la boîte du jouet, une promesse : « Il grandit avec votre enfant. »"
+  },
+  {
+   "id": "cit-009",
+   "ton": "citation",
+   "texte": "Les conditions d'utilisation le précisent : « Vos contenus peuvent servir à améliorer nos services. »"
+  },
+  {
+   "id": "cit-010",
+   "ton": "citation",
+   "texte": "On connaît la formule : « Si c'est gratuit, c'est toi le produit. »"
+  },
+  {
+   "id": "cit-011",
+   "ton": "citation",
+   "texte": "Le message s'affiche, poli et froid : « Je ne peux pas répondre à cette demande. »"
+  },
+  {
+   "id": "cit-012",
+   "ton": "citation",
+   "texte": "Comme on dit dans les rédactions : « Une source, c'est une rumeur ; deux sources, c'est une information. »"
+  },
+  {
+   "id": "cit-013",
+   "ton": "citation",
+   "texte": "La consigne tient en quatre mots : « Vérifie avant de partager. »"
+  },
+  {
+   "id": "cit-014",
+   "ton": "citation",
+   "texte": "Et la machine conclut, imperturbable : « J'espère que cela t'a été utile. »"
+  },
+  {
+   "id": "cit-015",
+   "ton": "citation",
+   "texte": "Le vieil adage reste valable : « La confiance n'exclut pas le contrôle. »"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "video": "ia-previent-police",
+ "note": "Requêtes de photos par scène (anglais et français). Lu par outils/photos.py video. Champs facultatifs par scène : scene, sources, imposer, exclure, choix_manuel, raison_manuelle, personne_publique, marque_ok, detourer, traitement.",
+ "scenes": {
+  "s1": {
+   "scene": "s1",
+   "sujet": "Clavier dans la pénombre",
+   "requetes": [
+    "laptop keyboard dark",
+    "backlit keyboard dark",
+    "keyboard night typing"
+   ]
+  },
+  "s2": {
+   "scene": "s2",
+   "sujet": "Police israélienne, Tel-Aviv",
+   "requetes": [
+    "Israel Police car",
+    "Israel police vehicle Tel Aviv",
+    "police station Tel Aviv"
+   ]
+  },
+  "s3": {
+   "scene": "s3",
+   "sujet": "Siège du FBI",
+   "requetes": [
+    "FBI headquarters J. Edgar Hoover Building",
+    "FBI building Washington"
+   ]
+  },
+  "s4": {
+   "scene": "s4",
+   "sujet": "Gyrophare",
+   "requetes": [
+    "police light bar blue",
+    "emergency lights police car night",
+    "gyrophare police"
+   ]
+  },
+  "s6": {
+   "scene": "s6",
+   "sujet": "Disque dur ouvert",
+   "requetes": [
+    "hard disk drive open platter",
+    "hard drive platter head",
+    "disque dur ouvert"
+   ]
+  }
+ }
+}

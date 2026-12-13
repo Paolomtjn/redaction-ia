@@ -29,6 +29,29 @@ Les vidéos sont désormais faites avec **Remotion** (vidéo écrite en React, r
 
 **Les vidéos finies** ne vont plus dans git : elles sont publiées comme fichiers d'une *release* GitHub (`gh release upload videos-machinal ...`) et la plateforme les lit depuis là.
 
+## La matière (nouveau, session 3) : des vidéos qui ne « font plus IA »
+Le moteur ne dessine plus sur un fond bleu uni. Tout passe par `motion/src/components/matiere.tsx` et `photo.tsx` :
+- **Le fond** est une encre bleu nuit imprimée sur un vrai papier photographié (fibres visibles, densité d'encre inégale), avec une **trame de demi-teintes** vers les bords à la place d'un dégradé. Chaque scène montre un autre morceau du papier, qui dérive lentement.
+- **Les gros caractères et les aplats** passent par un masque d'encre (petits manques) et un léger **défaut de repérage** (liseré chaud d'un côté, froid de l'autre), comme une impression offset.
+- **Les feuilles** sont en vrai papier, découpées aux ciseaux (bord jamais parfaitement droit) ou **déchirées** (`dechire`, pour les coupures de presse). Elles arrivent, dépassent un peu leur place, glissent et se calent ; leur ombre s'élargit quand elles sont en l'air. Deux feuilles n'ont jamais le même rythme.
+- **Les titres** se posent mot à mot avec un rythme légèrement irrégulier et un petit dépassement.
+- **Poussières, grain qui bouge, exposition qui respire** : très discret, par-dessus tout.
+- **Les sons** : le moteur prend d'abord les vrais bruitages (`motion/public/sons/reels/` : papier, feutre, scotch, tampon, bruit de pièce) et seulement ensuite les sons de synthèse.
+
+**Tes propres matières passent toujours en premier.** Dépose tes photos dans `~/media-ia/matieres/` (voir `A_PHOTOGRAPHIER.md`), tes plans dans `~/media-ia/broll/` et tes sons dans `~/media-ia/broll/sons/` (voir `A_FILMER.md`) : au rendu suivant, `motion/outils/inventaire.mjs` les trouve d'après le début de leur nom (`papier-1.jpg`, `scotch-2.png`, `feutre-1.wav`, `piece-1.wav`…).
+
+### Les photos libres de droits
+- `outils/photos.py video <video>` cherche 2 ou 3 photos par scène (Wikimedia Commons, Openverse, archives publiques), vérifie chaque licence et écrit `motion/public/photos/<video>/photos.json` (auteur, licence, lien). Détails : `outils/PHOTOS.md`.
+- Dans `motion/videos/<video>.json`, la clé `"photos": {"nom": "s2-a"}` donne un nom aux photos retenues ; une scène générique en reçoit une avec `"photo": "nom"` dans ses données.
+- Traitements (à varier) : **tirage scotché** (`PhotoCollage`), **bichromie tramée** bleu nuit sur papier (`outils/bichromie.py`, faite automatiquement), **plein cadre** avec lent mouvement (`PhotoPleinCadre`), **sujet détouré en 2,5D** (`PhotoParallaxe`, avec `photos.py detourer`), révélation par **bandes de papier** (`Bandes`).
+- Les crédits : affichés en petit à l'image quand la licence l'exige (CC BY, CC BY-SA), et toujours ajoutés à la description par `motion/outils/publier.sh`.
+
+### Les plans filmés
+`InsertFilme` insère un vrai plan de 1 à 2 secondes, étalonné aux couleurs Machinal. Tes plans (`~/media-ia/broll/`) passent avant les archives du domaine public (`motion/public/broll/archives/`).
+
+### Contrôler une image sans tout rendre
+`motion/outils/image.sh <video> /tmp/essai 215 420` rend les images 215 et 420 (demi-définition ; `ECHELLE=1` pour la pleine).
+
 ## Faire une vidéo en 3 étapes
 
 1. **Choisir le sujet.** Dans *Veille*, clique sur « En faire une vidéo » sous un sujet. Le studio crée la fiche (`sujets/<nom>/sujet.json`) avec toutes les sources qui en parlent, le domaine et un angle proposé. Le sujet apparaît dans la *Conférence de rédaction*, colonne « Idée ».

@@ -214,7 +214,7 @@ async function route() {
   dessinerNav(actif);
   const vue = $("#vue");
   const pages = { "": pageAccueil, veille: pageVeille, conference: pageConference, sujet: pageSujet, scripts: pageScripts, script: pageScript,
-    videos: pageVideos, calendrier: pageCalendrier, identite: pageIdentite, outils: pageOutils, "mode-emploi": pageModeEmploi, rapport: pageRapport };
+    videos: pageVideos, calendrier: pageCalendrier, identite: pageIdentite, outils: pageOutils, vrac: pageVrac, "mode-emploi": pageModeEmploi, rapport: pageRapport };
   const f = pages[page] || pageAccueil;
   try { vue.innerHTML = await f(arg ? decodeURIComponent(arg) : undefined); }
   catch (e) { console.error(e); vue.innerHTML = `<div class="vide">Erreur d'affichage : ${esc(e.message)}</div>`; }
@@ -571,7 +571,7 @@ function carteNom(n, fav, ancien) {
 async function pageOutils() {
   const o = await json("data/outils.json", { commandes: [] });
   return `<div class="entete"><div><h1>Outils du studio</h1><p class="chapo">Les commandes à taper dans le Terminal du Mac, dans le dossier <code>~/media-ia/redaction-ia</code>. ${ETAT.studio ? "Tu es en mode studio : les boutons lancent directement les outils." : "En mode studio (<code>./studio.sh</code>), ces boutons lancent les outils sans taper de commande."}</p></div>
-    <div class="actions"><a class="btn" href="#/mode-emploi">Mode d'emploi</a><a class="btn discret" href="enregistrer.html">Studio d'enregistrement</a></div></div>
+    <div class="actions"><a class="btn" href="#/mode-emploi">Mode d'emploi</a><a class="btn discret" href="enregistrer.html">Studio d'enregistrement</a><a class="btn discret" href="voix.html">Enregistrer ma voix</a></div></div>
   ${o.commandes.map((c) => `<div class="commande"><div><h3>${esc(c.titre)}</h3><p style="margin:0" class="muet">${esc(c.explication)}</p><pre class="cmd">${esc(c.commande)}</pre></div>
   ${c.action ? `<button class="btn studio-seul" onclick="lancer('${c.action}',{},'#jo')">Lancer</button>` : "<span></span>"}</div>`).join("")}
   <pre class="journal-studio" id="jo" data-recharger="non"></pre>`;

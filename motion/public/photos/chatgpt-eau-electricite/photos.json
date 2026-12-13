@@ -1,0 +1,1260 @@
+{
+ "video": "chatgpt-eau-electricite",
+ "outil": "outils/photos.py",
+ "genere_le": "2026-12-13",
+ "regles": "licences commerciales uniquement (domaine public, CC0, CC BY, CC BY-SA, licences d'État)",
+ "scenes": {
+  "s1": {
+   "scene": "s1",
+   "texte": "Trente millions de questions à ChatGPT pour une seule douche. C'est le calcul d'OpenAI. Il est exact. Et il est trompeur.",
+   "sujet": "Pommeau de douche, eau qui coule",
+   "requetes": [
+    "shower head water",
+    "pommeau de douche"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "High speed shower filtered",
+     "auteur": "JovanCormac",
+     "licence": "CC BY 2.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:High_speed_shower_filtered.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/High_speed_shower_filtered.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 3072,
+     "hauteur": 2304,
+     "attribution_requise": true,
+     "description": "High-speed photograph of a showerhead dispensing water. Taken from [1] , reduced noise with Neat Image 6.0.",
+     "avertissements": [],
+     "ident": "File:High speed shower filtered.jpg",
+     "date": "2008-07-30",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : JovanCormac / Wikimedia Commons, CC BY 2.0",
+     "lettre": "a",
+     "fichier": "photos/chatgpt-eau-electricite/s1-a.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1620,
+     "poids_ko": 507,
+     "mesures": {
+      "contraste": 0.209,
+      "luminosite": 0.287,
+      "densite_bords": 0.083,
+      "matiere_gardee_9x16": 0.717,
+      "surface_gardee_9x16": 0.422,
+      "recadrage_9x16": {
+       "x": 0.2556,
+       "y": 0.0,
+       "l": 0.4222,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 86.7,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 17.4,
+      "simplicite": 9.3,
+      "licence": 10,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Wasser und Licht 2",
+     "auteur": "Dnalor 01",
+     "licence": "CC BY-SA 3.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Wasser_und_Licht_2.JPG",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Wasser_und_Licht_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 1616,
+     "hauteur": 2144,
+     "attribution_requise": true,
+     "description": "Wasser und Licht 2; eigene Aufnahme des Autors",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA"
+     ],
+     "ident": "File:Wasser und Licht 2.JPG",
+     "date": "2008-08-14 17:22:35",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Dnalor 01 / Wikimedia Commons, CC BY-SA 3.0",
+     "lettre": "b",
+     "fichier": "photos/chatgpt-eau-electricite/s1-b.jpg",
+     "largeur_fichier": 965,
+     "hauteur_fichier": 1280,
+     "poids_ko": 190,
+     "mesures": {
+      "contraste": 0.223,
+      "luminosite": 0.673,
+      "densite_bords": 0.15,
+      "matiere_gardee_9x16": 0.846,
+      "surface_gardee_9x16": 0.747,
+      "recadrage_9x16": {
+       "x": 0.0028,
+       "y": 0.0,
+       "l": 0.7472,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 72.7,
+     "detail_note": {
+      "resolution": 9.3,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 18.6,
+      "simplicite": 4.8,
+      "licence": 5,
+      "pertinence": 15.0
+     },
+     "modifications": "aucune",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Shower head",
+     "auteur": "Nicole-Koehler",
+     "licence": "CC BY-SA 3.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Shower_head.JPG",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Shower_head.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 2784,
+     "hauteur": 1848,
+     "attribution_requise": true,
+     "description": "Shower Head",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA"
+     ],
+     "ident": "File:Shower head.JPG",
+     "date": "",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Nicole-Koehler / Wikimedia Commons, CC BY-SA 3.0",
+     "lettre": "c",
+     "fichier": "photos/chatgpt-eau-electricite/s1-c.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 850,
+     "poids_ko": 155,
+     "mesures": {
+      "contraste": 0.153,
+      "luminosite": 0.547,
+      "densite_bords": 0.117,
+      "matiere_gardee_9x16": 0.587,
+      "surface_gardee_9x16": 0.372,
+      "recadrage_9x16": {
+       "x": 0.3,
+       "y": 0.0,
+       "l": 0.3722,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 72.3,
+     "detail_note": {
+      "resolution": 14.9,
+      "cadrage_vertical": 17.6,
+      "lisibilite": 12.8,
+      "simplicite": 7.0,
+      "licence": 5,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "a",
+   "choix_manuel": true,
+   "raison": "à remplir",
+   "fichier": "photos/chatgpt-eau-electricite/s1-a.jpg",
+   "credit_court": "Photo : JovanCormac / Wikimedia Commons, CC BY 2.0",
+   "recadrage_9x16": {
+    "x": 0.2556,
+    "y": 0.0,
+    "l": 0.4222,
+    "h": 1.0
+   },
+   "refus": [],
+   "refus_total": 0
+  },
+  "s2": {
+   "scene": "s2",
+   "texte": "Le neuf décembre, OpenAI a publié ses premiers chiffres détaillés sur l'eau et l'électricité de ChatGPT. Mesurés sur un seul mois : juillet deux mille vingt-six.",
+   "sujet": "Data centers vus d'avion",
+   "requetes": [
+    "data center aerial"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Data centers in Ashburn",
+     "auteur": "Theodore Christopher",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Data_centers_in_Ashburn.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Data_centers_in_Ashburn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 3701,
+     "hauteur": 2361,
+     "attribution_requise": false,
+     "description": "Aerial view of data centers intermingled with other commercial buildings in Loudoun County, near Ashburn",
+     "avertissements": [],
+     "ident": "File:Data centers in Ashburn.jpg",
+     "date": "2025-11-26 12:20:39",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Theodore Christopher / Wikimedia Commons, CC0 1.0",
+     "lettre": "a",
+     "fichier": "photos/chatgpt-eau-electricite/s2-a.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1378,
+     "poids_ko": 750,
+     "mesures": {
+      "contraste": 0.167,
+      "luminosite": 0.5,
+      "densite_bords": 0.16,
+      "matiere_gardee_9x16": 0.416,
+      "surface_gardee_9x16": 0.358,
+      "recadrage_9x16": {
+       "x": 0.1028,
+       "y": 0.0,
+       "l": 0.3583,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 75.5,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 12.5,
+      "lisibilite": 13.9,
+      "simplicite": 4.1,
+      "licence": 15,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Google data center and wind turbines in Eemshaven",
+     "auteur": "Wvdp",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Google_data_center_and_wind_turbines_in_Eemshaven.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Google_data_center_and_wind_turbines_in_Eemshaven.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4032,
+     "hauteur": 2268,
+     "attribution_requise": false,
+     "description": "Aerial view of the Google data center at Eemshaven, Netherlands, surrounded by wind turbines with a power plant in the background",
+     "avertissements": [],
+     "ident": "File:Google data center and wind turbines in Eemshaven.jpg",
+     "date": "2023-01-06",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Wvdp / Wikimedia Commons, CC0 1.0",
+     "lettre": "b",
+     "fichier": "photos/chatgpt-eau-electricite/s2-b.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 720,
+     "poids_ko": 181,
+     "mesures": {
+      "contraste": 0.164,
+      "luminosite": 0.454,
+      "densite_bords": 0.171,
+      "matiere_gardee_9x16": 0.38,
+      "surface_gardee_9x16": 0.317,
+      "recadrage_9x16": {
+       "x": 0.2917,
+       "y": 0.0,
+       "l": 0.3167,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 73.4,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 11.4,
+      "lisibilite": 13.7,
+      "simplicite": 3.3,
+      "licence": 15,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Google Data Center, Council Bluffs Iowa (49062863796)",
+     "auteur": "Chad Davis",
+     "licence": "CC BY 2.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Google_Data_Center,_Council_Bluffs_Iowa_(49062863796).jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Google_Data_Center%2C_Council_Bluffs_Iowa_%2849062863796%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4000,
+     "hauteur": 2250,
+     "attribution_requise": true,
+     "description": "Aerial view of the Google Data Center in Council Bluffs, IA",
+     "avertissements": [],
+     "ident": "File:Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+     "date": "2017-02-18 17:42",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Chad Davis / Wikimedia Commons, CC BY 2.0",
+     "lettre": "c",
+     "fichier": "photos/chatgpt-eau-electricite/s2-c.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 720,
+     "poids_ko": 147,
+     "mesures": {
+      "contraste": 0.239,
+      "luminosite": 0.414,
+      "densite_bords": 0.081,
+      "matiere_gardee_9x16": 0.384,
+      "surface_gardee_9x16": 0.317,
+      "recadrage_9x16": {
+       "x": 0.3694,
+       "y": 0.0,
+       "l": 0.3167,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 80.9,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 11.5,
+      "lisibilite": 19.9,
+      "simplicite": 9.5,
+      "licence": 10,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "a",
+   "choix_manuel": true,
+   "raison": "à remplir (la note préférait c : 80.9 contre 75.5)",
+   "fichier": "photos/chatgpt-eau-electricite/s2-a.jpg",
+   "credit_court": "Photo : Theodore Christopher / Wikimedia Commons, CC0 1.0",
+   "recadrage_9x16": {
+    "x": 0.1028,
+    "y": 0.0,
+    "l": 0.3583,
+    "h": 1.0
+   },
+   "refus": [],
+   "refus_total": 0
+  },
+  "s3": {
+   "scene": "s3",
+   "texte": "Premier piège : la douche repose sur la médiane, la requête du milieu. Zéro virgule trente-trois wattheure. Mais la moyenne est neuf fois plus haute, tirée par les tâches lourdes, comme écrire du code.",
+   "sujet": "Allée de serveurs",
+   "requetes": [
+    "server racks data center"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Racks Amravati Data Center",
+     "auteur": "PiDatacenters",
+     "licence": "CC BY-SA 4.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Racks_Amravati_Data_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 6000,
+     "hauteur": 4004,
+     "attribution_requise": true,
+     "description": "Data Storage Racks at Pi Data Centers",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA"
+     ],
+     "ident": "File:Racks Amravati Data Center.jpg",
+     "date": "2021-08-17",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : PiDatacenters / Wikimedia Commons, CC BY-SA 4.0",
+     "lettre": "a",
+     "fichier": "photos/chatgpt-eau-electricite/s3-a.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1442,
+     "poids_ko": 1091,
+     "mesures": {
+      "contraste": 0.144,
+      "luminosite": 0.603,
+      "densite_bords": 0.083,
+      "matiere_gardee_9x16": 0.471,
+      "surface_gardee_9x16": 0.375,
+      "recadrage_9x16": {
+       "x": 0.3972,
+       "y": 0.0,
+       "l": 0.375,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 70.4,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 14.1,
+      "lisibilite": 12.0,
+      "simplicite": 9.3,
+      "licence": 5,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Datacenter Server Racks (22370909788)",
+     "auteur": "Carl Lender from Sunrise, USA",
+     "licence": "CC BY 2.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Datacenter_Server_Racks_%2822370909788%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 6000,
+     "hauteur": 4000,
+     "attribution_requise": true,
+     "description": "Real Estate",
+     "avertissements": [],
+     "ident": "File:Datacenter Server Racks (22370909788).jpg",
+     "date": "2015-11-04 11:52",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Carl Lender from Sunrise, USA / Wikimedia Commons, CC BY 2.0",
+     "lettre": "b",
+     "fichier": "photos/chatgpt-eau-electricite/s3-b.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 853,
+     "poids_ko": 184,
+     "mesures": {
+      "contraste": 0.254,
+      "luminosite": 0.424,
+      "densite_bords": 0.148,
+      "matiere_gardee_9x16": 0.533,
+      "surface_gardee_9x16": 0.375,
+      "recadrage_9x16": {
+       "x": 0.0194,
+       "y": 0.0,
+       "l": 0.375,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 80.9,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 16.0,
+      "lisibilite": 20.0,
+      "simplicite": 4.9,
+      "licence": 10,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "openverse",
+     "fournisseur": "wordpress",
+     "titre": "A system administrator’s workstation within a data processing centre with rack cabinets and servers inside.",
+     "auteur": "Javier Salinas",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page_url": "https://wordpress.org/photos/photo/61563ef3d9/",
+     "image_url": "https://pd.w.org/2023/02/61563ef3d974215a2.78012139-1365x2048.jpg",
+     "largeur": 1365,
+     "hauteur": 2048,
+     "attribution_requise": false,
+     "description": "chair floor flooring hall line servers",
+     "avertissements": [
+      "licence déclarée par Openverse : à recouper sur la page d'origine"
+     ],
+     "ident": "openverse:2fec994f-595c-4f9d-9573-c8007ee69afb",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Javier Salinas / Wordpress, CC0 1.0",
+     "lettre": "c",
+     "fichier": "photos/chatgpt-eau-electricite/s3-c.jpg",
+     "largeur_fichier": 853,
+     "hauteur_fichier": 1280,
+     "poids_ko": 87,
+     "mesures": {
+      "contraste": 0.359,
+      "luminosite": 0.364,
+      "densite_bords": 0.044,
+      "matiere_gardee_9x16": 0.883,
+      "surface_gardee_9x16": 0.844,
+      "recadrage_9x16": {
+       "x": 0.0139,
+       "y": 0.0,
+       "l": 0.8444,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 90.4,
+     "detail_note": {
+      "resolution": 8.4,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 20.0,
+      "simplicite": 12.0,
+      "licence": 15,
+      "pertinence": 15.0
+     },
+     "modifications": "aucune",
+     "allege": true
+    }
+   ],
+   "choix": "a",
+   "choix_manuel": true,
+   "raison": "à remplir (la note préférait c : 90.4 contre 70.4)",
+   "fichier": "photos/chatgpt-eau-electricite/s3-a.jpg",
+   "credit_court": "Photo : PiDatacenters / Wikimedia Commons, CC BY-SA 4.0",
+   "recadrage_9x16": {
+    "x": 0.3972,
+    "y": 0.0,
+    "l": 0.375,
+    "h": 1.0
+   },
+   "refus": [],
+   "refus_total": 0
+  },
+  "s4": {
+   "scene": "s4",
+   "texte": "Et l'eau comptée, c'est seulement celle qui refroidit les serveurs. Ajoutez l'eau qu'il faut pour produire l'électricité, prenez la moyenne : la douche ne vaut plus trente millions de requêtes. Elle en vaut cinq mille.",
+   "sujet": "Tour de refroidissement, panache de vapeur",
+   "requetes": [
+    "cooling towers steam",
+    "data center cooling"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Cooling tower, Lippendorf Power Station",
+     "auteur": "High Contrast",
+     "licence": "CC BY 3.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Cooling_tower,_Lippendorf_Power_Station.JPG",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Cooling_tower%2C_Lippendorf_Power_Station.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 1900,
+     "hauteur": 2000,
+     "attribution_requise": true,
+     "description": "One of the two cooling towers of the Lippendorf Power Station.",
+     "avertissements": [],
+     "ident": "File:Cooling tower, Lippendorf Power Station.JPG",
+     "date": "2009",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : High Contrast / Wikimedia Commons, CC BY 3.0",
+     "lettre": "b",
+     "fichier": "photos/chatgpt-eau-electricite/s4-b.jpg",
+     "largeur_fichier": 1900,
+     "hauteur_fichier": 2000,
+     "poids_ko": 488,
+     "mesures": {
+      "contraste": 0.268,
+      "luminosite": 0.596,
+      "densite_bords": 0.026,
+      "matiere_gardee_9x16": 0.661,
+      "surface_gardee_9x16": 0.592,
+      "recadrage_9x16": {
+       "x": 0.225,
+       "y": 0.0,
+       "l": 0.5917,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 86.0,
+     "detail_note": {
+      "resolution": 8.0,
+      "cadrage_vertical": 19.8,
+      "lisibilite": 20.0,
+      "simplicite": 13.2,
+      "licence": 10,
+      "pertinence": 15.0
+     },
+     "modifications": "aucune"
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "CLOUD OF STEAM RISES FROM ONE OF THE MASSIVE COOLING TOWERS OF THE JOHN AMOS POWER PLANT NEAR NITRO ON THE KANAWHA... - NARA - 551184",
+     "auteur": "Schaefer, Harry, Photographer ( NARA record: 8464469 )",
+     "licence": "domaine public",
+     "famille": "pd",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "page_url": "https://commons.wikimedia.org/wiki/File:CLOUD_OF_STEAM_RISES_FROM_ONE_OF_THE_MASSIVE_COOLING_TOWERS_OF_THE_JOHN_AMOS_POWER_PLANT_NEAR_NITRO_ON_THE_KANAWHA..._-_NARA_-_551184.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/CLOUD_OF_STEAM_RISES_FROM_ONE_OF_THE_MASSIVE_COOLING_TOWERS_OF_THE_JOHN_AMOS_POWER_PLANT_NEAR_NITRO_ON_THE_KANAWHA..._-_NARA_-_551184.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 2028,
+     "hauteur": 3000,
+     "attribution_requise": false,
+     "description": "",
+     "avertissements": [],
+     "ident": "File:CLOUD OF STEAM RISES FROM ONE OF THE MASSIVE COOLING TOWERS OF THE JOHN AMOS POWER PLANT NEAR NITRO ON THE KANAWHA... - NARA - 551184.jpg",
+     "date": "September 1973 date QS:P571,+1",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Schaefer, Harry, Photographer ( NARA record: 8464469 ) / Wikimedia Commons, domaine public",
+     "lettre": "a",
+     "fichier": "photos/chatgpt-eau-electricite/s4-a.jpg",
+     "largeur_fichier": 865,
+     "hauteur_fichier": 1280,
+     "poids_ko": 149,
+     "mesures": {
+      "contraste": 0.199,
+      "luminosite": 0.401,
+      "densite_bords": 0.125,
+      "matiere_gardee_9x16": 0.815,
+      "surface_gardee_9x16": 0.833,
+      "recadrage_9x16": {
+       "x": 0.1583,
+       "y": 0.0,
+       "l": 0.8333,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 88.1,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 16.6,
+      "simplicite": 6.5,
+      "licence": 15,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Data center roof",
+     "auteur": "Rsparks3",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Data_center_roof.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Data_center_roof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4096,
+     "hauteur": 3072,
+     "attribution_requise": false,
+     "description": "Roof of a data center featuring cooling towers and backup generators",
+     "avertissements": [],
+     "ident": "File:Data center roof.jpg",
+     "date": "2025-11-23 17:35:06",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Rsparks3 / Wikimedia Commons, CC0 1.0",
+     "lettre": "c",
+     "fichier": "photos/chatgpt-eau-electricite/s4-c.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 960,
+     "poids_ko": 317,
+     "mesures": {
+      "contraste": 0.195,
+      "luminosite": 0.399,
+      "densite_bords": 0.244,
+      "matiere_gardee_9x16": 0.449,
+      "surface_gardee_9x16": 0.422,
+      "recadrage_9x16": {
+       "x": 0.1556,
+       "y": 0.0,
+       "l": 0.4222,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 74.8,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 13.5,
+      "lisibilite": 16.3,
+      "simplicite": 0.0,
+      "licence": 15,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "CLOUDS OF STEAM RISE FROM THE WATER COOLING TOWERS OF THE JOHN AMOS POWER PLANT ON THE KANAWHA RIVER - NARA - 551155",
+     "auteur": "Schaefer, Harry, Photographer ( NARA record: 8464469 )",
+     "licence": "domaine public",
+     "famille": "pd",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "page_url": "https://commons.wikimedia.org/wiki/File:CLOUDS_OF_STEAM_RISE_FROM_THE_WATER_COOLING_TOWERS_OF_THE_JOHN_AMOS_POWER_PLANT_ON_THE_KANAWHA_RIVER_-_NARA_-_551155.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/CLOUDS_OF_STEAM_RISE_FROM_THE_WATER_COOLING_TOWERS_OF_THE_JOHN_AMOS_POWER_PLANT_ON_THE_KANAWHA_RIVER_-_NARA_-_551155.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 3000,
+     "hauteur": 2035,
+     "attribution_requise": false,
+     "description": "",
+     "avertissements": [],
+     "ident": "File:CLOUDS OF STEAM RISE FROM THE WATER COOLING TOWERS OF THE JOHN AMOS POWER PLANT ON THE KANAWHA RIVER - NARA - 551155.jpg",
+     "date": "August 1973 date QS:P571,+1973",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Schaefer, Harry, Photographer ( NARA record: 8464469 ) / Wikimedia Commons, domaine public",
+     "lettre": "e",
+     "fichier": "photos/chatgpt-eau-electricite/s4-e.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 868,
+     "poids_ko": 109,
+     "mesures": {
+      "contraste": 0.266,
+      "luminosite": 0.458,
+      "densite_bords": 0.075,
+      "matiere_gardee_9x16": 0.434,
+      "surface_gardee_9x16": 0.381,
+      "recadrage_9x16": {
+       "x": 0.3333,
+       "y": 0.0,
+       "l": 0.3806,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 87.9,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 13.0,
+      "lisibilite": 20.0,
+      "simplicite": 9.9,
+      "licence": 15,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Bell Bend Nuclear Power Plant cooling towers from the north",
+     "auteur": "Jakec",
+     "licence": "CC BY-SA 3.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Bell_Bend_Nuclear_Power_Plant_cooling_towers_from_the_north.JPG",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Bell_Bend_Nuclear_Power_Plant_cooling_towers_from_the_north.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 2448,
+     "hauteur": 3264,
+     "attribution_requise": true,
+     "description": "Susquehanna Steam Electric Station cooling towers from the north",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA"
+     ],
+     "ident": "File:Bell Bend Nuclear Power Plant cooling towers from the north.JPG",
+     "date": "2014-04-19",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Jakec / Wikimedia Commons, CC BY-SA 3.0",
+     "lettre": "d",
+     "fichier": "photos/chatgpt-eau-electricite/s4-d.jpg",
+     "largeur_fichier": 960,
+     "hauteur_fichier": 1280,
+     "poids_ko": 272,
+     "mesures": {
+      "contraste": 0.204,
+      "luminosite": 0.431,
+      "densite_bords": 0.174,
+      "matiere_gardee_9x16": 0.757,
+      "surface_gardee_9x16": 0.75,
+      "recadrage_9x16": {
+       "x": 0.0444,
+       "y": 0.0,
+       "l": 0.75,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 75.1,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 17.0,
+      "simplicite": 3.1,
+      "licence": 5,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "b",
+   "choix_manuel": true,
+   "raison": "à remplir (la note préférait a : 88.1 contre 86.0)",
+   "fichier": "photos/chatgpt-eau-electricite/s4-b.jpg",
+   "credit_court": "Photo : High Contrast / Wikimedia Commons, CC BY 3.0",
+   "recadrage_9x16": {
+    "x": 0.225,
+    "y": 0.0,
+    "l": 0.5917,
+    "h": 1.0
+   },
+   "refus": [],
+   "refus_total": 0
+  },
+  "s4_lignes": {
+   "scene": "s4",
+   "texte": "Et l'eau comptée, c'est seulement celle qui refroidit les serveurs. Ajoutez l'eau qu'il faut pour produire l'électricité, prenez la moyenne : la douche ne vaut plus trente millions de requêtes. Elle en vaut cinq mille.",
+   "sujet": "Lignes à haute tension",
+   "requetes": [
+    "power plant transmission lines"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Transmission Lines (8550788014)",
+     "auteur": "Chris Hunkeler from Carlsbad, California, USA",
+     "licence": "CC BY-SA 2.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Transmission_Lines_(8550788014).jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Transmission_Lines_%288550788014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4256,
+     "hauteur": 2832,
+     "attribution_requise": true,
+     "description": "Organized Transmission lines distribute power from <a href=\" https://www.flickr.com/photos/chrishunkeler/7437840056/ \">Encina Power Plant</a> to the regional electric utility grid supplying power to San Diego, Los Angeles and beyond, to Arizona and Las Vegas. Camera: Nikon D700 Lens: 50 mm Date take",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA",
+      "2 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "File:Transmission Lines (8550788014).jpg",
+     "date": "2013-03-10 18:09",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Chris Hunkeler from Carlsbad, California, USA / Wikimedia Commons, CC BY-SA 2.0",
+     "lettre": "a",
+     "fichier": "photos/chatgpt-eau-electricite/s4_lignes-a.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1437,
+     "poids_ko": 385,
+     "mesures": {
+      "contraste": 0.203,
+      "luminosite": 0.491,
+      "densite_bords": 0.044,
+      "matiere_gardee_9x16": 0.476,
+      "surface_gardee_9x16": 0.375,
+      "recadrage_9x16": {
+       "x": 0.1056,
+       "y": 0.0,
+       "l": 0.375,
+       "h": 1.0
+      },
+      "visages_detectes": 2
+     },
+     "note": 53.2,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 14.3,
+      "lisibilite": 16.9,
+      "simplicite": 12.0,
+      "licence": 5,
+      "pertinence": 15.0,
+      "malus_visages": -25
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Merrimack Station and transmission lines June 2026",
+     "auteur": "4300streetcar",
+     "licence": "CC BY 4.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Merrimack_Station_and_transmission_lines_June_2026.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Merrimack_Station_and_transmission_lines_June_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 8256,
+     "hauteur": 5504,
+     "attribution_requise": true,
+     "description": "The former Merrimack Station power plant, as seen from River Road",
+     "avertissements": [],
+     "ident": "File:Merrimack Station and transmission lines June 2026.jpg",
+     "date": "2026-06-29 18:34:52",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : 4300streetcar / Wikimedia Commons, CC BY 4.0",
+     "lettre": "b",
+     "fichier": "photos/chatgpt-eau-electricite/s4_lignes-b.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 853,
+     "poids_ko": 173,
+     "mesures": {
+      "contraste": 0.158,
+      "luminosite": 0.504,
+      "densite_bords": 0.107,
+      "matiere_gardee_9x16": 0.42,
+      "surface_gardee_9x16": 0.375,
+      "recadrage_9x16": {
+       "x": 0.3611,
+       "y": 0.0,
+       "l": 0.375,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 73.5,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 12.6,
+      "lisibilite": 13.2,
+      "simplicite": 7.7,
+      "licence": 10,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "a",
+   "choix_manuel": true,
+   "raison": "à remplir (la note préférait b : 73.5 contre 53.2)",
+   "fichier": "photos/chatgpt-eau-electricite/s4_lignes-a.jpg",
+   "credit_court": "Photo : Chris Hunkeler from Carlsbad, California, USA / Wikimedia Commons, CC BY-SA 2.0",
+   "recadrage_9x16": {
+    "x": 0.1056,
+    "y": 0.0,
+    "l": 0.375,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "TRANSMISSION LINES OF ELECTRICAL POWER STATION BUILT ON STATEN ISLAND MARSHLAND. OPENING O",
+     "page_url": "https://commons.wikimedia.org/wiki/File:TRANSMISSION_LINES_OF_ELECTRICAL_POWER_STATION_BUILT_ON_STATEN_ISLAND_MARSHLAND._OPENING_OF_VERRAZANO_BRIDGE_BROUGHT..._-_NARA_-_547936.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    }
+   ],
+   "refus_total": 1
+  },
+  "s5_puces": {
+   "scene": "s5",
+   "texte": "Deuxième piège : ce qui reste hors du calcul. L'entraînement des modèles. La fabrication des puces. La construction des data centers. Et l'étude ne couvre qu'un peu plus d'un quart de sa capacité de calcul.",
+   "sujet": "Galette de silicium (wafer)",
+   "requetes": [
+    "silicon wafer"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "IMaGe 31072R – Silicon Wafer 20120926",
+     "auteur": "Rob Bulmahn",
+     "licence": "CC BY 2.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:IMaGe_31072R_%E2%80%93_Silicon_Wafer_20120926.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/IMaGe_31072R_%E2%80%93_Silicon_Wafer_20120926.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 3888,
+     "hauteur": 2592,
+     "attribution_requise": true,
+     "description": "View of a silicon wafer with color gradients.",
+     "avertissements": [],
+     "ident": "File:IMaGe 31072R – Silicon Wafer 20120926.jpg",
+     "date": "2012-09-26 19:21:03",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Rob Bulmahn / Wikimedia Commons, CC BY 2.0",
+     "lettre": "c",
+     "fichier": "photos/chatgpt-eau-electricite/s5_puces-c.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1440,
+     "poids_ko": 660,
+     "mesures": {
+      "contraste": 0.293,
+      "luminosite": 0.689,
+      "densite_bords": 0.093,
+      "matiere_gardee_9x16": 0.616,
+      "surface_gardee_9x16": 0.375,
+      "recadrage_9x16": {
+       "x": 0.2944,
+       "y": 0.0,
+       "l": 0.375,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 87.2,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 18.5,
+      "lisibilite": 20.0,
+      "simplicite": 8.7,
+      "licence": 10,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Silicon Wafer 20190210",
+     "auteur": "Enrique Jiménez",
+     "licence": "CC BY-SA 2.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Silicon_Wafer_20190210.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 6028,
+     "hauteur": 4012,
+     "attribution_requise": true,
+     "description": "View of a silicon wafer with color gradients.",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA"
+     ],
+     "ident": "File:Silicon Wafer 20190210.jpg",
+     "date": "2019-02-10 16:10:17",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0",
+     "lettre": "a",
+     "fichier": "photos/chatgpt-eau-electricite/s5_puces-a.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 852,
+     "poids_ko": 223,
+     "mesures": {
+      "contraste": 0.231,
+      "luminosite": 0.222,
+      "densite_bords": 0.221,
+      "matiere_gardee_9x16": 0.583,
+      "surface_gardee_9x16": 0.375,
+      "recadrage_9x16": {
+       "x": 0.1778,
+       "y": 0.0,
+       "l": 0.375,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 71.8,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 17.5,
+      "lisibilite": 19.3,
+      "simplicite": 0.0,
+      "licence": 5,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "c",
+   "choix_manuel": true,
+   "raison": "à remplir",
+   "fichier": "photos/chatgpt-eau-electricite/s5_puces-c.jpg",
+   "credit_court": "Photo : Rob Bulmahn / Wikimedia Commons, CC BY 2.0",
+   "recadrage_9x16": {
+    "x": 0.2944,
+    "y": 0.0,
+    "l": 0.375,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "12-inch silicon wafer",
+     "page_url": "https://commons.wikimedia.org/wiki/File:12-inch_silicon_wafer.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    }
+   ],
+   "refus_total": 1
+  },
+  "s7": {
+   "scene": "s7",
+   "texte": "Surtout, l'eau ne manque pas en moyenne. Elle manque quelque part. « L'eau est par nature une ressource locale et saisonnière », rappelle le chercheur Shaolei Ren. Et selon l'AFP, ces chiffres n'ont pas été vérifiés de façon indépendante.",
+   "sujet": "Réservoir à sec",
+   "requetes": [
+    "reservoir drought low water",
+    "dry riverbed"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Yesa - Embalse - Sequía 02",
+     "auteur": "Basotxerri",
+     "licence": "CC BY-SA 4.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Yesa_-_Embalse_-_Sequ%C3%ADa_02.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Yesa_-_Embalse_-_Sequ%C3%ADa_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4592,
+     "hauteur": 3448,
+     "attribution_requise": true,
+     "description": "Low water level at the Yesa reservoir. Tree trunk. Aragón, Spain",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA"
+     ],
+     "ident": "File:Yesa - Embalse - Sequía 02.jpg",
+     "date": "2016-10-01 13:45:31",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Basotxerri / Wikimedia Commons, CC BY-SA 4.0",
+     "lettre": "a",
+     "fichier": "photos/chatgpt-eau-electricite/s7-a.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1622,
+     "poids_ko": 1133,
+     "mesures": {
+      "contraste": 0.148,
+      "luminosite": 0.557,
+      "densite_bords": 0.211,
+      "matiere_gardee_9x16": 0.518,
+      "surface_gardee_9x16": 0.422,
+      "recadrage_9x16": {
+       "x": 0.0028,
+       "y": 0.0,
+       "l": 0.4222,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 63.4,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 15.5,
+      "lisibilite": 12.3,
+      "simplicite": 0.6,
+      "licence": 5,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée"
+    }
+   ],
+   "choix": "a",
+   "choix_manuel": false,
+   "raison": "meilleure note (63.4/100) : cadrage vertical 15.5, resolution 15.0, pertinence 15.0",
+   "fichier": "photos/chatgpt-eau-electricite/s7-a.jpg",
+   "credit_court": "Photo : Basotxerri / Wikimedia Commons, CC BY-SA 4.0",
+   "recadrage_9x16": {
+    "x": 0.0028,
+    "y": 0.0,
+    "l": 0.4222,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "Yesa - Embalse - Sequía 04",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Yesa_-_Embalse_-_Sequ%C3%ADa_04.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Lake Powell Low water. (9414342576)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Powell_Low_water._(9414342576).jpg",
+     "raison": "téléchargement ou décodage impossible"
+    }
+   ],
+   "refus_total": 2
+  },
+  "s8": {
+   "scene": "s8",
+   "texte": "Une requête, c'est une goutte. La vraie question, c'est le nombre de gouttes. Et ce chiffre-là, OpenAI ne le donne pas.",
+   "sujet": "Goutte d'eau au robinet",
+   "requetes": [
+    "water drop faucet"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Hard water and drop",
+     "auteur": "Hustvedt",
+     "licence": "CC BY-SA 3.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hard_water_and_drop.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Hard_water_and_drop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 2000,
+     "hauteur": 2571,
+     "attribution_requise": true,
+     "description": "Drop coming out of a faucet coated with calcium from the hard water",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA"
+     ],
+     "ident": "File:Hard water and drop.jpg",
+     "date": "",
+     "requete": "(imposée)",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Hustvedt / Wikimedia Commons, CC BY-SA 3.0",
+     "lettre": "a",
+     "fichier": "photos/chatgpt-eau-electricite/s8-a.jpg",
+     "largeur_fichier": 1680,
+     "hauteur_fichier": 2160,
+     "poids_ko": 363,
+     "mesures": {
+      "contraste": 0.349,
+      "luminosite": 0.696,
+      "densite_bords": 0.067,
+      "matiere_gardee_9x16": 0.87,
+      "surface_gardee_9x16": 0.722,
+      "recadrage_9x16": {
+       "x": 0.275,
+       "y": 0.0,
+       "l": 0.7222,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 83.4,
+     "detail_note": {
+      "resolution": 13.0,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 20.0,
+      "simplicite": 10.4,
+      "licence": 5,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée"
+    }
+   ],
+   "choix": "a",
+   "choix_manuel": true,
+   "raison": "à remplir",
+   "fichier": "photos/chatgpt-eau-electricite/s8-a.jpg",
+   "credit_court": "Photo : Hustvedt / Wikimedia Commons, CC BY-SA 3.0",
+   "recadrage_9x16": {
+    "x": 0.275,
+    "y": 0.0,
+    "l": 0.7222,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "Dripping faucet 1",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Dripping_faucet_1.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    },
+    {
+     "titre": "Water drips from a faucet closeup",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Water_drips_from_a_faucet_closeup.jpg",
+     "raison": "téléchargement ou décodage impossible"
+    }
+   ],
+   "refus_total": 2
+  }
+ }
+}

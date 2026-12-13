@@ -75,6 +75,37 @@
    "source": "Terra Nova, déc. 2026"
   },
   "s8": {
+   "ecran": "personnages",
+   "decor": "vote",
+   "titre": "Qui choisit les sources de *ta* réponse ?",
+   "persos": [
+    {
+     "qui": "electrice",
+     "x": 560,
+     "y": 1270,
+     "echelle": 1,
+     "tient": "telephone",
+     "jeu": [
+      {
+       "a": 0,
+       "action": "consulte",
+       "args": [
+        80,
+        -370
+       ]
+      },
+      {
+       "a": "reste",
+       "action": "doute",
+       "decalage": -4
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "donneesSansPersonnages": {
+  "s8": {
    "ecran": "texte",
    "texte": "Qui choisit les sources de *ta* réponse ?"
   }

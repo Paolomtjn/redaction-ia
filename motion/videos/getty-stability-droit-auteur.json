@@ -56,11 +56,70 @@
    "source": "High Court, 4 nov. 2025"
   },
   "s5": {
-   "ecran": "citation",
-   "texte": "Le mot « article », aux sections 22 et 23, désigne un objet tangible.",
-   "auteur": "Lord Justice Arnold",
-   "role": "Cour d'appel d'Angleterre et du pays de Galles (traduit de l'anglais)",
-   "source": "[2026] EWCA Civ 1599, § 110"
+   "ecran": "personnages",
+   "decor": "tribunal",
+   "source": "[2026] EWCA Civ 1599, § 110",
+   "titre": "Importer une *copie* ?",
+   "persos": [
+    {
+     "qui": "jugeUK",
+     "x": 540,
+     "y": 1160,
+     "echelle": 0.95,
+     "plan": "fond",
+     "jeu": [
+      {
+       "a": 0,
+       "action": "repos"
+      },
+      {
+       "a": "non",
+       "action": "refuse",
+       "args": [
+        3
+       ],
+       "decalage": -6
+      },
+      {
+       "a": "contenir",
+       "action": "repos",
+       "args": [
+        1
+       ]
+      },
+      {
+       "a": "physiques",
+       "action": "hoche",
+       "args": [
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "etiquettes": [
+    {
+     "texte": "Une copie doit|contenir l'œuvre",
+     "mot": "contenir",
+     "x": 36,
+     "y": 1000,
+     "w": 470
+    },
+    {
+     "texte": "La loi vise des|objets physiques",
+     "mot": "objets",
+     "x": 570,
+     "y": 1040,
+     "w": 470
+    }
+   ],
+   "tampon": {
+    "texte": "Recours rejeté",
+    "mot": "non",
+    "x": 810,
+    "y": 650,
+    "taille": 34
+   }
   },
   "s6": {
    "ecran": "liste",
@@ -86,5 +145,14 @@
    "s5",
    "les"
   ]
- ]
+ ],
+ "donneesSansPersonnages": {
+  "s5": {
+   "ecran": "citation",
+   "texte": "Le mot « article », aux sections 22 et 23, désigne un objet tangible.",
+   "auteur": "Lord Justice Arnold",
+   "role": "Cour d'appel d'Angleterre et du pays de Galles (traduit de l'anglais)",
+   "source": "[2026] EWCA Civ 1599, § 110"
+  }
+ }
 }

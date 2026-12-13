@@ -13,11 +13,15 @@ const sansVoix = process.argv.includes('--sans-voix');
 const FPS = 30;
 const reglages = JSON.parse(fs.readFileSync(path.join(racine, 'videos', nom + '.json'), 'utf8'));
 const narration = JSON.parse(fs.readFileSync(path.join(racine, 'videos', nom + '.narration.json'), 'utf8'));
-const fSeg = path.join(racine, 'public', 'voix', nom, 'segments.json');
+// --voix vraie : la vraie voix de Paolo (public/voix-vraie/<video>/, découpée par video/voix_vraie.py), montée exactement comme la voix reconstruite
+const vraie = arg('--voix') === 'vraie';
+const dossierVoix = vraie ? 'voix-vraie' : 'voix';
+const fSeg = path.join(racine, 'public', dossierVoix, nom, 'segments.json');
+await import('./inventaire.mjs');
 let segments;
 const avecVoix = !sansVoix && fs.existsSync(fSeg);
 if (avecVoix) {
-  segments = JSON.parse(fs.readFileSync(fSeg, 'utf8')).map((s) => ({...s, fichier: `voix/${nom}/${path.basename(s.fichier)}`}));
+  segments = JSON.parse(fs.readFileSync(fSeg, 'utf8')).map((s) => ({...s, fichier: `${dossierVoix}/${nom}/${path.basename(s.fichier)}`}));
 } else {
   // Sans voix : durée estimée à 2,4 mots/s, mots répartis régulièrement (le texte à l'écran porte le récit)
   segments = narration.map((n) => {
@@ -56,6 +60,23 @@ for (const [sid, mot] of reglages.silences || []) {
   const m = s?.mots.find((w) => w.mot.toLowerCase().startsWith(mot));
   if (sc && m) silences.push(sc.debut + Math.round(m.debut * FPS));
 }
+// Photos libres de droits : videos/<video>.json → "photos": {"cle": "s2-a"} ; métadonnées et crédits lus dans public/photos/<video>/photos.json (outils/photos.py)
+const photos = {}; const creditsPhotos = [];
+const fPhotos = path.join(racine, 'public', 'photos', nom, 'photos.json');
+if (reglages.photos && fs.existsSync(fPhotos)) {
+  const {execFileSync} = await import('node:child_process');
+  const cands = Object.values(JSON.parse(fs.readFileSync(fPhotos, 'utf8')).scenes).flatMap((sc) => sc.candidats || []);
+  for (const [cle, base] of Object.entries(reglages.photos)) {
+    const c = cands.find((x) => path.basename(x.fichier).replace(/\.[a-z]+$/, '') === base);
+    if (!c) { console.warn('photo introuvable : ' + base); continue; }
+    const dossier = path.join(racine, 'public', 'photos', nom);
+    const bichro = path.join(dossier, base + '-bichro.jpg');
+    if (!fs.existsSync(bichro)) execFileSync(path.join(process.env.HOME, 'media-ia/.venv/bin/python'), [path.join(racine, 'outils/bichromie.py'), path.join(racine, 'public', c.fichier), bichro]);
+    const ex = (suf) => (fs.existsSync(path.join(dossier, base + suf)) ? `photos/${nom}/${base}${suf}` : undefined);
+    photos[cle] = {fichier: c.fichier, bichro: `photos/${nom}/${base}-bichro.jpg`, sujet: ex('-sujet.png'), fond: ex('-fond.jpg'), credit: c.attribution_requise ? c.credit_court : undefined, l: c.largeur_fichier, h: c.hauteur_fichier};
+    creditsPhotos.push(`${c.credit_court}${c.famille === 'by-sa' || c.famille === 'by' ? ' (recadrée et retraitée)' : ''}`);
+  }
+}
 const props = {
   piste: arg('--piste', reglages.piste || 'rotative'),
   scenesDe: reglages.scenesDe,
@@ -65,10 +86,12 @@ const props = {
   motsCles: reglages.motsCles || [],
   silences,
   sources: reglages.sources,
-  mentionVoix: avecVoix,
+  mentionVoix: avecVoix && !vraie,
+  voix: avecVoix ? (vraie ? 'vraie' : 'reconstruite') : 'aucune',
   donnees: reglages.donnees,
+  photos, creditsPhotos: [...new Set(creditsPhotos)],
 };
 fs.mkdirSync(path.join(racine, 'props'), {recursive: true});
-const sortie = path.join(racine, 'props', `${nom}${arg('--piste') ? '-' + arg('--piste') : ''}.json`);
+const sortie = path.join(racine, 'props', `${nom}${arg('--piste') ? '-' + arg('--piste') : ''}${vraie ? '-vraie' : ''}.json`);
 fs.writeFileSync(sortie, JSON.stringify(props, null, 1));
 console.log(`${sortie} : ${(total / FPS).toFixed(1)} s, ${plan.length} scènes, voix=${avecVoix}, musique=${mus?.fichier || 'aucune'}`);

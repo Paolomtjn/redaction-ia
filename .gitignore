@@ -41,3 +41,11 @@ motion/out/
 motion/public/voix/
 motion/public/musique/*.mp3
 !motion/public/sons/*.wav
+motion/public/paolo/
+motion/public/voix-vraie/
+!motion/public/sons/reels/*.wav
+vrac/
+# plans filmés et photos candidates : lourds, retéléchargeables (sources et licences dans CREDITS.md et photos.json)
+motion/public/broll/
+motion/public/photos/**/*.jpg
+motion/public/photos/**/*.png

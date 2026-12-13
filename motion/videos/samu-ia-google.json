@@ -50,10 +50,59 @@
    "titre": "L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an"
   },
   "s4": {
-   "ecran": "schema",
+   "ecran": "personnages",
+   "decor": "regulation",
+   "source": "France Inter, franceinfo",
    "titre": "Le mécanisme *soupçonné*",
-   "etapes": "Tu cherches un symptôme | L'IA résume | « Appelle le 15 » | Un assistant décroche | Un médecin rappelle",
-   "source": "France Inter, franceinfo"
+   "persos": [
+    {
+     "qui": "urgentiste",
+     "x": 330,
+     "y": 1262,
+     "echelle": 1.05,
+     "jeu": [
+      {
+       "a": 0,
+       "action": "tape",
+       "args": [
+        120,
+        -330
+       ]
+      },
+      {
+       "a": "decroche",
+       "action": "telephone",
+       "decalage": -8
+      },
+      {
+       "a": "chaque",
+       "action": "regarde",
+       "args": [
+        760,
+        700
+       ]
+      }
+     ]
+    }
+   ],
+   "etiquettes": [
+    {
+     "texte": "Tu cherches|un symptôme",
+     "mot": "symptome"
+    },
+    {
+     "texte": "« Appelle le 15 »",
+     "mot": "appelle"
+    },
+    {
+     "texte": "Un assistant|décroche",
+     "mot": "assistant"
+    },
+    {
+     "texte": "Un médecin|rappelle",
+     "mot": "medecin"
+    }
+   ]
   },
   "s5": {
    "ecran": "citation",
@@ -79,5 +128,13 @@
    "s6",
    "mais"
   ]
- ]
+ ],
+ "donneesSansPersonnages": {
+  "s4": {
+   "ecran": "schema",
+   "titre": "Le mécanisme *soupçonné*",
+   "etapes": "Tu cherches un symptôme | L'IA résume | « Appelle le 15 » | Un assistant décroche | Un médecin rappelle",
+   "source": "France Inter, franceinfo"
+  }
+ }
 }

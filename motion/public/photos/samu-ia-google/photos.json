@@ -1,0 +1,1083 @@
+{
+ "video": "samu-ia-google",
+ "outil": "outils/photos.py",
+ "genere_le": "2026-12-13",
+ "regles": "licences commerciales uniquement (domaine public, CC0, CC BY, CC BY-SA, licences d'État)",
+ "scenes": {
+  "s1": {
+   "scene": "s1",
+   "texte": "Jusqu'à un quart d'appels en plus au Samu, en un an. Pas d'épidémie particulière pour l'expliquer, selon des urgentistes. Alors certains regardent ailleurs : vers Google.",
+   "sujet": "Ambulance du Samu / SMUR",
+   "requetes": [
+    "ambulance SAMU France",
+    "SMUR véhicule",
+    "ambulance SMUR hôpital"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Fiat SAMU 54 ambulance in Nancy, pic2",
+     "auteur": "Alf van Beem",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Fiat_SAMU_54_ambulance_in_Nancy,_pic2.JPG",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Fiat_SAMU_54_ambulance_in_Nancy%2C_pic2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4608,
+     "hauteur": 3456,
+     "attribution_requise": false,
+     "description": "Photographed in Nancy, France.",
+     "avertissements": [
+      "1 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "File:Fiat SAMU 54 ambulance in Nancy, pic2.JPG",
+     "date": "2013-08-31 11:49:43",
+     "requete": "ambulance SAMU France",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Alf van Beem / Wikimedia Commons, CC0 1.0",
+     "lettre": "a",
+     "fichier": "photos/samu-ia-google/s1-a.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 960,
+     "poids_ko": 243,
+     "mesures": {
+      "contraste": 0.214,
+      "luminosite": 0.412,
+      "densite_bords": 0.142,
+      "matiere_gardee_9x16": 0.451,
+      "surface_gardee_9x16": 0.422,
+      "recadrage_9x16": {
+       "x": 0.2056,
+       "y": 0.0,
+       "l": 0.4222,
+       "h": 1.0
+      },
+      "visages_detectes": 1
+     },
+     "note": 56.6,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 13.5,
+      "lisibilite": 17.8,
+      "simplicite": 5.3,
+      "licence": 15,
+      "pertinence": 15.0,
+      "malus_visages": -25
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Fiat SAMU 54 ambulance in Nancy, pic1",
+     "auteur": "Alf van Beem",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Fiat_SAMU_54_ambulance_in_Nancy,_pic1.JPG",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Fiat_SAMU_54_ambulance_in_Nancy%2C_pic1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 3801,
+     "hauteur": 2855,
+     "attribution_requise": false,
+     "description": "Photographed in Nancy, France.",
+     "avertissements": [
+      "1 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "File:Fiat SAMU 54 ambulance in Nancy, pic1.JPG",
+     "date": "2013-08-31 11:49:29",
+     "requete": "ambulance SAMU France",
+     "pertinence": 0.973,
+     "credit_court": "Photo : Alf van Beem / Wikimedia Commons, CC0 1.0",
+     "lettre": "b",
+     "fichier": "photos/samu-ia-google/s1-b.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1622,
+     "poids_ko": 639,
+     "mesures": {
+      "contraste": 0.231,
+      "luminosite": 0.388,
+      "densite_bords": 0.156,
+      "matiere_gardee_9x16": 0.498,
+      "surface_gardee_9x16": 0.422,
+      "recadrage_9x16": {
+       "x": 0.2083,
+       "y": 0.0,
+       "l": 0.4222,
+       "h": 1.0
+      },
+      "visages_detectes": 1
+     },
+     "note": 58.2,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 14.9,
+      "lisibilite": 19.3,
+      "simplicite": 4.4,
+      "licence": 15,
+      "pertinence": 14.6,
+      "malus_visages": -25
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "VW Tiguan Swiss SMUR (28100526467)",
+     "auteur": "Guillaume Vachey from Chalon sur Saone, France",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page_url": "https://commons.wikimedia.org/wiki/File:VW_Tiguan_Swiss_SMUR_(28100526467).jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/VW_Tiguan_Swiss_SMUR_%2828100526467%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4656,
+     "hauteur": 3492,
+     "attribution_requise": false,
+     "description": "VW Tiguan Swiss SMUR at Geneve",
+     "avertissements": [
+      "1 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "File:VW Tiguan Swiss SMUR (28100526467).jpg",
+     "date": "2018-06-23 09:28",
+     "requete": "SMUR véhicule",
+     "pertinence": 0.947,
+     "credit_court": "Photo : Guillaume Vachey from Chalon sur Saone, France / Wikimedia Commons, CC0 1.0",
+     "lettre": "c",
+     "fichier": "photos/samu-ia-google/s1-c.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 960,
+     "poids_ko": 273,
+     "mesures": {
+      "contraste": 0.22,
+      "luminosite": 0.333,
+      "densite_bords": 0.166,
+      "matiere_gardee_9x16": 0.453,
+      "surface_gardee_9x16": 0.422,
+      "recadrage_9x16": {
+       "x": 0.1444,
+       "y": 0.0,
+       "l": 0.4222,
+       "h": 1.0
+      },
+      "visages_detectes": 1
+     },
+     "note": 54.8,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 13.6,
+      "lisibilite": 18.3,
+      "simplicite": 3.7,
+      "licence": 15,
+      "pertinence": 14.2,
+      "malus_visages": -25
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "b",
+   "choix_manuel": false,
+   "raison": "meilleure note (58.2/100) : lisibilite 19.3, resolution 15.0, licence 15",
+   "fichier": "photos/samu-ia-google/s1-b.jpg",
+   "credit_court": "Photo : Alf van Beem / Wikimedia Commons, CC0 1.0",
+   "recadrage_9x16": {
+    "x": 0.2083,
+    "y": 0.0,
+    "l": 0.4222,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "S.A.M.U 59",
+     "page_url": "https://commons.wikimedia.org/wiki/File:S.A.M.U_59.JPG",
+     "raison": "trop petite (1360×1020)"
+    },
+    {
+     "titre": "سيارات الاسعاف في فرنسا",
+     "page_url": "https://commons.wikimedia.org/wiki/File:%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA_%D8%A7%D9%84%D8%A7%D8%B3%D8%B9%D8%A7%D9%81_%D9%81%D9%8A_%D9%81%D8%B1%D9%86%D8%B3%D8%A7.JPG",
+     "raison": "trop petite (1360×1020)"
+    },
+    {
+     "titre": "سيارات الاسعاف في ليل فرنسا",
+     "page_url": "https://commons.wikimedia.org/wiki/File:%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA_%D8%A7%D9%84%D8%A7%D8%B3%D8%B9%D8%A7%D9%81_%D9%81%D9%8A_%D9%84%D9%8A%D9%84_%D9%81%D8%B1%D9%86%D8%B3%D8%A7.JPG",
+     "raison": "trop petite (1360×1020)"
+    },
+    {
+     "titre": "AR-Roanne SMUR",
+     "page_url": "https://commons.wikimedia.org/wiki/File:AR-Roanne_SMUR.jpg",
+     "raison": "trop petite (1489×1018)"
+    },
+    {
+     "titre": "الاسعاف في فرنسا",
+     "page_url": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%A7%D8%B3%D8%B9%D8%A7%D9%81_%D9%81%D9%8A_%D9%81%D8%B1%D9%86%D8%B3%D8%A7.JPG",
+     "raison": "trop petite (1360×1020)"
+    },
+    {
+     "titre": "VL SAMU43, SMUR Le Puy",
+     "page_url": "https://commons.wikimedia.org/wiki/File:VL_SAMU43,_SMUR_Le_Puy.jpg",
+     "raison": "trop petite (1291×950)"
+    },
+    {
+     "titre": "R5 SMUR St. Etienne",
+     "page_url": "https://commons.wikimedia.org/wiki/File:R5_SMUR_St._Etienne.jpg",
+     "raison": "trop petite (1471×924)"
+    },
+    {
+     "titre": "Hopital Laquintini-5104",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hopital_Laquintini-5104.jpg",
+     "raison": "trop petite (1024×684)"
+    },
+    {
+     "titre": "SMUR-large",
+     "page_url": "https://commons.wikimedia.org/wiki/File:SMUR-large.png",
+     "raison": "trop petite (1024×1024)"
+    },
+    {
+     "titre": "SMUR",
+     "page_url": "https://commons.wikimedia.org/wiki/File:SMUR.png",
+     "raison": "trop petite (1024×1024)"
+    },
+    {
+     "titre": "MUG-new",
+     "page_url": "https://commons.wikimedia.org/wiki/File:MUG-new.png",
+     "raison": "trop petite (1024×1024)"
+    },
+    {
+     "titre": "Notarzt",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Notarzt.png",
+     "raison": "trop petite (1024×1024)"
+    },
+    {
+     "titre": "MUG",
+     "page_url": "https://commons.wikimedia.org/wiki/File:MUG.png",
+     "raison": "trop petite (1024×1024)"
+    },
+    {
+     "titre": "MUG-large",
+     "page_url": "https://commons.wikimedia.org/wiki/File:MUG-large.png",
+     "raison": "trop petite (1024×1024)"
+    },
+    {
+     "titre": "Notarzt-large",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Notarzt-large.png",
+     "raison": "trop petite (1024×1024)"
+    }
+   ],
+   "refus_total": 15
+  },
+  "s2": {
+   "scene": "s2",
+   "texte": "Selon France Inter, entre septembre deux mille vingt-cinq et septembre deux mille vingt-six, les appels au quinze ont bondi : plus dix-sept pour cent à Marseille, jusqu'à vingt-cinq en région parisienne. Deux Samu ont ouvert des enquêtes internes.",
+   "sujet": "Salle de régulation du 15, standard téléphonique",
+   "requetes": [
+    "SAMU centre 15 régulation",
+    "centre de régulation SAMU",
+    "salle de régulation centre 15"
+   ],
+   "candidats": [
+    {
+     "source": "openverse",
+     "fournisseur": "rijksmuseum",
+     "titre": "St. Cloud, Salle de Bal, Florent Grau, before 1859",
+     "auteur": "Florent Grau",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page_url": "https://www.rijksmuseum.nl/en/collection/RP-F-F09570",
+     "image_url": "http://lh6.ggpht.com/e7T2Hu4DcHgahU_34RbzDH8fnjydM7BX7l5IIZwLoabJ8-qYUo98fYDshhB_Wwa-eHm7UJ8T8KfMffo1ufaqyKKA1FV9=s0",
+     "largeur": 3000,
+     "hauteur": 1481,
+     "attribution_requise": false,
+     "description": "architecture art building indoors people",
+     "avertissements": [
+      "licence déclarée par Openverse : à recouper sur la page d'origine"
+     ],
+     "ident": "openverse:5dde087d-7d79-487c-ace4-065fd4dba1da",
+     "requete": "salle de régulation centre 15",
+     "pertinence": 0.6,
+     "credit_court": "Photo : Florent Grau / Rijksmuseum, CC0 1.0",
+     "lettre": "a",
+     "fichier": "photos/samu-ia-google/s2-a.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 632,
+     "poids_ko": 153,
+     "mesures": {
+      "contraste": 0.196,
+      "luminosite": 0.576,
+      "densite_bords": 0.194,
+      "matiere_gardee_9x16": 0.343,
+      "surface_gardee_9x16": 0.278,
+      "recadrage_9x16": {
+       "x": 0.3667,
+       "y": 0.0,
+       "l": 0.2778,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 67.4,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 10.3,
+      "lisibilite": 16.3,
+      "simplicite": 1.8,
+      "licence": 15,
+      "pertinence": 9.0
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "openverse",
+     "fournisseur": "europeana",
+     "titre": "rotate-image from 'Butlletí del Centre Excursionista de Catalunya. any 1. no. 1.-any 48. no. 518/523. jan./juny 1891-ju",
+     "auteur": "",
+     "licence": "domaine public",
+     "famille": "pd",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "page_url": "https://flickr.com/photos/britishlibrary/11209689754",
+     "image_url": "https://farm4.staticflickr.com/3786/11209689754_c0a4710f49_o.jpg",
+     "largeur": 1534,
+     "hauteur": 2177,
+     "attribution_requise": false,
+     "description": "",
+     "avertissements": [
+      "licence déclarée par Openverse : à recouper sur la page d'origine"
+     ],
+     "ident": "openverse:60083e35-70e4-40c1-bafc-9563d8ca778b",
+     "requete": "centre de régulation SAMU",
+     "pertinence": 0.6,
+     "credit_court": "Photo : Europeana, domaine public",
+     "lettre": "b",
+     "fichier": "photos/samu-ia-google/s2-b.jpg",
+     "largeur_fichier": 2048,
+     "hauteur_fichier": 1443,
+     "poids_ko": 725,
+     "mesures": {
+      "contraste": 0.175,
+      "luminosite": 0.686,
+      "densite_bords": 0.152,
+      "matiere_gardee_9x16": 0.494,
+      "surface_gardee_9x16": 0.397,
+      "recadrage_9x16": {
+       "x": 0.0944,
+       "y": 0.0,
+       "l": 0.3972,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 67.5,
+     "detail_note": {
+      "resolution": 9.5,
+      "cadrage_vertical": 14.8,
+      "lisibilite": 14.6,
+      "simplicite": 4.6,
+      "licence": 15,
+      "pertinence": 9.0
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "openverse",
+     "fournisseur": "rijksmuseum",
+     "titre": "Salle des Seances (Palais du Senat), Florent Grau, 1855 - 1875",
+     "auteur": "Florent Grau",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page_url": "https://www.rijksmuseum.nl/en/collection/RP-F-F09575",
+     "image_url": "https://lh5.ggpht.com/AqFbmAKhzFH50QGrVaq8l5PIpcKwJA9hev5huXYT_gMfB8YNdXT-jBnr6WVrUVE87LN2v3ZTcZJAKhb895vTamvNR7A=s0",
+     "largeur": 3000,
+     "hauteur": 1508,
+     "attribution_requise": false,
+     "description": "architecture art chair furniture illustration indoors old people print room seat step vintage",
+     "avertissements": [
+      "licence déclarée par Openverse : à recouper sur la page d'origine"
+     ],
+     "ident": "openverse:41998bfd-672b-4141-907a-c97ad4d9cb4f",
+     "requete": "salle de régulation centre 15",
+     "pertinence": 0.573,
+     "credit_court": "Photo : Florent Grau / Rijksmuseum, CC0 1.0",
+     "lettre": "c",
+     "fichier": "photos/samu-ia-google/s2-c.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 644,
+     "poids_ko": 161,
+     "mesures": {
+      "contraste": 0.161,
+      "luminosite": 0.557,
+      "densite_bords": 0.162,
+      "matiere_gardee_9x16": 0.345,
+      "surface_gardee_9x16": 0.283,
+      "recadrage_9x16": {
+       "x": 0.2861,
+       "y": 0.0,
+       "l": 0.2833,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 66.3,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 10.3,
+      "lisibilite": 13.4,
+      "simplicite": 4.0,
+      "licence": 15,
+      "pertinence": 8.6
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "b",
+   "choix_manuel": false,
+   "raison": "meilleure note (67.5/100) : licence 15, cadrage vertical 14.8, lisibilite 14.6",
+   "fichier": "photos/samu-ia-google/s2-b.jpg",
+   "credit_court": "Photo : Europeana, domaine public",
+   "recadrage_9x16": {
+    "x": 0.0944,
+    "y": 0.0,
+    "l": 0.3972,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "Présentation du projet Neuville Eco Campus",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9sentation_du_projet_Neuville_Eco_Campus.jpg",
+     "raison": "trop petite (972×1206)"
+    },
+    {
+     "titre": "Le projet Neuville Eco Campus",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Le_projet_Neuville_Eco_Campus.jpg",
+     "raison": "trop petite (1576×1200)"
+    },
+    {
+     "titre": "Token - 1 Penny, Hide & De Carle, Grocers & Wine Merchants, Melbourne, Victoria, Australia",
+     "page_url": "https://collections.museumsvictoria.com.au/items/70892",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Token - 1 Penny, Hide & De Carle, Grocers & Wine Merchants, Melbourne, Victoria, Australia",
+     "page_url": "https://collections.museumsvictoria.com.au/items/55269",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Oppidum de Bibracte, Mont-Beuvray. La domus PC2 – Campagne 2021 (intervention 975)",
+     "page_url": "https://www.europeana.eu/item/1289/https___api_nakala_fr_data_10_34847_nkl_b263r09q_28788c24b0df443404aec385bc3ce68926007482?utm_source=api&utm_medium=api&utm_campaign=dialialika",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Oppidum de Bibracte, Mont-Beuvray. La Pâture du Couvent, aqueduc – Campagne 2014 (interven",
+     "page_url": "https://www.europeana.eu/item/1289/https___api_nakala_fr_data_10_34847_nkl_b263r09q_35f96d1c795d606b41d07a7a185c5c70ea28202e?utm_source=api&utm_medium=api&utm_campaign=dialialika",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Oppidum de Bibracte, Mont-Beuvray. Le quartier occidental de la Pâture du Couvent – Campag",
+     "page_url": "https://www.europeana.eu/item/1289/https___api_nakala_fr_data_10_34847_nkl_b263r09q_48425566c79278ee22245e4f6a3bb3794583f665?utm_source=api&utm_medium=api&utm_campaign=dialialika",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Oppidum de Bibracte, Mont-Beuvray. La domus PC2 – Campagne 2019 (intervention 921)",
+     "page_url": "https://www.europeana.eu/item/1289/https___api_nakala_fr_data_10_34847_nkl_b263r09q_685282fe1f140d0bc15a4ea594bd6e52ac7d22cb?utm_source=api&utm_medium=api&utm_campaign=dialialika",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Token - 1 Penny, Hide & De Carle, Grocers & Wine Merchants, Melbourne, Victoria, Australia",
+     "page_url": "https://collections.museumsvictoria.com.au/items/82597",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Token - 1 Penny, Hide & De Carle, Grocers & Wine Merchants, Melbourne, Victoria, Australia",
+     "page_url": "https://collections.museumsvictoria.com.au/items/55289",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Token - 1 Penny, Hide & De Carle, Grocers & Wine Merchants, Melbourne, Victoria, Australia",
+     "page_url": "https://collections.museumsvictoria.com.au/items/720159",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Echipierii Clubului „Caraimanul” din Bușteni, câștigătorii cursei juniorilor la Campionatu",
+     "page_url": "https://memoriipesticla.ro/imagine/121",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Oppidum de Bibracte, Mont-Beuvray. La domus PC2 – Campagne 2017 (intervention 863)",
+     "page_url": "https://www.europeana.eu/item/1289/https___api_nakala_fr_data_10_34847_nkl_b263r09q_446e7fd79be943bf6a9a2d899f8d761ba97f8fd9?utm_source=api&utm_medium=api&utm_campaign=dialialika",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Oppidum de Bibracte, Mont-Beuvray. La domus PC2 – Campagne 2019 (intervention 921)",
+     "page_url": "https://www.europeana.eu/item/1289/https___api_nakala_fr_data_10_34847_nkl_b263r09q_c53e7d05bfb1522150e1007dec26c754c3761e5b?utm_source=api&utm_medium=api&utm_campaign=dialialika",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Oppidum de Bibracte, Mont-Beuvray. La terrasse PC15 – Campagne 2028 (intervention 888)",
+     "page_url": "https://www.europeana.eu/item/1289/https___api_nakala_fr_data_10_34847_nkl_b263r09q_de6bc51a8f3354fc6f530ce0e42c6ba9bdc6e649?utm_source=api&utm_medium=api&utm_campaign=dialialika",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Token - 1 Penny, Hide & De Carle, Grocers & Wine Merchants, Melbourne, Victoria, Australia",
+     "page_url": "https://collections.museumsvictoria.com.au/items/55268",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Token - 1 Penny, Hide & De Carle, Grocers & Wine Merchants, Melbourne, Victoria, Australia",
+     "page_url": "https://collections.museumsvictoria.com.au/items/70886",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Token - 1 Penny, Hide & De Carle, Grocers & Wine Merchants, Melbourne, Victoria, Australia",
+     "page_url": "https://collections.museumsvictoria.com.au/items/70888",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Oppidum de Bibracte, Mont-Beuvray. La domus PC2 – Campagne 2019 (intervention 921)",
+     "page_url": "https://www.europeana.eu/item/1289/https___api_nakala_fr_data_10_34847_nkl_b263r09q_dfa616baab78b7a8c7235ac7d15967c300028514?utm_source=api&utm_medium=api&utm_campaign=dialialika",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Token - 1 Penny, Hide & De Carle, Grocers & Wine Merchants, Melbourne, Victoria, Australia",
+     "page_url": "https://collections.museumsvictoria.com.au/items/55282",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "FENÊTRE DE SALLE À MANGER, aus: Le Garde-meuble",
+     "page_url": "https://brandenburg.museum-digital.de/object/76109",
+     "raison": "trop petite (1571×1200)"
+    }
+   ],
+   "refus_total": 21
+  },
+  "s4": {
+   "scene": "s4",
+   "texte": "Le mécanisme soupçonné est simple. Tu cherches un symptôme banal. L'IA ne connaît ni ton âge, ni ton dossier. Alors, par prudence, elle conclut : appelle le quinze. Au bout du fil, un assistant décroche, puis un médecin rappelle. Chaque appel coûte du temps humain.",
+   "sujet": "Smartphone tenu en main",
+   "requetes": [
+    "hand holding smartphone",
+    "smartphone in hand search",
+    "smartphone main"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "HK blue male uniform Linde Group n close up hand holding smartphone with gold chain September 2025 N13P",
+     "auteur": "POLANWOK Shingua",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page_url": "https://commons.wikimedia.org/wiki/File:HK_blue_male_uniform_Linde_Group_n_close_up_hand_holding_smartphone_with_gold_chain_September_2025_N13P.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/HK_blue_male_uniform_Linde_Group_n_close_up_hand_holding_smartphone_with_gold_chain_September_2025_N13P.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 3060,
+     "hauteur": 4080,
+     "attribution_requise": false,
+     "description": "HK blue male uniform Linde Group n close up hand holding smartphone in September 2025",
+     "avertissements": [],
+     "ident": "File:HK blue male uniform Linde Group n close up hand holding smartphone with gold chain September 2025 N13P.jpg",
+     "date": "2025-09-27 17:22:17",
+     "requete": "hand holding smartphone",
+     "pertinence": 0.867,
+     "credit_court": "Photo : POLANWOK Shingua / Wikimedia Commons, CC0 1.0",
+     "lettre": "a",
+     "fichier": "photos/samu-ia-google/s4-a.jpg",
+     "largeur_fichier": 1620,
+     "hauteur_fichier": 2160,
+     "poids_ko": 476,
+     "mesures": {
+      "contraste": 0.168,
+      "luminosite": 0.453,
+      "densite_bords": 0.044,
+      "matiere_gardee_9x16": 0.839,
+      "surface_gardee_9x16": 0.75,
+      "recadrage_9x16": {
+       "x": 0.2472,
+       "y": 0.0,
+       "l": 0.75,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 89.0,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 14.0,
+      "simplicite": 12.0,
+      "licence": 15,
+      "pertinence": 13.0
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Hand holding Smartphone",
+     "auteur": "Mictlancihuatl",
+     "licence": "CC BY-SA 4.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hand_holding_Smartphone.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Hand_holding_Smartphone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 3000,
+     "hauteur": 4000,
+     "attribution_requise": true,
+     "description": "A person is holding a smartphone.",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA"
+     ],
+     "ident": "File:Hand holding Smartphone.jpg",
+     "date": "2021-04-21 19:50:35",
+     "requete": "hand holding smartphone",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Mictlancihuatl / Wikimedia Commons, CC BY-SA 4.0",
+     "lettre": "b",
+     "fichier": "photos/samu-ia-google/s4-b.jpg",
+     "largeur_fichier": 960,
+     "hauteur_fichier": 1280,
+     "poids_ko": 289,
+     "mesures": {
+      "contraste": 0.286,
+      "luminosite": 0.43,
+      "densite_bords": 0.246,
+      "matiere_gardee_9x16": 0.829,
+      "surface_gardee_9x16": 0.75,
+      "recadrage_9x16": {
+       "x": 0.25,
+       "y": 0.0,
+       "l": 0.75,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 75.0,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 20.0,
+      "simplicite": 0.0,
+      "licence": 5,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Business and technology concept hand holding smartphone and search bar (52917310335)",
+     "auteur": "Jernej Furman from Slovenia",
+     "licence": "CC BY 2.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Business_and_technology_concept_hand_holding_smartphone_and_search_bar_(52917310335).jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Business_and_technology_concept_hand_holding_smartphone_and_search_bar_%2852917310335%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4263,
+     "hauteur": 2961,
+     "attribution_requise": true,
+     "description": "Business and technology concept hand holding smartphone and search bar",
+     "avertissements": [],
+     "ident": "File:Business and technology concept hand holding smartphone and search bar (52917310335).jpg",
+     "date": "2023-05-18 11:05",
+     "requete": "hand holding smartphone",
+     "pertinence": 0.973,
+     "credit_court": "Photo : Jernej Furman from Slovenia / Wikimedia Commons, CC BY 2.0",
+     "lettre": "c",
+     "fichier": "photos/samu-ia-google/s4-c.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 889,
+     "poids_ko": 106,
+     "mesures": {
+      "contraste": 0.168,
+      "luminosite": 0.177,
+      "densite_bords": 0.078,
+      "matiere_gardee_9x16": 0.494,
+      "surface_gardee_9x16": 0.392,
+      "recadrage_9x16": {
+       "x": 0.0361,
+       "y": 0.0,
+       "l": 0.3917,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 73.9,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 14.8,
+      "lisibilite": 9.8,
+      "simplicite": 9.7,
+      "licence": 10,
+      "pertinence": 14.6
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "a",
+   "choix_manuel": false,
+   "raison": "meilleure note (89.0/100) : cadrage vertical 20.0, resolution 15.0, licence 15",
+   "fichier": "photos/samu-ia-google/s4-a.jpg",
+   "credit_court": "Photo : POLANWOK Shingua / Wikimedia Commons, CC0 1.0",
+   "recadrage_9x16": {
+    "x": 0.2472,
+    "y": 0.0,
+    "l": 0.75,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "Smartphone Use",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Smartphone_Use.jpg",
+     "raison": "trop petite (1280×853)"
+    },
+    {
+     "titre": "Hand holding smartphone with OpenAI Chat GPT against flag of Australia (52917311980)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_OpenAI_Chat_GPT_against_flag_of_Australia_(52917311980).jpg",
+     "raison": "logo, schéma ou illustration (pas une photographie)"
+    },
+    {
+     "titre": "Hand holding smartphone with OpenAI Chat GPT against flag of Italy (52917311950)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_OpenAI_Chat_GPT_against_flag_of_Italy_(52917311950).jpg",
+     "raison": "logo, schéma ou illustration (pas une photographie)"
+    },
+    {
+     "titre": "Hand holding smartphone with OpenAI Chat GPT against flag of Netherlands (52917382508)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_OpenAI_Chat_GPT_against_flag_of_Netherlands_(52917382508).jpg",
+     "raison": "logo, schéma ou illustration (pas une photographie)"
+    },
+    {
+     "titre": "Hand holding smartphone with OpenAI Chat GPT against flag of EU (52917311860)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_OpenAI_Chat_GPT_against_flag_of_EU_(52917311860).jpg",
+     "raison": "logo, schéma ou illustration (pas une photographie)"
+    },
+    {
+     "titre": "Hand holding smartphone with OpenAI Chat GPT against flag of USA (52916339922)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_OpenAI_Chat_GPT_against_flag_of_USA_(52916339922).jpg",
+     "raison": "logo, schéma ou illustration (pas une photographie)"
+    },
+    {
+     "titre": "Smartphone dating app illustration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Smartphone_dating_app_illustration.jpg",
+     "raison": "logo, schéma ou illustration (pas une photographie)"
+    },
+    {
+     "titre": "Woman Holding Up An iPhone",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Woman_Holding_Up_An_iPhone.jpg",
+     "raison": "trop petite (1440×1181)"
+    },
+    {
+     "titre": "Cycling Amsterdam 03.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Cycling_Amsterdam_03.jpg",
+     "raison": "droits de la personnalité signalés (personne reconnaissable)"
+    },
+    {
+     "titre": "WA0021",
+     "page_url": "https://commons.wikimedia.org/wiki/File:WA0021.jpg",
+     "raison": "trop petite (625×1085)"
+    },
+    {
+     "titre": "App puts NHP in the palm of your hand 150327-N-TF029-007",
+     "page_url": "https://commons.wikimedia.org/wiki/File:App_puts_NHP_in_the_palm_of_your_hand_150327-N-TF029-007.jpg",
+     "raison": "trop petite (640×960)"
+    },
+    {
+     "titre": "Education Mobile Game (5018723826) (cropped)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Education_Mobile_Game_(5018723826)_(cropped).jpg",
+     "raison": "trop petite (838×1067)"
+    },
+    {
+     "titre": "YouTube Playables logo",
+     "page_url": "https://commons.wikimedia.org/wiki/File:YouTube_Playables_logo.jpg",
+     "raison": "logo, schéma ou illustration (pas une photographie)"
+    },
+    {
+     "titre": "Ballz mobile game app icon",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ballz_mobile_game_app_icon.jpg",
+     "raison": "logo, schéma ou illustration (pas une photographie)"
+    },
+    {
+     "titre": "Level Design",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Level_Design.jpg",
+     "raison": "trop petite (800×800)"
+    },
+    {
+     "titre": "SkyIsland",
+     "page_url": "https://commons.wikimedia.org/wiki/File:SkyIsland.png",
+     "raison": "trop petite (512×512)"
+    },
+    {
+     "titre": "Dirtybit Fun Run Gameplay Screenshot",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Dirtybit_Fun_Run_Gameplay_Screenshot.png",
+     "raison": "logo, schéma ou illustration (pas une photographie)"
+    },
+    {
+     "titre": "Back Smartphone The realme 16 Pro 2026-08-11 Titan battery 03",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Back_Smartphone_The_realme_16_Pro_2026-08-11_Titan_battery_03.jpg",
+     "raison": "trop petite (610×1415)"
+    },
+    {
+     "titre": "Sxmo-main-menu.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Sxmo-main-menu.jpg",
+     "raison": "licence non reconnue ou pas claire (GPL)"
+    },
+    {
+     "titre": "Honor 600 2026-08-10 smartphone",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Honor_600_2026-08-10_smartphone.jpg",
+     "raison": "trop petite (760×1529)"
+    },
+    {
+     "titre": "Sxmo-main-page",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Sxmo-main-page.jpg",
+     "raison": "trop petite (600×900)"
+    },
+    {
+     "titre": "Yodobashi shinjuku west smartphone",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Yodobashi_shinjuku_west_smartphone.jpg",
+     "raison": "trop petite (1368×912)"
+    },
+    {
+     "titre": "Students Play Mobile Game - Kolkata 2016-10-23 1582.JPG",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Students_Play_Mobile_Game_-_Kolkata_2016-10-23_1582.JPG",
+     "raison": "droits de la personnalité signalés (personne reconnaissable)"
+    },
+    {
+     "titre": "Students Play Mobile Game - Kolkata 2016-10-23 1583.JPG",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Students_Play_Mobile_Game_-_Kolkata_2016-10-23_1583.JPG",
+     "raison": "droits de la personnalité signalés (personne reconnaissable)"
+    },
+    {
+     "titre": "Students Play Mobile Game - Kolkata 2016-10-23 1585.JPG",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Students_Play_Mobile_Game_-_Kolkata_2016-10-23_1585.JPG",
+     "raison": "droits de la personnalité signalés (personne reconnaissable)"
+    },
+    {
+     "titre": "Piano Tiles 2 logo.png",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Piano_Tiles_2_logo.png",
+     "raison": "marque déposée signalée"
+    },
+    {
+     "titre": "Smartphone Photos From Orbit (8705681122)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Smartphone_Photos_From_Orbit_(8705681122).png",
+     "raison": "trop petite (669×502)"
+    },
+    {
+     "titre": "Sculptures at Historisches Museum in Frankfurt am Main in 3D 1",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Sculptures_at_Historisches_Museum_in_Frankfurt_am_Main_in_3D_1.jpg",
+     "raison": "panorama trop allongé pour un cadrage vertical"
+    },
+    {
+     "titre": "Mobile Gamer-logo.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mobile_Gamer-logo.jpg",
+     "raison": "marque déposée signalée"
+    },
+    {
+     "titre": "Smartphone The realme 16 Pro 2026-08-11 Titan battery 01",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Smartphone_The_realme_16_Pro_2026-08-11_Titan_battery_01.jpg",
+     "raison": "trop petite (856×1423)"
+    },
+    {
+     "titre": "Writing Paper",
+     "page_url": "https://stocksnap.io/photo/writing-paper-GS53C70S0A",
+     "raison": "fichier réellement servi trop petit (960×638)"
+    },
+    {
+     "titre": "Mobile Phone",
+     "page_url": "https://stocksnap.io/photo/mobile-phone-QZ5V5ZZ8UI",
+     "raison": "fichier réellement servi trop petit (960×640)"
+    }
+   ],
+   "refus_total": 32
+  },
+  "s5": {
+   "scene": "s5",
+   "texte": "« On n'est clairement pas dimensionnés pour faire face à ces appels en plus », confie un urgentiste de Nantes. Plus la ligne est occupée, plus l'attente s'allonge. Y compris pour une vraie urgence.",
+   "sujet": "Entrée des urgences d'un hôpital français",
+   "requetes": [
+    "urgences hôpital entrée France",
+    "service des urgences hôpital",
+    "entrée des urgences CHU"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "2023-08 - Hôpital Nord-Franche-Comté - Trévenans - 13",
+     "auteur": "A.BourgeoisP",
+     "licence": "CC BY 4.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:2023-08_-_H%C3%B4pital_Nord-Franche-Comt%C3%A9_-_Tr%C3%A9venans_-_13.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/2023-08_-_H%C3%B4pital_Nord-Franche-Comt%C3%A9_-_Tr%C3%A9venans_-_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 6000,
+     "hauteur": 4000,
+     "attribution_requise": true,
+     "description": "Le service des urgences de l'hôpital Nord Franche-Comté (abrégé HNFC), centre hospitalier de Trévenans desservant le Territoire de Belfort (90), l'agglomération de Montbéliard (Doubs-25) et le Pays d'Héricourt (Haute-Saône-70).",
+     "avertissements": [],
+     "ident": "File:2023-08 - Hôpital Nord-Franche-Comté - Trévenans - 13.jpg",
+     "date": "2023-08-11 15:38:58",
+     "requete": "service des urgences hôpital",
+     "pertinence": 0.947,
+     "credit_court": "Photo : A.BourgeoisP / Wikimedia Commons, CC BY 4.0",
+     "lettre": "a",
+     "fichier": "photos/samu-ia-google/s5-a.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1440,
+     "poids_ko": 731,
+     "mesures": {
+      "contraste": 0.243,
+      "luminosite": 0.551,
+      "densite_bords": 0.149,
+      "matiere_gardee_9x16": 0.476,
+      "surface_gardee_9x16": 0.375,
+      "recadrage_9x16": {
+       "x": 0.0028,
+       "y": 0.0,
+       "l": 0.375,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 78.3,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 14.3,
+      "lisibilite": 20.0,
+      "simplicite": 4.8,
+      "licence": 10,
+      "pertinence": 14.2
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Lyon 7e - Entrée urgences hôpital Saint-Joseph Saint-Luc, rue Raulin (sept 2022)",
+     "auteur": "Sebleouf",
+     "licence": "CC BY-SA 4.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lyon_7e_-_Entr%C3%A9e_urgences_h%C3%B4pital_Saint-Joseph_Saint-Luc,_rue_Raulin_(sept_2022).jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Lyon_7e_-_Entr%C3%A9e_urgences_h%C3%B4pital_Saint-Joseph_Saint-Luc%2C_rue_Raulin_%28sept_2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4032,
+     "hauteur": 3024,
+     "attribution_requise": true,
+     "description": "Entrée des urgences du centre hospitalier Saint-Joseph Saint-Luc à Lyon (France).",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA",
+      "1 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "File:Lyon 7e - Entrée urgences hôpital Saint-Joseph Saint-Luc, rue Raulin (sept 2022).jpg",
+     "date": "2022-09-09 11:12:20",
+     "requete": "urgences hôpital entrée France",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Sebleouf / Wikimedia Commons, CC BY-SA 4.0",
+     "lettre": "b",
+     "fichier": "photos/samu-ia-google/s5-b.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 960,
+     "poids_ko": 236,
+     "mesures": {
+      "contraste": 0.182,
+      "luminosite": 0.418,
+      "densite_bords": 0.16,
+      "matiere_gardee_9x16": 0.51,
+      "surface_gardee_9x16": 0.422,
+      "recadrage_9x16": {
+       "x": 0.5778,
+       "y": 0.0,
+       "l": 0.4222,
+       "h": 1.0
+      },
+      "visages_detectes": 1
+     },
+     "note": 44.6,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 15.3,
+      "lisibilite": 15.2,
+      "simplicite": 4.1,
+      "licence": 5,
+      "pertinence": 15.0,
+      "malus_visages": -25
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "2023-08 - Hôpital Nord-Franche-Comté - Trévenans - 24",
+     "auteur": "A.BourgeoisP",
+     "licence": "CC BY 4.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:2023-08_-_H%C3%B4pital_Nord-Franche-Comt%C3%A9_-_Tr%C3%A9venans_-_24.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/2023-08_-_H%C3%B4pital_Nord-Franche-Comt%C3%A9_-_Tr%C3%A9venans_-_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 6000,
+     "hauteur": 4000,
+     "attribution_requise": true,
+     "description": "Le service des urgences de l'hôpital Nord Franche-Comté (abrégé HNFC), centre hospitalier de Trévenans desservant le Territoire de Belfort (90), l'agglomération de Montbéliard (Doubs-25) et le Pays d'Héricourt (Haute-Saône-70).",
+     "avertissements": [],
+     "ident": "File:2023-08 - Hôpital Nord-Franche-Comté - Trévenans - 24.jpg",
+     "date": "2023-08-11 15:41:59",
+     "requete": "service des urgences hôpital",
+     "pertinence": 0.92,
+     "credit_court": "Photo : A.BourgeoisP / Wikimedia Commons, CC BY 4.0",
+     "lettre": "c",
+     "fichier": "photos/samu-ia-google/s5-c.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 853,
+     "poids_ko": 201,
+     "mesures": {
+      "contraste": 0.24,
+      "luminosite": 0.536,
+      "densite_bords": 0.158,
+      "matiere_gardee_9x16": 0.441,
+      "surface_gardee_9x16": 0.375,
+      "recadrage_9x16": {
+       "x": 0.0722,
+       "y": 0.0,
+       "l": 0.375,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 76.2,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 13.2,
+      "lisibilite": 20.0,
+      "simplicite": 4.2,
+      "licence": 10,
+      "pertinence": 13.8
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "a",
+   "choix_manuel": false,
+   "raison": "meilleure note (78.3/100) : lisibilite 20.0, resolution 15.0, cadrage vertical 14.3",
+   "fichier": "photos/samu-ia-google/s5-a.jpg",
+   "credit_court": "Photo : A.BourgeoisP / Wikimedia Commons, CC BY 4.0",
+   "recadrage_9x16": {
+    "x": 0.0028,
+    "y": 0.0,
+    "l": 0.375,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "Hopital Laquintini-4993 01",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hopital_Laquintini-4993_01.jpg",
+     "raison": "trop petite (1024×684)"
+    }
+   ],
+   "refus_total": 1
+  }
+ }
+}

@@ -1312,5 +1312,46 @@
   1419
  ],
  "sources": "OpenAI (9 déc. 2026) · AFP / franceinfo · Le Monde · Next · Axios",
- "mentionVoix": true
+ "mentionVoix": true,
+ "voix": "reconstruite",
+ "photos": {
+  "ashburn": {
+   "fichier": "photos/chatgpt-eau-electricite/s2-a.jpg",
+   "bichro": "photos/chatgpt-eau-electricite/s2-a-bichro.jpg",
+   "l": 2160,
+   "h": 1378
+  },
+  "eemshaven": {
+   "fichier": "photos/chatgpt-eau-electricite/s2-b.jpg",
+   "bichro": "photos/chatgpt-eau-electricite/s2-b-bichro.jpg",
+   "l": 1280,
+   "h": 720
+  },
+  "toit": {
+   "fichier": "photos/chatgpt-eau-electricite/s4-c.jpg",
+   "bichro": "photos/chatgpt-eau-electricite/s4-c-bichro.jpg",
+   "l": 1280,
+   "h": 960
+  },
+  "tours": {
+   "fichier": "photos/chatgpt-eau-electricite/s4-e.jpg",
+   "bichro": "photos/chatgpt-eau-electricite/s4-e-bichro.jpg",
+   "l": 1280,
+   "h": 868
+  },
+  "wafer": {
+   "fichier": "photos/chatgpt-eau-electricite/s5_puces-c.jpg",
+   "bichro": "photos/chatgpt-eau-electricite/s5_puces-c-bichro.jpg",
+   "credit": "Photo : Rob Bulmahn / Wikimedia Commons, CC BY 2.0",
+   "l": 2160,
+   "h": 1440
+  }
+ },
+ "creditsPhotos": [
+  "Photo : Theodore Christopher / Wikimedia Commons, CC0 1.0",
+  "Photo : Wvdp / Wikimedia Commons, CC0 1.0",
+  "Photo : Rsparks3 / Wikimedia Commons, CC0 1.0",
+  "Photo : Schaefer, Harry, Photographer ( NARA record: 8464469 ) / Wikimedia Commons, domaine public",
+  "Photo : Rob Bulmahn / Wikimedia Commons, CC BY 2.0 (recadrée et retraitée)"
+ ]
 }

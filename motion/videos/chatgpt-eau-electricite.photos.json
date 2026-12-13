@@ -1,0 +1,124 @@
+{
+ "video": "chatgpt-eau-electricite",
+ "note": "Requêtes de photos par scène (anglais et français). Lu par outils/photos.py video. Champs facultatifs par scène : scene, sources, imposer, exclure, choix_manuel, raison_manuelle, personne_publique, marque_ok, detourer, traitement.",
+ "scenes": {
+  "s1": {
+   "scene": "s1",
+   "sujet": "Pommeau de douche, eau qui coule",
+   "requetes": [
+    "shower head water",
+    "pommeau de douche"
+   ],
+   "imposer": [
+    "File:High speed shower filtered.jpg",
+    "File:Wasser und Licht 2.JPG",
+    "File:Shower head.JPG"
+   ],
+   "choix_manuel": "File:High speed shower filtered.jpg",
+   "raison_manuelle": "à remplir"
+  },
+  "s2": {
+   "scene": "s2",
+   "sujet": "Data centers vus d'avion",
+   "requetes": [
+    "data center aerial"
+   ],
+   "imposer": [
+    "File:Data centers in Ashburn.jpg",
+    "File:Google data center and wind turbines in Eemshaven.jpg",
+    "File:Google Data Center, Council Bluffs Iowa (49062863796).jpg"
+   ],
+   "choix_manuel": "File:Data centers in Ashburn.jpg",
+   "raison_manuelle": "à remplir"
+  },
+  "s3": {
+   "scene": "s3",
+   "sujet": "Allée de serveurs",
+   "requetes": [
+    "server racks data center"
+   ],
+   "imposer": [
+    "File:Racks Amravati Data Center.jpg",
+    "File:Datacenter Server Racks (22370909788).jpg",
+    "openverse:2fec994f-595c-4f9d-9573-c8007ee69afb"
+   ],
+   "choix_manuel": "File:Racks Amravati Data Center.jpg",
+   "raison_manuelle": "à remplir"
+  },
+  "s4": {
+   "scene": "s4",
+   "sujet": "Tour de refroidissement, panache de vapeur",
+   "requetes": [
+    "cooling towers steam",
+    "data center cooling"
+   ],
+   "imposer": [
+    "File:Cooling tower, Lippendorf Power Station.JPG",
+    "File:CLOUD OF STEAM RISES FROM ONE OF THE MASSIVE COOLING TOWERS OF THE JOHN AMOS POWER PLANT NEAR NITRO ON THE KANAWHA... - NARA - 551184.jpg",
+    "File:Data center roof.jpg",
+    "File:CLOUDS OF STEAM RISE FROM THE WATER COOLING TOWERS OF THE JOHN AMOS POWER PLANT ON THE KANAWHA RIVER - NARA - 551155.jpg",
+    "File:Bell Bend Nuclear Power Plant cooling towers from the north.JPG"
+   ],
+   "choix_manuel": "File:Cooling tower, Lippendorf Power Station.JPG",
+   "raison_manuelle": "à remplir",
+   "n": 5
+  },
+  "s4_lignes": {
+   "scene": "s4",
+   "sujet": "Lignes à haute tension",
+   "requetes": [
+    "power plant transmission lines"
+   ],
+   "imposer": [
+    "File:Transmission Lines (8550788014).jpg",
+    "File:TRANSMISSION LINES OF ELECTRICAL POWER STATION BUILT ON STATEN ISLAND MARSHLAND. OPENING OF VERRAZANO BRIDGE BROUGHT... - NARA - 547936.jpg",
+    "File:Merrimack Station and transmission lines June 2026.jpg"
+   ],
+   "choix_manuel": "File:Transmission Lines (8550788014).jpg",
+   "raison_manuelle": "à remplir"
+  },
+  "s5_puces": {
+   "scene": "s5",
+   "sujet": "Galette de silicium (wafer)",
+   "requetes": [
+    "silicon wafer"
+   ],
+   "imposer": [
+    "File:IMaGe 31072R – Silicon Wafer 20120926.jpg",
+    "File:Silicon Wafer 20190210.jpg",
+    "File:12-inch silicon wafer.jpg"
+   ],
+   "choix_manuel": "File:IMaGe 31072R – Silicon Wafer 20120926.jpg",
+   "raison_manuelle": "à remplir"
+  },
+  "s7": {
+   "scene": "s7",
+   "sujet": "Réservoir à sec",
+   "requetes": [
+    "reservoir drought low water",
+    "dry riverbed"
+   ],
+   "imposer": [
+    "File:Yesa - Embalse - Sequía 04.jpg",
+    "File:Lake Powell Low water. (9414342576).jpg",
+    "File:Yesa - Embalse - Sequía 02.jpg"
+   ],
+   "choix_manuel": "File:Yesa - Embalse - Sequía 04.jpg",
+   "raison_manuelle": "à remplir"
+  },
+  "s8": {
+   "scene": "s8",
+   "sujet": "Goutte d'eau au robinet",
+   "requetes": [
+    "water drop faucet"
+   ],
+   "imposer": [
+    "File:Hard water and drop.jpg",
+    "File:Dripping faucet 1.jpg",
+    "File:Water drips from a faucet closeup.jpg"
+   ],
+   "choix_manuel": "File:Hard water and drop.jpg",
+   "raison_manuelle": "à remplir"
+  }
+ }
+}

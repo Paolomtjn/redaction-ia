@@ -1,0 +1,1525 @@
+{
+ "video": "getty-stability-droit-auteur",
+ "outil": "outils/photos.py",
+ "genere_le": "2026-12-13",
+ "regles": "licences commerciales uniquement (domaine public, CC0, CC BY, CC BY-SA, licences d'État)",
+ "scenes": {
+  "s2": {
+   "scene": "s2",
+   "texte": "Le dix décembre, la Cour d'appel d'Angleterre a rejeté, à l'unanimité, le recours de Getty Images, la grande banque de photos, contre Stability AI, le créateur du générateur d'images Stable Diffusion.",
+   "sujet": "Royal Courts of Justice, Londres",
+   "requetes": [
+    "Royal Courts of Justice London",
+    "Royal Courts of Justice Strand facade"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Clock on Royal Courts of Justice, London - 2022-09-10",
+     "auteur": "The wub",
+     "licence": "CC BY-SA 4.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Clock_on_Royal_Courts_of_Justice,_London_-_2022-09-10.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Clock_on_Royal_Courts_of_Justice%2C_London_-_2022-09-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 2743,
+     "hauteur": 4115,
+     "attribution_requise": true,
+     "description": "Clock on Royal Courts of Justice, London",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA",
+      "1 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "File:Clock on Royal Courts of Justice, London - 2022-09-10.jpg",
+     "date": "2022-09-10 13:51:11",
+     "requete": "Royal Courts of Justice London",
+     "pertinence": 0.973,
+     "credit_court": "Photo : The wub / Wikimedia Commons, CC BY-SA 4.0",
+     "lettre": "a",
+     "fichier": "photos/getty-stability-droit-auteur/s2-a.jpg",
+     "largeur_fichier": 1440,
+     "hauteur_fichier": 2160,
+     "poids_ko": 740,
+     "mesures": {
+      "contraste": 0.242,
+      "luminosite": 0.397,
+      "densite_bords": 0.174,
+      "matiere_gardee_9x16": 0.968,
+      "surface_gardee_9x16": 0.844,
+      "recadrage_9x16": {
+       "x": 0.0083,
+       "y": 0.0,
+       "l": 0.8444,
+       "h": 1.0
+      },
+      "visages_detectes": 1
+     },
+     "note": 52.7,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 20.0,
+      "simplicite": 3.1,
+      "licence": 5,
+      "pertinence": 14.6,
+      "malus_visages": -25
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Spire at Royal Courts of Justice, London - 2022-09-10",
+     "auteur": "The wub",
+     "licence": "CC BY-SA 4.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Spire_at_Royal_Courts_of_Justice,_London_-_2022-09-10.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Spire_at_Royal_Courts_of_Justice%2C_London_-_2022-09-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 3367,
+     "hauteur": 5050,
+     "attribution_requise": true,
+     "description": "Spire at Royal Courts of Justice, London",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA",
+      "1 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "File:Spire at Royal Courts of Justice, London - 2022-09-10.jpg",
+     "date": "2022-09-10 13:52:15",
+     "requete": "Royal Courts of Justice London",
+     "pertinence": 0.947,
+     "credit_court": "Photo : The wub / Wikimedia Commons, CC BY-SA 4.0",
+     "lettre": "b",
+     "fichier": "photos/getty-stability-droit-auteur/s2-b.jpg",
+     "largeur_fichier": 853,
+     "hauteur_fichier": 1280,
+     "poids_ko": 123,
+     "mesures": {
+      "contraste": 0.14,
+      "luminosite": 0.532,
+      "densite_bords": 0.073,
+      "matiere_gardee_9x16": 0.97,
+      "surface_gardee_9x16": 0.844,
+      "recadrage_9x16": {
+       "x": 0.1556,
+       "y": 0.0,
+       "l": 0.8444,
+       "h": 1.0
+      },
+      "visages_detectes": 1
+     },
+     "note": 50.9,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 11.7,
+      "simplicite": 10.0,
+      "licence": 5,
+      "pertinence": 14.2,
+      "malus_visages": -25
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Royal Courts of Justice 2019",
+     "auteur": "This image was produced by me, David Castor ( user:dcastor ). The pict",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Royal_Courts_of_Justice_2019.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Royal_Courts_of_Justice_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4146,
+     "hauteur": 2764,
+     "attribution_requise": false,
+     "description": "Royal Courts of Justice main gate.",
+     "avertissements": [
+      "1 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "File:Royal Courts of Justice 2019.jpg",
+     "date": "2019-04-20 14:44:27",
+     "requete": "Royal Courts of Justice London",
+     "pertinence": 0.85,
+     "credit_court": "Photo : This image was produced by me, David Castor ( user:dcastor ). The pict / Wikimedia Commons, CC0 1.0",
+     "lettre": "c",
+     "fichier": "photos/getty-stability-droit-auteur/s2-c.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 853,
+     "poids_ko": 198,
+     "mesures": {
+      "contraste": 0.186,
+      "luminosite": 0.502,
+      "densite_bords": 0.167,
+      "matiere_gardee_9x16": 0.404,
+      "surface_gardee_9x16": 0.375,
+      "recadrage_9x16": {
+       "x": 0.6222,
+       "y": 0.0,
+       "l": 0.375,
+       "h": 1.0
+      },
+      "visages_detectes": 1
+     },
+     "note": 49.0,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 12.1,
+      "lisibilite": 15.5,
+      "simplicite": 3.6,
+      "licence": 15,
+      "pertinence": 12.8,
+      "malus_visages": -25
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "a",
+   "choix_manuel": false,
+   "raison": "meilleure note (52.7/100) : cadrage vertical 20.0, lisibilite 20.0, resolution 15.0",
+   "fichier": "photos/getty-stability-droit-auteur/s2-a.jpg",
+   "credit_court": "Photo : The wub / Wikimedia Commons, CC BY-SA 4.0",
+   "recadrage_9x16": {
+    "x": 0.0083,
+    "y": 0.0,
+    "l": 0.8444,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "The Royal Courts of Justice London - geograph.org.uk - 6228050",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Royal_Courts_of_Justice_London_-_geograph.org.uk_-_6228050.jpg",
+     "raison": "trop petite (640×480)"
+    },
+    {
+     "titre": "Royal Courts of Justice, London-geograph-2234318",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Royal_Courts_of_Justice,_London-geograph-2234318.jpg",
+     "raison": "trop petite (640×430)"
+    },
+    {
+     "titre": "Royal Courts of Justice 20130414 060",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Royal_Courts_of_Justice_20130414_060.JPG",
+     "raison": "trop petite (1024×685)"
+    },
+    {
+     "titre": "London, Royal Courts of Justice by night - geograph.org.uk - 2748133",
+     "page_url": "https://commons.wikimedia.org/wiki/File:London,_Royal_Courts_of_Justice_by_night_-_geograph.org.uk_-_2748133.jpg",
+     "raison": "trop petite (480×640)"
+    },
+    {
+     "titre": "Royal Courts of Justice 20130414 059",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Royal_Courts_of_Justice_20130414_059.JPG",
+     "raison": "trop petite (1024×685)"
+    },
+    {
+     "titre": "Entrance to the Royal Courts of Justice, London EC4 - geograph.org.uk - 3168091",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Royal_Courts_of_Justice,_London_EC4_-_geograph.org.uk_-_3168091.jpg",
+     "raison": "trop petite (1024×683)"
+    },
+    {
+     "titre": "Royal Courts of Justice 20130414 066",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Royal_Courts_of_Justice_20130414_066.JPG",
+     "raison": "trop petite (1024×685)"
+    },
+    {
+     "titre": "Royal Courts of Justice 20130414 065",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Royal_Courts_of_Justice_20130414_065.JPG",
+     "raison": "trop petite (1024×685)"
+    },
+    {
+     "titre": "Royal Courts of Justice 20130414 058",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Royal_Courts_of_Justice_20130414_058.JPG",
+     "raison": "trop petite (685×1024)"
+    },
+    {
+     "titre": "Royal Courts of Justice 20130414 057",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Royal_Courts_of_Justice_20130414_057.JPG",
+     "raison": "trop petite (685×1024)"
+    },
+    {
+     "titre": "The Royal Courts of Justice, London EC4 - geograph.org.uk - 3168086",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Royal_Courts_of_Justice,_London_EC4_-_geograph.org.uk_-_3168086.jpg",
+     "raison": "trop petite (1024×682)"
+    },
+    {
+     "titre": "Coat of Arms on the Royal Courts of Justice, London EC4 - geograph.org.uk - 3168102",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_on_the_Royal_Courts_of_Justice,_London_EC4_-_geograph.org.uk_-_3168102.jpg",
+     "raison": "logo, schéma ou illustration (pas une photographie)"
+    },
+    {
+     "titre": "Coat of Arms on the Royal Courts of Justice, London EC4 - geograph.org.uk - 3168099",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_on_the_Royal_Courts_of_Justice,_London_EC4_-_geograph.org.uk_-_3168099.jpg",
+     "raison": "logo, schéma ou illustration (pas une photographie)"
+    },
+    {
+     "titre": "Dragon Jar",
+     "page_url": "https://www.brooklynmuseum.org/opencollection/objects/3885",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Envoys Paying Tribute to the Court",
+     "page_url": "https://www.brooklynmuseum.org/opencollection/objects/225083",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Photograph - Exhibition Building, Palais Royale Sign, 1938",
+     "page_url": "https://collections.museumsvictoria.com.au/items/1701606",
+     "raison": "panorama trop allongé pour un cadrage vertical"
+    },
+    {
+     "titre": "Portrait of a Nobleman or Royal Figure (Possibly Muhammad Shah Qajar)",
+     "page_url": "https://www.brooklynmuseum.org/opencollection/objects/187701",
+     "raison": "trop petite (1230×1536)"
+    }
+   ],
+   "refus_total": 17
+  },
+  "s3": {
+   "scene": "s3",
+   "texte": "Getty accusait Stability d'avoir utilisé ses images sans autorisation. Mais l'entraînement s'est fait hors du Royaume-Uni. Or le droit d'auteur est territorial : chaque pays juge ce qui se passe chez lui. Getty a donc dû abandonner ce volet.",
+   "sujet": "Tirages, négatifs, planche-contact",
+   "requetes": [
+    "contact sheet photography",
+    "film negatives light table",
+    "photographic prints archive",
+    "35mm negatives strip"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Namaka - Contact sheet art photography",
+     "auteur": "Alexandre Dulaunoy",
+     "licence": "CC BY-SA 2.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Namaka_-_Contact_sheet_art_photography.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Namaka_-_Contact_sheet_art_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 5976,
+     "hauteur": 3984,
+     "attribution_requise": true,
+     "description": "Namaka, black and white portrait made by contact sheet art photography, where the frames of a Contact print combine to produce a larger image. The contract sheet has also been photographed with some intentional camera movement .",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA"
+     ],
+     "ident": "File:Namaka - Contact sheet art photography.jpg",
+     "date": "2018-07-21 15:16:46",
+     "requete": "contact sheet photography",
+     "pertinence": 0.973,
+     "credit_court": "Photo : Alexandre Dulaunoy / Wikimedia Commons, CC BY-SA 2.0",
+     "lettre": "a",
+     "fichier": "photos/getty-stability-droit-auteur/s3-a.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 853,
+     "poids_ko": 71,
+     "mesures": {
+      "contraste": 0.24,
+      "luminosite": 0.22,
+      "densite_bords": 0.041,
+      "matiere_gardee_9x16": 0.513,
+      "surface_gardee_9x16": 0.375,
+      "recadrage_9x16": {
+       "x": 0.3528,
+       "y": 0.0,
+       "l": 0.375,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 82.2,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 15.4,
+      "lisibilite": 20.0,
+      "simplicite": 12.2,
+      "licence": 5,
+      "pertinence": 14.6
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Cole 8-9 Photographic prints of the retouched negatives of the face and reverse sides of a certificate of service in the US Marine Corps - DPLA - 4cc66c4a6fff2e7c46a4d57363a20cf4 (page 4)",
+     "auteur": "President (1963-1969 : Johnson). President's Commission on the Assassi",
+     "licence": "domaine public",
+     "famille": "pd",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Cole_8-9_Photographic_prints_of_the_retouched_negatives_of_the_face_and_reverse_sides_of_a_certificate_of_service_in_the_US_Marine_Corps_-_DPLA_-_4cc66c4a6fff2e7c46a4d57363a20cf4_(page_4).tiff",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Cole_8-9_Photographic_prints_of_the_retouched_negatives_of_the_face_and_reverse_sides_of_a_certificate_of_service_in_the_US_Marine_Corps_-_DPLA_-_4cc66c4a6fff2e7c46a4d57363a20cf4_%28page_4%29.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4186,
+     "hauteur": 3442,
+     "attribution_requise": false,
+     "description": "This is the named exhibit of Alwyn C. Cole.",
+     "avertissements": [],
+     "ident": "File:Cole 8-9 Photographic prints of the retouched negatives of the face and reverse sides of a certificate of service in the US Marine Corps - DPLA - 4cc66c4a6fff2e7c46a4d57363a20cf4 (page 4).tiff",
+     "date": "1963-11-30/1964-09-24",
+     "requete": "photographic prints archive",
+     "pertinence": 0.787,
+     "credit_court": "Photo : President (1963-1969 : Johnson). President's Commission on the Assassi / Wikimedia Commons, domaine public",
+     "lettre": "b",
+     "fichier": "photos/getty-stability-droit-auteur/s3-b.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 1052,
+     "poids_ko": 58,
+     "mesures": {
+      "contraste": 0.21,
+      "luminosite": 0.847,
+      "densite_bords": 0.012,
+      "matiere_gardee_9x16": 0.481,
+      "surface_gardee_9x16": 0.461,
+      "recadrage_9x16": {
+       "x": 0.5333,
+       "y": 0.0,
+       "l": 0.4611,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 87.9,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 14.4,
+      "lisibilite": 17.5,
+      "simplicite": 14.2,
+      "licence": 15,
+      "pertinence": 11.8
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Cole 8-9 Photographic prints of the retouched negatives of the face and reverse sides of a certificate of service in the US Marine Corps - DPLA - 4cc66c4a6fff2e7c46a4d57363a20cf4 (page 3)",
+     "auteur": "President (1963-1969 : Johnson). President's Commission on the Assassi",
+     "licence": "domaine public",
+     "famille": "pd",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Cole_8-9_Photographic_prints_of_the_retouched_negatives_of_the_face_and_reverse_sides_of_a_certificate_of_service_in_the_US_Marine_Corps_-_DPLA_-_4cc66c4a6fff2e7c46a4d57363a20cf4_(page_3).tiff",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Cole_8-9_Photographic_prints_of_the_retouched_negatives_of_the_face_and_reverse_sides_of_a_certificate_of_service_in_the_US_Marine_Corps_-_DPLA_-_4cc66c4a6fff2e7c46a4d57363a20cf4_%28page_3%29.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4210,
+     "hauteur": 3490,
+     "attribution_requise": false,
+     "description": "This is the named exhibit of Alwyn C. Cole.",
+     "avertissements": [],
+     "ident": "File:Cole 8-9 Photographic prints of the retouched negatives of the face and reverse sides of a certificate of service in the US Marine Corps - DPLA - 4cc66c4a6fff2e7c46a4d57363a20cf4 (page 3).tiff",
+     "date": "1963-11-30/1964-09-24",
+     "requete": "photographic prints archive",
+     "pertinence": 0.76,
+     "credit_court": "Photo : President (1963-1969 : Johnson). President's Commission on the Assassi / Wikimedia Commons, domaine public",
+     "lettre": "c",
+     "fichier": "photos/getty-stability-droit-auteur/s3-c.jpg",
+     "largeur_fichier": 2160,
+     "hauteur_fichier": 1790,
+     "poids_ko": 310,
+     "mesures": {
+      "contraste": 0.29,
+      "luminosite": 0.753,
+      "densite_bords": 0.041,
+      "matiere_gardee_9x16": 0.704,
+      "surface_gardee_9x16": 0.467,
+      "recadrage_9x16": {
+       "x": 0.25,
+       "y": 0.0,
+       "l": 0.4667,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 93.6,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 20.0,
+      "simplicite": 12.2,
+      "licence": 15,
+      "pertinence": 11.4
+     },
+     "modifications": "redimensionnée"
+    }
+   ],
+   "choix": "c",
+   "choix_manuel": false,
+   "raison": "meilleure note (93.6/100) : cadrage vertical 20.0, lisibilite 20.0, resolution 15.0",
+   "fichier": "photos/getty-stability-droit-auteur/s3-c.jpg",
+   "credit_court": "Photo : President (1963-1969 : Johnson). President's Commission on the Assassi / Wikimedia Commons, domaine public",
+   "recadrage_9x16": {
+    "x": 0.25,
+    "y": 0.0,
+    "l": 0.4667,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "Analog photography for professionals and amateurs",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Analog_photography_for_professionals_and_amateurs.jpg",
+     "raison": "trop petite (483×493)"
+    },
+    {
+     "titre": "Asheville NC - Battery Park & O Henry corner - Analog photography 2024 - 2",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Asheville_NC_-_Battery_Park_%26_O_Henry_corner_-_Analog_photography_2024_-_2.jpg",
+     "raison": "trop petite (1523×1001)"
+    },
+    {
+     "titre": "Asheville NC - Battery Park & O Henry corner - Analog photography 2024 - 1",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Asheville_NC_-_Battery_Park_%26_O_Henry_corner_-_Analog_photography_2024_-_1.jpg",
+     "raison": "trop petite (1521×1008)"
+    },
+    {
+     "titre": "Light box displaying a nitrate photograph negative panorama suffering from deterioration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Light_box_displaying_a_nitrate_photograph_negative_panorama_suffering_from_deterioration.jpg",
+     "raison": "trop petite (1200×451)"
+    },
+    {
+     "titre": "Dealers Table (1221497911)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Dealers_Table_(1221497911).jpg",
+     "raison": "trop petite (1565×1037)"
+    },
+    {
+     "titre": "Thirtysomething table at Governors Ball (2091631085)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Thirtysomething_table_at_Governors_Ball_(2091631085).jpg",
+     "raison": "trop petite (1037×1565)"
+    },
+    {
+     "titre": "A system of instruction in X-ray methods and medical uses of light, hot-air, vibration and",
+     "page_url": "https://commons.wikimedia.org/wiki/File:A_system_of_instruction_in_X-ray_methods_and_medical_uses_of_light,_hot-air,_vibration_and_high-frequency_currents_-_a_pictorial_system_of_teaching_by_clinical_instruction_plates_with_explanatory_text_(14570321039).jpg",
+     "raison": "trop petite (1124×1352)"
+    },
+    {
+     "titre": "Angie Dickinson (2072026896)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Angie_Dickinson_(2072026896).jpg",
+     "raison": "trop petite (1500×1000)"
+    },
+    {
+     "titre": "Interior of The Ranch roadhouse, August 3, 1927 (MOHAI 6237)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Interior_of_The_Ranch_roadhouse,_August_3,_1927_(MOHAI_6237).jpg",
+     "raison": "trop petite (700×567)"
+    },
+    {
+     "titre": "Rattlesnake Lake flood at Cedar Falls, Washington, 1915 (MOHAI 5290)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Rattlesnake_Lake_flood_at_Cedar_Falls,_Washington,_1915_(MOHAI_5290).jpg",
+     "raison": "trop petite (700×458)"
+    },
+    {
+     "titre": "Governor's Ball, Oscars (2071240595)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Governor%27s_Ball,_Oscars_(2071240595).jpg",
+     "raison": "trop petite (1500×1000)"
+    },
+    {
+     "titre": "Nisei Festival Week Queen contestants, Los Angeles, 1966",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nisei_Festival_Week_Queen_contestants,_Los_Angeles,_1966.jpg",
+     "raison": "trop petite (741×750)"
+    },
+    {
+     "titre": "Trainer Louis Ficorilli coaching two Filipino boxers in Los Angeles, Calif., 1949",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Trainer_Louis_Ficorilli_coaching_two_Filipino_boxers_in_Los_Angeles,_Calif.,_1949.jpg",
+     "raison": "trop petite (750×599)"
+    },
+    {
+     "titre": "Photographic print of portrait painting attributed to Albrecht Dürer - DPLA - e171c49809ac",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Photographic_print_of_portrait_painting_attributed_to_Albrecht_D%C3%BCrer_-_DPLA_-_e171c49809ac0ba198b91af068abf6de.jpg",
+     "raison": "trop petite (800×1156)"
+    },
+    {
+     "titre": "Photographic print of Diana and Actaeon - DPLA - f907bcaa7461f348820cef30d89006f1",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Photographic_print_of_Diana_and_Actaeon_-_DPLA_-_f907bcaa7461f348820cef30d89006f1.jpg",
+     "raison": "trop petite (800×638)"
+    },
+    {
+     "titre": "Photographic print of Madonna and Child painting attributed to Albrecht Dürer - DPLA - 061",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Photographic_print_of_Madonna_and_Child_painting_attributed_to_Albrecht_D%C3%BCrer_-_DPLA_-_06127ecf06fcd04d05be18357f1d2c6c.jpg",
+     "raison": "trop petite (800×1130)"
+    },
+    {
+     "titre": "Photographic print of portrait of Madame Vestries by E. Vigée-Lebrun - DPLA - c7acbce076dd",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Photographic_print_of_portrait_of_Madame_Vestries_by_E._Vig%C3%A9e-Lebrun_-_DPLA_-_c7acbce076dda4b1e005507c468e59e9.jpg",
+     "raison": "trop petite (800×966)"
+    },
+    {
+     "titre": "Photographic print of The Reconciliation of the Romans and Sabines - DPLA - 4d6c19b9621ff5",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Photographic_print_of_The_Reconciliation_of_the_Romans_and_Sabines_-_DPLA_-_4d6c19b9621ff5cf0cceef73d23b668f.jpg",
+     "raison": "trop petite (800×471)"
+    },
+    {
+     "titre": "Photographic print of Portrait of Margaret Urmiller, née Schwab, and Her Daughter - DPLA -",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Photographic_print_of_Portrait_of_Margaret_Urmiller,_n%C3%A9e_Schwab,_and_Her_Daughter_-_DPLA_-_0baef60c2c015bdf2effdff8b8614735.jpg",
+     "raison": "trop petite (800×1101)"
+    },
+    {
+     "titre": "Lester Cole 1947",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lester_Cole_1947.jpg",
+     "raison": "trop petite (450×600)"
+    },
+    {
+     "titre": "Herbert Biberman 1947",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Herbert_Biberman_1947.jpg",
+     "raison": "trop petite (400×533)"
+    },
+    {
+     "titre": "Robert Adrian Scott 1947",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Robert_Adrian_Scott_1947.jpg",
+     "raison": "trop petite (500×666)"
+    },
+    {
+     "titre": "Samuel Ornitz",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Samuel_Ornitz.jpg",
+     "raison": "trop petite (466×628)"
+    },
+    {
+     "titre": "Bill Shoemaker",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Bill_Shoemaker.jpg",
+     "raison": "trop petite (1195×1589)"
+    },
+    {
+     "titre": "Negativ-2",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Negativ-2.jpg",
+     "raison": "trop petite (1024×437)"
+    },
+    {
+     "titre": "Mrs. Compton and her four year old son Billy taking sticks of tobacco out of the barn to t",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mrs._Compton_and_her_four_year_old_son_Billy_taking_sticks_of_tobacco_out_of_the_barn_to_the_strip_house.jpg",
+     "raison": "trop petite (980×652)"
+    },
+    {
+     "titre": "Frank Webb's retirement reception Wellcome L0002573",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Frank_Webb%27s_retirement_reception_Wellcome_L0002573.jpg",
+     "raison": "trop petite (1596×1103)"
+    },
+    {
+     "titre": "SIA-OPA-1121",
+     "page_url": "https://commons.wikimedia.org/wiki/File:SIA-OPA-1121.jpg",
+     "raison": "panorama trop allongé pour un cadrage vertical"
+    },
+    {
+     "titre": "Cross Dresser (4029279789)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Cross_Dresser_(4029279789).jpg",
+     "raison": "trop petite (387×1200)"
+    },
+    {
+     "titre": "Mr. and Mrs. Milton Caniff (1117944863)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mr._and_Mrs._Milton_Caniff_(1117944863).jpg",
+     "raison": "trop petite (1565×1037)"
+    },
+    {
+     "titre": "Mr. and Mrs. Milton Caniff (1118823964)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mr._and_Mrs._Milton_Caniff_(1118823964).jpg",
+     "raison": "trop petite (1565×1037)"
+    },
+    {
+     "titre": "StrawBearMuseumDisplay",
+     "page_url": "https://commons.wikimedia.org/wiki/File:StrawBearMuseumDisplay.jpg",
+     "raison": "trop petite (750×1200)"
+    },
+    {
+     "titre": "Leonard Starr (1118729886)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Leonard_Starr_(1118729886).jpg",
+     "raison": "trop petite (1565×1037)"
+    },
+    {
+     "titre": "Milton Caniff and Terry Beatty (1117945155)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Milton_Caniff_and_Terry_Beatty_(1117945155).jpg",
+     "raison": "trop petite (1565×1037)"
+    },
+    {
+     "titre": "Dave Graue (1117108789)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Dave_Graue_(1117108789).jpg",
+     "raison": "trop petite (1565×1037)"
+    },
+    {
+     "titre": "BuchenNarrenbrunnenCarnivalStatue",
+     "page_url": "https://commons.wikimedia.org/wiki/File:BuchenNarrenbrunnenCarnivalStatue.jpg",
+     "raison": "trop petite (750×1200)"
+    },
+    {
+     "titre": "Board Game - 'The Centenary AMUSU Electrical Game', Impex Print & Cartoon Co, 1933",
+     "page_url": "https://collections.museumsvictoria.com.au/items/1345755",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Game - 'Doggo', Greyhound Racing, John Sands Pty Ltd, 1950s",
+     "page_url": "https://collections.museumsvictoria.com.au/items/1986371",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Kitchen Unit - Wood & Laminate, White, 1945-1949",
+     "page_url": "https://collections.museumsvictoria.com.au/items/269479",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    },
+    {
+     "titre": "Negative - Film Projector in Photography Displays, Science Museum, Melbourne, 1977",
+     "page_url": "https://collections.museumsvictoria.com.au/items/726658",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    }
+   ],
+   "refus_total": 40
+  },
+  "s4": {
+   "scene": "s4",
+   "texte": "Entraîner, c'est montrer au programme des images avec leur légende : environ trois milliards, selon le jugement. À chaque essai, il ajuste ses réglages. À la fin, il ne garde pas les photos, seulement ces réglages. Getty l'a admis lui-même.",
+   "sujet": "Appareil photo ancien",
+   "requetes": [
+    "vintage film camera",
+    "old rangefinder camera",
+    "appareil photo ancien"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Inside view of a vintage film camera, photographed in West Bengal, India, on December 1, 2023",
+     "auteur": "Billjones94",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Inside_view_of_a_vintage_film_camera,_photographed_in_West_Bengal,_India,_on_December_1,_2023.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Inside_view_of_a_vintage_film_camera%2C_photographed_in_West_Bengal%2C_India%2C_on_December_1%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 3456,
+     "hauteur": 4608,
+     "attribution_requise": false,
+     "description": "Inside view of a vintage film camera, photographed in West Bengal, India, on December 1, 2023.",
+     "avertissements": [],
+     "ident": "File:Inside view of a vintage film camera, photographed in West Bengal, India, on December 1, 2023.jpg",
+     "date": "2023-12-01 13:40:03",
+     "requete": "vintage film camera",
+     "pertinence": 0.947,
+     "credit_court": "Photo : Billjones94 / Wikimedia Commons, CC0 1.0",
+     "lettre": "a",
+     "fichier": "photos/getty-stability-droit-auteur/s4-a.jpg",
+     "largeur_fichier": 1620,
+     "hauteur_fichier": 2160,
+     "poids_ko": 1159,
+     "mesures": {
+      "contraste": 0.195,
+      "luminosite": 0.453,
+      "densite_bords": 0.117,
+      "matiere_gardee_9x16": 0.869,
+      "surface_gardee_9x16": 0.75,
+      "recadrage_9x16": {
+       "x": 0.0028,
+       "y": 0.0,
+       "l": 0.75,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 87.5,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 16.3,
+      "simplicite": 7.0,
+      "licence": 15,
+      "pertinence": 14.2
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Ancien prieuré Gorze",
+     "auteur": "Aimelaime at French Wikipedia",
+     "licence": "domaine public",
+     "famille": "pd",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ancien_prieur%C3%A9_Gorze.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Ancien_prieur%C3%A9_Gorze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4000,
+     "hauteur": 3000,
+     "attribution_requise": false,
+     "description": "Description Ancien prieuré Gorze.jpg ancien prieuré Gorze Date 25 September 2011 Source mon appareil photo Author Aimelaime Permission ( Reusing this file ) Public domain Public domain false false I, the copyright holder of this work, release this work into the public domain . This applies worldwide",
+     "avertissements": [],
+     "ident": "File:Ancien prieuré Gorze.jpg",
+     "date": "25 September 2011 (original up",
+     "requete": "appareil photo ancien",
+     "pertinence": 0.893,
+     "credit_court": "Photo : Aimelaime at French Wikipedia / Wikimedia Commons, domaine public",
+     "lettre": "b",
+     "fichier": "photos/getty-stability-droit-auteur/s4-b.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 960,
+     "poids_ko": 209,
+     "mesures": {
+      "contraste": 0.283,
+      "luminosite": 0.507,
+      "densite_bords": 0.159,
+      "matiere_gardee_9x16": 0.49,
+      "surface_gardee_9x16": 0.422,
+      "recadrage_9x16": {
+       "x": 0.5778,
+       "y": 0.0,
+       "l": 0.4222,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 82.3,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 14.7,
+      "lisibilite": 20.0,
+      "simplicite": 4.2,
+      "licence": 15,
+      "pertinence": 13.4
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Vintage Kodak Junior Six-20 Series II Folding Film Camera (15869618824)",
+     "auteur": "Joe Haupt from USA",
+     "licence": "CC BY-SA 2.0",
+     "famille": "by-sa",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Vintage_Kodak_Junior_Six-20_Series_II_Folding_Film_Camera_(15869618824).jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Vintage_Kodak_Junior_Six-20_Series_II_Folding_Film_Camera_%2815869618824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 2097,
+     "hauteur": 2734,
+     "attribution_requise": true,
+     "description": "Vintage Kodak Junior Six-20 Series II Folding Film Camera",
+     "avertissements": [
+      "partage à l'identique : l'image retraitée reste sous CC BY-SA"
+     ],
+     "ident": "File:Vintage Kodak Junior Six-20 Series II Folding Film Camera (15869618824).jpg",
+     "date": "2015-02-09 20:33",
+     "requete": "vintage film camera",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Joe Haupt from USA / Wikimedia Commons, CC BY-SA 2.0",
+     "lettre": "c",
+     "fichier": "photos/getty-stability-droit-auteur/s4-c.jpg",
+     "largeur_fichier": 982,
+     "hauteur_fichier": 1280,
+     "poids_ko": 149,
+     "mesures": {
+      "contraste": 0.334,
+      "luminosite": 0.481,
+      "densite_bords": 0.076,
+      "matiere_gardee_9x16": 0.921,
+      "surface_gardee_9x16": 0.733,
+      "recadrage_9x16": {
+       "x": 0.0972,
+       "y": 0.0,
+       "l": 0.7333,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 84.2,
+     "detail_note": {
+      "resolution": 14.4,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 20.0,
+      "simplicite": 9.8,
+      "licence": 5,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "a",
+   "choix_manuel": false,
+   "raison": "meilleure note (87.5/100) : cadrage vertical 20.0, lisibilite 16.3, resolution 15.0",
+   "fichier": "photos/getty-stability-droit-auteur/s4-a.jpg",
+   "credit_court": "Photo : Billjones94 / Wikimedia Commons, CC0 1.0",
+   "recadrage_9x16": {
+    "x": 0.0028,
+    "y": 0.0,
+    "l": 0.75,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "Agfa-box-45 Vintage analog film camera Nemat Zadeh Mohammad 14",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Agfa-box-45_Vintage_analog_film_camera_Nemat_Zadeh_Mohammad_14.jpg",
+     "raison": "trop petite (500×334)"
+    },
+    {
+     "titre": "Agfa-box-45 Vintage analog film camera Nemat Zadeh Mohammad 21",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Agfa-box-45_Vintage_analog_film_camera_Nemat_Zadeh_Mohammad_21.jpg",
+     "raison": "trop petite (500×398)"
+    },
+    {
+     "titre": "Agfa-box-45 Vintage analog film camera Nemat Zadeh Mohammad 03",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Agfa-box-45_Vintage_analog_film_camera_Nemat_Zadeh_Mohammad_03.jpg",
+     "raison": "trop petite (500×334)"
+    },
+    {
+     "titre": "Agfa-box-45 Vintage analog film camera Nemat Zadeh Mohammad 31",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Agfa-box-45_Vintage_analog_film_camera_Nemat_Zadeh_Mohammad_31.jpg",
+     "raison": "trop petite (500×334)"
+    },
+    {
+     "titre": "Sculpture of a figure operating a vintage film camera",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Sculpture_of_a_figure_operating_a_vintage_film_camera.jpg",
+     "raison": "trop petite (1080×1038)"
+    },
+    {
+     "titre": "Ernst Leitz Wetzlar Leica small Camera (c.1926) (24126493331)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ernst_Leitz_Wetzlar_Leica_small_Camera_(c.1926)_(24126493331).jpg",
+     "raison": "trop petite (719×1024)"
+    },
+    {
+     "titre": "1930s Leica advert in Time magazine",
+     "page_url": "https://commons.wikimedia.org/wiki/File:1930s_Leica_advert_in_Time_magazine.jpg",
+     "raison": "trop petite (695×1280)"
+    },
+    {
+     "titre": "Киев-4М",
+     "page_url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B8%D0%B5%D0%B2-4%D0%9C.jpg",
+     "raison": "trop petite (1280×853)"
+    },
+    {
+     "titre": "Kodak Retinette 1B Frontansicht 01 09",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Kodak_Retinette_1B_Frontansicht_01_09.jpg",
+     "raison": "trop petite (1575×1049)"
+    },
+    {
+     "titre": "Old 35mm film cameras - 20130409-040-of-365 (8636883204)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Old_35mm_film_cameras_-_20130409-040-of-365_(8636883204).jpg",
+     "raison": "trop petite (1280×960)"
+    },
+    {
+     "titre": "Werbeschild - Leitz Wetzlar - Leica - 1926",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Werbeschild_-_Leitz_Wetzlar_-_Leica_-_1926.jpg",
+     "raison": "trop petite (692×800)"
+    },
+    {
+     "titre": "Old railway jetty at Landguard Point - geograph.org.uk - 982614",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Old_railway_jetty_at_Landguard_Point_-_geograph.org.uk_-_982614.jpg",
+     "raison": "trop petite (640×421)"
+    },
+    {
+     "titre": "My GAF Anscomatic 726 (4925059777)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:My_GAF_Anscomatic_726_(4925059777).jpg",
+     "raison": "trop petite (1526×1200)"
+    },
+    {
+     "titre": "Ruston State Bank",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ruston_State_Bank.JPG",
+     "raison": "trop petite (1545×1024)"
+    },
+    {
+     "titre": "Middle Point Olympus 35 RD (4187161554)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Middle_Point_Olympus_35_RD_(4187161554).jpg",
+     "raison": "trop petite (907×907)"
+    },
+    {
+     "titre": "Street photography 1 (5461525978)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Street_photography_1_(5461525978).jpg",
+     "raison": "trop petite (800×800)"
+    },
+    {
+     "titre": "Panasonic DMC-LC40 (2002) (4867309423)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Panasonic_DMC-LC40_(2002)_(4867309423).jpg",
+     "raison": "trop petite (769×587)"
+    },
+    {
+     "titre": "Panoplie photo (1906) - 51Fi190 - Fonds Trutat",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Panoplie_photo_(1906)_-_51Fi190_-_Fonds_Trutat.jpg",
+     "raison": "trop petite (363×500)"
+    },
+    {
+     "titre": "Panoplie photo. 1906 (1906) - 51Fi189 - Fonds Trutat",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Panoplie_photo._1906_(1906)_-_51Fi189_-_Fonds_Trutat.jpg",
+     "raison": "trop petite (366×500)"
+    },
+    {
+     "titre": "Fonds Trutat - Photographie ancienne (9081483271)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Fonds_Trutat_-_Photographie_ancienne_(9081483271).jpg",
+     "raison": "trop petite (292×449)"
+    },
+    {
+     "titre": "De Havilland Vampire FB.6, Private JP6615516.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:De_Havilland_Vampire_FB.6,_Private_JP6615516.jpg",
+     "raison": "GFDL seule (inutilisable en vidéo)"
+    },
+    {
+     "titre": "Fonds Trutat - Photographie ancienne (11189123926)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Fonds_Trutat_-_Photographie_ancienne_(11189123926).jpg",
+     "raison": "trop petite (348×463)"
+    },
+    {
+     "titre": "Ego (Eugène Trutat) (5014827624)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ego_(Eug%C3%A8ne_Trutat)_(5014827624).jpg",
+     "raison": "trop petite (582×246)"
+    },
+    {
+     "titre": "De Havilland DH-100 Vampire FB.6 Private, RHE Reims (Champagne), France PP1246468499.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:De_Havilland_DH-100_Vampire_FB.6_Private,_RHE_Reims_(Champagne),_France_PP1246468499.jpg",
+     "raison": "GFDL seule (inutilisable en vidéo)"
+    },
+    {
+     "titre": "Manuel de radioscopie et de radiographie par l'emploi des rayons X (1900) (14757037105)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Manuel_de_radioscopie_et_de_radiographie_par_l%27emploi_des_rayons_X_(1900)_(14757037105).jpg",
+     "raison": "trop petite (984×1336)"
+    },
+    {
+     "titre": "Philippe 002 bis.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Philippe_002_bis.jpg",
+     "raison": "droits de la personnalité signalés (personne reconnaissable)"
+    },
+    {
+     "titre": "Afgabilly Camera",
+     "page_url": "https://stocksnap.io/photo/afgabilly-camera-VUTG1N6B5S",
+     "raison": "fichier réellement servi trop petit (960×636)"
+    },
+    {
+     "titre": "Smartphone Camera",
+     "page_url": "https://stocksnap.io/photo/smartphone-camera-TBGNSSQV6B",
+     "raison": "fichier réellement servi trop petit (960×640)"
+    },
+    {
+     "titre": "Camera Vintage",
+     "page_url": "https://stocksnap.io/photo/camera-vintage-EKLKJP8RVN",
+     "raison": "fichier réellement servi trop petit (960×640)"
+    },
+    {
+     "titre": "Camera Lense",
+     "page_url": "https://stocksnap.io/photo/camera-lense-HGRFPBWTEJ",
+     "raison": "fichier réellement servi trop petit (960×500)"
+    },
+    {
+     "titre": "Camera Old",
+     "page_url": "https://stocksnap.io/photo/camera-old-NGC0H6Q7D2",
+     "raison": "fichier réellement servi trop petit (960×641)"
+    }
+   ],
+   "refus_total": 31
+  },
+  "s5": {
+   "scene": "s5",
+   "texte": "Getty plaidait autre chose : importer ce modèle, ce serait importer une copie contrefaisante. Les juges répondent non. Une copie doit contenir l'œuvre. Et la loi vise des objets physiques, pas un fichier.",
+   "sujet": "Perruque d'avocat ou de juge anglais",
+   "requetes": [
+    "barrister wig",
+    "judge wig England",
+    "horsehair wig barrister"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Judiciary Barrister Wig on Display Stand",
+     "auteur": "Citoxo6521",
+     "licence": "CC0 1.0",
+     "famille": "cc0",
+     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Judiciary_Barrister_Wig_on_Display_Stand.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Judiciary_Barrister_Wig_on_Display_Stand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 2267,
+     "hauteur": 3628,
+     "attribution_requise": false,
+     "description": "click here",
+     "avertissements": [],
+     "ident": "File:Judiciary Barrister Wig on Display Stand.jpg",
+     "date": "2026-02-27",
+     "requete": "barrister wig",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Citoxo6521 / Wikimedia Commons, CC0 1.0",
+     "lettre": "a",
+     "fichier": "photos/getty-stability-droit-auteur/s5-a.jpg",
+     "largeur_fichier": 1350,
+     "hauteur_fichier": 2160,
+     "poids_ko": 538,
+     "mesures": {
+      "contraste": 0.277,
+      "luminosite": 0.348,
+      "densite_bords": 0.047,
+      "matiere_gardee_9x16": 0.954,
+      "surface_gardee_9x16": 0.9,
+      "recadrage_9x16": {
+       "x": 0.0972,
+       "y": 0.0,
+       "l": 0.9,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 96.8,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 20.0,
+      "simplicite": 11.8,
+      "licence": 15,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée"
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "SirJamesEyre",
+     "auteur": "Lemuel Francis Abbott",
+     "licence": "domaine public",
+     "famille": "pd",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "page_url": "https://commons.wikimedia.org/wiki/File:SirJamesEyre.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/SirJamesEyre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4593,
+     "hauteur": 5736,
+     "attribution_requise": false,
+     "description": "Portrait of Sir James Eyre (1734-1799), Chief Justice of the Common Pleas",
+     "avertissements": [
+      "1 visage(s) détecté(s) : à vérifier à l'œil"
+     ],
+     "ident": "File:SirJamesEyre.jpg",
+     "date": "1770 date QS:P571,+1770-00-00T",
+     "requete": "judge wig England",
+     "pertinence": 0.92,
+     "credit_court": "Photo : Lemuel Francis Abbott / Wikimedia Commons, domaine public",
+     "lettre": "b",
+     "fichier": "photos/getty-stability-droit-auteur/s5-b.jpg",
+     "largeur_fichier": 1025,
+     "hauteur_fichier": 1280,
+     "poids_ko": 120,
+     "mesures": {
+      "contraste": 0.126,
+      "luminosite": 0.296,
+      "densite_bords": 0.023,
+      "matiere_gardee_9x16": 0.751,
+      "surface_gardee_9x16": 0.703,
+      "recadrage_9x16": {
+       "x": 0.0028,
+       "y": 0.0,
+       "l": 0.7028,
+       "h": 1.0
+      },
+      "visages_detectes": 1
+     },
+     "note": 62.7,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 10.5,
+      "simplicite": 13.4,
+      "licence": 15,
+      "pertinence": 13.8,
+      "malus_visages": -25
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "A silhouette of a barrister wearing wig, gown and holding sp Wellcome V0015850",
+     "auteur": "https://wellcomeimages.org/indexplus/obf_images/ad/fc/715a1e3e4fd6c79059d41ad1a3c4.jpg Gallery: https://wellcomeimages.o",
+     "licence": "CC BY 4.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:A_silhouette_of_a_barrister_wearing_wig,_gown_and_holding_sp_Wellcome_V0015850.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/A_silhouette_of_a_barrister_wearing_wig%2C_gown_and_holding_sp_Wellcome_V0015850.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 2567,
+     "hauteur": 2863,
+     "attribution_requise": true,
+     "description": "A silhouette of a barrister wearing wig, gown and holding spectacles in his hand at his desk with papers for 'Reform'. Aquatint by I. Bruce after himself. Iconographic Collections Keywords: John Singleton Copley; I. Bruce",
+     "avertissements": [],
+     "ident": "File:A silhouette of a barrister wearing wig, gown and holding sp Wellcome V0015850.jpg",
+     "date": "",
+     "requete": "barrister wig",
+     "pertinence": 0.947,
+     "credit_court": "Photo : https://wellcomeimages.org/indexplus/obf_images/ad/fc/715a1e3e4fd6c79059d41ad1a3c4.jpg Gallery: https://wellcomeimages.o / Wikimedia Commons, CC BY 4.0",
+     "lettre": "c",
+     "fichier": "photos/getty-stability-droit-auteur/s5-c.jpg",
+     "largeur_fichier": 1148,
+     "hauteur_fichier": 1280,
+     "poids_ko": 340,
+     "mesures": {
+      "contraste": 0.246,
+      "luminosite": 0.616,
+      "densite_bords": 0.034,
+      "matiere_gardee_9x16": 0.802,
+      "surface_gardee_9x16": 0.628,
+      "recadrage_9x16": {
+       "x": 0.1667,
+       "y": 0.0,
+       "l": 0.6278,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 91.9,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 20.0,
+      "simplicite": 12.7,
+      "licence": 10,
+      "pertinence": 14.2
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    }
+   ],
+   "choix": "a",
+   "choix_manuel": false,
+   "raison": "meilleure note (96.8/100) : cadrage vertical 20.0, lisibilite 20.0, resolution 15.0",
+   "fichier": "photos/getty-stability-droit-auteur/s5-a.jpg",
+   "credit_court": "Photo : Citoxo6521 / Wikimedia Commons, CC0 1.0",
+   "recadrage_9x16": {
+    "x": 0.0972,
+    "y": 0.0,
+    "l": 0.9,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "Barrister's wig and gown, Ede & Ravenscroft shop, Chancery Lane, London - 20100104 - geogr",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Barrister%27s_wig_and_gown,_Ede_%26_Ravenscroft_shop,_Chancery_Lane,_London_-_20100104_-_geograph.org.uk_-_1650897.jpg",
+     "raison": "trop petite (480×640)"
+    },
+    {
+     "titre": "Nehru barrister Inner Temple",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nehru_barrister_Inner_Temple.jpg",
+     "raison": "trop petite (363×460)"
+    },
+    {
+     "titre": "English lawyer's wig, off-white horsehair, 20th century",
+     "page_url": "https://commons.wikimedia.org/wiki/File:English_lawyer%27s_wig,_off-white_horsehair,_20th_century.jpg",
+     "raison": "trop petite (800×671)"
+    },
+    {
+     "titre": "Richard Windeyer FL1358633",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Richard_Windeyer_FL1358633.jpg",
+     "raison": "trop petite (1100×815)"
+    },
+    {
+     "titre": "Frederic Weatherly from Lute (April 1895)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Frederic_Weatherly_from_Lute_(April_1895).jpg",
+     "raison": "trop petite (1436×1598)"
+    },
+    {
+     "titre": "E. A. Jenns, 1923 to 1926",
+     "page_url": "https://commons.wikimedia.org/wiki/File:E._A._Jenns,_1923_to_1926.jpg",
+     "raison": "trop petite (680×1000)"
+    },
+    {
+     "titre": "Fox-Davies",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Fox-Davies.png",
+     "raison": "trop petite (521×659)"
+    },
+    {
+     "titre": "Helena Normanton",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Helena_Normanton.jpg",
+     "raison": "trop petite (800×560)"
+    },
+    {
+     "titre": "William Petyt Holding a Copy of the Magna Carta (c 1690) by Richard van Bleeck",
+     "page_url": "https://commons.wikimedia.org/wiki/File:William_Petyt_Holding_a_Copy_of_the_Magna_Carta_(c_1690)_by_Richard_van_Bleeck.jpg",
+     "raison": "trop petite (597×780)"
+    },
+    {
+     "titre": "Portrait of William Petyt (17th–18th century) by Richard van Bleeck, Inner Temple, London,",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_William_Petyt_(17th%E2%80%9318th_century)_by_Richard_van_Bleeck,_Inner_Temple,_London,_UK.jpg",
+     "raison": "trop petite (534×666)"
+    },
+    {
+     "titre": "William Noel Hudson",
+     "page_url": "https://commons.wikimedia.org/wiki/File:William_Noel_Hudson.jpg",
+     "raison": "trop petite (1200×1474)"
+    },
+    {
+     "titre": "WE Bok CHM VA0908",
+     "page_url": "https://commons.wikimedia.org/wiki/File:WE_Bok_CHM_VA0908.jpg",
+     "raison": "trop petite (1119×1551)"
+    },
+    {
+     "titre": "Saint Paul Manningham (8)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Saint_Paul_Manningham_(8).JPG",
+     "raison": "trop petite (1412×1196)"
+    },
+    {
+     "titre": "Bicycle sheds at the Caernarfon Criminal Justice Centre - geograph.org.uk - 1294481",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Bicycle_sheds_at_the_Caernarfon_Criminal_Justice_Centre_-_geograph.org.uk_-_1294481.jpg",
+     "raison": "trop petite (640×369)"
+    },
+    {
+     "titre": "R.K. Law (6725187329)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:R.K._Law_(6725187329).jpg",
+     "raison": "trop petite (600×445)"
+    },
+    {
+     "titre": "Bar eloquence. (BM 1868,0808.6400)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Bar_eloquence._(BM_1868,0808.6400).jpg",
+     "raison": "trop petite (981×1423)"
+    },
+    {
+     "titre": "JudgeJohnWilles",
+     "page_url": "https://commons.wikimedia.org/wiki/File:JudgeJohnWilles.jpg",
+     "raison": "trop petite (618×800)"
+    },
+    {
+     "titre": "SirFrankDouglasMacKinnon",
+     "page_url": "https://commons.wikimedia.org/wiki/File:SirFrankDouglasMacKinnon.jpg",
+     "raison": "trop petite (611×800)"
+    },
+    {
+     "titre": "Mr-justice-bucknill",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mr-justice-bucknill.jpg",
+     "raison": "trop petite (491×605)"
+    },
+    {
+     "titre": "Charles Morgan Mather Brown",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Charles_Morgan_Mather_Brown.jpg",
+     "raison": "trop petite (935×1200)"
+    },
+    {
+     "titre": "John Fortescue Aland, Baron Fortescue of Credan (1750) by George Vertue",
+     "page_url": "https://commons.wikimedia.org/wiki/File:John_Fortescue_Aland,_Baron_Fortescue_of_Credan_(1750)_by_George_Vertue.jpg",
+     "raison": "trop petite (281×427)"
+    },
+    {
+     "titre": "The Honourable Sr. John Fortescue Aland Knt. (1733) by John Faber the Younger (variant)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Honourable_Sr._John_Fortescue_Aland_Knt._(1733)_by_John_Faber_the_Younger_(variant).jpg",
+     "raison": "trop petite (683×1000)"
+    },
+    {
+     "titre": "The Honourable Sr. John Fortescue Aland Knt. (1733) by John Faber the Younger",
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Honourable_Sr._John_Fortescue_Aland_Knt._(1733)_by_John_Faber_the_Younger.jpg",
+     "raison": "trop petite (750×1046)"
+    },
+    {
+     "titre": "Sir Robert Chambers",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Sir_Robert_Chambers.jpg",
+     "raison": "trop petite (994×1200)"
+    },
+    {
+     "titre": "Iohn Lord Fortescue (1800) by Silvester Harding",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Iohn_Lord_Fortescue_(1800)_by_Silvester_Harding.jpg",
+     "raison": "trop petite (695×1000)"
+    },
+    {
+     "titre": "SirRobertChambers",
+     "page_url": "https://commons.wikimedia.org/wiki/File:SirRobertChambers.jpg",
+     "raison": "trop petite (556×800)"
+    },
+    {
+     "titre": "Amigoni - Portrait of Sir Thomas Reeve",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Amigoni_-_Portrait_of_Sir_Thomas_Reeve.jpg",
+     "raison": "trop petite (476×587)"
+    },
+    {
+     "titre": "Sir Francis Buller, 1st Baronet",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Sir_Francis_Buller,_1st_Baronet.jpg",
+     "raison": "trop petite (297×379)"
+    },
+    {
+     "titre": "Clement Meacher Bailhache",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Clement_Meacher_Bailhache.jpg",
+     "raison": "trop petite (591×800)"
+    },
+    {
+     "titre": "George Jeffreys",
+     "page_url": "https://commons.wikimedia.org/wiki/File:George_Jeffreys.jpg",
+     "raison": "trop petite (491×800)"
+    },
+    {
+     "titre": "2ndEarlBathurst",
+     "page_url": "https://commons.wikimedia.org/wiki/File:2ndEarlBathurst.jpg",
+     "raison": "trop petite (564×905)"
+    },
+    {
+     "titre": "Licenced victuallers (BM 1868,0808.12294)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Licenced_victuallers_(BM_1868,0808.12294).jpg",
+     "raison": "trop petite (895×1413)"
+    },
+    {
+     "titre": "Sarcophagus Lid for Pa-di-Inpu",
+     "page_url": "https://www.brooklynmuseum.org/opencollection/objects/3344",
+     "raison": "auteur introuvable alors que la licence exige de le créditer"
+    }
+   ],
+   "refus_total": 33
+  },
+  "s7": {
+   "scene": "s7",
+   "texte": "L'Europe a choisi une autre logique. La fouille de données y est permise, sauf si l'auteur s'y oppose. L'AI Act demande de respecter ce refus, peu importe où l'entraînement a eu lieu. Mais cette phrase n'est pas contraignante, et sa portée est contestée.",
+   "sujet": "Commission européenne, drapeaux",
+   "requetes": [
+    "Berlaymont building European Commission flags",
+    "European flags Berlaymont"
+   ],
+   "candidats": [
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Ukrainian flag in front of the Berlaymont building to mark the Ukrainian National Day (P-070335-00-07)",
+     "auteur": "Europäische Kommission - Audiovisueller Dienst, Xavier Lejeune, Yügen,",
+     "licence": "CC BY 4.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ukrainian_flag_in_front_of_the_Berlaymont_building_to_mark_the_Ukrainian_National_Day_(P-070335-00-07).jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Ukrainian_flag_in_front_of_the_Berlaymont_building_to_mark_the_Ukrainian_National_Day_%28P-070335-00-07%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 2667,
+     "hauteur": 4000,
+     "attribution_requise": true,
+     "description": "European and Ukrainian Flags waving in front of the Berlaymont building",
+     "avertissements": [],
+     "ident": "File:Ukrainian flag in front of the Berlaymont building to mark the Ukrainian National Day (P-070335-00-07).jpg",
+     "date": "Taken on 21 August 2026",
+     "requete": "Berlaymont building European Commission flags",
+     "pertinence": 0.973,
+     "credit_court": "Photo : Europäische Kommission - Audiovisueller Dienst, Xavier Lejeune, Yügen, / Wikimedia Commons, CC BY 4.0",
+     "lettre": "a",
+     "fichier": "photos/getty-stability-droit-auteur/s7-a.jpg",
+     "largeur_fichier": 853,
+     "hauteur_fichier": 1280,
+     "poids_ko": 192,
+     "mesures": {
+      "contraste": 0.296,
+      "luminosite": 0.6,
+      "densite_bords": 0.127,
+      "matiere_gardee_9x16": 0.906,
+      "surface_gardee_9x16": 0.844,
+      "recadrage_9x16": {
+       "x": 0.1528,
+       "y": 0.0,
+       "l": 0.8444,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 85.9,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 20.0,
+      "simplicite": 6.3,
+      "licence": 10,
+      "pertinence": 14.6
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Ukrainian flag in front of the Berlaymont building to mark the Ukrainian National Day (P-070335-00-10)",
+     "auteur": "Europäische Kommission - Audiovisueller Dienst, Xavier Lejeune, Yügen,",
+     "licence": "CC BY 4.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ukrainian_flag_in_front_of_the_Berlaymont_building_to_mark_the_Ukrainian_National_Day_(P-070335-00-10).jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Ukrainian_flag_in_front_of_the_Berlaymont_building_to_mark_the_Ukrainian_National_Day_%28P-070335-00-10%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 4000,
+     "hauteur": 2667,
+     "attribution_requise": true,
+     "description": "European and Ukrainian Flags waving in front of the Berlaymont building",
+     "avertissements": [],
+     "ident": "File:Ukrainian flag in front of the Berlaymont building to mark the Ukrainian National Day (P-070335-00-10).jpg",
+     "date": "Taken on 21 August 2026",
+     "requete": "Berlaymont building European Commission flags",
+     "pertinence": 1.0,
+     "credit_court": "Photo : Europäische Kommission - Audiovisueller Dienst, Xavier Lejeune, Yügen, / Wikimedia Commons, CC BY 4.0",
+     "lettre": "b",
+     "fichier": "photos/getty-stability-droit-auteur/s7-b.jpg",
+     "largeur_fichier": 1280,
+     "hauteur_fichier": 853,
+     "poids_ko": 168,
+     "mesures": {
+      "contraste": 0.285,
+      "luminosite": 0.709,
+      "densite_bords": 0.104,
+      "matiere_gardee_9x16": 0.496,
+      "surface_gardee_9x16": 0.375,
+      "recadrage_9x16": {
+       "x": 0.2278,
+       "y": 0.0,
+       "l": 0.375,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 82.8,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 14.9,
+      "lisibilite": 20.0,
+      "simplicite": 7.9,
+      "licence": 10,
+      "pertinence": 15.0
+     },
+     "modifications": "redimensionnée",
+     "allege": true
+    },
+    {
+     "source": "commons",
+     "fournisseur": "commons",
+     "titre": "Ukrainian flag in front of the Berlaymont building to mark the Ukrainian National Day (P-070335-00-03)",
+     "auteur": "Europäische Kommission - Audiovisueller Dienst, Xavier Lejeune, Yügen,",
+     "licence": "CC BY 4.0",
+     "famille": "by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ukrainian_flag_in_front_of_the_Berlaymont_building_to_mark_the_Ukrainian_National_Day_(P-070335-00-03).jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Ukrainian_flag_in_front_of_the_Berlaymont_building_to_mark_the_Ukrainian_National_Day_%28P-070335-00-03%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "largeur": 2667,
+     "hauteur": 4000,
+     "attribution_requise": true,
+     "description": "European and Ukrainian Flags waving in front of the Berlaymont building",
+     "avertissements": [],
+     "ident": "File:Ukrainian flag in front of the Berlaymont building to mark the Ukrainian National Day (P-070335-00-03).jpg",
+     "date": "Taken on 21 August 2026",
+     "requete": "Berlaymont building European Commission flags",
+     "pertinence": 0.92,
+     "credit_court": "Photo : Europäische Kommission - Audiovisueller Dienst, Xavier Lejeune, Yügen, / Wikimedia Commons, CC BY 4.0",
+     "lettre": "c",
+     "fichier": "photos/getty-stability-droit-auteur/s7-c.jpg",
+     "largeur_fichier": 1440,
+     "hauteur_fichier": 2160,
+     "poids_ko": 628,
+     "mesures": {
+      "contraste": 0.28,
+      "luminosite": 0.672,
+      "densite_bords": 0.101,
+      "matiere_gardee_9x16": 0.889,
+      "surface_gardee_9x16": 0.844,
+      "recadrage_9x16": {
+       "x": 0.0056,
+       "y": 0.0,
+       "l": 0.8444,
+       "h": 1.0
+      },
+      "visages_detectes": 0
+     },
+     "note": 86.9,
+     "detail_note": {
+      "resolution": 15.0,
+      "cadrage_vertical": 20.0,
+      "lisibilite": 20.0,
+      "simplicite": 8.1,
+      "licence": 10,
+      "pertinence": 13.8
+     },
+     "modifications": "redimensionnée"
+    }
+   ],
+   "choix": "c",
+   "choix_manuel": false,
+   "raison": "meilleure note (86.9/100) : cadrage vertical 20.0, lisibilite 20.0, resolution 15.0",
+   "fichier": "photos/getty-stability-droit-auteur/s7-c.jpg",
+   "credit_court": "Photo : Europäische Kommission - Audiovisueller Dienst, Xavier Lejeune, Yügen, / Wikimedia Commons, CC BY 4.0",
+   "recadrage_9x16": {
+    "x": 0.0056,
+    "y": 0.0,
+    "l": 0.8444,
+    "h": 1.0
+   },
+   "refus": [
+    {
+     "titre": "European flag outside the Commission",
+     "page_url": "https://commons.wikimedia.org/wiki/File:European_flag_outside_the_Commission.jpg",
+     "raison": "trop petite (686×1024)"
+    }
+   ],
+   "refus_total": 1
+  }
+ }
+}

@@ -11,7 +11,7 @@
    ========================================================= */
 "use strict";
 (function () {
-  // Les neuf liens de la barre, dans l'ordre voulu par Paolo.
+  // Les dix liens de la barre, dans l'ordre voulu par Paolo.
   const LIENS = [
     { id: "", nom: "Accueil" },
     { id: "veille", nom: "Veille" },
@@ -21,6 +21,7 @@
     { id: "calendrier", nom: "Calendrier" },
     { id: "identite", nom: "Identité" },
     { id: "outils", nom: "Outils" },
+    { id: "vrac", nom: "Vrac" },
     { id: "rapport", nom: "Rapport" },
   ];
   const barre = document.getElementById("barre-haut");

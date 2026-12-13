@@ -1,0 +1,50 @@
+{
+ "video": "getty-stability-droit-auteur",
+ "note": "Requêtes de photos par scène (anglais et français). Lu par outils/photos.py video. Champs facultatifs par scène : scene, sources, imposer, exclure, choix_manuel, raison_manuelle, personne_publique, marque_ok, detourer, traitement.",
+ "scenes": {
+  "s2": {
+   "scene": "s2",
+   "sujet": "Royal Courts of Justice, Londres",
+   "requetes": [
+    "Royal Courts of Justice London",
+    "Royal Courts of Justice Strand facade"
+   ]
+  },
+  "s3": {
+   "scene": "s3",
+   "sujet": "Tirages, négatifs, planche-contact",
+   "requetes": [
+    "contact sheet photography",
+    "film negatives light table",
+    "photographic prints archive",
+    "35mm negatives strip"
+   ]
+  },
+  "s4": {
+   "scene": "s4",
+   "sujet": "Appareil photo ancien",
+   "requetes": [
+    "vintage film camera",
+    "old rangefinder camera",
+    "appareil photo ancien"
+   ]
+  },
+  "s5": {
+   "scene": "s5",
+   "sujet": "Perruque d'avocat ou de juge anglais",
+   "requetes": [
+    "barrister wig",
+    "judge wig England",
+    "horsehair wig barrister"
+   ]
+  },
+  "s7": {
+   "scene": "s7",
+   "sujet": "Commission européenne, drapeaux",
+   "requetes": [
+    "Berlaymont building European Commission flags",
+    "European flags Berlaymont"
+   ]
+  }
+ }
+}

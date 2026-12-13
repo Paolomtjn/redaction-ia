@@ -1,0 +1,50 @@
+{
+ "video": "presidentielle-ia-electeurs",
+ "note": "Requêtes de photos par scène (anglais et français). Lu par outils/photos.py video. Champs facultatifs par scène : scene, sources, imposer, exclure, choix_manuel, raison_manuelle, personne_publique, marque_ok, detourer, traitement.",
+ "scenes": {
+  "s1": {
+   "scene": "s1",
+   "sujet": "Palais de l'Élysée",
+   "requetes": [
+    "Palais de l'Élysée",
+    "Élysée Palace entrance Paris"
+   ]
+  },
+  "s3": {
+   "scene": "s3",
+   "sujet": "Urne et isoloir, bureau de vote français",
+   "requetes": [
+    "bureau de vote France urne",
+    "isoloir France élection",
+    "urne électorale France",
+    "French polling station ballot box"
+   ]
+  },
+  "s4": {
+   "scene": "s4",
+   "sujet": "Bulletins de vote",
+   "requetes": [
+    "bulletins de vote France",
+    "bulletins de vote élection présidentielle",
+    "enveloppe bulletin de vote"
+   ]
+  },
+  "s7": {
+   "scene": "s7",
+   "sujet": "Panneaux d'affichage électoral",
+   "requetes": [
+    "panneaux électoraux France",
+    "panneaux d'affichage électoral",
+    "election posters panels France"
+   ]
+  },
+  "s8": {
+   "scene": "s8",
+   "sujet": "Carte électorale",
+   "requetes": [
+    "carte électorale France",
+    "carte d'électeur France"
+   ]
+  }
+ }
+}

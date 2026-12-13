@@ -214,3 +214,41 @@ class Outils(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+
+class Vrac(unittest.TestCase):
+    """Le Vrac (outils/vrac.py) : noms sûrs, étiquettes proposées, accès confiné."""
+
+    def test_noms_surs(self):
+        import vrac
+        self.assertEqual(vrac.nettoyer_nom("../../etc/passwd"), "passwd")
+        self.assertEqual(vrac.nettoyer_nom("..\\..\\x.mp4"), "x.mp4")
+        self.assertFalse(vrac.nettoyer_nom(".hidden.JPG").startswith("."))
+        self.assertTrue(vrac.nettoyer_nom("photo é 1.JPG").endswith(".jpg"))
+
+    def test_acces_confine(self):
+        import vrac
+        for mauvais in ("../studio.sh", "a/b.txt", "", ".rangement.json", "x\x00"):
+            with self.assertRaises(ValueError):
+                vrac.fichier_vrac(mauvais)
+
+    def test_etiquettes(self):
+        import vrac
+        self.assertEqual(vrac.proposer(Path("IMG_1.jpg"), 10), ("matière", "matieres"))
+        self.assertEqual(vrac.proposer(Path("plan.mp4"), 10), ("b-roll", "broll"))
+        self.assertEqual(vrac.proposer(Path("rush-facecam.mov"), 10), ("rush", "rushes"))
+        self.assertEqual(vrac.proposer(Path("Nouvel enregistrement.m4a"), 10), ("voix", "voix"))
+        self.assertEqual(vrac.proposer(Path("bruit-papier.wav"), 10), ("son", "sons"))
+        self.assertEqual(vrac.proposer(Path("lien.url"), 10), ("idée", "idees"))
+        self.assertEqual(vrac.proposer(Path("rapport.pdf"), 10), ("document", "documents"))
+
+    def test_destinations_sous_media_ia(self):
+        import vrac
+        for sous, _ in vrac.DESTINATIONS.values():
+            self.assertNotIn("..", sous)
+            self.assertFalse(sous.startswith("/"))
+
+    def test_vrac_hors_du_depot(self):
+        import vrac
+        self.assertNotIn(vrac.ROOT, vrac.VRAC.resolve().parents)
+        self.assertIn("vrac/", (ROOT / ".gitignore").read_text().splitlines())

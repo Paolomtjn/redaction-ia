@@ -1,0 +1,42 @@
+{
+ "video": "jouets-ia-enfants",
+ "note": "Requêtes de photos par scène (anglais et français). Lu par outils/photos.py video. Champs facultatifs par scène : scene, sources, imposer, exclure, choix_manuel, raison_manuelle, personne_publique, marque_ok, detourer, traitement.",
+ "scenes": {
+  "s1": {
+   "scene": "s1",
+   "sujet": "Ours en peluche",
+   "requetes": [
+    "teddy bear",
+    "old teddy bear",
+    "ours en peluche"
+   ]
+  },
+  "s3": {
+   "scene": "s3",
+   "sujet": "Microphone et circuit imprimé",
+   "requetes": [
+    "electret microphone circuit board",
+    "printed circuit board macro",
+    "toy circuit board speaker"
+   ]
+  },
+  "s5": {
+   "scene": "s5",
+   "sujet": "Rayon de jouets",
+   "requetes": [
+    "toy store shelves",
+    "toy aisle store",
+    "rayon jouets magasin"
+   ]
+  },
+  "s8": {
+   "scene": "s8",
+   "sujet": "Chambre d'enfant vide, doudou sur un lit",
+   "requetes": [
+    "teddy bear on bed",
+    "child bedroom toys",
+    "chambre d'enfant"
+   ]
+  }
+ }
+}

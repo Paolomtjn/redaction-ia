@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#10243F">
+<title>Enregistrer ma voix · Machinal</title>
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="nav.css">
+<style>
+  @font-face { font-family: "Martian Mono"; src: url("assets/fonts/MartianMono-VF.ttf") format("truetype"); font-weight: 100 800; font-display: swap; }
+  :root {
+    --fond: #10243F; --fond2: #0B1A2F; --carte: #16304F; --trait: #2A4466;
+    --papier: #F2F1EC; --muet: #8FA3BF; --jaune: #EEFF41; --rouge: #FF5B3A; --vert: #7CD992; --orange: #F5B84A;
+    --titre: "Big Shoulders", "Arial Narrow", Impact, sans-serif;
+    --texte: "Familjen", -apple-system, "Helvetica Neue", Arial, sans-serif;
+    --mono: "Martian Mono", ui-monospace, Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { background: var(--fond); color: var(--papier); font: 400 16px/1.5 var(--texte); -webkit-font-smoothing: antialiased; min-height: 100vh; }
+  button, select, input { font: inherit; color: inherit; }
+  a { color: var(--jaune); }
+  kbd { font: 500 11px var(--mono); border: 1px solid var(--trait); border-radius: 4px; padding: 1px 6px; color: var(--muet); white-space: nowrap; }
+  h1, h2 { font-family: var(--titre); text-transform: uppercase; font-weight: 800; margin: 0; letter-spacing: .01em; line-height: 1; }
+  .page { max-width: 1120px; margin: 0 auto; padding: 28px 22px 70px; }
+  .entete h1 { font-size: clamp(38px, 6vw, 60px); }
+  .chapo { color: var(--muet); max-width: 62ch; margin: 10px 0 0; }
+  .muet { color: var(--muet); }
+  .petit { font-size: 13.5px; }
+
+  /* Onglets */
+  .onglets { display: flex; gap: 6px; margin: 26px 0 20px; border-bottom: 1px solid var(--trait); }
+  .onglets button { background: none; border: 0; border-bottom: 3px solid transparent; padding: 10px 16px 11px; cursor: pointer; font: 600 15px var(--texte); color: var(--muet); margin-bottom: -1px; }
+  .onglets button:hover { color: var(--papier); }
+  .onglets button[aria-selected="true"] { color: var(--papier); border-bottom-color: var(--jaune); }
+  [hidden] { display: none !important; }
+
+  /* Cartes et boutons */
+  .carte { background: var(--carte); border: 1px solid var(--trait); border-radius: 10px; padding: 18px 20px; }
+  .carte h2 { font-size: 22px; margin-bottom: 10px; }
+  .btn { background: transparent; border: 1.5px solid var(--trait); color: var(--papier); border-radius: 8px; padding: 10px 16px; font-weight: 600; cursor: pointer; min-height: 44px; }
+  .btn:hover:not(:disabled) { border-color: var(--muet); }
+  .btn:disabled { opacity: .4; cursor: default; }
+  .btn.plein { background: var(--papier); color: #14181F; border-color: var(--papier); }
+  .btn.jaune { background: var(--jaune); color: #14181F; border-color: var(--jaune); }
+  .btn.rec { min-width: 190px; font-size: 17px; }
+  .btn.rec.en-cours { background: var(--rouge); border-color: var(--rouge); color: #fff; }
+  .btn.rec.en-cours::before { content: ""; display: inline-block; width: 10px; height: 10px; background: #fff; border-radius: 2px; margin-right: 10px; }
+  .btn.rec:not(.en-cours)::before { content: ""; display: inline-block; width: 11px; height: 11px; background: var(--rouge); border-radius: 50%; margin-right: 10px; vertical-align: -1px; }
+  select { background: var(--fond2); border: 1.5px solid var(--trait); border-radius: 8px; padding: 9px 10px; min-height: 42px; max-width: 100%; }
+
+  /* Disposition de l'onglet « Entraîner » */
+  .grille { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 20px; align-items: start; }
+  .lecture { padding: 24px 28px 22px; }
+  .ligne-ton { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-bottom: 14px; }
+  .puce { font: 700 12.5px var(--mono); text-transform: uppercase; letter-spacing: .06em; border: 1.5px solid var(--papier); border-radius: 999px; padding: 4px 12px; }
+  .compteur { font: 500 12.5px var(--mono); color: var(--muet); margin-left: auto; }
+  .consigne { color: var(--muet); font-size: 17px; margin: 0 0 18px; }
+  .consigne b { color: var(--papier); font-weight: 600; }
+  .gros-texte { font: 600 clamp(28px, 4.2vw, 46px)/1.22 var(--texte); letter-spacing: -.005em; margin: 0 0 24px; min-height: 3.6em; overflow-wrap: anywhere; }
+  .gros-texte.scene { font-size: clamp(30px, 4.8vw, 54px); min-height: 5em; }
+
+  .commandes { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .micro { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 18px 0 8px; }
+  .micro label { font-size: 13.5px; color: var(--muet); }
+  .micro select { flex: 1 1 220px; }
+
+  .vu { position: relative; height: 14px; background: var(--fond2); border: 1px solid var(--trait); border-radius: 7px; overflow: hidden; }
+  .vu .barre { position: absolute; inset: 0 auto 0 0; width: 0; background: var(--vert); transition: background .15s; }
+  .vu .crete { position: absolute; top: 0; bottom: 0; width: 2px; left: 0; background: var(--papier); opacity: .85; }
+  .vu-ligne { display: flex; align-items: center; gap: 12px; margin-top: 4px; }
+  .vu-ligne .vu { flex: 1; }
+  .vu-ligne span { font: 500 12px var(--mono); color: var(--muet); min-width: 66px; text-align: right; }
+  .vu-conseil { min-height: 1.5em; font-size: 14px; color: var(--muet); margin: 6px 0 0; }
+
+  .chrono { font: 500 15px var(--mono); color: var(--muet); min-width: 56px; }
+  .chrono.vif { color: var(--rouge); }
+
+  /* Verdict */
+  .verdict { margin-top: 18px; border-left: 4px solid var(--trait); background: var(--fond2); border-radius: 0 8px 8px 0; padding: 14px 16px; }
+  .verdict.ok { border-left-color: var(--vert); }
+  .verdict.attention { border-left-color: var(--orange); }
+  .verdict.refus { border-left-color: var(--rouge); }
+  .verdict p { margin: 0 0 10px; font-size: 17px; }
+  .voyants { display: flex; flex-wrap: wrap; gap: 8px; }
+  .voyant { display: inline-flex; align-items: center; gap: 7px; font: 500 12.5px var(--mono); border: 1px solid var(--trait); border-radius: 999px; padding: 4px 11px; }
+  .voyant::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--vert); }
+  .voyant.orange::before { background: var(--orange); }
+  .voyant.rouge::before { background: var(--rouge); }
+  .mesures { margin: 10px 0 0; font: 500 12px var(--mono); color: var(--muet); }
+  .apres { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  audio { max-width: 100%; height: 40px; }
+  .stat { font-size: 14px; color: var(--muet); min-height: 1.4em; margin-top: 10px; }
+  .stat.err { color: var(--rouge); }
+
+  /* Colonne de droite : progression */
+  .jauge { position: relative; height: 18px; background: var(--fond2); border: 1px solid var(--trait); border-radius: 9px; margin: 14px 0 28px; }
+  .jauge .rempli { position: absolute; inset: 0 auto 0 0; background: var(--jaune); border-radius: 8px; width: 0; transition: width .5s; }
+  .jauge .repere { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--papier); }
+  .jauge .repere i { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); margin-top: 3px; font: 500 11px var(--mono); font-style: normal; color: var(--muet); white-space: nowrap; }
+  .jauge .repere:last-child i { left: auto; right: 0; transform: none; }
+  .gros-chiffre { font: 800 54px/1 var(--titre); }
+  .gros-chiffre small { font: 500 13px var(--texte); color: var(--muet); margin-left: 6px; }
+  .tons { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 8px; }
+  .tons li { display: grid; grid-template-columns: 96px 1fr 44px; gap: 8px; align-items: center; font-size: 13px; color: var(--muet); }
+  .tons .m { height: 6px; background: var(--fond2); border-radius: 3px; overflow: hidden; }
+  .tons .m i { display: block; height: 100%; background: var(--papier); opacity: .75; }
+  .tons li span:last-child { font: 500 11.5px var(--mono); text-align: right; }
+  .raccourcis { margin-top: 16px; display: grid; gap: 7px; font-size: 13.5px; color: var(--muet); }
+  .filtre { margin-top: 16px; }
+  .filtre select { width: 100%; }
+
+  /* Onglet « Voix off » */
+  .choix-video { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 18px; }
+  .choix-video select { flex: 1 1 260px; }
+  .points { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .point { width: 42px; height: 42px; border-radius: 8px; border: 1.5px solid var(--trait); background: transparent; font: 600 14px var(--mono); cursor: pointer; }
+  .point.faite { border-color: var(--vert); color: var(--vert); }
+  .point.ici { background: var(--papier); color: #14181F; border-color: var(--papier); }
+  .point.faite.ici { background: var(--vert); border-color: var(--vert); color: #14181F; }
+  .journal { background: var(--fond2); border: 1px solid var(--trait); border-radius: 8px; padding: 12px; font: 12px/1.5 var(--mono); max-height: 260px; overflow: auto; white-space: pre-wrap; margin-top: 14px; display: none; }
+  .journal.visible { display: block; }
+  .montage { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--trait); }
+
+  /* Page en ligne (pas de studio) */
+  .hors-studio { max-width: 640px; margin-top: 30px; }
+  .hors-studio code { font: 500 14px var(--mono); background: var(--fond2); padding: 2px 7px; border-radius: 5px; }
+
+  @media (max-width: 860px) {
+    .grille { grid-template-columns: minmax(0, 1fr); }
+    .page { padding: 20px 14px 60px; }
+    .lecture { padding: 18px 16px; }
+    .onglets button { padding: 10px 10px 11px; font-size: 14px; }
+    .btn.rec { flex: 1 1 100%; }
+    .compteur { margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+<header class="barre-haut" id="barre-haut" data-base="" data-actif="outils"></header>
+<script src="nav.js"></script>
+
+<main class="page">
+  <div class="entete">
+    <h1>Enregistrer ma voix</h1>
+    <p class="chapo">Deux usages : entraîner la voix de Machinal avec tes propres lectures, ou poser la voix off d'une vidéo en cinq minutes.</p>
+  </div>
+
+  <section id="hors-studio" class="carte hors-studio" hidden>
+    <h2>Cette page marche dans le Studio local</h2>
+    <p>L'enregistrement de ta voix reste sur ton Mac : rien ne part en ligne. Pour l'utiliser, ouvre un Terminal dans le dossier du projet et lance <code>./studio.sh</code>, puis reviens sur cette page.</p>
+    <p class="muet petit" style="margin-bottom:0">Le navigateur te demandera l'autorisation d'utiliser le micro.</p>
+  </section>
+
+  <div id="app" hidden>
+    <div class="onglets" role="tablist">
+      <button role="tab" id="t-a" aria-selected="true" aria-controls="v-a">Entraîner ma voix</button>
+      <button role="tab" id="t-b" aria-selected="false" aria-controls="v-b">Voix off d'une vidéo</button>
+    </div>
+
+    <!-- Micro et vumètre : communs aux deux onglets, déplacés dans la vue active par voix.js -->
+    <div id="bloc-micro" class="micro-bloc">
+      <div class="micro">
+        <label for="sel-micro">Micro</label>
+        <select id="sel-micro" aria-label="Choix du micro"><option value="">— Activer le micro —</option></select>
+        <button class="btn" id="btn-micro" type="button">Activer le micro</button>
+      </div>
+      <div class="vu-ligne"><div class="vu" aria-hidden="true"><div class="barre" id="vu-barre"></div><div class="crete" id="vu-crete"></div></div><span id="vu-db">−∞ dB</span></div>
+      <p class="vu-conseil" id="vu-conseil">Parle normalement : les pics doivent rester entre −18 et −6 dB.</p>
+    </div>
+
+    <!-- A : entraîner -->
+    <section class="vue" id="v-a" role="tabpanel" aria-labelledby="t-a">
+      <div class="grille">
+        <div class="carte lecture">
+          <div class="ligne-ton"><span class="puce" id="a-ton">—</span><span class="compteur" id="a-compteur"></span></div>
+          <p class="consigne" id="a-consigne"></p>
+          <p class="gros-texte" id="a-texte">Chargement…</p>
+          <div class="commandes">
+            <button class="btn rec jaune" id="a-rec" type="button">Enregistrer</button>
+            <span class="chrono" id="a-chrono">0:00</span>
+            <button class="btn" id="a-passer" type="button">Passer →</button>
+          </div>
+          <div id="a-micro-ici"></div>
+          <div class="verdict" id="a-verdict" hidden></div>
+          <div class="apres" id="a-apres" hidden>
+            <audio id="a-audio" controls></audio>
+            <button class="btn plein" id="a-garder" type="button">Garder <kbd>Entrée</kbd></button>
+            <button class="btn" id="a-refaire" type="button">Refaire <kbd>R</kbd></button>
+          </div>
+          <p class="stat" id="a-stat"></p>
+        </div>
+
+        <aside class="carte">
+          <h2>Ma progression</h2>
+          <div class="gros-chiffre" id="p-minutes">0 min<small id="p-objectif">sur 20 à 30</small></div>
+          <div class="jauge" aria-hidden="true"><div class="rempli" id="p-rempli"></div><div class="repere" style="left:66.66%"><i>20</i></div><div class="repere" style="left:100%"><i>30 min</i></div></div>
+          <p class="petit muet" id="p-detail" style="margin:0"></p>
+          <ul class="tons" id="p-tons"></ul>
+          <div class="filtre"><label class="petit muet" for="a-filtre">Ton à travailler</label><select id="a-filtre"><option value="">Tous, en alternance</option></select></div>
+          <div class="raccourcis">
+            <span><kbd>Espace</kbd> enregistrer / arrêter</span>
+            <span><kbd>Entrée</kbd> garder et passer au suivant</span>
+            <span><kbd>R</kbd> refaire la prise</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- B : voix off d'une vidéo -->
+    <section class="vue" id="v-b" role="tabpanel" aria-labelledby="t-b" hidden>
+      <div class="carte lecture">
+        <div class="choix-video">
+          <label for="b-video" class="muet petit">Sujet</label>
+          <select id="b-video"></select>
+        </div>
+        <div class="points" id="b-points"></div>
+        <div class="ligne-ton"><span class="puce" id="b-puce">Scène 1</span><span class="compteur" id="b-compteur"></span></div>
+        <p class="gros-texte scene" id="b-texte">Choisis un sujet.</p>
+        <div class="commandes">
+          <button class="btn rec jaune" id="b-rec" type="button">Enregistrer</button>
+          <span class="chrono" id="b-chrono">0:00</span>
+          <button class="btn" id="b-ecoute" type="button" disabled>Réécouter</button>
+          <button class="btn plein" id="b-suite" type="button">Scène suivante <kbd>Entrée</kbd></button>
+        </div>
+        <div id="b-micro-ici"></div>
+        <div class="verdict" id="b-verdict" hidden></div>
+        <p class="stat" id="b-stat"></p>
+        <audio id="b-audio" hidden></audio>
+        <div class="montage">
+          <div class="commandes">
+            <button class="btn jaune" id="b-monter" type="button" disabled>Monter la vidéo avec ma voix</button>
+            <button class="btn" id="b-caler" type="button" disabled>Seulement caler la voix</button>
+          </div>
+          <p class="petit muet" id="b-aide-montage" style="margin:10px 0 0"></p>
+          <pre class="journal" id="b-journal"></pre>
+        </div>
+        <div class="raccourcis" style="margin-top:16px;display:flex;flex-wrap:wrap;gap:6px 18px">
+          <span><kbd>Espace</kbd> enregistrer / arrêter</span>
+          <span><kbd>Entrée</kbd> scène suivante</span>
+          <span><kbd>←</kbd> scène précédente</span>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<script src="voix.js"></script>
+</body>
+</html>

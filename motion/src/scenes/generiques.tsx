@@ -6,8 +6,10 @@ import {quand} from '../lib/temps';
 import {Camera, Couche, Fond, Source, useTheme} from '../components/base';
 import {Titre, Frappe, Compteur} from '../components/texte';
 import {Entourage, Souligne, Fleche, Tampon} from '../components/main';
-import {Papier, Son} from '../components/objets';
+import {Papier, Son, Scotch, Bande} from '../components/objets';
+import {PhotoCollage, PhotoPleinCadre, Credit, usePhotos, Bandes} from '../components/photo';
 import {SceneProps} from './communs';
+import {encre} from '../components/matiere';
 import {evolvePath} from '@remotion/paths';
 import FRANCE from '../data/france.json';
 
@@ -78,9 +80,12 @@ export const GTexte: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   const lignes = Math.ceil(txt.length / parLigne) + 1;
   const haut = Math.max(300, 760 - (lignes * taille * 0.9) / 2);
   const finTexte = 4 + txt.split(/\s+/).length * 4 + 14;
+  const phT = usePhotos()[p.photo];
   return (
     <AbsoluteFill>
-      <Fond />
+      <Fond graine={g} />
+      {phT && <Bandes debut={0} graine={g}><PhotoPleinCadre photo={phT} duree={duree} graine={g} assombrir={0.5} /></Bandes>}
+      {phT?.credit && <Credit texte={phT.credit} x={70} y={1500} />}
       <Camera duree={duree} poussee={0.06} graine={g}>
         {p.motif === 'photos' && <MurPhotos />}
         {p.motif && <AbsoluteFill style={{background: 'radial-gradient(ellipse 75% 45% at 40% 45%, rgba(8,18,34,0.85) 0%, rgba(8,18,34,0.45) 60%, rgba(8,18,34,0) 100%)'}} />}
@@ -103,9 +108,10 @@ export const GChiffre: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   const long = (p.valeur || '').length;
   const taille = long > 12 ? 150 : long > 8 ? 200 : 260;
   const fin = 34;
+  const phC = usePhotos()[p.photo];
   return (
     <AbsoluteFill>
-      <Fond />
+      <Fond graine={g} />
       <Camera duree={duree} poussee={0.05} graine={g} cadres={[{f: fin + 10, y: 860, z: 1.03}]}>
         {p.source && <Source texte={p.source} />}
         <div style={{position: 'absolute', left: 104, right: 60, top: 420, fontFamily: t.titre, fontWeight: t.titreGraisse, fontSize: taille, lineHeight: 0.9, color: t.accent, textTransform: 'uppercase', whiteSpace: long > 12 ? 'normal' : 'nowrap'}}>
@@ -115,7 +121,10 @@ export const GChiffre: React.FC<SceneProps> = ({duree, mots, g, p}) => {
           <Titre texte={md(p.legende || '')} debut={fin - 6} ecart={2} taille={56} police="texte" graisse={600} />
         </div>
         <Entourage w={Math.min(940, long * taille * 0.48 + 80)} h={taille * 1.25} x={62} y={420 - taille * 0.18} debut={fin + 14} seed={g} />
+        {phC && <PhotoCollage photo={phC} x={470} y={960} w={500} h={330} rot={2.4} debut={fin + 20} depuis="droite" marge={15} bichro={p.photoTraitement !== 'couleur'} />}
       </Camera>
+      {phC && <Son nom="papier" a={fin + 20} graine={g + 3} volume={0.45} />}
+      {phC?.credit && <Credit texte={phC.credit} x={70} y={1500} debut={fin + 24} />}
       <Son nom="compteur" a={2} graine={g} volume={0.3} />
       <Son nom="impact" a={fin + 2} graine={g} volume={0.45} />
       <Son nom="feutre" a={fin + 14} graine={g} volume={0.35} />
@@ -126,36 +135,45 @@ export const GChiffre: React.FC<SceneProps> = ({duree, mots, g, p}) => {
 export const GArticle: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   const t = useTheme();
   const f = useCurrentFrame();
+  const ph = usePhotos()[p.photo];
   const titre: string = p.titre || '';
   const sl: string = p.surligne || '';
   const k = sl ? titre.toLowerCase().indexOf(sl.toLowerCase()) : -1;
-  const tSurl = 34;
-  const lignes = [0.92, 0.97, 0.88, 0.95, 0.7, 0.93, 0.85];
+  // coupure de presse : seulement l'en-tête et le titre, déchirée à la main dessous (plus de fausses lignes de texte)
+  const corps = titre.length > 110 ? 44 : titre.length > 80 ? 50 : 58;
+  const nLignes = Math.ceil(titre.length / ((880 - 108) / (corps * 0.5)));
+  const hC = 150 + nLignes * corps * 1.14 + 70;
+  const yC = ph ? 700 : Math.max(360, 760 - hC / 2);
+  const tCoup = ph ? 18 : 0;
+  const tSurl = tCoup + 34;
+  const yZoom = Math.min(yC + hC * 0.55, 1300 - 320 / 1.12 - (yC + hC - 1300 > 0 ? 0 : 0));
   return (
     <AbsoluteFill>
-      <Fond />
-      <Camera duree={duree} poussee={0.02} graine={g} cadres={[{f: 4, y: 760}, {f: tSurl - 8, y: 680, z: 1.12}, {f: Math.max(tSurl + 50, duree * 0.6), y: 780, z: 1.0}]}>
+      <Fond graine={g} />
+      <Camera duree={duree} poussee={0.02} graine={g} cadres={[{f: 0, y: ph ? 720 : 800, z: ph ? 1.05 : 1}, {f: tSurl - 8, y: Math.max(yZoom, yC + hC - 285), z: 1.12}, {f: Math.max(tSurl + 50, duree * 0.6), y: ph ? 880 : 800, z: 1.0}]}>
         {p.source && <Source texte={p.source} />}
-        <Papier x={90} y={280} w={900} h={740} rot={-1.8 + rnd(g) * 3} debut={0} depuis={g % 2 ? 'droite' : 'bas'}>
-          <div style={{padding: '56px 64px'}}>
-            <div style={{fontFamily: t.texte, fontWeight: 800, fontSize: 30, letterSpacing: '0.02em', color: '#14181F'}}>{p.media}</div>
-            <div style={{height: 2, background: '#1112', margin: '22px 0 30px'}} />
-            <div style={{fontFamily: t.texte, fontWeight: 700, fontSize: titre.length > 90 ? 46 : 56, lineHeight: 1.12, color: t.encre}}>
+        {ph && <PhotoCollage photo={ph} x={76} y={262} w={900} h={540} rot={1.2 + rnd(g) * 1.2} debut={0} depuis="haut" bichro={p.photoTraitement !== 'couleur'} legende={p.photoLegende} />}
+        <Papier x={96} y={yC} w={880} h={hC} rot={-1.8 + rnd(g) * 3} debut={tCoup} depuis={g % 2 ? 'droite' : 'bas'} dechire scotch={!ph} matiere="papier-journal">
+          <div style={{padding: '42px 54px'}}>
+            <div style={{fontFamily: t.texte, fontWeight: 800, fontSize: 28, letterSpacing: '0.02em', color: '#14181F'}}>{p.media}<span style={{color: '#777', fontWeight: 500}}>{p.date ? ` · ${p.date}` : ''}</span></div>
+            <div style={{height: 2, background: '#1113', margin: '16px 0 22px'}} />
+            <div style={{fontFamily: t.texte, fontWeight: 700, fontSize: corps, lineHeight: 1.13, color: t.encre}}>
               {k >= 0 ? (
                 <>
                   {titre.slice(0, k)}
-                  <span style={{backgroundImage: `linear-gradient(${t.accent}, ${t.accent})`, backgroundRepeat: 'no-repeat', backgroundPosition: '0 70%', backgroundSize: `${prog(f, tSurl, 22, E.feutre) * 100}% 78%`, WebkitBoxDecorationBreak: 'clone', boxDecorationBreak: 'clone', padding: '0 4px', borderRadius: 6}}>{titre.slice(k, k + sl.length)}</span>
+                  <span style={{backgroundImage: `linear-gradient(${t.accent}, ${t.accent})`, backgroundRepeat: 'no-repeat', backgroundPosition: '0 70%', backgroundSize: `${prog(f, tSurl, 22, E.feutre) * 100}% 78%`, WebkitBoxDecorationBreak: 'clone', boxDecorationBreak: 'clone', padding: '0 6px', borderRadius: '9px 3px 11px 4px / 5px 12px 4px 10px', ...encre(g + 5, false, 600)}}>{titre.slice(k, k + sl.length)}</span>
                   {titre.slice(k + sl.length)}
                 </>
               ) : titre}
             </div>
-            <div style={{fontFamily: t.doc, fontSize: 22, color: '#777', margin: '26px 0 34px'}}>{p.date ? `Publié le ${p.date}` : ''}</div>
-            {lignes.map((l, i) => <div key={i} style={{height: 16, width: `${l * 100}%`, background: '#14181F', opacity: 0.13, borderRadius: 3, marginBottom: 22}} />)}
           </div>
         </Papier>
+        {ph && <Scotch x={130} y={yC - 18} rot={-36} w={150} graine={g + 2} debut={tCoup + 16} />}
       </Camera>
       <Son nom="papier" a={0} graine={g} volume={0.6} />
+      {ph && <Son nom="papier" a={tCoup} graine={g + 4} volume={0.55} />}
       <Son nom="feutre" a={tSurl} graine={g} volume={0.45} />
+      {ph?.credit && <Credit texte={ph.credit} x={70} y={1500} />}
     </AbsoluteFill>
   );
 };
@@ -169,7 +187,7 @@ export const GChronologie: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   const ligne = prog(f, 6, Math.max(30, duree * 0.6), E.es);
   return (
     <AbsoluteFill>
-      <Fond />
+      <Fond graine={g} />
       <Camera duree={duree} poussee={0.03} graine={g} cadres={[{f: 0, y: 820}, {f: duree * 0.5, y: 960}]}>
         {p.source && <Source texte={p.source} />}
         <div style={{position: 'absolute', left: 68, right: 70, top: 260}}>
@@ -206,7 +224,7 @@ export const GComparaison: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   const n = barres.length, base = 1160, H = 560, larg = Math.min(300, 820 / n - 40);
   return (
     <AbsoluteFill>
-      <Fond />
+      <Fond graine={g} />
       <Camera duree={duree} poussee={0.035} graine={g}>
         {p.source && <Source texte={p.source} />}
         <div style={{position: 'absolute', left: 68, right: 70, top: 260}}>
@@ -221,7 +239,7 @@ export const GComparaison: React.FC<SceneProps> = ({duree, mots, g, p}) => {
           const der = i === n - 1;
           return (
             <React.Fragment key={i}>
-              <div style={{position: 'absolute', left: x, width: larg, top: base - h, height: h, background: der ? t.accent : t.papier}} />
+              <Bande x={x} y={base - h} w={larg} h={h} couleur={der ? t.accent : t.papier} graine={g + i} trame={der} />
               <div style={{position: 'absolute', left: x - 30, width: larg + 60, top: base - h - 110, textAlign: 'center', fontFamily: t.titre, fontWeight: t.titreGraisse, fontSize: 92, color: der ? t.accent : t.texteFond, opacity: prog(f, a, 8)}}>{brut}</div>
               <div style={{position: 'absolute', left: x - 30, width: larg + 60, top: base + 18, textAlign: 'center', fontFamily: t.doc, fontSize: 26, color: t.attenue, textTransform: 'uppercase', opacity: prog(f, a, 10)}}>{lab}</div>
             </React.Fragment>
@@ -242,7 +260,7 @@ export const GListe: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   const etapes = !!p.etapes;
   return (
     <AbsoluteFill>
-      <Fond />
+      <Fond graine={g} />
       <Camera duree={duree} poussee={0.03} graine={g} cadres={[{f: 0, y: 860}, {f: duree * 0.7, y: 960, z: 1.03}]}>
         {p.source && <Source texte={p.source} />}
         <div style={{position: 'absolute', left: 68, right: 70, top: 250}}>
@@ -276,7 +294,7 @@ export const GCitation: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   const a = 14;
   return (
     <AbsoluteFill>
-      <Fond />
+      <Fond graine={g} />
       <Camera duree={duree} poussee={0.04} graine={g}>
         {p.source && <Source texte={p.source} />}
         <div style={{position: 'absolute', left: 60, top: 250, fontFamily: t.titre, fontSize: 380, lineHeight: 0.8, color: t.accent, opacity: 0.9 * prog(f, 0, 14)}}>«</div>
@@ -312,7 +330,7 @@ export const GCarte: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   const n = pts.length;
   return (
     <AbsoluteFill>
-      <Fond />
+      <Fond graine={g} />
       <Camera duree={duree} poussee={0.0} graine={g} cadres={[{f: 0, z: 0.94, y: 830}, {f: 30, z: 1.04, y: 850, d: 60} as any]}>
         {p.source && <Source texte={p.source} />}
         <div style={{position: 'absolute', left: 68, right: 70, top: 250}}>
@@ -349,7 +367,9 @@ export const GCarte: React.FC<SceneProps> = ({duree, mots, g, p}) => {
   );
 };
 
+import {GPersonnages} from './persos_generiques';
 export const SCENES_GENERIQUES: Record<string, React.FC<SceneProps>> = {
+  personnages: GPersonnages,
   texte: GTexte, titre: GTexte, chiffre: GChiffre, article: GArticle, chronologie: GChronologie,
   comparaison: GComparaison, carte: GCarte, liste: GListe, etapes: GListe, schema: GListe, citation: GCitation,
 };

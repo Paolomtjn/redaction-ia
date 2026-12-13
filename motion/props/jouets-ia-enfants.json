@@ -1408,6 +1408,7 @@
  "silences": [],
  "sources": "ICI (AFP), Le Monde, PIRG, Malwarebytes, CNIL, Journal du Geek",
  "mentionVoix": true,
+ "voix": "reconstruite",
  "donnees": {
   "s1": {
    "ecran": "texte",
@@ -1443,10 +1444,61 @@
    "source": "ICI (AFP), JeChange, déc. 2026"
   },
   "s6": {
-   "ecran": "liste",
-   "titre": "Avant d'acheter, vérifie",
-   "points": "Un bouton qui coupe le micro | Fonctionne sans connexion ? | Historique des échanges effaçable | Droit d'accès et d'effacement",
-   "source": "Journal du Geek, JeChange, déc. 2026"
+   "ecran": "personnages",
+   "decor": "chambre",
+   "source": "Journal du Geek, JeChange, déc. 2026",
+   "titre": "Avant d'acheter, *vérifie*",
+   "persos": [
+    {
+     "qui": "mere",
+     "x": 760,
+     "y": 1290,
+     "echelle": 1,
+     "miroir": true,
+     "tient": "telephone",
+     "jeu": [
+      {
+       "a": 0,
+       "action": "consulte"
+      },
+      {
+       "a": "internet",
+       "action": "regarde",
+       "args": [
+        300,
+        760
+       ]
+      },
+      {
+       "a": "effacer",
+       "action": "hoche",
+       "args": [
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "etiquettes": [
+    {
+     "texte": "Un bouton coupe|le micro",
+     "mot": "micro",
+     "x": 50,
+     "w": 500
+    },
+    {
+     "texte": "Marche sans|internet",
+     "mot": "internet",
+     "x": 70,
+     "w": 430
+    },
+    {
+     "texte": "Historique|effaçable",
+     "mot": "effacer",
+     "x": 50,
+     "w": 400
+    }
+   ]
   },
   "s7": {
    "ecran": "liste",
@@ -1458,5 +1510,7 @@
    "ecran": "texte",
    "texte": "Un doudou gardait les secrets. Celui-ci les *transmet*."
   }
- }
+ },
+ "photos": {},
+ "creditsPhotos": []
 }
