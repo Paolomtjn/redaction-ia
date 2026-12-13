@@ -5,5 +5,7 @@
  "blocs": 8,
  "format": "motion-remotion",
  "temps_de_rendu_s": 55,
- "mp4_url": "https://github.com/Paolomtjn/redaction-ia/releases/download/videos-machinal/presidentielle-ia-electeurs.mp4"
+ "mp4_url": "https://github.com/Paolomtjn/redaction-ia/releases/download/videos-machinal/presidentielle-ia-electeurs.mp4",
+ "mp4_web": "video.mp4",
+ "mp4_web_octets": 18591003
 }

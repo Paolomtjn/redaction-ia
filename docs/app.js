@@ -480,7 +480,7 @@ function carteVideo(s) {
       <div class="description" id="desc-${s.slug}">${esc(v.description)}</div>
       <div style="display:flex;gap:6px;flex-wrap:wrap">
         <button class="btn mini plein" onclick="copier(document.getElementById('desc-${s.slug}').textContent, this)">Copier la description</button>
-        <a class="btn mini" href="${esc(v.mp4)}" download>Télécharger la vidéo</a>
+        <a class="btn mini" href="${esc(v.telecharger || v.mp4)}" download>Télécharger la vidéo</a>
         <a class="btn mini discret" href="${esc(v.cover)}" download>Cover</a>
         ${v.carrousel_zip ? `<a class="btn mini discret" href="${esc(v.carrousel_zip)}" download>Carrousel Instagram (${v.carrousel.length} images)</a>` : ""}
       </div>

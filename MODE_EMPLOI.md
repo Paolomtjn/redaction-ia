@@ -27,7 +27,7 @@ Les vidéos sont désormais faites avec **Remotion** (vidéo écrite en React, r
 
 **Le son :** `motion/public/sons/` (33 sons fabriqués par `motion/outils/sons.py`, voir `SONS.md`), musiques dans `motion/public/musique/` (Kevin MacLeod, CC BY 4.0 : **crédit obligatoire en description**). La musique baisse sous la voix, se tait une demi-seconde avant le chiffre fort (`silences` dans les réglages), et les changements de scène tombent sur ses temps.
 
-**Les vidéos finies** ne vont plus dans git : elles sont publiées comme fichiers d'une *release* GitHub (`gh release upload videos-machinal ...`) et la plateforme les lit depuis là.
+**Les vidéos finies** ne vont plus dans git : elles sont publiées comme fichiers d'une *release* GitHub (`gh release upload videos-machinal ...`) pour le bouton « Télécharger ». Le lecteur de la plateforme, lui, lit une **version web légère** (H.264, 1080x1920, environ 20 Mo) rangée dans `docs/videos/<sujet>/video.mp4` et servie par GitHub Pages : Safari refuse de lire les fichiers d'une release. `motion/outils/publier.sh` fabrique les deux ; `motion/outils/version-web.sh <sujet>` refait seulement la version web. Toujours la voix reconstruite, jamais la vraie voix.
 
 ## La matière (nouveau, session 3) : des vidéos qui ne « font plus IA »
 Le moteur ne dessine plus sur un fond bleu uni. Tout passe par `motion/src/components/matiere.tsx` et `photo.tsx` :

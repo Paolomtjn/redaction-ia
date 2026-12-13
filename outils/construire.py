@@ -41,7 +41,10 @@ def construire() -> list[dict]:
         if (vd / "video.mp4").exists() or meta.get("mp4_url"):
             desc = (vd / "description.txt").read_text(encoding="utf-8") if (vd / "description.txt").exists() else ""
             s["video"] = {
-                "mp4": meta.get("mp4_url") or f"videos/{d.name}/video.mp4",
+                # lecteur : version web légère servie par GitHub Pages (Safari ne lit pas les fichiers d'une release,
+                # envoyés en application/octet-stream) ; téléchargement : le fichier d'origine de la release
+                "mp4": (f"videos/{d.name}/video.mp4?v={int((vd / 'video.mp4').stat().st_mtime)}" if (vd / "video.mp4").exists() else meta.get("mp4_url")),
+                "telecharger": meta.get("mp4_url") or f"videos/{d.name}/video.mp4",
                 "cover": f"videos/{d.name}/cover.jpg",
                 "description": desc,
                 "duree": meta.get("duree", 0),

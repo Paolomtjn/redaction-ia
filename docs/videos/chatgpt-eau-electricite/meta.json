@@ -5,5 +5,7 @@
  "blocs": 8,
  "format": "motion-remotion",
  "temps_de_rendu_s": 62,
- "mp4_url": "https://github.com/Paolomtjn/redaction-ia/releases/download/videos-machinal/chatgpt-eau-electricite.mp4"
+ "mp4_url": "https://github.com/Paolomtjn/redaction-ia/releases/download/videos-machinal/chatgpt-eau-electricite.mp4",
+ "mp4_web": "video.mp4",
+ "mp4_web_octets": 18575505
 }

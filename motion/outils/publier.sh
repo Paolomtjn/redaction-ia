@@ -39,6 +39,6 @@ if props.get("creditsPhotos"): add.append("Photos retraitées (recadrage, bichro
 add.append("Sources : " + props.get("sources", ""))
 open(p, "w", encoding="utf-8").write(txt + "\n\n" + "\n".join(add) + "\n")
 PY
-git rm -q --cached "$D/video.mp4" 2>/dev/null || true
-rm -f "$D/video.mp4"
+# Version web légère dans docs/ (GitHub Pages) : c'est elle que lit le lecteur de la plateforme (Safari ne lit pas la release)
+if [ "$F" = "$HOME/media-ia/travail/rendus-motion/$S.mp4" ]; then motion/outils/version-web.sh "$S"; else motion/outils/version-web.sh "$S" "$F"; fi
 echo "$URL"

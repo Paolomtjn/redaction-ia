@@ -3,5 +3,7 @@
  "duree": 113.6,
  "voix": "reconstruite",
  "rendu_le": "2026-12-13 08:50",
- "format": "motion-remotion"
+ "format": "motion-remotion",
+ "mp4_web": "video.mp4",
+ "mp4_web_octets": 20670892
 }

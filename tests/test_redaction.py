@@ -71,7 +71,10 @@ class Donnees(unittest.TestCase):
                 continue
             with self.subTest(sujet=s["slug"]):
                 if not v["mp4"].startswith(("http://", "https://")):  # vidéos publiées en release GitHub : pas de fichier local
-                    self.assertTrue((ROOT / "docs" / v["mp4"]).exists())
+                    f = ROOT / "docs" / v["mp4"].split("?")[0]  # version web servie par GitHub Pages
+                    self.assertTrue(f.exists())
+                    self.assertLess(f.stat().st_size, 26_000_000, "version web trop lourde")
+                    self.assertNotIn("vraie", v["mp4"])  # jamais la vraie voix en ligne
                 self.assertTrue((ROOT / "docs" / v["cover"]).exists())
                 for c in v.get("carrousel", []):
                     self.assertTrue((ROOT / "docs" / c).exists())
